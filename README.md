@@ -1,4 +1,4 @@
-# SmokyTheme
+# SmokyFrame
 
 A fast, lightweight WordPress theme by SmokySystems.
 

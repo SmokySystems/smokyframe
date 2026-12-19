@@ -111,14 +111,14 @@ c33d77|Apakšizvēlnes fons
 ce8ae9|E-pasts
 7c491b|Uz augšu
 e221d5|Kopīgot:
-f463b4|SmokyTheme iestatījumi
+686db5|SmokyFrame iestatījumi
 7a1920|Noklusējums
 c6574f|Paslēpt virsrakstu (ekrāna lasītāji to joprojām nolasa)
 525a68|Caurspīdīga galvene virs satura
 135754|Logrīki, kas tiek rādīti blakus jūsu saturam.
 3efa3f|Kājenes kolonna %d
 6eb4fb|Tiek rādīts kājenē. Kolonnu skaitu iestata Pielāgotājā.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Autors:
 8cf04a|Sākums
 1cdb52|Navigācijas ceļš

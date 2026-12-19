@@ -1,6 +1,6 @@
 {
-	"name": "smokysystems/smokytheme",
-	"description": "SmokyTheme: a fast, lightweight WordPress theme.",
+	"name": "smokysystems/smokyframe",
+	"description": "SmokyFrame: a fast, lightweight WordPress theme.",
 	"type": "wordpress-theme",
 	"license": "GPL-2.0-or-later",
 	"require-dev": {

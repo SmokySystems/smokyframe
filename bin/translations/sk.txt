@@ -111,14 +111,14 @@ c33d77|Pozadie podmenu
 ce8ae9|E-mail
 7c491b|Hore
 e221d5|Zdieľať:
-f463b4|Nastavenia SmokyTheme
+686db5|Nastavenia SmokyFrame
 7a1920|Predvolené
 c6574f|Skryť nadpis (čítačky obrazovky ho stále prečítajú)
 525a68|Priehľadná hlavička nad obsahom
 135754|Widgety zobrazené vedľa vášho obsahu.
 3efa3f|Stĺpec pätičky %d
 6eb4fb|Zobrazuje sa v pätičke. Počet stĺpcov sa nastavuje v Prispôsobení.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Autor:
 8cf04a|Domov
 1cdb52|Omrvinková navigácia

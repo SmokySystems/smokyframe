@@ -69,8 +69,8 @@ a352d8|Yazarı göster
 219ff7|Kenar çubuğu
 c29dd5|Tekil yazılar
 b58273|İçeriğe geç
-6a660a|SmokyTheme
-f463b4|SmokyTheme ayarları
+7eddfc|SmokyFrame
+686db5|SmokyFrame ayarları
 682160|Yumuşak
 787905|Yumuşak köşeler
 9dffbf|Metin

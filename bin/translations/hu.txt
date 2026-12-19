@@ -111,14 +111,14 @@ c33d77|Almenü háttere
 ce8ae9|E-mail
 7c491b|Vissza a tetejére
 e221d5|Megosztás:
-f463b4|SmokyTheme beállítások
+686db5|SmokyFrame beállítások
 7a1920|Alapértelmezett
 c6574f|Cím elrejtése (a képernyőolvasók továbbra is felolvassák)
 525a68|Átlátszó fejléc a tartalom felett
 135754|A tartalom mellett megjelenő widgetek.
 3efa3f|%d. láblécoszlop
 6eb4fb|A láblécben jelenik meg. Az oszlopok számát a Testreszabóban állíthatja be.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Szerző:
 8cf04a|Kezdőlap
 1cdb52|Morzsanavigáció

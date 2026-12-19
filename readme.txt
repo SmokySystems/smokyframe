@@ -1,9 +1,9 @@
-=== SmokyTheme ===
+=== SmokyFrame ===
 Contributors: smokysystems
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.3.4
+Stable tag: 0.4.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -12,7 +12,7 @@ A fast, lightweight WordPress theme. No jQuery, no render-blocking requests, no 
 
 == Description ==
 
-SmokyTheme is built for speed, especially on mobile. Its styles are printed inline and only for the parts of the page that need them, there is no jQuery, and the mobile menu uses less than 1 KB of JavaScript.
+SmokyFrame is built for speed, especially on mobile. Its styles are printed inline and only for the parts of the page that need them, there is no jQuery, and the mobile menu uses less than 1 KB of JavaScript.
 
 * Zero external requests from the theme itself
 * System font stack: no web font files to load
@@ -25,20 +25,27 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 
 == Installation ==
 
-1. Go to Appearance > Themes > Add New and upload the zip, or search for SmokyTheme.
+1. Go to Appearance > Themes > Add New and upload the zip, or search for SmokyFrame.
 2. Activate the theme.
 3. Open Appearance > Customize. Layout, Header, Typography, Blog and Footer are listed there.
 
 == Changelog ==
 
+= 0.4.0 =
+* The theme is now called SmokyFrame (folder, text domain and translation template renamed). Functions, classes, constants, hooks, options and post meta use the prefix smokyframe.
+* Block style names use the theme prefix, for example is-style-smokyframe-card.
+* The Full width and Blank canvas templates are offered for pages only, so a post cannot lose its date, author, tags and comments by choosing them.
+* Block header and footer: the copyright sign and the site title sit in a Row group, both template parts have the same side padding as the classic ones, and the blog index has its h1 in block header mode.
+* Tested up to WordPress 7.2.
+
 = 0.3.4 =
-* A page that hides its title no longer prints a second h1 when its content already has one. New filter smokytheme_title_tag.
+* A page that hides its title no longer prints a second h1 when its content already has one. New filter smokyframe_title_tag.
 
 = 0.3.3 =
-* New action smokytheme_before_posts, printed above the post list on the blog, archive and search pages.
+* New action smokyframe_before_posts, printed above the post list on the blog, archive and search pages.
 
 = 0.3.2 =
-* New action smokytheme_header_extras for adding items to the header item area.
+* New action smokyframe_header_extras for adding items to the header item area.
 
 = 0.3.1 =
 * Fix: the vertical header stays fixed on the left when the sticky header option is also on.
@@ -60,13 +67,13 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 * Header image: choose an image for the header in Customize > Header.
 
 = 0.1.7 =
-* The screen width where the menu becomes a button can be changed with the smokytheme_mobile_breakpoint filter (default 768).
+* The screen width where the menu becomes a button can be changed with the smokyframe_mobile_breakpoint filter (default 768).
 
 = 0.1.6 =
 * Header: the sticky header option is now labelled "sticky header".
 
 = 0.1.5 =
-* Customizer: the SmokyTheme panel is gone. Layout, Header, Typography, Blog and Footer are now listed one after another in the main Customizer menu.
+* Customizer: the SmokyFrame panel is gone. Layout, Header, Typography, Blog and Footer are now listed one after another in the main Customizer menu.
 
 = 0.1.4 =
 * Header: space above, below, left and right of the header content are now separate settings.
@@ -90,4 +97,4 @@ SmokyTheme is built for speed, especially on mobile. Its styles are printed inli
 
 == Copyright ==
 
-SmokyTheme, (C) SmokySystems, is distributed under the terms of the GNU GPL v2 or later.
+SmokyFrame, (C) SmokySystems, is distributed under the terms of the GNU GPL v2 or later.

@@ -111,14 +111,14 @@ c33d77|Ozadje podmenija
 ce8ae9|E-pošta
 7c491b|Na vrh
 e221d5|Deli:
-f463b4|Nastavitve teme SmokyTheme
+686db5|Nastavitve teme SmokyFrame
 7a1920|Privzeto
 c6574f|Skrij naslov (bralniki zaslona ga še vedno preberejo)
 525a68|Prosojna glava čez vsebino
 135754|Gradniki, prikazani ob vaši vsebini.
 3efa3f|Stolpec noge %d
 6eb4fb|Prikazano v nogi. Število stolpcev se nastavi v Prilagajalniku.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Avtor:
 8cf04a|Domov
 1cdb52|Drobtinice

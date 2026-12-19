@@ -2,7 +2,7 @@
 /**
  * Applies Customizer choices to theme.json so the editor and the front end match.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Overrides theme.json colours and content width with the Customizer values.
  */
-class SmokyTheme_Global_Styles {
+class SmokyFrame_Global_Styles {
 
 	/**
 	 * Hooks into WordPress.
@@ -29,7 +29,7 @@ class SmokyTheme_Global_Styles {
 	 */
 	public function filter_theme_json( $theme_json ) {
 		$data   = $theme_json->get_data();
-		$width  = max( 600, (int) SmokyTheme_Options::get( 'container_width' ) );
+		$width  = max( 600, (int) SmokyFrame_Options::get( 'container_width' ) );
 		$update = array(
 			'version'  => isset( $data['version'] ) ? $data['version'] : 3,
 			'settings' => array(
@@ -51,7 +51,7 @@ class SmokyTheme_Global_Styles {
 					continue;
 				}
 
-				$custom = sanitize_hex_color( (string) get_theme_mod( 'smokytheme_color_' . $color['slug'], '' ) );
+				$custom = sanitize_hex_color( (string) get_theme_mod( 'smokyframe_color_' . $color['slug'], '' ) );
 
 				if ( $custom ) {
 					$list[ $index ]['color'] = $custom;

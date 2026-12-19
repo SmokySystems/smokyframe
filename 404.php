@@ -2,7 +2,7 @@
 /**
  * The 404 template.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -16,10 +16,10 @@ get_header();
 	<main id="primary" class="site-main">
 		<section class="error-404 not-found">
 			<header class="page-header">
-				<h1 class="page-title"><?php esc_html_e( 'Page not found', 'smokytheme' ); ?></h1>
+				<h1 class="page-title"><?php esc_html_e( 'Page not found', 'smokyframe' ); ?></h1>
 			</header>
 
-			<p><?php esc_html_e( 'Nothing was found at this address. Try a search instead.', 'smokytheme' ); ?></p>
+			<p><?php esc_html_e( 'Nothing was found at this address. Try a search instead.', 'smokyframe' ); ?></p>
 
 			<?php get_search_form(); ?>
 		</section>

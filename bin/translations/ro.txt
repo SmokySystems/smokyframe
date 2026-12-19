@@ -111,14 +111,14 @@ c33d77|Fundalul submeniului
 ce8ae9|E-mail
 7c491b|Sus
 e221d5|Distribuie:
-f463b4|Setările SmokyTheme
+686db5|Setările SmokyFrame
 7a1920|Implicit
 c6574f|Ascunde titlul (cititoarele de ecran îl citesc în continuare)
 525a68|Antet transparent peste conținut
 135754|Widgeturi afișate lângă conținutul dvs.
 3efa3f|Coloana de subsol %d
 6eb4fb|Se afișează în subsol. Numărul de coloane se setează în Personalizator.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|De
 8cf04a|Acasă
 1cdb52|Calea de navigare

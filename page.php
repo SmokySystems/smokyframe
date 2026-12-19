@@ -2,7 +2,7 @@
 /**
  * Pages.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,7 +13,7 @@ get_header();
 ?>
 
 <div class="site-content st-container">
-	<?php do_action( 'smokytheme_before_content' ); ?>
+	<?php do_action( 'smokyframe_before_content' ); ?>
 
 	<main id="primary" class="site-main">
 		<?php
@@ -31,7 +31,7 @@ get_header();
 
 	<?php get_sidebar(); ?>
 
-	<?php do_action( 'smokytheme_after_content' ); ?>
+	<?php do_action( 'smokyframe_after_content' ); ?>
 </div>
 
 <?php

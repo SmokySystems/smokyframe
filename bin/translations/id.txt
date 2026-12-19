@@ -111,14 +111,14 @@ c33d77|Latar submenu
 ce8ae9|Email
 7c491b|Kembali ke atas
 e221d5|Bagikan:
-f463b4|Pengaturan SmokyTheme
+686db5|Pengaturan SmokyFrame
 7a1920|Bawaan
 c6574f|Sembunyikan judul (pembaca layar tetap membacanya)
 525a68|Header transparan di atas konten
 135754|Widget yang ditampilkan di samping konten Anda.
 3efa3f|Kolom footer %d
 6eb4fb|Ditampilkan di footer. Jumlah kolom diatur di Penyesuai.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Oleh
 8cf04a|Beranda
 1cdb52|Breadcrumb

@@ -111,14 +111,14 @@ c33d77|Undermenyns bakgrund
 ce8ae9|E-post
 7c491b|Till toppen
 e221d5|Dela:
-f463b4|SmokyTheme-inställningar
+686db5|SmokyFrame-inställningar
 7a1920|Standard
 c6574f|Dölj rubriken (skärmläsare läser den fortfarande)
 525a68|Genomskinligt sidhuvud över innehållet
 135754|Widgetar som visas bredvid ditt innehåll.
 3efa3f|Sidfotskolumn %d
 6eb4fb|Visas i sidfoten. Antalet kolumner ställs in i Anpassaren.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Av
 8cf04a|Startsida
 1cdb52|Sökvägsnavigering

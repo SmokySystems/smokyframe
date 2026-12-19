@@ -2,7 +2,7 @@
 /**
  * Theme options: defaults and getters.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Reads theme options (stored as theme mods) with their defaults.
  */
-class SmokyTheme_Options {
+class SmokyFrame_Options {
 
 	/**
 	 * Default values for every option.
@@ -29,7 +29,7 @@ class SmokyTheme_Options {
 			 * @param array $defaults Option defaults keyed by option name.
 			 */
 			$defaults = apply_filters(
-				'smokytheme_option_defaults',
+				'smokyframe_option_defaults',
 				array(
 					'container_width'       => 1200,
 					'layout_blog'           => 'right',
@@ -121,14 +121,14 @@ class SmokyTheme_Options {
 	/**
 	 * Gets one option value.
 	 *
-	 * @param string $key Option name without the smokytheme_ prefix.
+	 * @param string $key Option name without the smokyframe_ prefix.
 	 * @return mixed
 	 */
 	public static function get( $key ) {
 		$defaults = self::defaults();
 		$default  = isset( $defaults[ $key ] ) ? $defaults[ $key ] : null;
 
-		return get_theme_mod( 'smokytheme_' . $key, $default );
+		return get_theme_mod( 'smokyframe_' . $key, $default );
 	}
 
 	/**

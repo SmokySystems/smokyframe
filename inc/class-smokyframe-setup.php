@@ -2,7 +2,7 @@
 /**
  * Theme setup: supports, menus, widget areas.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Registers theme supports, navigation menus and widget areas.
  */
-class SmokyTheme_Setup {
+class SmokyFrame_Setup {
 
 	/**
 	 * Hooks into WordPress.
@@ -30,7 +30,7 @@ class SmokyTheme_Setup {
 	 * Theme supports and menus.
 	 */
 	public function setup() {
-		load_theme_textdomain( 'smokytheme', get_template_directory() . '/languages' );
+		load_theme_textdomain( 'smokyframe', get_template_directory() . '/languages' );
 
 		add_theme_support( 'title-tag' );
 		add_theme_support( 'automatic-feed-links' );
@@ -75,12 +75,12 @@ class SmokyTheme_Setup {
 
 		register_nav_menus(
 			array(
-				'primary' => esc_html__( 'Primary menu', 'smokytheme' ),
-				'footer'  => esc_html__( 'Footer menu', 'smokytheme' ),
+				'primary' => esc_html__( 'Primary menu', 'smokyframe' ),
+				'footer'  => esc_html__( 'Footer menu', 'smokyframe' ),
 			)
 		);
 
-		$GLOBALS['content_width'] = (int) SmokyTheme_Options::get( 'container_width' ); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
+		$GLOBALS['content_width'] = (int) SmokyFrame_Options::get( 'container_width' ); // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 	}
 
 	/**
@@ -98,9 +98,9 @@ class SmokyTheme_Setup {
 			array_merge(
 				$args,
 				array(
-					'name'        => esc_html__( 'Sidebar', 'smokytheme' ),
+					'name'        => esc_html__( 'Sidebar', 'smokyframe' ),
 					'id'          => 'sidebar-1',
-					'description' => esc_html__( 'Widgets shown next to your content.', 'smokytheme' ),
+					'description' => esc_html__( 'Widgets shown next to your content.', 'smokyframe' ),
 				)
 			)
 		);
@@ -111,9 +111,9 @@ class SmokyTheme_Setup {
 					$args,
 					array(
 						/* translators: %d: footer column number. */
-						'name'        => sprintf( esc_html__( 'Footer column %d', 'smokytheme' ), $i ),
+						'name'        => sprintf( esc_html__( 'Footer column %d', 'smokyframe' ), $i ),
 						'id'          => 'footer-' . $i,
-						'description' => esc_html__( 'Shown in the footer. The number of columns is set in the Customizer.', 'smokytheme' ),
+						'description' => esc_html__( 'Shown in the footer. The number of columns is set in the Customizer.', 'smokyframe' ),
 					)
 				)
 			);
@@ -126,7 +126,7 @@ class SmokyTheme_Setup {
 	 * @return int
 	 */
 	public function excerpt_length() {
-		return max( 10, (int) SmokyTheme_Options::get( 'excerpt_length' ) );
+		return max( 10, (int) SmokyFrame_Options::get( 'excerpt_length' ) );
 	}
 
 	/**
@@ -143,8 +143,8 @@ class SmokyTheme_Setup {
 	 */
 	public function register_pattern_category() {
 		register_block_pattern_category(
-			'smokytheme',
-			array( 'label' => __( 'SmokyTheme', 'smokytheme' ) )
+			'smokyframe',
+			array( 'label' => __( 'SmokyFrame', 'smokyframe' ) )
 		);
 	}
 }

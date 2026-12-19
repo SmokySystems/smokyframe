@@ -2,7 +2,7 @@
 /**
  * Single posts and custom post types.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,7 +13,7 @@ get_header();
 ?>
 
 <div class="site-content st-container">
-	<?php do_action( 'smokytheme_before_content' ); ?>
+	<?php do_action( 'smokyframe_before_content' ); ?>
 
 	<main id="primary" class="site-main">
 		<?php
@@ -24,8 +24,8 @@ get_header();
 
 			the_post_navigation(
 				array(
-					'prev_text' => '<span class="nav-subtitle">' . esc_html__( 'Previous', 'smokytheme' ) . '</span> <span class="nav-title">%title</span>',
-					'next_text' => '<span class="nav-subtitle">' . esc_html__( 'Next', 'smokytheme' ) . '</span> <span class="nav-title">%title</span>',
+					'prev_text' => '<span class="nav-subtitle">' . esc_html__( 'Previous', 'smokyframe' ) . '</span> <span class="nav-title">%title</span>',
+					'next_text' => '<span class="nav-subtitle">' . esc_html__( 'Next', 'smokyframe' ) . '</span> <span class="nav-title">%title</span>',
 				)
 			);
 
@@ -38,7 +38,7 @@ get_header();
 
 	<?php get_sidebar(); ?>
 
-	<?php do_action( 'smokytheme_after_content' ); ?>
+	<?php do_action( 'smokyframe_after_content' ); ?>
 </div>
 
 <?php

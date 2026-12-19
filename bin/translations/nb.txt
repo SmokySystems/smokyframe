@@ -111,14 +111,14 @@ c33d77|Undermenyens bakgrunn
 ce8ae9|E-post
 7c491b|Til toppen
 e221d5|Del:
-f463b4|SmokyTheme-innstillinger
+686db5|SmokyFrame-innstillinger
 7a1920|Standard
 c6574f|Skjul tittelen (skjermlesere leser den fortsatt)
 525a68|Gjennomsiktig topptekst over innholdet
 135754|Widgeter som vises ved siden av innholdet ditt.
 3efa3f|Bunntekstkolonne %d
 6eb4fb|Vises i bunnteksten. Antall kolonner angis i Tilpasseren.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Av
 8cf04a|Forside
 1cdb52|Brødsmulesti

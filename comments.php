@@ -2,7 +2,7 @@
 /**
  * The comments area.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -19,12 +19,12 @@ if ( post_password_required() ) {
 	<?php if ( have_comments() ) : ?>
 		<h2 class="comments-title">
 			<?php
-			$smokytheme_count = (int) get_comments_number();
+			$smokyframe_count = (int) get_comments_number();
 
 			printf(
 				/* translators: %s: number of comments. */
-				esc_html( _n( '%s comment', '%s comments', $smokytheme_count, 'smokytheme' ) ),
-				esc_html( number_format_i18n( $smokytheme_count ) )
+				esc_html( _n( '%s comment', '%s comments', $smokyframe_count, 'smokyframe' ) ),
+				esc_html( number_format_i18n( $smokyframe_count ) )
 			);
 			?>
 		</h2>
@@ -44,7 +44,7 @@ if ( post_password_required() ) {
 		<?php the_comments_navigation(); ?>
 
 		<?php if ( ! comments_open() ) : ?>
-			<p class="no-comments"><?php esc_html_e( 'Comments are closed.', 'smokytheme' ); ?></p>
+			<p class="no-comments"><?php esc_html_e( 'Comments are closed.', 'smokyframe' ); ?></p>
 		<?php endif; ?>
 	<?php endif; ?>
 

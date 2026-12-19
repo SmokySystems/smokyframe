@@ -2,7 +2,7 @@
 /**
  * A single post.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -10,16 +10,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 ?>
 <article id="post-<?php the_ID(); ?>" <?php post_class( 'entry entry--single' ); ?>>
-	<?php do_action( 'smokytheme_before_entry' ); ?>
+	<?php do_action( 'smokyframe_before_entry' ); ?>
 
 	<header class="entry-header">
-		<?php if ( ! smokytheme_title_in_bar() ) : ?>
+		<?php if ( ! smokyframe_title_in_bar() ) : ?>
 			<?php
-			$smokytheme_tag = smokytheme_title_tag();
-			the_title( '<' . $smokytheme_tag . ' class="' . esc_attr( smokytheme_title_class() ) . '">', '</' . $smokytheme_tag . '>' );
+			$smokyframe_tag = smokyframe_title_tag();
+			the_title( '<' . $smokyframe_tag . ' class="' . esc_attr( smokyframe_title_class() ) . '">', '</' . $smokyframe_tag . '>' );
 			?>
 		<?php endif; ?>
-		<?php smokytheme_entry_meta(); ?>
+		<?php smokyframe_entry_meta(); ?>
 	</header>
 
 	<?php if ( has_post_thumbnail() ) : ?>
@@ -34,7 +34,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 		wp_link_pages(
 			array(
-				'before' => '<nav class="page-links" aria-label="' . esc_attr__( 'Page', 'smokytheme' ) . '">',
+				'before' => '<nav class="page-links" aria-label="' . esc_attr__( 'Page', 'smokyframe' ) . '">',
 				'after'  => '</nav>',
 			)
 		);
@@ -47,5 +47,5 @@ if ( ! defined( 'ABSPATH' ) ) {
 		</footer>
 	<?php endif; ?>
 
-	<?php do_action( 'smokytheme_after_entry' ); ?>
+	<?php do_action( 'smokyframe_after_entry' ); ?>
 </article>

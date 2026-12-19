@@ -1,11 +1,11 @@
 <?php
 /**
  * Template Name: Blank canvas
- * Template Post Type: page, post
+ * Template Post Type: page
  *
  * No header, footer or sidebar: only the page content.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {

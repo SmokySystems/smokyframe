@@ -111,14 +111,14 @@ c33d77|Hintergrund des Untermenüs
 ce8ae9|E-Mail
 7c491b|Nach oben
 e221d5|Teilen:
-f463b4|SmokyTheme-Einstellungen
+686db5|SmokyFrame-Einstellungen
 7a1920|Standard
 c6574f|Titel ausblenden (Screenreader lesen ihn weiterhin vor)
 525a68|Transparenter Header über dem Inhalt
 135754|Widgets, die neben Ihrem Inhalt angezeigt werden.
 3efa3f|Footer-Spalte %d
 6eb4fb|Wird im Footer angezeigt. Die Anzahl der Spalten wird im Customizer festgelegt.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Von
 8cf04a|Startseite
 1cdb52|Brotkrümelnavigation

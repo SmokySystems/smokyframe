@@ -111,14 +111,14 @@ c33d77|Pozadina podizbornika
 ce8ae9|E-pošta
 7c491b|Na vrh
 e221d5|Podijeli:
-f463b4|Postavke teme SmokyTheme
+686db5|Postavke teme SmokyFrame
 7a1920|Zadano
 c6574f|Sakrij naslov (čitači zaslona ga i dalje čitaju)
 525a68|Prozirno zaglavlje preko sadržaja
 135754|Widgeti koji se prikazuju pokraj vašeg sadržaja.
 3efa3f|Stupac podnožja %d
 6eb4fb|Prikazuje se u podnožju. Broj stupaca postavlja se u Prilagodbi.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Autor:
 8cf04a|Početna
 1cdb52|Putanja navigacije

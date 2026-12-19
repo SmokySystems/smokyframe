@@ -2,35 +2,35 @@
 /**
  * The classic site footer.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$smokytheme_columns = smokytheme_footer_columns();
+$smokyframe_columns = smokyframe_footer_columns();
 ?>
 <footer id="colophon" class="site-footer">
-	<?php if ( ! empty( $smokytheme_columns ) ) : ?>
-		<div class="site-footer__widgets st-container" style="--st-footer-cols:<?php echo (int) count( $smokytheme_columns ); ?>">
-			<?php foreach ( $smokytheme_columns as $smokytheme_column ) : ?>
+	<?php if ( ! empty( $smokyframe_columns ) ) : ?>
+		<div class="site-footer__widgets st-container" style="--st-footer-cols:<?php echo (int) count( $smokyframe_columns ); ?>">
+			<?php foreach ( $smokyframe_columns as $smokyframe_column ) : ?>
 				<div class="footer-column widget-area">
-					<?php dynamic_sidebar( $smokytheme_column ); ?>
+					<?php dynamic_sidebar( $smokyframe_column ); ?>
 				</div>
 			<?php endforeach; ?>
 		</div>
 	<?php endif; ?>
 
 	<div class="site-footer__bottom st-container">
-		<div class="site-info"><?php echo smokytheme_footer_copyright(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped inside the function. ?></div>
+		<div class="site-info"><?php echo smokyframe_footer_copyright(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped inside the function. ?></div>
 
-		<?php if ( SmokyTheme_Options::get( 'footer_social' ) ) : ?>
-			<?php SmokyTheme_Features::social_links( 'st-social--footer' ); ?>
+		<?php if ( SmokyFrame_Options::get( 'footer_social' ) ) : ?>
+			<?php SmokyFrame_Features::social_links( 'st-social--footer' ); ?>
 		<?php endif; ?>
 
 		<?php if ( has_nav_menu( 'footer' ) ) : ?>
-			<nav class="footer-navigation" aria-label="<?php esc_attr_e( 'Footer menu', 'smokytheme' ); ?>">
+			<nav class="footer-navigation" aria-label="<?php esc_attr_e( 'Footer menu', 'smokyframe' ); ?>">
 				<?php
 				wp_nav_menu(
 					array(

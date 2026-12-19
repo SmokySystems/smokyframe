@@ -111,14 +111,14 @@ c33d77|Arrière-plan du sous-menu
 ce8ae9|E-mail
 7c491b|Haut de page
 e221d5|Partager :
-f463b4|Réglages de SmokyTheme
+686db5|Réglages de SmokyFrame
 7a1920|Par défaut
 c6574f|Masquer le titre (les lecteurs d’écran le lisent toujours)
 525a68|En-tête transparent sur le contenu
 135754|Widgets affichés à côté de votre contenu.
 3efa3f|Colonne du pied de page %d
 6eb4fb|Affiché dans le pied de page. Le nombre de colonnes se règle dans le Personnalisateur.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Par
 8cf04a|Accueil
 1cdb52|Fil d’Ariane

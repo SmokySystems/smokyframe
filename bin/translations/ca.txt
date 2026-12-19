@@ -111,14 +111,14 @@ c33d77|Fons del submenú
 ce8ae9|Correu electrònic
 7c491b|Torna amunt
 e221d5|Comparteix:
-f463b4|Configuració de SmokyTheme
+686db5|Configuració de SmokyFrame
 7a1920|Per defecte
 c6574f|Amaga el títol (els lectors de pantalla encara el llegeixen)
 525a68|Capçalera transparent sobre el contingut
 135754|Ginys que es mostren al costat del teu contingut.
 3efa3f|Columna del peu de pàgina %d
 6eb4fb|Es mostra al peu de pàgina. El nombre de columnes s’estableix al Personalitzador.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Per
 8cf04a|Inici
 1cdb52|Camí de navegació

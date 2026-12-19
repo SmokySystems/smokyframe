@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# Builds smokytheme.zip from the committed files.
+# Builds smokyframe.zip from the committed files.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 npm run build --silent
-git archive --format=zip --prefix=smokytheme/ -o smokytheme.zip HEAD
-echo "smokytheme.zip created"
+git archive --format=zip --prefix=smokyframe/ -o smokyframe.zip HEAD
+echo "smokyframe.zip created"

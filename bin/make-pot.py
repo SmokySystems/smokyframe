@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds languages/smokytheme.pot from the theme PHP and JS files.
+"""Builds languages/smokyframe.pot from the theme PHP and JS files.
 
 Usage: python3 bin/make-pot.py
 Needs: pip install polib
@@ -11,7 +11,7 @@ import re
 import polib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMAIN = 'smokytheme'
+DOMAIN = 'smokyframe'
 SKIP = {'.git', 'node_modules', 'vendor', 'languages', 'bin', 'scripts'}
 
 STR = r"""(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)")"""
@@ -75,8 +75,8 @@ for base, dirs, files in os.walk(ROOT):
 
 pot = polib.POFile()
 pot.metadata = {
-    'Project-Id-Version': 'SmokyTheme',
-    'Report-Msgid-Bugs-To': 'https://www.smokytheme.com',
+    'Project-Id-Version': 'SmokyFrame',
+    'Report-Msgid-Bugs-To': 'https://www.smokyframe.com',
     'MIME-Version': '1.0',
     'Content-Type': 'text/plain; charset=UTF-8',
     'Content-Transfer-Encoding': '8bit',

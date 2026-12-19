@@ -2,7 +2,7 @@
 /**
  * The classic site header.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {

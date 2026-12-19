@@ -1,33 +1,33 @@
 <?php
 /**
- * SmokyTheme functions and definitions.
+ * SmokyFrame functions and definitions.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SMOKYTHEME_VERSION', '0.3.4' );
-define( 'SMOKYTHEME_DIR', get_template_directory() );
+define( 'SMOKYFRAME_VERSION', '0.4.0' );
+define( 'SMOKYFRAME_DIR', get_template_directory() );
 
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-options.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-setup.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-assets.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-block-styles.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-lcp.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-layout.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-global-styles.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-customizer.php';
-require_once SMOKYTHEME_DIR . '/inc/class-smokytheme-features.php';
-require_once SMOKYTHEME_DIR . '/inc/template-tags.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-options.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-setup.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-assets.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-block-styles.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-lcp.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-layout.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-global-styles.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-customizer.php';
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-features.php';
+require_once SMOKYFRAME_DIR . '/inc/template-tags.php';
 
-new SmokyTheme_Setup();
-new SmokyTheme_Assets();
-new SmokyTheme_Block_Styles();
-new SmokyTheme_LCP();
-new SmokyTheme_Layout();
-new SmokyTheme_Features();
-new SmokyTheme_Global_Styles();
-new SmokyTheme_Customizer();
+new SmokyFrame_Setup();
+new SmokyFrame_Assets();
+new SmokyFrame_Block_Styles();
+new SmokyFrame_LCP();
+new SmokyFrame_Layout();
+new SmokyFrame_Features();
+new SmokyFrame_Global_Styles();
+new SmokyFrame_Customizer();

@@ -111,14 +111,14 @@ c33d77|Undermenuens baggrund
 ce8ae9|E-mail
 7c491b|Til toppen
 e221d5|Del:
-f463b4|SmokyTheme-indstillinger
+686db5|SmokyFrame-indstillinger
 7a1920|Standard
 c6574f|Skjul titlen (skærmlæsere læser den stadig)
 525a68|Gennemsigtigt sidehoved over indholdet
 135754|Widgets, der vises ved siden af dit indhold.
 3efa3f|Sidefodskolonne %d
 6eb4fb|Vises i sidefoden. Antallet af kolonner indstilles i Tilpasseren.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Af
 8cf04a|Forside
 1cdb52|Brødkrummesti

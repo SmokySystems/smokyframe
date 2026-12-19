@@ -111,14 +111,14 @@ c33d77|Nền menu con
 ce8ae9|Email
 7c491b|Lên đầu trang
 e221d5|Chia sẻ:
-f463b4|Cài đặt SmokyTheme
+686db5|Cài đặt SmokyFrame
 7a1920|Mặc định
 c6574f|Ẩn tiêu đề (trình đọc màn hình vẫn đọc)
 525a68|Đầu trang trong suốt phủ lên nội dung
 135754|Các tiện ích hiển thị bên cạnh nội dung của bạn.
 3efa3f|Cột chân trang %d
 6eb4fb|Hiển thị ở chân trang. Số cột được đặt trong Trình tùy biến.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Bởi
 8cf04a|Trang chủ
 1cdb52|Đường dẫn breadcrumb

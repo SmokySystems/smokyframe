@@ -3,7 +3,7 @@
  * Optional front-end features: back-to-top button, social links, header search and button,
  * page title bar, site layout, author box and post navigation. Each one prints nothing until it is switched on.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,16 +13,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Renders the optional features.
  */
-class SmokyTheme_Features {
+class SmokyFrame_Features {
 
 	/**
 	 * Hooks into WordPress.
 	 */
 	public function __construct() {
 		add_filter( 'body_class', array( $this, 'body_class' ) );
-		add_filter( 'smokytheme_css_components', array( $this, 'css_components' ) );
-		add_action( 'smokytheme_after_header', array( $this, 'title_bar' ) );
-		add_action( 'smokytheme_after_entry', array( $this, 'after_entry' ), 20 );
+		add_filter( 'smokyframe_css_components', array( $this, 'css_components' ) );
+		add_action( 'smokyframe_after_header', array( $this, 'title_bar' ) );
+		add_action( 'smokyframe_after_entry', array( $this, 'after_entry' ), 20 );
 		add_action( 'wp_footer', array( $this, 'scroll_top' ) );
 	}
 
@@ -43,7 +43,7 @@ class SmokyTheme_Features {
 			'whatsapp'  => 'WhatsApp',
 			'telegram'  => 'Telegram',
 			'github'    => 'GitHub',
-			'email'     => __( 'Email', 'smokytheme' ),
+			'email'     => __( 'Email', 'smokyframe' ),
 		);
 	}
 
@@ -90,7 +90,7 @@ class SmokyTheme_Features {
 	 */
 	public static function has_social() {
 		foreach ( array_keys( self::networks() ) as $key ) {
-			if ( '' !== (string) SmokyTheme_Options::get( 'social_' . $key ) ) {
+			if ( '' !== (string) SmokyFrame_Options::get( 'social_' . $key ) ) {
 				return true;
 			}
 		}
@@ -107,7 +107,7 @@ class SmokyTheme_Features {
 		$items = '';
 
 		foreach ( self::networks() as $key => $label ) {
-			$value = trim( (string) SmokyTheme_Options::get( 'social_' . $key ) );
+			$value = trim( (string) SmokyFrame_Options::get( 'social_' . $key ) );
 
 			if ( '' === $value ) {
 				continue;
@@ -139,16 +139,16 @@ class SmokyTheme_Features {
 	 * @return bool
 	 */
 	private function needs_css() {
-		return SmokyTheme_Options::get( 'scroll_top' )
-			|| SmokyTheme_Options::get( 'header_search' )
-			|| '' !== (string) SmokyTheme_Options::get( 'header_button_text' )
-			|| ( ( SmokyTheme_Options::get( 'header_social' ) || SmokyTheme_Options::get( 'footer_social' ) ) && self::has_social() )
+		return SmokyFrame_Options::get( 'scroll_top' )
+			|| SmokyFrame_Options::get( 'header_search' )
+			|| '' !== (string) SmokyFrame_Options::get( 'header_button_text' )
+			|| ( ( SmokyFrame_Options::get( 'header_social' ) || SmokyFrame_Options::get( 'footer_social' ) ) && self::has_social() )
 			|| $this->title_bar_active()
-			|| SmokyTheme_Options::get( 'author_box' )
-			|| SmokyTheme_Options::get( 'post_navigation' )
-			|| 'wide' !== SmokyTheme_Options::get( 'site_layout' )
-			|| 'side' === SmokyTheme_Options::get( 'header_layout' )
-			|| SmokyTheme_Options::get( 'share_buttons' );
+			|| SmokyFrame_Options::get( 'author_box' )
+			|| SmokyFrame_Options::get( 'post_navigation' )
+			|| 'wide' !== SmokyFrame_Options::get( 'site_layout' )
+			|| 'side' === SmokyFrame_Options::get( 'header_layout' )
+			|| SmokyFrame_Options::get( 'share_buttons' );
 	}
 
 	/**
@@ -172,7 +172,7 @@ class SmokyTheme_Features {
 	 * @return string[]
 	 */
 	public function body_class( $classes ) {
-		$layout = SmokyTheme_Options::get( 'site_layout' );
+		$layout = SmokyFrame_Options::get( 'site_layout' );
 
 		if ( in_array( $layout, array( 'boxed', 'full' ), true ) ) {
 			$classes[] = 'st-site-' . $layout;
@@ -189,13 +189,13 @@ class SmokyTheme_Features {
 	 * The back-to-top button and the few lines that show it.
 	 */
 	public function scroll_top() {
-		if ( ! SmokyTheme_Options::get( 'scroll_top' ) ) {
+		if ( ! SmokyFrame_Options::get( 'scroll_top' ) ) {
 			return;
 		}
 
-		$side = 'left' === SmokyTheme_Options::get( 'scroll_top_side' ) ? 'left' : 'right';
+		$side = 'left' === SmokyFrame_Options::get( 'scroll_top_side' ) ? 'left' : 'right';
 
-		echo '<a href="#page" id="st-scroll-top" class="st-scroll-top st-scroll-top--' . esc_attr( $side ) . '" aria-label="' . esc_attr__( 'Back to top', 'smokytheme' ) . '" hidden>' . self::icon( 'up' ) . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed icon markup.
+		echo '<a href="#page" id="st-scroll-top" class="st-scroll-top st-scroll-top--' . esc_attr( $side ) . '" aria-label="' . esc_attr__( 'Back to top', 'smokyframe' ) . '" hidden>' . self::icon( 'up' ) . '</a>'; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed icon markup.
 		?>
 <script>
 (function(){var b=document.getElementById('st-scroll-top');if(!b){return}function t(){b.hidden=window.pageYOffset<400}window.addEventListener('scroll',t,{passive:true});t()})();
@@ -226,11 +226,11 @@ class SmokyTheme_Features {
 			return $cache[ $key ];
 		}
 
-		$active = (bool) SmokyTheme_Options::get( 'title_bar' )
+		$active = (bool) SmokyFrame_Options::get( 'title_bar' )
 			&& ! is_404()
 			&& ! is_front_page()
 			&& ( is_singular() || is_archive() || is_search() || ( is_home() && ! is_front_page() ) )
-			&& ! SmokyTheme_Layout::is_title_hidden()
+			&& ! SmokyFrame_Layout::is_title_hidden()
 			&& ! is_page_template( 'blank-canvas.php' );
 
 		$cache[ $key ] = $active;
@@ -250,7 +250,7 @@ class SmokyTheme_Features {
 
 		if ( is_search() ) {
 			/* translators: %s: search query. */
-			return sprintf( __( 'Search results for: %s', 'smokytheme' ), get_search_query() );
+			return sprintf( __( 'Search results for: %s', 'smokyframe' ), get_search_query() );
 		}
 
 		if ( is_archive() ) {
@@ -268,13 +268,13 @@ class SmokyTheme_Features {
 			return;
 		}
 
-		$align = SmokyTheme_Options::get( 'title_bar_align' );
+		$align = SmokyFrame_Options::get( 'title_bar_align' );
 		$align = in_array( $align, array( 'left', 'center', 'right' ), true ) ? $align : 'left';
 		?>
 		<div class="st-title-bar st-title-bar--<?php echo esc_attr( $align ); ?>">
 			<div class="st-title-bar__inner st-container">
-				<?php if ( SmokyTheme_Options::get( 'title_bar_breadcrumbs' ) ) : ?>
-					<?php echo wp_kses_post( smokytheme_breadcrumbs() ); ?>
+				<?php if ( SmokyFrame_Options::get( 'title_bar_breadcrumbs' ) ) : ?>
+					<?php echo wp_kses_post( smokyframe_breadcrumbs() ); ?>
 				<?php endif; ?>
 				<h1 class="st-title-bar__title"><?php echo esc_html( $this->bar_title() ); ?></h1>
 			</div>
@@ -290,7 +290,7 @@ class SmokyTheme_Features {
 			return;
 		}
 
-		if ( SmokyTheme_Options::get( 'author_box' ) ) {
+		if ( SmokyFrame_Options::get( 'author_box' ) ) {
 			$author_id = (int) get_the_author_meta( 'ID' );
 			$bio       = get_the_author_meta( 'description', $author_id );
 			?>
@@ -306,15 +306,15 @@ class SmokyTheme_Features {
 			<?php
 		}
 
-		if ( SmokyTheme_Options::get( 'share_buttons' ) ) {
+		if ( SmokyFrame_Options::get( 'share_buttons' ) ) {
 			$this->share_buttons();
 		}
 
-		if ( SmokyTheme_Options::get( 'post_navigation' ) ) {
+		if ( SmokyFrame_Options::get( 'post_navigation' ) ) {
 			the_post_navigation(
 				array(
-					'prev_text' => '<span class="nav-subtitle">' . esc_html__( 'Previous', 'smokytheme' ) . '</span> <span class="nav-title">%title</span>',
-					'next_text' => '<span class="nav-subtitle">' . esc_html__( 'Next', 'smokytheme' ) . '</span> <span class="nav-title">%title</span>',
+					'prev_text' => '<span class="nav-subtitle">' . esc_html__( 'Previous', 'smokyframe' ) . '</span> <span class="nav-title">%title</span>',
+					'next_text' => '<span class="nav-subtitle">' . esc_html__( 'Next', 'smokyframe' ) . '</span> <span class="nav-title">%title</span>',
 				)
 			);
 		}
@@ -332,11 +332,11 @@ class SmokyTheme_Features {
 			'linkedin' => array( 'LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' . $url ),
 			'whatsapp' => array( 'WhatsApp', 'https://wa.me/?text=' . $title . '%20' . $url ),
 			'telegram' => array( 'Telegram', 'https://t.me/share/url?url=' . $url . '&text=' . $title ),
-			'email'    => array( __( 'Email', 'smokytheme' ), 'mailto:?subject=' . $title . '&body=' . $url ),
+			'email'    => array( __( 'Email', 'smokyframe' ), 'mailto:?subject=' . $title . '&body=' . $url ),
 		);
 		?>
 		<div class="st-share">
-			<span class="st-share__label"><?php esc_html_e( 'Share:', 'smokytheme' ); ?></span>
+			<span class="st-share__label"><?php esc_html_e( 'Share:', 'smokyframe' ); ?></span>
 			<?php foreach ( $links as $key => $link ) : ?>
 				<a href="<?php echo esc_url( $link[1], array( 'https', 'mailto' ) ); ?>" aria-label="<?php echo esc_attr( $link[0] ); ?>"<?php echo 'email' === $key ? '' : ' target="_blank" rel="noopener"'; ?>><?php echo self::icon( $key ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed icon markup. ?></a>
 			<?php endforeach; ?>

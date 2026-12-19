@@ -2,7 +2,7 @@
 /**
  * Archives: categories, tags, authors, dates and custom post types.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,21 +13,21 @@ get_header();
 ?>
 
 <div class="site-content st-container">
-	<?php do_action( 'smokytheme_before_content' ); ?>
+	<?php do_action( 'smokyframe_before_content' ); ?>
 
 	<main id="primary" class="site-main">
 		<?php if ( have_posts() ) : ?>
 
 			<header class="page-header">
 				<?php
-				if ( ! smokytheme_title_in_bar() ) {
+				if ( ! smokyframe_title_in_bar() ) {
 					the_archive_title( '<h1 class="page-title">', '</h1>' );
 				}
 				the_archive_description( '<div class="archive-description">', '</div>' );
 				?>
 			</header>
 
-			<?php do_action( 'smokytheme_before_posts' ); ?>
+			<?php do_action( 'smokyframe_before_posts' ); ?>
 
 			<div class="posts">
 				<?php
@@ -47,7 +47,7 @@ get_header();
 
 	<?php get_sidebar(); ?>
 
-	<?php do_action( 'smokytheme_after_content' ); ?>
+	<?php do_action( 'smokyframe_after_content' ); ?>
 </div>
 
 <?php

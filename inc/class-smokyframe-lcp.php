@@ -2,7 +2,7 @@
 /**
  * Largest Contentful Paint helper.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * the HTML, so this is the usual reason a hero section scores badly on mobile.
  * Regular <img> tags are already handled by WordPress core.
  */
-class SmokyTheme_LCP {
+class SmokyFrame_LCP {
 
 	/**
 	 * Hooks into WordPress.
@@ -35,7 +35,7 @@ class SmokyTheme_LCP {
 		 *
 		 * @param string $url Image URL, or an empty string for none.
 		 */
-		$url = apply_filters( 'smokytheme_lcp_image_url', $url );
+		$url = apply_filters( 'smokyframe_lcp_image_url', $url );
 
 		if ( empty( $url ) ) {
 			return;

@@ -2,7 +2,7 @@
 /**
  * A post in a list: thumbnail, title, meta, excerpt.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 	<header class="entry-header">
 		<?php the_title( '<h2 class="entry-title"><a href="' . esc_url( get_permalink() ) . '" rel="bookmark">', '</a></h2>' ); ?>
-		<?php smokytheme_entry_meta(); ?>
+		<?php smokyframe_entry_meta(); ?>
 	</header>
 
 	<div class="entry-summary">
@@ -29,7 +29,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 				echo wp_kses_post(
 					sprintf(
 						/* translators: %s: post title, read by screen readers only. */
-						__( 'Continue reading<span class="screen-reader-text"> &#8220;%s&#8221;</span>', 'smokytheme' ),
+						__( 'Continue reading<span class="screen-reader-text"> &#8220;%s&#8221;</span>', 'smokyframe' ),
 						esc_html( get_the_title() )
 					)
 				);

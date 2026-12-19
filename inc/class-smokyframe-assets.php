@@ -2,7 +2,7 @@
 /**
  * Front-end assets: one inline stylesheet, one tiny inline script.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Prints the theme CSS inline (no render-blocking request) and only the
  * components the current page needs.
  */
-class SmokyTheme_Assets {
+class SmokyFrame_Assets {
 
 	/**
 	 * Hooks into WordPress.
@@ -38,7 +38,7 @@ class SmokyTheme_Assets {
 			'footer'     => $dir . 'footer.css',
 		);
 
-		if ( 'none' !== SmokyTheme_Layout::get_layout() ) {
+		if ( 'none' !== SmokyFrame_Layout::get_layout() ) {
 			$list['sidebar'] = $dir . 'sidebar.css';
 		}
 
@@ -51,7 +51,7 @@ class SmokyTheme_Assets {
 		 *
 		 * @param array $list Absolute file paths keyed by component slug.
 		 */
-		return apply_filters( 'smokytheme_css_components', $list );
+		return apply_filters( 'smokyframe_css_components', $list );
 	}
 
 	/**
@@ -59,21 +59,21 @@ class SmokyTheme_Assets {
 	 */
 	public function enqueue() {
 		// A handle without a source prints only its inline CSS, so there is no extra request.
-		wp_register_style( 'smokytheme', false, array(), SMOKYTHEME_VERSION );
-		wp_enqueue_style( 'smokytheme' );
-		wp_add_inline_style( 'smokytheme', $this->build_css() );
+		wp_register_style( 'smokyframe', false, array(), SMOKYFRAME_VERSION );
+		wp_enqueue_style( 'smokyframe' );
+		wp_add_inline_style( 'smokyframe', $this->build_css() );
 
 		// Marks the page as script-enabled before first paint, so the mobile menu never flashes.
-		wp_register_script( 'smokytheme-js-flag', false, array(), SMOKYTHEME_VERSION, array( 'in_footer' => false ) );
-		wp_enqueue_script( 'smokytheme-js-flag' );
-		wp_add_inline_script( 'smokytheme-js-flag', "document.documentElement.classList.add('st-js');" );
+		wp_register_script( 'smokyframe-js-flag', false, array(), SMOKYFRAME_VERSION, array( 'in_footer' => false ) );
+		wp_enqueue_script( 'smokyframe-js-flag' );
+		wp_add_inline_script( 'smokyframe-js-flag', "document.documentElement.classList.add('st-js');" );
 
-		if ( 'classic' === SmokyTheme_Options::get( 'header_source' ) && has_nav_menu( 'primary' ) ) {
+		if ( 'classic' === SmokyFrame_Options::get( 'header_source' ) && has_nav_menu( 'primary' ) ) {
 			$js = $this->read_file( get_template_directory() . '/assets/js/navigation.js' );
 
-			wp_register_script( 'smokytheme-navigation', false, array(), SMOKYTHEME_VERSION, array( 'in_footer' => true ) );
-			wp_enqueue_script( 'smokytheme-navigation' );
-			wp_add_inline_script( 'smokytheme-navigation', $js );
+			wp_register_script( 'smokyframe-navigation', false, array(), SMOKYFRAME_VERSION, array( 'in_footer' => true ) );
+			wp_enqueue_script( 'smokyframe-navigation' );
+			wp_add_inline_script( 'smokyframe-navigation', $js );
 		}
 
 		if ( is_singular() && comments_open() && get_option( 'thread_comments' ) ) {
@@ -90,10 +90,10 @@ class SmokyTheme_Assets {
 	private function option_css() {
 		$css = '';
 		$px  = static function ( $key ) {
-			return max( 0, (int) SmokyTheme_Options::get( $key ) );
+			return max( 0, (int) SmokyFrame_Options::get( $key ) );
 		};
 		$hex = static function ( $key ) {
-			$value = sanitize_hex_color( (string) SmokyTheme_Options::get( $key ) );
+			$value = sanitize_hex_color( (string) SmokyFrame_Options::get( $key ) );
 
 			return $value ? $value : '';
 		};
@@ -108,7 +108,7 @@ class SmokyTheme_Assets {
 			$bar .= 'color:' . $hex( 'title_bar_color' ) . ';';
 		}
 
-		$bar_image = esc_url_raw( (string) SmokyTheme_Options::get( 'title_bar_image' ) );
+		$bar_image = esc_url_raw( (string) SmokyFrame_Options::get( 'title_bar_image' ) );
 
 		if ( $bar_image ) {
 			$bar .= 'background-image:url(' . esc_url( $bar_image ) . ');';
@@ -174,8 +174,8 @@ class SmokyTheme_Assets {
 			$menu .= 'font-size:' . $px( 'font_size_menu' ) . 'px;';
 		}
 
-		if ( in_array( (string) SmokyTheme_Options::get( 'font_weight_menu' ), array( '400', '500', '600', '700' ), true ) ) {
-			$menu .= 'font-weight:' . SmokyTheme_Options::get( 'font_weight_menu' ) . ';';
+		if ( in_array( (string) SmokyFrame_Options::get( 'font_weight_menu' ), array( '400', '500', '600', '700' ), true ) ) {
+			$menu .= 'font-weight:' . SmokyFrame_Options::get( 'font_weight_menu' ) . ';';
 		}
 
 		if ( $hex( 'color_menu' ) ) {
@@ -254,7 +254,7 @@ class SmokyTheme_Assets {
 		 *
 		 * @param int $width Width in pixels. Default 768.
 		 */
-		return max( 320, min( 1600, (int) apply_filters( 'smokytheme_mobile_breakpoint', 768 ) ) );
+		return max( 320, min( 1600, (int) apply_filters( 'smokyframe_mobile_breakpoint', 768 ) ) );
 	}
 
 	/**
@@ -263,8 +263,8 @@ class SmokyTheme_Assets {
 	 * @return string
 	 */
 	private function build_css() {
-		$width = max( 600, (int) SmokyTheme_Options::get( 'container_width' ) );
-		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-side-w:' . min( 420, max( 180, (int) SmokyTheme_Options::get( 'side_header_width' ) ) ) . 'px;--st-sidebar:' . min( 500, max( 200, (int) SmokyTheme_Options::get( 'sidebar_width' ) ) ) . 'px}';
+		$width = max( 600, (int) SmokyFrame_Options::get( 'container_width' ) );
+		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-side-w:' . min( 420, max( 180, (int) SmokyFrame_Options::get( 'side_header_width' ) ) ) . 'px;--st-sidebar:' . min( 500, max( 200, (int) SmokyFrame_Options::get( 'sidebar_width' ) ) ) . 'px}';
 
 		$breakpoint = self::menu_breakpoint();
 
@@ -279,7 +279,7 @@ class SmokyTheme_Assets {
 			$css .= $part;
 		}
 
-		if ( ! SmokyTheme_Options::get( 'link_underline' ) ) {
+		if ( ! SmokyFrame_Options::get( 'link_underline' ) ) {
 			// Beats the link style WordPress prints from theme.json, which comes later.
 			$css .= 'body a:not(.wp-element-button){text-decoration:none}';
 		}
@@ -291,7 +291,7 @@ class SmokyTheme_Assets {
 		 *
 		 * @param string $css CSS.
 		 */
-		return apply_filters( 'smokytheme_inline_css', $css );
+		return apply_filters( 'smokyframe_inline_css', $css );
 	}
 
 	/**

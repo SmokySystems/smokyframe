@@ -111,14 +111,14 @@ c33d77|Fondo del submenú
 ce8ae9|Correo electrónico
 7c491b|Volver arriba
 e221d5|Compartir:
-f463b4|Ajustes de SmokyTheme
+686db5|Ajustes de SmokyFrame
 7a1920|Predeterminado
 c6574f|Ocultar el título (los lectores de pantalla lo siguen leyendo)
 525a68|Cabecera transparente sobre el contenido
 135754|Widgets que se muestran junto a tu contenido.
 3efa3f|Columna del pie de página %d
 6eb4fb|Se muestra en el pie de página. El número de columnas se ajusta en el Personalizador.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Por
 8cf04a|Inicio
 1cdb52|Migas de pan

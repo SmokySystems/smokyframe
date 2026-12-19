@@ -111,14 +111,14 @@ c33d77|Sfondo del sottomenu
 ce8ae9|E-mail
 7c491b|Torna su
 e221d5|Condividi:
-f463b4|Impostazioni di SmokyTheme
+686db5|Impostazioni di SmokyFrame
 7a1920|Predefinito
 c6574f|Nascondi il titolo (gli screen reader lo leggono comunque)
 525a68|Header trasparente sopra il contenuto
 135754|Widget mostrati accanto al tuo contenuto.
 3efa3f|Colonna del footer %d
 6eb4fb|Mostrato nel footer. Il numero di colonne si imposta nel Personalizza.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Di
 8cf04a|Home
 1cdb52|Briciole di pane

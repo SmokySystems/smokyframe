@@ -111,14 +111,14 @@ c33d77|Alavalikon tausta
 ce8ae9|Sähköposti
 7c491b|Takaisin ylös
 e221d5|Jaa:
-f463b4|SmokyThemen asetukset
+686db5|SmokyFramen asetukset
 7a1920|Oletus
 c6574f|Piilota otsikko (ruudunlukijat lukevat sen silti)
 525a68|Läpinäkyvä ylätunniste sisällön päällä
 135754|Sisällön viereen näytettävät vimpaimet.
 3efa3f|Alatunnisteen sarake %d
 6eb4fb|Näytetään alatunnisteessa. Sarakkeiden määrä asetetaan Mukauttimessa.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Kirjoittaja:
 8cf04a|Etusivu
 1cdb52|Leivänmurupolku

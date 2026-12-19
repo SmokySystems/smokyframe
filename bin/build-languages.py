@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from locales import LOCALES, PLURALS  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMAIN = 'smokytheme'
+DOMAIN = 'smokyframe'
 LANG = os.path.join(ROOT, 'languages')
 TR = os.path.join(os.path.dirname(__file__), 'translations')
 

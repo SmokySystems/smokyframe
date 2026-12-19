@@ -1,11 +1,11 @@
 <?php
 /**
  * Template Name: Full width
- * Template Post Type: page, post
+ * Template Post Type: page
  *
  * Header and footer with a full-width content area and no sidebar.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 get_header();
 ?>
 
-<?php do_action( 'smokytheme_before_content' ); ?>
+<?php do_action( 'smokyframe_before_content' ); ?>
 
 <main id="primary" class="site-main site-main--full">
 	<?php
@@ -26,7 +26,7 @@ get_header();
 	?>
 </main>
 
-<?php do_action( 'smokytheme_after_content' ); ?>
+<?php do_action( 'smokyframe_after_content' ); ?>
 
 <?php
 get_footer();

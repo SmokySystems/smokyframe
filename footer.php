@@ -2,14 +2,14 @@
 /**
  * The footer: site footer and closing tags.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-	<?php do_action( 'smokytheme_before_footer' ); ?>
+	<?php do_action( 'smokyframe_before_footer' ); ?>
 
 	<?php
 	/**
@@ -17,8 +17,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	 *
 	 * @param bool $render Whether to print the theme footer.
 	 */
-	if ( apply_filters( 'smokytheme_render_footer', true ) ) {
-		if ( 'block' === SmokyTheme_Options::get( 'footer_source' ) && function_exists( 'block_template_part' ) ) {
+	if ( apply_filters( 'smokyframe_render_footer', true ) ) {
+		if ( 'block' === SmokyFrame_Options::get( 'footer_source' ) && function_exists( 'block_template_part' ) ) {
 			block_template_part( 'footer' );
 		} else {
 			get_template_part( 'template-parts/footer/footer' );
@@ -26,7 +26,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	}
 	?>
 
-	<?php do_action( 'smokytheme_after_footer' ); ?>
+	<?php do_action( 'smokyframe_after_footer' ); ?>
 </div><!-- #page -->
 
 <?php wp_footer(); ?>

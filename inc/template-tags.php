@@ -2,25 +2,25 @@
 /**
  * Template tags used by the theme templates.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-if ( ! function_exists( 'smokytheme_entry_meta' ) ) {
+if ( ! function_exists( 'smokyframe_entry_meta' ) ) {
 	/**
 	 * Prints the date, author and categories of the current post.
 	 */
-	function smokytheme_entry_meta() {
+	function smokyframe_entry_meta() {
 		if ( 'post' !== get_post_type() ) {
 			return;
 		}
 
 		$items = array();
 
-		if ( SmokyTheme_Options::get( 'show_date' ) ) {
+		if ( SmokyFrame_Options::get( 'show_date' ) ) {
 			$items[] = sprintf(
 				'<span class="posted-on"><time class="entry-date published" datetime="%1$s">%2$s</time></span>',
 				esc_attr( get_the_date( DATE_W3C ) ),
@@ -28,16 +28,16 @@ if ( ! function_exists( 'smokytheme_entry_meta' ) ) {
 			);
 		}
 
-		if ( SmokyTheme_Options::get( 'show_author' ) ) {
+		if ( SmokyFrame_Options::get( 'show_author' ) ) {
 			$items[] = sprintf(
 				'<span class="byline">%1$s <a class="url fn n" href="%2$s">%3$s</a></span>',
-				esc_html_x( 'By', 'post author', 'smokytheme' ),
+				esc_html_x( 'By', 'post author', 'smokyframe' ),
 				esc_url( get_author_posts_url( (int) get_the_author_meta( 'ID' ) ) ),
 				esc_html( get_the_author() )
 			);
 		}
 
-		if ( SmokyTheme_Options::get( 'show_categories' ) && has_category() ) {
+		if ( SmokyFrame_Options::get( 'show_categories' ) && has_category() ) {
 			$items[] = '<span class="cat-links">' . get_the_category_list( ', ' ) . '</span>';
 		}
 
@@ -46,7 +46,7 @@ if ( ! function_exists( 'smokytheme_entry_meta' ) ) {
 		 *
 		 * @param string[] $items Meta items.
 		 */
-		$items = apply_filters( 'smokytheme_entry_meta_items', $items );
+		$items = apply_filters( 'smokyframe_entry_meta_items', $items );
 
 		if ( empty( $items ) ) {
 			return;
@@ -56,7 +56,23 @@ if ( ! function_exists( 'smokytheme_entry_meta' ) ) {
 	}
 }
 
-if ( ! function_exists( 'smokytheme_title_tag' ) ) {
+if ( ! function_exists( 'smokyframe_header_title_h1' ) ) {
+	/**
+	 * Makes the site title block of the block header an h1.
+	 *
+	 * @param array<string, mixed> $parsed_block Block being rendered.
+	 * @return array<string, mixed>
+	 */
+	function smokyframe_header_title_h1( $parsed_block ) {
+		if ( 'core/site-title' === $parsed_block['blockName'] && empty( $parsed_block['attrs']['level'] ) ) {
+			$parsed_block['attrs']['level'] = 1;
+		}
+
+		return $parsed_block;
+	}
+}
+
+if ( ! function_exists( 'smokyframe_title_tag' ) ) {
 	/**
 	 * HTML tag for the main entry title.
 	 *
@@ -65,39 +81,39 @@ if ( ! function_exists( 'smokytheme_title_tag' ) ) {
 	 *
 	 * @return string h1 or p.
 	 */
-	function smokytheme_title_tag() {
-		$tag = ( SmokyTheme_Layout::is_title_hidden() && SmokyTheme_Layout::content_has_h1() ) ? 'p' : 'h1';
+	function smokyframe_title_tag() {
+		$tag = ( SmokyFrame_Layout::is_title_hidden() && SmokyFrame_Layout::content_has_h1() ) ? 'p' : 'h1';
 
 		/**
 		 * Filters the tag of the main entry title.
 		 *
 		 * @param string $tag h1 or p.
 		 */
-		$tag = apply_filters( 'smokytheme_title_tag', $tag );
+		$tag = apply_filters( 'smokyframe_title_tag', $tag );
 
 		return 'p' === $tag ? 'p' : 'h1';
 	}
 }
 
-if ( ! function_exists( 'smokytheme_title_class' ) ) {
+if ( ! function_exists( 'smokyframe_title_class' ) ) {
 	/**
 	 * CSS class for the main entry title: visually hidden when the page asks for it.
 	 *
 	 * @return string
 	 */
-	function smokytheme_title_class() {
-		return SmokyTheme_Layout::is_title_hidden() ? 'entry-title screen-reader-text' : 'entry-title';
+	function smokyframe_title_class() {
+		return SmokyFrame_Layout::is_title_hidden() ? 'entry-title screen-reader-text' : 'entry-title';
 	}
 }
 
-if ( ! function_exists( 'smokytheme_footer_copyright' ) ) {
+if ( ! function_exists( 'smokyframe_footer_copyright' ) ) {
 	/**
 	 * Copyright text with its placeholders replaced.
 	 *
 	 * @return string Safe HTML.
 	 */
-	function smokytheme_footer_copyright() {
-		$text = (string) SmokyTheme_Options::get( 'footer_copyright' );
+	function smokyframe_footer_copyright() {
+		$text = (string) SmokyFrame_Options::get( 'footer_copyright' );
 		$text = str_replace(
 			array( '{year}', '{site_title}' ),
 			array( gmdate( 'Y' ), esc_html( get_bloginfo( 'name' ) ) ),
@@ -108,14 +124,14 @@ if ( ! function_exists( 'smokytheme_footer_copyright' ) ) {
 	}
 }
 
-if ( ! function_exists( 'smokytheme_footer_columns' ) ) {
+if ( ! function_exists( 'smokyframe_footer_columns' ) ) {
 	/**
 	 * Footer widget areas that are both inside the column count and in use.
 	 *
 	 * @return string[] Sidebar IDs.
 	 */
-	function smokytheme_footer_columns() {
-		$count  = min( 5, max( 0, (int) SmokyTheme_Options::get( 'footer_columns' ) ) );
+	function smokyframe_footer_columns() {
+		$count  = min( 5, max( 0, (int) SmokyFrame_Options::get( 'footer_columns' ) ) );
 		$active = array();
 
 		for ( $i = 1; $i <= $count; $i++ ) {
@@ -128,29 +144,29 @@ if ( ! function_exists( 'smokytheme_footer_columns' ) ) {
 	}
 }
 
-if ( ! function_exists( 'smokytheme_title_in_bar' ) ) {
+if ( ! function_exists( 'smokyframe_title_in_bar' ) ) {
 	/**
 	 * Whether the main title of this request is printed in the page title bar instead of in the content.
 	 *
 	 * @return bool
 	 */
-	function smokytheme_title_in_bar() {
-		return SmokyTheme_Features::title_in_bar();
+	function smokyframe_title_in_bar() {
+		return SmokyFrame_Features::title_in_bar();
 	}
 }
 
-if ( ! function_exists( 'smokytheme_breadcrumbs' ) ) {
+if ( ! function_exists( 'smokyframe_breadcrumbs' ) ) {
 	/**
 	 * A simple breadcrumb trail for the current request.
 	 *
 	 * @return string Safe HTML. Empty when there is nothing to show.
 	 */
-	function smokytheme_breadcrumbs() {
+	function smokyframe_breadcrumbs() {
 		if ( is_front_page() ) {
 			return '';
 		}
 
-		$trail = array( array( __( 'Home', 'smokytheme' ), home_url( '/' ) ) );
+		$trail = array( array( __( 'Home', 'smokyframe' ), home_url( '/' ) ) );
 
 		if ( is_singular() ) {
 			$post = get_queried_object();
@@ -178,7 +194,7 @@ if ( ! function_exists( 'smokytheme_breadcrumbs' ) ) {
 			}
 		} elseif ( is_search() ) {
 			/* translators: %s: search query. */
-			$trail[] = array( sprintf( __( 'Search results for: %s', 'smokytheme' ), get_search_query() ), '' );
+			$trail[] = array( sprintf( __( 'Search results for: %s', 'smokyframe' ), get_search_query() ), '' );
 		} elseif ( is_archive() ) {
 			$trail[] = array( wp_strip_all_tags( get_the_archive_title() ), '' );
 		} elseif ( is_home() ) {
@@ -200,13 +216,13 @@ if ( ! function_exists( 'smokytheme_breadcrumbs' ) ) {
 			}
 		}
 
-		$html = '<nav class="st-breadcrumbs" aria-label="' . esc_attr__( 'Breadcrumb', 'smokytheme' ) . '"><ol>' . $items . '</ol></nav>';
+		$html = '<nav class="st-breadcrumbs" aria-label="' . esc_attr__( 'Breadcrumb', 'smokyframe' ) . '"><ol>' . $items . '</ol></nav>';
 
 		/**
 		 * Filters the breadcrumb markup of the page title bar.
 		 *
 		 * @param string $html Safe HTML.
 		 */
-		return apply_filters( 'smokytheme_breadcrumbs_html', $html );
+		return apply_filters( 'smokyframe_breadcrumbs_html', $html );
 	}
 }

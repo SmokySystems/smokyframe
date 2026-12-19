@@ -111,14 +111,14 @@ c33d77|Tło podmenu
 ce8ae9|E-mail
 7c491b|Do góry
 e221d5|Udostępnij:
-f463b4|Ustawienia SmokyTheme
+686db5|Ustawienia SmokyFrame
 7a1920|Domyślny
 c6574f|Ukryj tytuł (czytniki ekranu nadal go odczytują)
 525a68|Przezroczysty nagłówek nad treścią
 135754|Widżety wyświetlane obok treści.
 3efa3f|Kolumna stopki %d
 6eb4fb|Wyświetlane w stopce. Liczbę kolumn ustawia się w Personalizatorze.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Autor:
 8cf04a|Strona główna
 1cdb52|Ścieżka nawigacji

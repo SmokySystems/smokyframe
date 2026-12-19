@@ -111,14 +111,14 @@ c33d77|Achtergrond van het submenu
 ce8ae9|E-mail
 7c491b|Terug naar boven
 e221d5|Delen:
-f463b4|SmokyTheme-instellingen
+686db5|SmokyFrame-instellingen
 7a1920|Standaard
 c6574f|Verberg de titel (schermlezers lezen hem nog steeds voor)
 525a68|Transparante koptekst boven de inhoud
 135754|Widgets die naast je inhoud worden getoond.
 3efa3f|Voettekstkolom %d
 6eb4fb|Wordt getoond in de voettekst. Het aantal kolommen stel je in via de Customizer.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Door
 8cf04a|Home
 1cdb52|Broodkruimelpad

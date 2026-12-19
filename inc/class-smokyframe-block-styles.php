@@ -2,7 +2,7 @@
 /**
  * Extra block styles for core blocks.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * Registers a few style variations. Each one ships its own small stylesheet,
  * which WordPress prints only on pages that contain the block.
  */
-class SmokyTheme_Block_Styles {
+class SmokyFrame_Block_Styles {
 
 	/**
 	 * Hooks into WordPress.
@@ -29,18 +29,18 @@ class SmokyTheme_Block_Styles {
 		$styles = array(
 			'core/button' => array(
 				'file'   => 'button-soft',
-				'styles' => array( 'soft' => __( 'Soft', 'smokytheme' ) ),
+				'styles' => array( 'smokyframe-soft' => __( 'Soft', 'smokyframe' ) ),
 			),
 			'core/group'  => array(
 				'file'   => 'group-card',
 				'styles' => array(
-					'card'  => __( 'Card', 'smokytheme' ),
-					'boxed' => __( 'Boxed', 'smokytheme' ),
+					'smokyframe-card'  => __( 'Card', 'smokyframe' ),
+					'smokyframe-boxed' => __( 'Boxed', 'smokyframe' ),
 				),
 			),
 			'core/image'  => array(
 				'file'   => 'image-rounded',
-				'styles' => array( 'soft-corners' => __( 'Soft corners', 'smokytheme' ) ),
+				'styles' => array( 'smokyframe-soft-corners' => __( 'Soft corners', 'smokyframe' ) ),
 			),
 		);
 
@@ -48,7 +48,7 @@ class SmokyTheme_Block_Styles {
 		foreach ( array( 'core/paragraph', 'core/heading', 'core/list' ) as $text_block ) {
 			$styles[ $text_block ] = array(
 				'file'   => 'links-underlined',
-				'styles' => array( 'links-underlined' => __( 'Underlined links', 'smokytheme' ) ),
+				'styles' => array( 'smokyframe-links-underlined' => __( 'Underlined links', 'smokyframe' ) ),
 			);
 		}
 
@@ -66,10 +66,10 @@ class SmokyTheme_Block_Styles {
 			wp_enqueue_block_style(
 				$block,
 				array(
-					'handle' => 'smokytheme-' . $config['file'],
+					'handle' => 'smokyframe-' . $config['file'],
 					'src'    => get_template_directory_uri() . '/assets/css/dist/blocks/' . $config['file'] . '.css',
 					'path'   => get_template_directory() . '/assets/css/dist/blocks/' . $config['file'] . '.css',
-					'ver'    => SMOKYTHEME_VERSION,
+					'ver'    => SMOKYFRAME_VERSION,
 				)
 			);
 		}

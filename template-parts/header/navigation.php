@@ -2,7 +2,7 @@
 /**
  * Primary navigation with the mobile menu button.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -13,10 +13,10 @@ if ( ! has_nav_menu( 'primary' ) ) {
 	return;
 }
 ?>
-<nav id="st-primary-nav" class="main-navigation" aria-label="<?php esc_attr_e( 'Primary menu', 'smokytheme' ); ?>">
+<nav id="st-primary-nav" class="main-navigation" aria-label="<?php esc_attr_e( 'Primary menu', 'smokyframe' ); ?>">
 	<button id="st-nav-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="st-primary-menu">
 		<span class="menu-toggle__icon" aria-hidden="true"></span>
-		<span class="screen-reader-text"><?php esc_html_e( 'Menu', 'smokytheme' ); ?></span>
+		<span class="screen-reader-text"><?php esc_html_e( 'Menu', 'smokyframe' ); ?></span>
 	</button>
 	<?php
 	wp_nav_menu(

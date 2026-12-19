@@ -1,11 +1,11 @@
-.wp-block-group.is-style-card {
+.wp-block-group.is-style-smokyframe-card {
 	padding: var(--wp--preset--spacing--40);
 	border: 1px solid var(--wp--preset--color--border);
 	border-radius: 8px;
 	background: var(--wp--preset--color--base);
 }
 
-.wp-block-group.is-style-boxed {
+.wp-block-group.is-style-smokyframe-boxed {
 	padding: var(--wp--preset--spacing--40);
 	background: var(--wp--preset--color--base-alt);
 	border-radius: 8px;

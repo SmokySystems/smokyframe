@@ -111,14 +111,14 @@ c33d77|Submeniu fonas
 ce8ae9|El. paštas
 7c491b|Į viršų
 e221d5|Dalytis:
-f463b4|SmokyTheme nustatymai
+686db5|SmokyFrame nustatymai
 7a1920|Numatytasis
 c6574f|Slėpti pavadinimą (ekrano skaitytuvai jį vis tiek skaito)
 525a68|Permatoma antraštė virš turinio
 135754|Įskiepiai, rodomi šalia jūsų turinio.
 3efa3f|Poraštės stulpelis %d
 6eb4fb|Rodoma poraštėje. Stulpelių skaičius nustatomas Tinkintuve.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Autorius:
 8cf04a|Pradžia
 1cdb52|Naršymo kelias

@@ -111,14 +111,14 @@ c33d77|Fundo do submenu
 ce8ae9|E-mail
 7c491b|Voltar ao topo
 e221d5|Partilhar:
-f463b4|Definições do SmokyTheme
+686db5|Definições do SmokyFrame
 7a1920|Predefinição
 c6574f|Ocultar o título (os leitores de ecrã continuam a lê-lo)
 525a68|Cabeçalho transparente sobre o conteúdo
 135754|Widgets apresentados junto ao seu conteúdo.
 3efa3f|Coluna do rodapé %d
 6eb4fb|Apresentado no rodapé. O número de colunas é definido no Personalizador.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Por
 8cf04a|Início
 1cdb52|Breadcrumb

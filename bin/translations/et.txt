@@ -111,14 +111,14 @@ c33d77|Alammenüü taust
 ce8ae9|E-post
 7c491b|Tagasi üles
 e221d5|Jaga:
-f463b4|SmokyTheme’i seaded
+686db5|SmokyFrame’i seaded
 7a1920|Vaikimisi
 c6574f|Peida pealkiri (ekraanilugejad loevad seda siiski)
 525a68|Läbipaistev päis sisu kohal
 135754|Vidinad, mida näidatakse teie sisu kõrval.
 3efa3f|Jaluse veerg %d
 6eb4fb|Kuvatakse jaluses. Veergude arv määratakse Kohandajas.
-6a660a|SmokyTheme
+7eddfc|SmokyFrame
 5522b7|Autor:
 8cf04a|Avaleht
 1cdb52|Navigeerimisrada

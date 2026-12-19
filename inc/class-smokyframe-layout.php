@@ -2,7 +2,7 @@
 /**
  * Layout resolution, body classes and the per-page settings meta box.
  *
- * @package SmokyTheme
+ * @package SmokyFrame
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -12,11 +12,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Decides the sidebar layout of each request and stores per-page overrides.
  */
-class SmokyTheme_Layout {
+class SmokyFrame_Layout {
 
-	const META_LAYOUT      = '_smokytheme_layout';
-	const META_HIDE_TITLE  = '_smokytheme_hide_title';
-	const META_TRANSPARENT = '_smokytheme_transparent_header';
+	const META_LAYOUT      = '_smokyframe_layout';
+	const META_HIDE_TITLE  = '_smokyframe_hide_title';
+	const META_TRANSPARENT = '_smokyframe_transparent_header';
 
 	/**
 	 * Hooks into WordPress.
@@ -47,10 +47,10 @@ class SmokyTheme_Layout {
 			if ( in_array( $override, $choices, true ) ) {
 				$layout = $override;
 			} else {
-				$layout = SmokyTheme_Options::get( is_page() ? 'layout_page' : 'layout_post' );
+				$layout = SmokyFrame_Options::get( is_page() ? 'layout_page' : 'layout_post' );
 			}
 		} else {
-			$layout = SmokyTheme_Options::get( 'layout_blog' );
+			$layout = SmokyFrame_Options::get( 'layout_blog' );
 		}
 
 		if ( ! in_array( $layout, $choices, true ) || ! is_active_sidebar( 'sidebar-1' ) ) {
@@ -90,17 +90,17 @@ class SmokyTheme_Layout {
 	 */
 	public function body_class( $classes ) {
 		$classes[] = 'st-layout-' . self::get_layout();
-		$classes[] = 'st-cols-' . min( 3, max( 1, (int) SmokyTheme_Options::get( 'blog_columns' ) ) );
+		$classes[] = 'st-cols-' . min( 3, max( 1, (int) SmokyFrame_Options::get( 'blog_columns' ) ) );
 
-		if ( 'stacked' === SmokyTheme_Options::get( 'header_layout' ) ) {
+		if ( 'stacked' === SmokyFrame_Options::get( 'header_layout' ) ) {
 			$classes[] = 'st-header-stacked';
 		}
 
-		if ( 'side' === SmokyTheme_Options::get( 'header_layout' ) ) {
+		if ( 'side' === SmokyFrame_Options::get( 'header_layout' ) ) {
 			$classes[] = 'st-header-side';
 		}
 
-		if ( SmokyTheme_Options::get( 'header_sticky' ) ) {
+		if ( SmokyFrame_Options::get( 'header_sticky' ) ) {
 			$classes[] = 'st-sticky-header';
 		}
 
@@ -155,8 +155,8 @@ class SmokyTheme_Layout {
 	public function add_meta_box() {
 		foreach ( array( 'post', 'page' ) as $post_type ) {
 			add_meta_box(
-				'smokytheme_settings',
-				esc_html__( 'SmokyTheme settings', 'smokytheme' ),
+				'smokyframe_settings',
+				esc_html__( 'SmokyFrame settings', 'smokyframe' ),
 				array( $this, 'render_meta_box' ),
 				$post_type,
 				'side'
@@ -174,17 +174,17 @@ class SmokyTheme_Layout {
 		$hide_title  = (bool) get_post_meta( $post->ID, self::META_HIDE_TITLE, true );
 		$transparent = (bool) get_post_meta( $post->ID, self::META_TRANSPARENT, true );
 		$choices     = array(
-			''      => esc_html__( 'Default', 'smokytheme' ),
-			'right' => esc_html__( 'Content and right sidebar', 'smokytheme' ),
-			'left'  => esc_html__( 'Left sidebar and content', 'smokytheme' ),
-			'none'  => esc_html__( 'Content only', 'smokytheme' ),
+			''      => esc_html__( 'Default', 'smokyframe' ),
+			'right' => esc_html__( 'Content and right sidebar', 'smokyframe' ),
+			'left'  => esc_html__( 'Left sidebar and content', 'smokyframe' ),
+			'none'  => esc_html__( 'Content only', 'smokyframe' ),
 		);
 
-		wp_nonce_field( 'smokytheme_save_settings', 'smokytheme_settings_nonce' );
+		wp_nonce_field( 'smokyframe_save_settings', 'smokyframe_settings_nonce' );
 		?>
 		<p>
-			<label for="smokytheme-layout"><strong><?php esc_html_e( 'Layout', 'smokytheme' ); ?></strong></label><br>
-			<select id="smokytheme-layout" name="smokytheme_layout" class="widefat">
+			<label for="smokyframe-layout"><strong><?php esc_html_e( 'Layout', 'smokyframe' ); ?></strong></label><br>
+			<select id="smokyframe-layout" name="smokyframe_layout" class="widefat">
 				<?php foreach ( $choices as $value => $label ) : ?>
 					<option value="<?php echo esc_attr( $value ); ?>" <?php selected( $layout, $value ); ?>><?php echo esc_html( $label ); ?></option>
 				<?php endforeach; ?>
@@ -192,14 +192,14 @@ class SmokyTheme_Layout {
 		</p>
 		<p>
 			<label>
-				<input type="checkbox" name="smokytheme_hide_title" value="1" <?php checked( $hide_title ); ?>>
-				<?php esc_html_e( 'Hide the title (screen readers still read it)', 'smokytheme' ); ?>
+				<input type="checkbox" name="smokyframe_hide_title" value="1" <?php checked( $hide_title ); ?>>
+				<?php esc_html_e( 'Hide the title (screen readers still read it)', 'smokyframe' ); ?>
 			</label>
 		</p>
 		<p>
 			<label>
-				<input type="checkbox" name="smokytheme_transparent_header" value="1" <?php checked( $transparent ); ?>>
-				<?php esc_html_e( 'Transparent header over the content', 'smokytheme' ); ?>
+				<input type="checkbox" name="smokyframe_transparent_header" value="1" <?php checked( $transparent ); ?>>
+				<?php esc_html_e( 'Transparent header over the content', 'smokyframe' ); ?>
 			</label>
 		</p>
 		<?php
@@ -211,11 +211,11 @@ class SmokyTheme_Layout {
 	 * @param int $post_id Post ID.
 	 */
 	public function save_meta_box( $post_id ) {
-		if ( ! isset( $_POST['smokytheme_settings_nonce'] ) ) {
+		if ( ! isset( $_POST['smokyframe_settings_nonce'] ) ) {
 			return;
 		}
 
-		if ( ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['smokytheme_settings_nonce'] ) ), 'smokytheme_save_settings' ) ) {
+		if ( ! wp_verify_nonce( sanitize_text_field( wp_unslash( $_POST['smokyframe_settings_nonce'] ) ), 'smokyframe_save_settings' ) ) {
 			return;
 		}
 
@@ -223,7 +223,7 @@ class SmokyTheme_Layout {
 			return;
 		}
 
-		$layout = isset( $_POST['smokytheme_layout'] ) ? sanitize_key( wp_unslash( $_POST['smokytheme_layout'] ) ) : '';
+		$layout = isset( $_POST['smokyframe_layout'] ) ? sanitize_key( wp_unslash( $_POST['smokyframe_layout'] ) ) : '';
 
 		if ( in_array( $layout, array( 'right', 'left', 'none' ), true ) ) {
 			update_post_meta( $post_id, self::META_LAYOUT, $layout );
@@ -232,8 +232,8 @@ class SmokyTheme_Layout {
 		}
 
 		foreach ( array(
-			'smokytheme_hide_title'         => self::META_HIDE_TITLE,
-			'smokytheme_transparent_header' => self::META_TRANSPARENT,
+			'smokyframe_hide_title'         => self::META_HIDE_TITLE,
+			'smokyframe_transparent_header' => self::META_TRANSPARENT,
 		) as $field => $meta_key ) {
 			if ( ! empty( $_POST[ $field ] ) ) {
 				update_post_meta( $post_id, $meta_key, 1 );

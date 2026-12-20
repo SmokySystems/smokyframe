@@ -42,7 +42,7 @@ class SmokyFrame_Setup {
 		add_theme_support(
 			'custom-background',
 			array(
-				'default-color' => 'ffffff',
+				'default-color' => '',
 			)
 		);
 		add_theme_support(

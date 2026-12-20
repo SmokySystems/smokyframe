@@ -20,6 +20,7 @@ class SmokyFrame_Customizer {
 	public function __construct() {
 		add_action( 'customize_register', array( $this, 'register' ) );
 		add_action( 'customize_register', array( $this, 'order_header_image' ), 20 );
+		add_action( 'customize_register', array( $this, 'remove_core_background_color' ), 20 );
 		add_action( 'customize_save_after', array( $this, 'flush_global_styles' ) );
 	}
 
@@ -396,6 +397,15 @@ class SmokyFrame_Customizer {
 				)
 			)
 		);
+	}
+
+	/**
+	 * Removes the core Background Color control: the Background colour of this theme is the only one.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	public function remove_core_background_color( $wp_customize ) {
+		$wp_customize->remove_control( 'background_color' );
 	}
 
 	/**

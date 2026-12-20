@@ -153,3 +153,4 @@ ecf283|Kājenes izvēlne
 133484|Meklēt
 b59d0d|Galvenā izvēlne
 b61541|Izvēlne
+d64bc0|Pogas teksts, virzot peli virsū

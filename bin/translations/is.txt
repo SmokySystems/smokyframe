@@ -153,3 +153,4 @@ ecf283|Fótarvalmynd
 133484|Leita
 b59d0d|Aðalvalmynd
 b61541|Valmynd
+d64bc0|Texti hnapps við yfirsvif

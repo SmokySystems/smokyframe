@@ -153,3 +153,4 @@ ecf283|Sidfotsmeny
 133484|Sök
 b59d0d|Huvudmeny
 b61541|Meny
+d64bc0|Knappens text vid hovring

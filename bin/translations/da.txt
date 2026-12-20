@@ -153,3 +153,4 @@ ecf283|Sidefodsmenu
 133484|Søg
 b59d0d|Hovedmenu
 b61541|Menu
+d64bc0|Knappens tekst ved svævning

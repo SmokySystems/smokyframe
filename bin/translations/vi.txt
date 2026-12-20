@@ -153,3 +153,4 @@ ecf283|Menu chân trang
 133484|Tìm kiếm
 b59d0d|Menu chính
 b61541|Menu
+d64bc0|Chữ nút khi di chuột

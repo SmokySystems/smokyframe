@@ -153,3 +153,4 @@ ecf283|Jaluse menüü
 133484|Otsing
 b59d0d|Peamenüü
 b61541|Menüü
+d64bc0|Nupu tekst kursori all

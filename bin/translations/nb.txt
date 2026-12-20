@@ -153,3 +153,4 @@ ecf283|Bunntekstmeny
 133484|Søk
 b59d0d|Hovedmeny
 b61541|Meny
+d64bc0|Knappens tekst ved hovring

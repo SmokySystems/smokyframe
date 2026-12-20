@@ -448,7 +448,11 @@ msgstr ""
 msgid "Button background on hover"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:468
+#: inc/class-smokyframe-customizer.php:452
+msgid "Button text on hover"
+msgstr ""
+
+#: inc/class-smokyframe-customizer.php:469
 msgid "Empty uses the colors above."
 msgstr ""
 

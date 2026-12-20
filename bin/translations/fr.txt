@@ -153,3 +153,4 @@ ecf283|Menu du pied de page
 133484|Recherche
 b59d0d|Menu principal
 b61541|Menu
+d64bc0|Texte du bouton au survol

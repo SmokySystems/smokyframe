@@ -153,3 +153,4 @@ ecf283|Poraštės meniu
 133484|Paieška
 b59d0d|Pagrindinis meniu
 b61541|Meniu
+d64bc0|Mygtuko tekstas užvedus pelę

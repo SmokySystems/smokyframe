@@ -153,3 +153,4 @@ ecf283|Menu del footer
 133484|Cerca
 b59d0d|Menu principale
 b61541|Menu
+d64bc0|Testo del pulsante al passaggio del mouse

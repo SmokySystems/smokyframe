@@ -153,3 +153,4 @@ ecf283|Izbornik podnožja
 133484|Traži
 b59d0d|Glavni izbornik
 b61541|Izbornik
+d64bc0|Tekst gumba pri prelasku mišem

@@ -153,3 +153,4 @@ ecf283|Alatunnisteen valikko
 133484|Haku
 b59d0d|Päävalikko
 b61541|Valikko
+d64bc0|Painikkeen teksti osoitettaessa

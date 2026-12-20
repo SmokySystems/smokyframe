@@ -9,7 +9,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SMOKYFRAME_VERSION', '0.4.0' );
+define( 'SMOKYFRAME_VERSION', '0.4.1' );
 define( 'SMOKYFRAME_DIR', get_template_directory() );
 
 require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-options.php';

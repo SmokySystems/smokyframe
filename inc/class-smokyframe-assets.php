@@ -236,8 +236,18 @@ class SmokyFrame_Assets {
 			$css .= $buttons . '{' . $button . '}';
 		}
 
+		$hover = '';
+
 		if ( $hex( 'color_button_hover' ) ) {
-			$css .= $hovers . '{background-color:' . $hex( 'color_button_hover' ) . '}';
+			$hover .= 'background-color:' . $hex( 'color_button_hover' ) . ';';
+		}
+
+		if ( $hex( 'color_button_text_hover' ) ) {
+			$hover .= 'color:' . $hex( 'color_button_text_hover' ) . ';';
+		}
+
+		if ( '' !== $hover ) {
+			$css .= $hovers . '{' . $hover . '}';
 		}
 
 		return $css;

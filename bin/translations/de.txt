@@ -153,3 +153,4 @@ ecf283|Footer-Menü
 133484|Suche
 b59d0d|Hauptmenü
 b61541|Menü
+d64bc0|Text der Schaltfläche beim Darüberfahren

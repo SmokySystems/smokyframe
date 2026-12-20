@@ -153,3 +153,4 @@ ecf283|Menu v pätičke
 133484|Hľadať
 b59d0d|Hlavné menu
 b61541|Menu
+d64bc0|Text tlačidla pri prejdení myšou

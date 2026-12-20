@@ -153,3 +153,4 @@ ecf283|Meni noge
 133484|Iskanje
 b59d0d|Glavni meni
 b61541|Meni
+d64bc0|Besedilo gumba ob premiku miške

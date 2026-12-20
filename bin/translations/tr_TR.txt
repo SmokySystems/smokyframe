@@ -153,3 +153,4 @@ bf6bee|Metin hizası
 ef6936|Dikey header genişliği (px)
 4622a6|Yazıların altında paylaşım butonları göster
 e221d5|Paylaş:
+d64bc0|Üzerine gelince buton metni

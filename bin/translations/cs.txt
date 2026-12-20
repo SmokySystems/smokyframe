@@ -153,3 +153,4 @@ ecf283|Menu v zápatí
 133484|Hledat
 b59d0d|Hlavní menu
 b61541|Menu
+d64bc0|Text tlačítka při najetí myší

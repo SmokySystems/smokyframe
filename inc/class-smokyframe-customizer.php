@@ -440,15 +440,16 @@ class SmokyFrame_Customizer {
 		$this->add_checkbox( $wp_customize, 'link_underline', 'colors', __( 'Underline links in text', 'smokyframe' ) );
 
 		$extra = array(
-			'color_header_bg'    => __( 'Header background', 'smokyframe' ),
-			'color_header_text'  => __( 'Header text and site title', 'smokyframe' ),
-			'color_menu'         => __( 'Menu links', 'smokyframe' ),
-			'color_menu_hover'   => __( 'Menu links on hover', 'smokyframe' ),
-			'color_menu_current' => __( 'Menu link of the current page', 'smokyframe' ),
-			'color_submenu_bg'   => __( 'Submenu background', 'smokyframe' ),
-			'color_button_bg'    => __( 'Button background', 'smokyframe' ),
-			'color_button_text'  => __( 'Button text', 'smokyframe' ),
-			'color_button_hover' => __( 'Button background on hover', 'smokyframe' ),
+			'color_header_bg'         => __( 'Header background', 'smokyframe' ),
+			'color_header_text'       => __( 'Header text and site title', 'smokyframe' ),
+			'color_menu'              => __( 'Menu links', 'smokyframe' ),
+			'color_menu_hover'        => __( 'Menu links on hover', 'smokyframe' ),
+			'color_menu_current'      => __( 'Menu link of the current page', 'smokyframe' ),
+			'color_submenu_bg'        => __( 'Submenu background', 'smokyframe' ),
+			'color_button_bg'         => __( 'Button background', 'smokyframe' ),
+			'color_button_text'       => __( 'Button text', 'smokyframe' ),
+			'color_button_hover'      => __( 'Button background on hover', 'smokyframe' ),
+			'color_button_text_hover' => __( 'Button text on hover', 'smokyframe' ),
 		);
 
 		foreach ( $extra as $key => $label ) {

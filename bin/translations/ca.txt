@@ -153,3 +153,4 @@ ecf283|Menú del peu de pàgina
 133484|Cerca
 b59d0d|Menú principal
 b61541|Menú
+d64bc0|Text del botó en passar-hi per sobre

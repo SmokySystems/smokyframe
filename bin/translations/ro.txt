@@ -153,3 +153,4 @@ ecf283|Meniul subsolului
 133484|Căutare
 b59d0d|Meniul principal
 b61541|Meniu
+d64bc0|Textul butonului la trecerea mouse-ului

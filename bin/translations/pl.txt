@@ -153,3 +153,4 @@ ecf283|Menu w stopce
 133484|Szukaj
 b59d0d|Menu główne
 b61541|Menu
+d64bc0|Tekst przycisku po najechaniu

@@ -153,3 +153,4 @@ ecf283|Menu footer
 133484|Cari
 b59d0d|Menu utama
 b61541|Menu
+d64bc0|Teks tombol saat kursor di atasnya

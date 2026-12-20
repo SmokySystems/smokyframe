@@ -66,7 +66,6 @@ f7be75|Tamanho do resumo (palavras)
 a352d8|Mostrar o autor
 8e5679|Mostrar as categorias
 18e47b|Mostrar uma caixa do autor abaixo dos posts individuais
-4622a6|Mostrar botões de compartilhamento abaixo dos posts individuais
 475d58|Mostrar links para o post anterior e o próximo
 ded40f|Rodapé
 08bd36|Colunas de widgets do rodapé
@@ -110,7 +109,6 @@ c33d77|Fundo do submenu
 00cf17|Se vazio, usa as cores acima.
 ce8ae9|E-mail
 7c491b|Voltar ao topo
-e221d5|Compartilhar:
 686db5|Configurações do SmokyFrame
 7a1920|Padrão
 c6574f|Ocultar o título (leitores de tela ainda o leem)

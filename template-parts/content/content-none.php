@@ -11,7 +11,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 ?>
 <section class="no-results not-found">
 	<header class="page-header">
-		<h1 class="page-title"><?php esc_html_e( 'Nothing found', 'smokyframe' ); ?></h1>
+		<?php $smokyframe_none_tag = is_search() ? 'h2' : 'h1'; ?>
+		<<?php echo esc_attr( $smokyframe_none_tag ); ?> class="page-title"><?php esc_html_e( 'Nothing found', 'smokyframe' ); ?></<?php echo esc_attr( $smokyframe_none_tag ); ?>>
 	</header>
 
 	<?php if ( is_search() ) : ?>

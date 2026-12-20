@@ -66,7 +66,6 @@ f7be75|Lungimea rezumatului (cuvinte)
 a352d8|Afișează autorul
 8e5679|Afișează categoriile
 18e47b|Afișează o casetă despre autor sub articolele individuale
-4622a6|Afișează butoane de distribuire sub articolele individuale
 475d58|Afișează linkuri către articolul anterior și următor
 ded40f|Subsol
 08bd36|Coloane de widgeturi în subsol
@@ -110,7 +109,6 @@ c33d77|Fundalul submeniului
 00cf17|Dacă este gol, se folosesc culorile de mai sus.
 ce8ae9|E-mail
 7c491b|Sus
-e221d5|Distribuie:
 686db5|Setările SmokyFrame
 7a1920|Implicit
 c6574f|Ascunde titlul (cititoarele de ecran îl citesc în continuare)

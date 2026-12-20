@@ -66,7 +66,6 @@ f7be75|Délka úryvku (slova)
 a352d8|Zobrazit autora
 8e5679|Zobrazit kategorie
 18e47b|Zobrazit box autora pod jednotlivými příspěvky
-4622a6|Zobrazit tlačítka pro sdílení pod jednotlivými příspěvky
 475d58|Zobrazit odkazy na předchozí a další příspěvek
 ded40f|Zápatí
 08bd36|Sloupce widgetů v zápatí
@@ -110,7 +109,6 @@ c33d77|Pozadí podmenu
 00cf17|Prázdné pole použije výše uvedené barvy.
 ce8ae9|E-mail
 7c491b|Nahoru
-e221d5|Sdílet:
 686db5|Nastavení SmokyFrame
 7a1920|Výchozí
 c6574f|Skrýt nadpis (čtečky obrazovky jej stále přečtou)

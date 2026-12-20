@@ -1,0 +1,486 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: sv_SE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Sidan hittades inte"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr ""
+"Ingenting hittades på den här adressen. Försök med en sökning i stället."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s kommentar"
+msgstr[1] "%s kommentarer"
+
+msgid "Comments are closed."
+msgstr "Kommentarer är stängda."
+
+msgid "Skip to content"
+msgstr "Hoppa till innehåll"
+
+msgid "Soft"
+msgstr "Mjuk"
+
+msgid "Card"
+msgstr "Kort"
+
+msgid "Boxed"
+msgstr "Inramad"
+
+msgid "Soft corners"
+msgstr "Mjuka hörn"
+
+msgid "Underlined links"
+msgstr "Understrukna länkar"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logotypens bredd (px, 0 = automatisk)"
+
+msgid "Show the site title next to the logo"
+msgstr "Visa webbplatsens titel bredvid logotypen"
+
+msgid "Show the tagline under the site title"
+msgstr "Visa undertiteln under webbplatsens titel"
+
+msgid "Typography"
+msgstr "Typografi"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Teckenstorlekar i pixlar. Lämna 0 för att behålla temats storlek."
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Heading %d"
+msgstr "Rubrik %d"
+
+msgid "Heading %d on mobile"
+msgstr "Rubrik %d på mobil"
+
+msgid "Menu weight"
+msgstr "Menyns teckentjocklek"
+
+msgid "Theme default"
+msgstr "Temats standard"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "Semi-bold"
+msgstr "Halvfet"
+
+msgid "Bold"
+msgstr "Fet"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Site layout"
+msgstr "Webbplatsens layout"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Bred (sidhuvud och sidfot i full bredd)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Inramad (hela webbplatsen i en centrerad ruta)"
+
+msgid "Full width (no side margins)"
+msgstr "Full bredd (inga sidmarginaler)"
+
+msgid "Container width (px)"
+msgstr "Behållarens bredd (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Sidofältets bredd (px)"
+
+msgid "Content and right sidebar"
+msgstr "Innehåll och sidofält till höger"
+
+msgid "Left sidebar and content"
+msgstr "Sidofält till vänster och innehåll"
+
+msgid "Content only"
+msgstr "Endast innehåll"
+
+msgid "Blog, archives and search"
+msgstr "Blogg, arkiv och sök"
+
+msgid "Single posts"
+msgstr "Enskilda inlägg"
+
+msgid "Pages"
+msgstr "Sidor"
+
+msgid "Header"
+msgstr "Sidhuvud"
+
+msgid "Header layout"
+msgstr "Sidhuvudets layout"
+
+msgid "Logo left, menu right"
+msgstr "Logotyp till vänster, meny till höger"
+
+msgid "Logo centered, menu below"
+msgstr "Logotyp centrerad, meny under"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Vertikalt sidhuvud till vänster (breda skärmar)"
+
+msgid "Vertical header width (px)"
+msgstr "Det vertikala sidhuvudets bredd (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Behåll sidhuvudet synligt vid scrollning (fast sidhuvud)"
+
+msgid "Space above the header content (px)"
+msgstr "Utrymme ovanför sidhuvudets innehåll (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Utrymme under sidhuvudets innehåll (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Utrymme till vänster om sidhuvudets innehåll (px, 0 = automatisk)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Utrymme till höger om sidhuvudets innehåll (px, 0 = automatisk)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Utrymme till vänster och höger om varje menylänk (px, 0 = automatisk)"
+
+msgid "Show a search icon in the header"
+msgstr "Visa en sökikon i sidhuvudet"
+
+msgid "Show the social links in the header"
+msgstr "Visa sociala länkar i sidhuvudet"
+
+msgid "Header button text (empty = no button)"
+msgstr "Text på knappen i sidhuvudet (tom = ingen knapp)"
+
+msgid "Header button link"
+msgstr "Länk för knappen i sidhuvudet"
+
+msgid "Open the header button in a new tab"
+msgstr "Öppna knappen i sidhuvudet i en ny flik"
+
+msgid "Customizer layout (fastest)"
+msgstr "Anpassarens layout (snabbast)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Blockmallsdel (redigeras med block)"
+
+msgid "Build the header with"
+msgstr "Bygg sidhuvudet med"
+
+msgid "Build the footer with"
+msgstr "Bygg sidfoten med"
+
+msgid "Blog"
+msgstr "Blogg"
+
+msgid "Columns in post lists"
+msgstr "Kolumner i inläggslistor"
+
+msgid "1 column"
+msgstr "1 kolumn"
+
+msgid "2 columns"
+msgstr "2 kolumner"
+
+msgid "3 columns"
+msgstr "3 kolumner"
+
+msgid "Excerpt length (words)"
+msgstr "Utdragets längd (ord)"
+
+msgid "Show the date"
+msgstr "Visa datum"
+
+msgid "Show the author"
+msgstr "Visa författare"
+
+msgid "Show the categories"
+msgstr "Visa kategorier"
+
+msgid "Show an author box under single posts"
+msgstr "Visa en författarruta under enskilda inlägg"
+
+msgid "Show previous and next post links"
+msgstr "Visa länkar till föregående och nästa inlägg"
+
+msgid "Footer"
+msgstr "Sidfot"
+
+msgid "Footer widget columns"
+msgstr "Widgetkolumner i sidfoten"
+
+msgid "No widget columns"
+msgstr "Inga widgetkolumner"
+
+msgid "Show the social links in the footer"
+msgstr "Visa sociala länkar i sidfoten"
+
+msgid "Show a back-to-top button"
+msgstr "Visa en knapp för att gå till toppen"
+
+msgid "Back-to-top button position"
+msgstr "Placering av knappen för att gå till toppen"
+
+msgid "Bottom right"
+msgstr "Nere till höger"
+
+msgid "Bottom left"
+msgstr "Nere till vänster"
+
+msgid "Copyright text"
+msgstr "Upphovsrättstext"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Använd {year} och {site_title} som platshållare."
+
+msgid "Social links"
+msgstr "Sociala länkar"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Fyll i de profiler du använder. Slå på dem i avsnitten Sidhuvud och Sidfot."
+
+msgid "Page title bar"
+msgstr "Sidans titelfält"
+
+msgid "Show a title bar under the header"
+msgstr "Visa ett titelfält under sidhuvudet"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Visa sökvägsnavigering i titelfältet"
+
+msgid "Text alignment"
+msgstr "Textjustering"
+
+msgid "Left"
+msgstr "Vänster"
+
+msgid "Center"
+msgstr "Centrerad"
+
+msgid "Right"
+msgstr "Höger"
+
+msgid "Space above and below (px)"
+msgstr "Utrymme ovanför och under (px)"
+
+msgid "Background color"
+msgstr "Bakgrundsfärg"
+
+msgid "Text color"
+msgstr "Textfärg"
+
+msgid "Background image"
+msgstr "Bakgrundsbild"
+
+msgid "Background"
+msgstr "Bakgrund"
+
+msgid "Alternative background"
+msgstr "Alternativ bakgrund"
+
+msgid "Muted text"
+msgstr "Dämpad text"
+
+msgid "Links and buttons"
+msgstr "Länkar och knappar"
+
+msgid "Links and buttons on hover"
+msgstr "Länkar och knappar vid hovring"
+
+msgid "Borders"
+msgstr "Kantlinjer"
+
+msgid "Underline links in text"
+msgstr "Understryk länkar i text"
+
+msgid "Header background"
+msgstr "Sidhuvudets bakgrund"
+
+msgid "Header text and site title"
+msgstr "Sidhuvudets text och webbplatsens titel"
+
+msgid "Menu links"
+msgstr "Menylänkar"
+
+msgid "Menu links on hover"
+msgstr "Menylänkar vid hovring"
+
+msgid "Menu link of the current page"
+msgstr "Menylänk för den aktuella sidan"
+
+msgid "Submenu background"
+msgstr "Undermenyns bakgrund"
+
+msgid "Button background"
+msgstr "Knappens bakgrund"
+
+msgid "Button text"
+msgstr "Knappens text"
+
+msgid "Button background on hover"
+msgstr "Knappens bakgrund vid hovring"
+
+msgid "Button text on hover"
+msgstr "Knappens text vid hovring"
+
+msgid "Empty uses the colors above."
+msgstr "Tomt fält använder färgerna ovan."
+
+msgid "Email"
+msgstr "E-post"
+
+msgid "Back to top"
+msgstr "Till toppen"
+
+msgid "Previous"
+msgstr "Föregående"
+
+msgid "Next"
+msgstr "Nästa"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame-inställningar"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Dölj rubriken (skärmläsare läser den fortfarande)"
+
+msgid "Transparent header over the content"
+msgstr "Genomskinligt sidhuvud över innehållet"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgetar som visas bredvid ditt innehåll."
+
+msgid "Footer column %d"
+msgstr "Sidfotskolumn %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Visas i sidfoten. Antalet kolumner ställs in i Anpassaren."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Av"
+
+msgid "Home"
+msgstr "Startsida"
+
+msgid "Breadcrumb"
+msgstr "Sökvägsnavigering"
+
+msgid "Call to action"
+msgstr "Uppmaning till handling"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Ett kort meddelande med en knapp på en färgad bakgrund."
+
+msgid "Ready to talk?"
+msgstr "Redo att prata?"
+
+msgid "Contact us"
+msgstr "Kontakta oss"
+
+msgid "Three features"
+msgstr "Tre fördelar"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Tre kolumner med en rubrik och en kort text i varje."
+
+msgid "First feature"
+msgstr "Första fördelen"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Beskriv nyttan i en eller två korta meningar."
+
+msgid "Second feature"
+msgstr "Andra fördelen"
+
+msgid "Third feature"
+msgstr "Tredje fördelen"
+
+msgid "Hero with background image"
+msgstr "Hero med bakgrundsbild"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Ett omslag i full bredd för sidans topp. Välj en bakgrundsbild och slå på "
+"”Genomskinligt sidhuvud över innehållet” för den här sidan."
+
+msgid "A clear headline that says what you do"
+msgstr "En tydlig rubrik som säger vad du gör"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"En eller två meningar som förklarar vem det är till för och varför det "
+"spelar roll."
+
+msgid "Get started"
+msgstr "Kom igång"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "En stor rubrik, en kort text och två knappar."
+
+msgid "Learn more"
+msgstr "Läs mer"
+
+msgid "Search results for: %s"
+msgstr "Sökresultat för: %s"
+
+msgid "Sidebar"
+msgstr "Sidofält"
+
+msgid "Nothing found"
+msgstr "Inget hittades"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Inget matchade din sökning. Försök med andra sökord."
+
+msgid "There is nothing here yet."
+msgstr "Det finns inget här ännu."
+
+msgid "Page"
+msgstr "Sida"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Fortsätt läsa<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Sidfotsmeny"
+
+msgid "Search"
+msgstr "Sök"
+
+msgid "Primary menu"
+msgstr "Huvudmeny"
+
+msgid "Menu"
+msgstr "Meny"

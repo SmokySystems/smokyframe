@@ -1,0 +1,491 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: nl_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Pagina niet gevonden"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Op dit adres is niets gevonden. Probeer in plaats daarvan te zoeken."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s reactie"
+msgstr[1] "%s reacties"
+
+msgid "Comments are closed."
+msgstr "Reacties zijn gesloten."
+
+msgid "Skip to content"
+msgstr "Ga naar de inhoud"
+
+msgid "Soft"
+msgstr "Zacht"
+
+msgid "Card"
+msgstr "Kaart"
+
+msgid "Boxed"
+msgstr "Omkaderd"
+
+msgid "Soft corners"
+msgstr "Zachte hoeken"
+
+msgid "Underlined links"
+msgstr "Onderstreepte links"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Breedte van het logo (px, 0 = automatisch)"
+
+msgid "Show the site title next to the logo"
+msgstr "Toon de sitetitel naast het logo"
+
+msgid "Show the tagline under the site title"
+msgstr "Toon de slogan onder de sitetitel"
+
+msgid "Typography"
+msgstr "Typografie"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Lettergroottes in pixels. Laat 0 staan om de grootte van het thema te "
+"behouden."
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Heading %d"
+msgstr "Kop %d"
+
+msgid "Heading %d on mobile"
+msgstr "Kop %d op mobiel"
+
+msgid "Menu weight"
+msgstr "Dikte van het menu"
+
+msgid "Theme default"
+msgstr "Standaard van het thema"
+
+msgid "Normal"
+msgstr "Normaal"
+
+msgid "Medium"
+msgstr "Gemiddeld"
+
+msgid "Semi-bold"
+msgstr "Halfvet"
+
+msgid "Bold"
+msgstr "Vet"
+
+msgid "Layout"
+msgstr "Opmaak"
+
+msgid "Site layout"
+msgstr "Opmaak van de site"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Breed (kop en voet over de volle breedte)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Omkaderd (de hele site in een gecentreerd kader)"
+
+msgid "Full width (no side margins)"
+msgstr "Volledige breedte (zonder zijmarges)"
+
+msgid "Container width (px)"
+msgstr "Breedte van de container (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Breedte van de zijbalk (px)"
+
+msgid "Content and right sidebar"
+msgstr "Inhoud en zijbalk rechts"
+
+msgid "Left sidebar and content"
+msgstr "Zijbalk links en inhoud"
+
+msgid "Content only"
+msgstr "Alleen inhoud"
+
+msgid "Blog, archives and search"
+msgstr "Blog, archieven en zoeken"
+
+msgid "Single posts"
+msgstr "Losse berichten"
+
+msgid "Pages"
+msgstr "Pagina’s"
+
+msgid "Header"
+msgstr "Koptekst"
+
+msgid "Header layout"
+msgstr "Opmaak van de koptekst"
+
+msgid "Logo left, menu right"
+msgstr "Logo links, menu rechts"
+
+msgid "Logo centered, menu below"
+msgstr "Logo gecentreerd, menu eronder"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Verticale koptekst links (brede schermen)"
+
+msgid "Vertical header width (px)"
+msgstr "Breedte van de verticale koptekst (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Koptekst zichtbaar houden tijdens het scrollen (vaste koptekst)"
+
+msgid "Space above the header content (px)"
+msgstr "Ruimte boven de inhoud van de koptekst (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Ruimte onder de inhoud van de koptekst (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Ruimte links van de inhoud van de koptekst (px, 0 = automatisch)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Ruimte rechts van de inhoud van de koptekst (px, 0 = automatisch)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Ruimte links en rechts van elke menulink (px, 0 = automatisch)"
+
+msgid "Show a search icon in the header"
+msgstr "Toon een zoekicoon in de koptekst"
+
+msgid "Show the social links in the header"
+msgstr "Toon de sociale links in de koptekst"
+
+msgid "Header button text (empty = no button)"
+msgstr "Tekst van de knop in de koptekst (leeg = geen knop)"
+
+msgid "Header button link"
+msgstr "Link van de knop in de koptekst"
+
+msgid "Open the header button in a new tab"
+msgstr "Open de knop in de koptekst in een nieuw tabblad"
+
+msgid "Customizer layout (fastest)"
+msgstr "Opmaak van de Customizer (snelst)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Blokjabloononderdeel (bewerk met blokken)"
+
+msgid "Build the header with"
+msgstr "Bouw de koptekst met"
+
+msgid "Build the footer with"
+msgstr "Bouw de voettekst met"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Kolommen in berichtlijsten"
+
+msgid "1 column"
+msgstr "1 kolom"
+
+msgid "2 columns"
+msgstr "2 kolommen"
+
+msgid "3 columns"
+msgstr "3 kolommen"
+
+msgid "Excerpt length (words)"
+msgstr "Lengte van het fragment (woorden)"
+
+msgid "Show the date"
+msgstr "Toon de datum"
+
+msgid "Show the author"
+msgstr "Toon de auteur"
+
+msgid "Show the categories"
+msgstr "Toon de categorieën"
+
+msgid "Show an author box under single posts"
+msgstr "Toon een auteursvak onder losse berichten"
+
+msgid "Show previous and next post links"
+msgstr "Toon links naar het vorige en volgende bericht"
+
+msgid "Footer"
+msgstr "Voettekst"
+
+msgid "Footer widget columns"
+msgstr "Widgetkolommen in de voettekst"
+
+msgid "No widget columns"
+msgstr "Geen widgetkolommen"
+
+msgid "Show the social links in the footer"
+msgstr "Toon de sociale links in de voettekst"
+
+msgid "Show a back-to-top button"
+msgstr "Toon een knop om naar boven te gaan"
+
+msgid "Back-to-top button position"
+msgstr "Positie van de knop om naar boven te gaan"
+
+msgid "Bottom right"
+msgstr "Rechtsonder"
+
+msgid "Bottom left"
+msgstr "Linksonder"
+
+msgid "Copyright text"
+msgstr "Copyrighttekst"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Gebruik {year} en {site_title} als plaatsaanduidingen."
+
+msgid "Social links"
+msgstr "Sociale links"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Vul de profielen in die je gebruikt. Zet ze aan in de onderdelen Koptekst en"
+" Voettekst."
+
+msgid "Page title bar"
+msgstr "Titelbalk van de pagina"
+
+msgid "Show a title bar under the header"
+msgstr "Toon een titelbalk onder de koptekst"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Toon broodkruimels in de titelbalk"
+
+msgid "Text alignment"
+msgstr "Tekstuitlijning"
+
+msgid "Left"
+msgstr "Links"
+
+msgid "Center"
+msgstr "Gecentreerd"
+
+msgid "Right"
+msgstr "Rechts"
+
+msgid "Space above and below (px)"
+msgstr "Ruimte boven en onder (px)"
+
+msgid "Background color"
+msgstr "Achtergrondkleur"
+
+msgid "Text color"
+msgstr "Tekstkleur"
+
+msgid "Background image"
+msgstr "Achtergrondafbeelding"
+
+msgid "Background"
+msgstr "Achtergrond"
+
+msgid "Alternative background"
+msgstr "Alternatieve achtergrond"
+
+msgid "Muted text"
+msgstr "Gedempte tekst"
+
+msgid "Links and buttons"
+msgstr "Links en knoppen"
+
+msgid "Links and buttons on hover"
+msgstr "Links en knoppen bij aanwijzen"
+
+msgid "Borders"
+msgstr "Randen"
+
+msgid "Underline links in text"
+msgstr "Onderstreep links in tekst"
+
+msgid "Header background"
+msgstr "Achtergrond van de koptekst"
+
+msgid "Header text and site title"
+msgstr "Tekst van de koptekst en sitetitel"
+
+msgid "Menu links"
+msgstr "Menulinks"
+
+msgid "Menu links on hover"
+msgstr "Menulinks bij aanwijzen"
+
+msgid "Menu link of the current page"
+msgstr "Menulink van de huidige pagina"
+
+msgid "Submenu background"
+msgstr "Achtergrond van het submenu"
+
+msgid "Button background"
+msgstr "Achtergrond van de knop"
+
+msgid "Button text"
+msgstr "Tekst van de knop"
+
+msgid "Button background on hover"
+msgstr "Achtergrond van de knop bij aanwijzen"
+
+msgid "Button text on hover"
+msgstr "Tekst van de knop bij aanwijzen"
+
+msgid "Empty uses the colors above."
+msgstr "Leeg gebruikt de kleuren hierboven."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Back to top"
+msgstr "Terug naar boven"
+
+msgid "Previous"
+msgstr "Vorige"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame-instellingen"
+
+msgid "Default"
+msgstr "Standaard"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Verberg de titel (schermlezers lezen hem nog steeds voor)"
+
+msgid "Transparent header over the content"
+msgstr "Transparante koptekst boven de inhoud"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgets die naast je inhoud worden getoond."
+
+msgid "Footer column %d"
+msgstr "Voettekstkolom %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr ""
+"Wordt getoond in de voettekst. Het aantal kolommen stel je in via de "
+"Customizer."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Door"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "Breadcrumb"
+msgstr "Broodkruimelpad"
+
+msgid "Call to action"
+msgstr "Oproep tot actie"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Een kort bericht met een knop op een gekleurde achtergrond."
+
+msgid "Ready to talk?"
+msgstr "Zin om te praten?"
+
+msgid "Contact us"
+msgstr "Neem contact op"
+
+msgid "Three features"
+msgstr "Drie voordelen"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Drie kolommen met elk een kop en een korte tekst."
+
+msgid "First feature"
+msgstr "Eerste voordeel"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Beschrijf het voordeel in een of twee korte zinnen."
+
+msgid "Second feature"
+msgstr "Tweede voordeel"
+
+msgid "Third feature"
+msgstr "Derde voordeel"
+
+msgid "Hero with background image"
+msgstr "Hero met achtergrondafbeelding"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Een omslag over de volle breedte bovenaan een pagina. Kies een "
+"achtergrondafbeelding en zet “Transparante koptekst boven de inhoud” aan "
+"voor deze pagina."
+
+msgid "A clear headline that says what you do"
+msgstr "Een duidelijke kop die zegt wat je doet"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Een of twee zinnen die uitleggen voor wie het is en waarom het ertoe doet."
+
+msgid "Get started"
+msgstr "Aan de slag"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Een grote kop, een korte tekst en twee knoppen."
+
+msgid "Learn more"
+msgstr "Meer informatie"
+
+msgid "Search results for: %s"
+msgstr "Zoekresultaten voor: %s"
+
+msgid "Sidebar"
+msgstr "Zijbalk"
+
+msgid "Nothing found"
+msgstr "Niets gevonden"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr ""
+"Er is niets gevonden voor je zoekopdracht. Probeer andere zoekwoorden."
+
+msgid "There is nothing here yet."
+msgstr "Hier is nog niets."
+
+msgid "Page"
+msgstr "Pagina"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Verder lezen<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Voettekstmenu"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Primary menu"
+msgstr "Hoofdmenu"
+
+msgid "Menu"
+msgstr "Menu"

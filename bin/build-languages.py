@@ -92,6 +92,7 @@ def build(code, table):
         else:
             n.msgstr = tr
         po.append(n)
+    po.save(os.path.join(LANG, '%s.po' % code))
     po.save_as_mofile(os.path.join(LANG, '%s.mo' % code))
     return po
 
@@ -99,7 +100,7 @@ def build(code, table):
 wanted = set(LOCALES)
 for fn in os.listdir(LANG):
     m = re.match(r'^([a-z]{2,3}(?:_[A-Za-z_]+)?)\.(?:po|mo)$', fn)
-    if m and (m.group(1) not in wanted or fn.endswith('.po')):
+    if m and m.group(1) not in wanted:
         os.remove(os.path.join(LANG, fn))
 
 failed = False

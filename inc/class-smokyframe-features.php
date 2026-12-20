@@ -145,10 +145,8 @@ class SmokyFrame_Features {
 			|| ( ( SmokyFrame_Options::get( 'header_social' ) || SmokyFrame_Options::get( 'footer_social' ) ) && self::has_social() )
 			|| $this->title_bar_active()
 			|| SmokyFrame_Options::get( 'author_box' )
-			|| SmokyFrame_Options::get( 'post_navigation' )
 			|| 'wide' !== SmokyFrame_Options::get( 'site_layout' )
-			|| 'side' === SmokyFrame_Options::get( 'header_layout' )
-			|| SmokyFrame_Options::get( 'share_buttons' );
+			|| 'side' === SmokyFrame_Options::get( 'header_layout' );
 	}
 
 	/**
@@ -306,10 +304,6 @@ class SmokyFrame_Features {
 			<?php
 		}
 
-		if ( SmokyFrame_Options::get( 'share_buttons' ) ) {
-			$this->share_buttons();
-		}
-
 		if ( SmokyFrame_Options::get( 'post_navigation' ) ) {
 			the_post_navigation(
 				array(
@@ -318,29 +312,5 @@ class SmokyFrame_Features {
 				)
 			);
 		}
-	}
-
-	/**
-	 * Share links. They are plain links to each network's share page: no scripts, no tracking.
-	 */
-	private function share_buttons() {
-		$url   = rawurlencode( get_permalink() );
-		$title = rawurlencode( wp_strip_all_tags( get_the_title() ) );
-		$links = array(
-			'facebook' => array( 'Facebook', 'https://www.facebook.com/sharer/sharer.php?u=' . $url ),
-			'x'        => array( 'X', 'https://twitter.com/intent/tweet?url=' . $url . '&text=' . $title ),
-			'linkedin' => array( 'LinkedIn', 'https://www.linkedin.com/sharing/share-offsite/?url=' . $url ),
-			'whatsapp' => array( 'WhatsApp', 'https://wa.me/?text=' . $title . '%20' . $url ),
-			'telegram' => array( 'Telegram', 'https://t.me/share/url?url=' . $url . '&text=' . $title ),
-			'email'    => array( __( 'Email', 'smokyframe' ), 'mailto:?subject=' . $title . '&body=' . $url ),
-		);
-		?>
-		<div class="st-share">
-			<span class="st-share__label"><?php esc_html_e( 'Share:', 'smokyframe' ); ?></span>
-			<?php foreach ( $links as $key => $link ) : ?>
-				<a href="<?php echo esc_url( $link[1], array( 'https', 'mailto' ) ); ?>" aria-label="<?php echo esc_attr( $link[0] ); ?>"<?php echo 'email' === $key ? '' : ' target="_blank" rel="noopener"'; ?>><?php echo self::icon( $key ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Fixed icon markup. ?></a>
-			<?php endforeach; ?>
-		</div>
-		<?php
 	}
 }

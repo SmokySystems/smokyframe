@@ -1,0 +1,489 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Siden blev ikke fundet"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Der blev ikke fundet noget på denne adresse. Prøv at søge i stedet."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s kommentar"
+msgstr[1] "%s kommentarer"
+
+msgid "Comments are closed."
+msgstr "Kommentarer er lukkede."
+
+msgid "Skip to content"
+msgstr "Gå til indhold"
+
+msgid "Soft"
+msgstr "Blød"
+
+msgid "Card"
+msgstr "Kort"
+
+msgid "Boxed"
+msgstr "Indrammet"
+
+msgid "Soft corners"
+msgstr "Bløde hjørner"
+
+msgid "Underlined links"
+msgstr "Understregede links"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logoets bredde (px, 0 = automatisk)"
+
+msgid "Show the site title next to the logo"
+msgstr "Vis webstedets titel ved siden af logoet"
+
+msgid "Show the tagline under the site title"
+msgstr "Vis undertitlen under webstedets titel"
+
+msgid "Typography"
+msgstr "Typografi"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Skriftstørrelser i pixels. Lad 0 stå for at beholde temaets størrelse."
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Heading %d"
+msgstr "Overskrift %d"
+
+msgid "Heading %d on mobile"
+msgstr "Overskrift %d på mobil"
+
+msgid "Menu weight"
+msgstr "Menuens skrifttykkelse"
+
+msgid "Theme default"
+msgstr "Temaets standard"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "Semi-bold"
+msgstr "Halvfed"
+
+msgid "Bold"
+msgstr "Fed"
+
+msgid "Layout"
+msgstr "Layout"
+
+msgid "Site layout"
+msgstr "Webstedets layout"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Bred (sidehoved og sidefod i fuld bredde)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Indrammet (hele webstedet i en centreret boks)"
+
+msgid "Full width (no side margins)"
+msgstr "Fuld bredde (ingen sidemargener)"
+
+msgid "Container width (px)"
+msgstr "Containerens bredde (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Sidebjælkens bredde (px)"
+
+msgid "Content and right sidebar"
+msgstr "Indhold og sidebjælke til højre"
+
+msgid "Left sidebar and content"
+msgstr "Sidebjælke til venstre og indhold"
+
+msgid "Content only"
+msgstr "Kun indhold"
+
+msgid "Blog, archives and search"
+msgstr "Blog, arkiver og søgning"
+
+msgid "Single posts"
+msgstr "Enkelte indlæg"
+
+msgid "Pages"
+msgstr "Sider"
+
+msgid "Header"
+msgstr "Sidehoved"
+
+msgid "Header layout"
+msgstr "Sidehovedets layout"
+
+msgid "Logo left, menu right"
+msgstr "Logo til venstre, menu til højre"
+
+msgid "Logo centered, menu below"
+msgstr "Logo centreret, menu nedenunder"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Lodret sidehoved til venstre (brede skærme)"
+
+msgid "Vertical header width (px)"
+msgstr "Det lodrette sidehoveds bredde (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Hold sidehovedet synligt ved scrolling (fast sidehoved)"
+
+msgid "Space above the header content (px)"
+msgstr "Afstand over sidehovedets indhold (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Afstand under sidehovedets indhold (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Afstand til venstre for sidehovedets indhold (px, 0 = automatisk)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Afstand til højre for sidehovedets indhold (px, 0 = automatisk)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Afstand til venstre og højre for hvert menulink (px, 0 = automatisk)"
+
+msgid "Show a search icon in the header"
+msgstr "Vis et søgeikon i sidehovedet"
+
+msgid "Show the social links in the header"
+msgstr "Vis sociale links i sidehovedet"
+
+msgid "Header button text (empty = no button)"
+msgstr "Tekst på knappen i sidehovedet (tom = ingen knap)"
+
+msgid "Header button link"
+msgstr "Link til knappen i sidehovedet"
+
+msgid "Open the header button in a new tab"
+msgstr "Åbn knappen i sidehovedet i en ny fane"
+
+msgid "Customizer layout (fastest)"
+msgstr "Tilpasserens layout (hurtigst)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Blokskabelondel (redigeres med blokke)"
+
+msgid "Build the header with"
+msgstr "Byg sidehovedet med"
+
+msgid "Build the footer with"
+msgstr "Byg sidefoden med"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Kolonner i indlægslister"
+
+msgid "1 column"
+msgstr "1 kolonne"
+
+msgid "2 columns"
+msgstr "2 kolonner"
+
+msgid "3 columns"
+msgstr "3 kolonner"
+
+msgid "Excerpt length (words)"
+msgstr "Uddragets længde (ord)"
+
+msgid "Show the date"
+msgstr "Vis datoen"
+
+msgid "Show the author"
+msgstr "Vis forfatteren"
+
+msgid "Show the categories"
+msgstr "Vis kategorierne"
+
+msgid "Show an author box under single posts"
+msgstr "Vis en forfatterboks under enkelte indlæg"
+
+msgid "Show previous and next post links"
+msgstr "Vis links til forrige og næste indlæg"
+
+msgid "Footer"
+msgstr "Sidefod"
+
+msgid "Footer widget columns"
+msgstr "Widgetkolonner i sidefoden"
+
+msgid "No widget columns"
+msgstr "Ingen widgetkolonner"
+
+msgid "Show the social links in the footer"
+msgstr "Vis sociale links i sidefoden"
+
+msgid "Show a back-to-top button"
+msgstr "Vis en knap til at gå til toppen"
+
+msgid "Back-to-top button position"
+msgstr "Placering af knappen til at gå til toppen"
+
+msgid "Bottom right"
+msgstr "Nederst til højre"
+
+msgid "Bottom left"
+msgstr "Nederst til venstre"
+
+msgid "Copyright text"
+msgstr "Copyrighttekst"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Brug {year} og {site_title} som pladsholdere."
+
+msgid "Social links"
+msgstr "Sociale links"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Udfyld de profiler, du bruger. Slå dem til i afsnittene Sidehoved og "
+"Sidefod."
+
+msgid "Page title bar"
+msgstr "Sidens titellinje"
+
+msgid "Show a title bar under the header"
+msgstr "Vis en titellinje under sidehovedet"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Vis brødkrummesti i titellinjen"
+
+msgid "Text alignment"
+msgstr "Tekstjustering"
+
+msgid "Left"
+msgstr "Venstre"
+
+msgid "Center"
+msgstr "Centreret"
+
+msgid "Right"
+msgstr "Højre"
+
+msgid "Space above and below (px)"
+msgstr "Afstand over og under (px)"
+
+msgid "Background color"
+msgstr "Baggrundsfarve"
+
+msgid "Text color"
+msgstr "Tekstfarve"
+
+msgid "Background image"
+msgstr "Baggrundsbillede"
+
+msgid "Background"
+msgstr "Baggrund"
+
+msgid "Alternative background"
+msgstr "Alternativ baggrund"
+
+msgid "Muted text"
+msgstr "Dæmpet tekst"
+
+msgid "Links and buttons"
+msgstr "Links og knapper"
+
+msgid "Links and buttons on hover"
+msgstr "Links og knapper ved svævning"
+
+msgid "Borders"
+msgstr "Kanter"
+
+msgid "Underline links in text"
+msgstr "Understreg links i tekst"
+
+msgid "Header background"
+msgstr "Sidehovedets baggrund"
+
+msgid "Header text and site title"
+msgstr "Sidehovedets tekst og webstedets titel"
+
+msgid "Menu links"
+msgstr "Menulinks"
+
+msgid "Menu links on hover"
+msgstr "Menulinks ved svævning"
+
+msgid "Menu link of the current page"
+msgstr "Menulink til den aktuelle side"
+
+msgid "Submenu background"
+msgstr "Undermenuens baggrund"
+
+msgid "Button background"
+msgstr "Knappens baggrund"
+
+msgid "Button text"
+msgstr "Knappens tekst"
+
+msgid "Button background on hover"
+msgstr "Knappens baggrund ved svævning"
+
+msgid "Button text on hover"
+msgstr "Knappens tekst ved svævning"
+
+msgid "Empty uses the colors above."
+msgstr "Tomt felt bruger farverne ovenfor."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Back to top"
+msgstr "Til toppen"
+
+msgid "Previous"
+msgstr "Forrige"
+
+msgid "Next"
+msgstr "Næste"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame-indstillinger"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Skjul titlen (skærmlæsere læser den stadig)"
+
+msgid "Transparent header over the content"
+msgstr "Gennemsigtigt sidehoved over indholdet"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgets, der vises ved siden af dit indhold."
+
+msgid "Footer column %d"
+msgstr "Sidefodskolonne %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Vises i sidefoden. Antallet af kolonner indstilles i Tilpasseren."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Af"
+
+msgid "Home"
+msgstr "Forside"
+
+msgid "Breadcrumb"
+msgstr "Brødkrummesti"
+
+msgid "Call to action"
+msgstr "Opfordring til handling"
+
+msgid "A short message with a button on a coloured background."
+msgstr "En kort besked med en knap på en farvet baggrund."
+
+msgid "Ready to talk?"
+msgstr "Klar til at snakke?"
+
+msgid "Contact us"
+msgstr "Kontakt os"
+
+msgid "Three features"
+msgstr "Tre fordele"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Tre kolonner med en overskrift og en kort tekst i hver."
+
+msgid "First feature"
+msgstr "Første fordel"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Beskriv fordelen i en eller to korte sætninger."
+
+msgid "Second feature"
+msgstr "Anden fordel"
+
+msgid "Third feature"
+msgstr "Tredje fordel"
+
+msgid "Hero with background image"
+msgstr "Hero med baggrundsbillede"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Et omslag i fuld bredde til toppen af en side. Vælg et baggrundsbillede, og "
+"slå “Gennemsigtigt sidehoved over indholdet” til for denne side."
+
+msgid "A clear headline that says what you do"
+msgstr "En klar overskrift, der siger, hvad du laver"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"En eller to sætninger, der forklarer, hvem det er til, og hvorfor det "
+"betyder noget."
+
+msgid "Get started"
+msgstr "Kom i gang"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "En stor overskrift, en kort tekst og to knapper."
+
+msgid "Learn more"
+msgstr "Læs mere"
+
+msgid "Search results for: %s"
+msgstr "Søgeresultater for: %s"
+
+msgid "Sidebar"
+msgstr "Sidebjælke"
+
+msgid "Nothing found"
+msgstr "Intet fundet"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Intet matchede din søgning. Prøv andre søgeord."
+
+msgid "There is nothing here yet."
+msgstr "Der er ikke noget her endnu."
+
+msgid "Page"
+msgstr "Side"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Fortsæt med at læse<span class=\"screen-reader-text\"> "
+"&#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Sidefodsmenu"
+
+msgid "Search"
+msgstr "Søg"
+
+msgid "Primary menu"
+msgstr "Hovedmenu"
+
+msgid "Menu"
+msgstr "Menu"

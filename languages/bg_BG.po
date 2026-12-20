@@ -1,0 +1,495 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: bg_BG\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Страницата не е намерена"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "На този адрес не е намерено нищо. Опитайте с търсене."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s коментар"
+msgstr[1] "%s коментара"
+
+msgid "Comments are closed."
+msgstr "Коментарите са затворени."
+
+msgid "Skip to content"
+msgstr "Към съдържанието"
+
+msgid "Soft"
+msgstr "Мек"
+
+msgid "Card"
+msgstr "Карта"
+
+msgid "Boxed"
+msgstr "С рамка"
+
+msgid "Soft corners"
+msgstr "Меки ъгли"
+
+msgid "Underlined links"
+msgstr "Подчертани връзки"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Ширина на логото (px, 0 = автоматично)"
+
+msgid "Show the site title next to the logo"
+msgstr "Показване на заглавието на сайта до логото"
+
+msgid "Show the tagline under the site title"
+msgstr "Показване на подзаглавието под заглавието на сайта"
+
+msgid "Typography"
+msgstr "Типография"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Размери на шрифта в пиксели. Оставете 0, за да запазите размера на темата."
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Heading %d"
+msgstr "Заглавие %d"
+
+msgid "Heading %d on mobile"
+msgstr "Заглавие %d на мобилни устройства"
+
+msgid "Menu weight"
+msgstr "Дебелина на шрифта на менюто"
+
+msgid "Theme default"
+msgstr "По подразбиране за темата"
+
+msgid "Normal"
+msgstr "Нормално"
+
+msgid "Medium"
+msgstr "Средно"
+
+msgid "Semi-bold"
+msgstr "Получер"
+
+msgid "Bold"
+msgstr "Удебелен"
+
+msgid "Layout"
+msgstr "Оформление"
+
+msgid "Site layout"
+msgstr "Оформление на сайта"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Широко (горен и долен колонтитул на цяла ширина)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "С рамка (целият сайт в центрирана рамка)"
+
+msgid "Full width (no side margins)"
+msgstr "Цяла ширина (без странични полета)"
+
+msgid "Container width (px)"
+msgstr "Ширина на контейнера (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Ширина на страничната лента (px)"
+
+msgid "Content and right sidebar"
+msgstr "Съдържание и дясна странична лента"
+
+msgid "Left sidebar and content"
+msgstr "Лява странична лента и съдържание"
+
+msgid "Content only"
+msgstr "Само съдържание"
+
+msgid "Blog, archives and search"
+msgstr "Блог, архиви и търсене"
+
+msgid "Single posts"
+msgstr "Отделни публикации"
+
+msgid "Pages"
+msgstr "Страници"
+
+msgid "Header"
+msgstr "Горен колонтитул"
+
+msgid "Header layout"
+msgstr "Оформление на горния колонтитул"
+
+msgid "Logo left, menu right"
+msgstr "Лого отляво, меню отдясно"
+
+msgid "Logo centered, menu below"
+msgstr "Лого в центъра, меню отдолу"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Вертикален горен колонтитул отляво (широки екрани)"
+
+msgid "Vertical header width (px)"
+msgstr "Ширина на вертикалния горен колонтитул (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr ""
+"Запазване на горния колонтитул видим при превъртане (залепен колонтитул)"
+
+msgid "Space above the header content (px)"
+msgstr "Разстояние над съдържанието на горния колонтитул (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Разстояние под съдържанието на горния колонтитул (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr ""
+"Разстояние отляво на съдържанието на горния колонтитул (px, 0 = автоматично)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr ""
+"Разстояние отдясно на съдържанието на горния колонтитул (px, 0 = "
+"автоматично)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Разстояние отляво и отдясно на всяка връзка в менюто (px, 0 = автоматично)"
+
+msgid "Show a search icon in the header"
+msgstr "Показване на иконка за търсене в горния колонтитул"
+
+msgid "Show the social links in the header"
+msgstr "Показване на връзките към социалните мрежи в горния колонтитул"
+
+msgid "Header button text (empty = no button)"
+msgstr "Текст на бутона в горния колонтитул (празно = без бутон)"
+
+msgid "Header button link"
+msgstr "Връзка на бутона в горния колонтитул"
+
+msgid "Open the header button in a new tab"
+msgstr "Отваряне на бутона в горния колонтитул в нов раздел"
+
+msgid "Customizer layout (fastest)"
+msgstr "Оформление от Персонализатора (най-бързо)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Част от блоков шаблон (редактира се с блокове)"
+
+msgid "Build the header with"
+msgstr "Създаване на горния колонтитул с"
+
+msgid "Build the footer with"
+msgstr "Създаване на долния колонтитул с"
+
+msgid "Blog"
+msgstr "Блог"
+
+msgid "Columns in post lists"
+msgstr "Колони в списъците с публикации"
+
+msgid "1 column"
+msgstr "1 колона"
+
+msgid "2 columns"
+msgstr "2 колони"
+
+msgid "3 columns"
+msgstr "3 колони"
+
+msgid "Excerpt length (words)"
+msgstr "Дължина на откъса (думи)"
+
+msgid "Show the date"
+msgstr "Показване на датата"
+
+msgid "Show the author"
+msgstr "Показване на автора"
+
+msgid "Show the categories"
+msgstr "Показване на категориите"
+
+msgid "Show an author box under single posts"
+msgstr "Показване на кутия за автора под отделните публикации"
+
+msgid "Show previous and next post links"
+msgstr "Показване на връзки към предишната и следващата публикация"
+
+msgid "Footer"
+msgstr "Долен колонтитул"
+
+msgid "Footer widget columns"
+msgstr "Колони с джаджи в долния колонтитул"
+
+msgid "No widget columns"
+msgstr "Без колони с джаджи"
+
+msgid "Show the social links in the footer"
+msgstr "Показване на връзките към социалните мрежи в долния колонтитул"
+
+msgid "Show a back-to-top button"
+msgstr "Показване на бутон „Нагоре“"
+
+msgid "Back-to-top button position"
+msgstr "Позиция на бутона „Нагоре“"
+
+msgid "Bottom right"
+msgstr "Долу вдясно"
+
+msgid "Bottom left"
+msgstr "Долу вляво"
+
+msgid "Copyright text"
+msgstr "Текст за авторски права"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Използвайте {year} и {site_title} като заместители."
+
+msgid "Social links"
+msgstr "Връзки към социални мрежи"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Попълнете профилите, които използвате. Включете ги в разделите „Горен "
+"колонтитул“ и „Долен колонтитул“."
+
+msgid "Page title bar"
+msgstr "Лента със заглавието на страницата"
+
+msgid "Show a title bar under the header"
+msgstr "Показване на лента със заглавие под горния колонтитул"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Показване на навигационна пътека в лентата със заглавие"
+
+msgid "Text alignment"
+msgstr "Подравняване на текста"
+
+msgid "Left"
+msgstr "Вляво"
+
+msgid "Center"
+msgstr "По центъра"
+
+msgid "Right"
+msgstr "Вдясно"
+
+msgid "Space above and below (px)"
+msgstr "Разстояние отгоре и отдолу (px)"
+
+msgid "Background color"
+msgstr "Цвят на фона"
+
+msgid "Text color"
+msgstr "Цвят на текста"
+
+msgid "Background image"
+msgstr "Фоново изображение"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Alternative background"
+msgstr "Алтернативен фон"
+
+msgid "Muted text"
+msgstr "Приглушен текст"
+
+msgid "Links and buttons"
+msgstr "Връзки и бутони"
+
+msgid "Links and buttons on hover"
+msgstr "Връзки и бутони при посочване"
+
+msgid "Borders"
+msgstr "Рамки"
+
+msgid "Underline links in text"
+msgstr "Подчертаване на връзките в текста"
+
+msgid "Header background"
+msgstr "Фон на горния колонтитул"
+
+msgid "Header text and site title"
+msgstr "Текст на горния колонтитул и заглавие на сайта"
+
+msgid "Menu links"
+msgstr "Връзки в менюто"
+
+msgid "Menu links on hover"
+msgstr "Връзки в менюто при посочване"
+
+msgid "Menu link of the current page"
+msgstr "Връзка в менюто за текущата страница"
+
+msgid "Submenu background"
+msgstr "Фон на подменюто"
+
+msgid "Button background"
+msgstr "Фон на бутона"
+
+msgid "Button text"
+msgstr "Текст на бутона"
+
+msgid "Button background on hover"
+msgstr "Фон на бутона при посочване"
+
+msgid "Button text on hover"
+msgstr "Текст на бутона при посочване"
+
+msgid "Empty uses the colors above."
+msgstr "Ако е празно, се използват цветовете по-горе."
+
+msgid "Email"
+msgstr "Имейл"
+
+msgid "Back to top"
+msgstr "Нагоре"
+
+msgid "Previous"
+msgstr "Предишна"
+
+msgid "Next"
+msgstr "Следваща"
+
+msgid "SmokyFrame settings"
+msgstr "Настройки на SmokyFrame"
+
+msgid "Default"
+msgstr "По подразбиране"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Скриване на заглавието (екранните четци все още го четат)"
+
+msgid "Transparent header over the content"
+msgstr "Прозрачен горен колонтитул върху съдържанието"
+
+msgid "Widgets shown next to your content."
+msgstr "Джаджи, показвани до вашето съдържание."
+
+msgid "Footer column %d"
+msgstr "Колона на долния колонтитул %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr ""
+"Показва се в долния колонтитул. Броят на колоните се задава в "
+"Персонализатора."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "От"
+
+msgid "Home"
+msgstr "Начало"
+
+msgid "Breadcrumb"
+msgstr "Навигационна пътека"
+
+msgid "Call to action"
+msgstr "Призив за действие"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Кратко съобщение с бутон върху цветен фон."
+
+msgid "Ready to talk?"
+msgstr "Готови ли сте да поговорим?"
+
+msgid "Contact us"
+msgstr "Свържете се с нас"
+
+msgid "Three features"
+msgstr "Три предимства"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Три колони, всяка със заглавие и кратък текст."
+
+msgid "First feature"
+msgstr "Първо предимство"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Опишете ползата с едно или две кратки изречения."
+
+msgid "Second feature"
+msgstr "Второ предимство"
+
+msgid "Third feature"
+msgstr "Трето предимство"
+
+msgid "Hero with background image"
+msgstr "Hero с фоново изображение"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Корица на цяла ширина за горната част на страница. Изберете фоново "
+"изображение и включете „Прозрачен горен колонтитул върху съдържанието“ за "
+"тази страница."
+
+msgid "A clear headline that says what you do"
+msgstr "Ясно заглавие, което казва с какво се занимавате"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "Едно или две изречения, които обясняват за кого е и защо е важно."
+
+msgid "Get started"
+msgstr "Започнете"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Голямо заглавие, кратък текст и два бутона."
+
+msgid "Learn more"
+msgstr "Научете повече"
+
+msgid "Search results for: %s"
+msgstr "Резултати от търсенето за: %s"
+
+msgid "Sidebar"
+msgstr "Странична лента"
+
+msgid "Nothing found"
+msgstr "Не е намерено нищо"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Нищо не отговаря на търсенето ви. Опитайте с други ключови думи."
+
+msgid "There is nothing here yet."
+msgstr "Тук все още няма нищо."
+
+msgid "Page"
+msgstr "Страница"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Продължете четенето<span class=\"screen-reader-text\"> "
+"&#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Меню в долния колонтитул"
+
+msgid "Search"
+msgstr "Търсене"
+
+msgid "Primary menu"
+msgstr "Основно меню"
+
+msgid "Menu"
+msgstr "Меню"

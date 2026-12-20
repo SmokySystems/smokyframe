@@ -1,0 +1,479 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: ko_KR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "페이지를 찾을 수 없습니다"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "이 주소에서 아무것도 찾을 수 없습니다. 대신 검색을 해 보세요."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "댓글 %s개"
+
+msgid "Comments are closed."
+msgstr "댓글이 닫혀 있습니다."
+
+msgid "Skip to content"
+msgstr "본문으로 건너뛰기"
+
+msgid "Soft"
+msgstr "부드럽게"
+
+msgid "Card"
+msgstr "카드"
+
+msgid "Boxed"
+msgstr "테두리형"
+
+msgid "Soft corners"
+msgstr "둥근 모서리"
+
+msgid "Underlined links"
+msgstr "링크에 밑줄"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "로고 너비 (px, 0 = 자동)"
+
+msgid "Show the site title next to the logo"
+msgstr "로고 옆에 사이트 제목 표시"
+
+msgid "Show the tagline under the site title"
+msgstr "사이트 제목 아래에 태그라인 표시"
+
+msgid "Typography"
+msgstr "타이포그래피"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "글꼴 크기(픽셀). 테마 크기를 유지하려면 0으로 두세요."
+
+msgid "Text"
+msgstr "텍스트"
+
+msgid "Heading %d"
+msgstr "제목 %d"
+
+msgid "Heading %d on mobile"
+msgstr "모바일의 제목 %d"
+
+msgid "Menu weight"
+msgstr "메뉴 글꼴 굵기"
+
+msgid "Theme default"
+msgstr "테마 기본값"
+
+msgid "Normal"
+msgstr "보통"
+
+msgid "Medium"
+msgstr "중간"
+
+msgid "Semi-bold"
+msgstr "세미볼드"
+
+msgid "Bold"
+msgstr "굵게"
+
+msgid "Layout"
+msgstr "레이아웃"
+
+msgid "Site layout"
+msgstr "사이트 레이아웃"
+
+msgid "Wide (full-width header and footer)"
+msgstr "와이드 (헤더와 푸터를 전체 너비로)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "테두리형 (사이트 전체를 가운데 상자에)"
+
+msgid "Full width (no side margins)"
+msgstr "전체 너비 (좌우 여백 없음)"
+
+msgid "Container width (px)"
+msgstr "컨테이너 너비 (px)"
+
+msgid "Sidebar width (px)"
+msgstr "사이드바 너비 (px)"
+
+msgid "Content and right sidebar"
+msgstr "콘텐츠와 오른쪽 사이드바"
+
+msgid "Left sidebar and content"
+msgstr "왼쪽 사이드바와 콘텐츠"
+
+msgid "Content only"
+msgstr "콘텐츠만"
+
+msgid "Blog, archives and search"
+msgstr "블로그, 아카이브, 검색"
+
+msgid "Single posts"
+msgstr "개별 글"
+
+msgid "Pages"
+msgstr "페이지"
+
+msgid "Header"
+msgstr "헤더"
+
+msgid "Header layout"
+msgstr "헤더 레이아웃"
+
+msgid "Logo left, menu right"
+msgstr "로고 왼쪽, 메뉴 오른쪽"
+
+msgid "Logo centered, menu below"
+msgstr "로고 가운데, 메뉴 아래"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "왼쪽 세로형 헤더 (넓은 화면)"
+
+msgid "Vertical header width (px)"
+msgstr "세로형 헤더 너비 (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "스크롤할 때 헤더 계속 표시 (고정 헤더)"
+
+msgid "Space above the header content (px)"
+msgstr "헤더 콘텐츠 위쪽 간격 (px)"
+
+msgid "Space below the header content (px)"
+msgstr "헤더 콘텐츠 아래쪽 간격 (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "헤더 콘텐츠 왼쪽 간격 (px, 0 = 자동)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "헤더 콘텐츠 오른쪽 간격 (px, 0 = 자동)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "각 메뉴 링크 좌우 간격 (px, 0 = 자동)"
+
+msgid "Show a search icon in the header"
+msgstr "헤더에 검색 아이콘 표시"
+
+msgid "Show the social links in the header"
+msgstr "헤더에 소셜 링크 표시"
+
+msgid "Header button text (empty = no button)"
+msgstr "헤더 버튼 텍스트 (비워 두면 버튼 없음)"
+
+msgid "Header button link"
+msgstr "헤더 버튼 링크"
+
+msgid "Open the header button in a new tab"
+msgstr "헤더 버튼을 새 탭에서 열기"
+
+msgid "Customizer layout (fastest)"
+msgstr "사용자 정의하기 레이아웃 (가장 빠름)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "블록 템플릿 파트 (블록으로 편집)"
+
+msgid "Build the header with"
+msgstr "헤더 구성 방식"
+
+msgid "Build the footer with"
+msgstr "푸터 구성 방식"
+
+msgid "Blog"
+msgstr "블로그"
+
+msgid "Columns in post lists"
+msgstr "글 목록의 열 수"
+
+msgid "1 column"
+msgstr "1열"
+
+msgid "2 columns"
+msgstr "2열"
+
+msgid "3 columns"
+msgstr "3열"
+
+msgid "Excerpt length (words)"
+msgstr "요약문 길이 (단어)"
+
+msgid "Show the date"
+msgstr "날짜 표시"
+
+msgid "Show the author"
+msgstr "작성자 표시"
+
+msgid "Show the categories"
+msgstr "카테고리 표시"
+
+msgid "Show an author box under single posts"
+msgstr "개별 글 아래에 작성자 상자 표시"
+
+msgid "Show previous and next post links"
+msgstr "이전 글과 다음 글 링크 표시"
+
+msgid "Footer"
+msgstr "푸터"
+
+msgid "Footer widget columns"
+msgstr "푸터 위젯 열"
+
+msgid "No widget columns"
+msgstr "위젯 열 없음"
+
+msgid "Show the social links in the footer"
+msgstr "푸터에 소셜 링크 표시"
+
+msgid "Show a back-to-top button"
+msgstr "맨 위로 버튼 표시"
+
+msgid "Back-to-top button position"
+msgstr "맨 위로 버튼 위치"
+
+msgid "Bottom right"
+msgstr "오른쪽 아래"
+
+msgid "Bottom left"
+msgstr "왼쪽 아래"
+
+msgid "Copyright text"
+msgstr "저작권 텍스트"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "자리 표시자로 {year}와 {site_title}을 사용하세요."
+
+msgid "Social links"
+msgstr "소셜 링크"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr "사용하는 프로필을 입력하세요. 헤더와 푸터 섹션에서 켤 수 있습니다."
+
+msgid "Page title bar"
+msgstr "페이지 제목 표시줄"
+
+msgid "Show a title bar under the header"
+msgstr "헤더 아래에 제목 표시줄 표시"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "제목 표시줄에 경로 표시"
+
+msgid "Text alignment"
+msgstr "텍스트 정렬"
+
+msgid "Left"
+msgstr "왼쪽"
+
+msgid "Center"
+msgstr "가운데"
+
+msgid "Right"
+msgstr "오른쪽"
+
+msgid "Space above and below (px)"
+msgstr "위아래 간격 (px)"
+
+msgid "Background color"
+msgstr "배경색"
+
+msgid "Text color"
+msgstr "글자색"
+
+msgid "Background image"
+msgstr "배경 이미지"
+
+msgid "Background"
+msgstr "배경"
+
+msgid "Alternative background"
+msgstr "대체 배경"
+
+msgid "Muted text"
+msgstr "흐린 텍스트"
+
+msgid "Links and buttons"
+msgstr "링크와 버튼"
+
+msgid "Links and buttons on hover"
+msgstr "마우스를 올렸을 때의 링크와 버튼"
+
+msgid "Borders"
+msgstr "테두리"
+
+msgid "Underline links in text"
+msgstr "본문 링크에 밑줄 표시"
+
+msgid "Header background"
+msgstr "헤더 배경"
+
+msgid "Header text and site title"
+msgstr "헤더 텍스트와 사이트 제목"
+
+msgid "Menu links"
+msgstr "메뉴 링크"
+
+msgid "Menu links on hover"
+msgstr "마우스를 올렸을 때의 메뉴 링크"
+
+msgid "Menu link of the current page"
+msgstr "현재 페이지의 메뉴 링크"
+
+msgid "Submenu background"
+msgstr "하위 메뉴 배경"
+
+msgid "Button background"
+msgstr "버튼 배경"
+
+msgid "Button text"
+msgstr "버튼 텍스트"
+
+msgid "Button background on hover"
+msgstr "마우스를 올렸을 때의 버튼 배경"
+
+msgid "Button text on hover"
+msgstr "마우스를 올렸을 때의 버튼 텍스트"
+
+msgid "Empty uses the colors above."
+msgstr "비워 두면 위의 색상이 사용됩니다."
+
+msgid "Email"
+msgstr "이메일"
+
+msgid "Back to top"
+msgstr "맨 위로"
+
+msgid "Previous"
+msgstr "이전"
+
+msgid "Next"
+msgstr "다음"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame 설정"
+
+msgid "Default"
+msgstr "기본값"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "제목 숨기기 (스크린 리더는 계속 읽습니다)"
+
+msgid "Transparent header over the content"
+msgstr "콘텐츠 위에 투명한 헤더"
+
+msgid "Widgets shown next to your content."
+msgstr "콘텐츠 옆에 표시되는 위젯입니다."
+
+msgid "Footer column %d"
+msgstr "푸터 열 %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "푸터에 표시됩니다. 열 수는 사용자 정의하기에서 설정합니다."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "작성자:"
+
+msgid "Home"
+msgstr "홈"
+
+msgid "Breadcrumb"
+msgstr "경로 표시"
+
+msgid "Call to action"
+msgstr "행동 유도 문구"
+
+msgid "A short message with a button on a coloured background."
+msgstr "색상 배경 위에 버튼이 있는 짧은 메시지입니다."
+
+msgid "Ready to talk?"
+msgstr "이야기해 볼까요?"
+
+msgid "Contact us"
+msgstr "문의하기"
+
+msgid "Three features"
+msgstr "세 가지 특징"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "제목과 짧은 글이 있는 세 개의 열입니다."
+
+msgid "First feature"
+msgstr "첫 번째 특징"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "장점을 한두 문장으로 간단히 설명하세요."
+
+msgid "Second feature"
+msgstr "두 번째 특징"
+
+msgid "Third feature"
+msgstr "세 번째 특징"
+
+msgid "Hero with background image"
+msgstr "배경 이미지가 있는 히어로"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr "페이지 상단용 전체 너비 커버입니다. 배경 이미지를 선택하고 이 페이지에서 “콘텐츠 위에 투명한 헤더”를 켜세요."
+
+msgid "A clear headline that says what you do"
+msgstr "무엇을 하는지 분명히 알려 주는 제목"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "누구를 위한 것이며 왜 중요한지 한두 문장으로 설명하세요."
+
+msgid "Get started"
+msgstr "시작하기"
+
+msgid "Hero"
+msgstr "히어로"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "큰 제목, 짧은 글, 버튼 두 개입니다."
+
+msgid "Learn more"
+msgstr "자세히 보기"
+
+msgid "Search results for: %s"
+msgstr "검색 결과: %s"
+
+msgid "Sidebar"
+msgstr "사이드바"
+
+msgid "Nothing found"
+msgstr "찾을 수 없음"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "검색과 일치하는 항목이 없습니다. 다른 키워드로 시도해 보세요."
+
+msgid "There is nothing here yet."
+msgstr "아직 여기에 아무것도 없습니다."
+
+msgid "Page"
+msgstr "페이지"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "계속 읽기<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "푸터 메뉴"
+
+msgid "Search"
+msgstr "검색"
+
+msgid "Primary menu"
+msgstr "기본 메뉴"
+
+msgid "Menu"
+msgstr "메뉴"

@@ -66,7 +66,6 @@ f7be75|Độ dài đoạn trích (từ)
 a352d8|Hiển thị tác giả
 8e5679|Hiển thị chuyên mục
 18e47b|Hiển thị hộp tác giả bên dưới bài viết đơn
-4622a6|Hiển thị nút chia sẻ bên dưới bài viết đơn
 475d58|Hiển thị liên kết bài viết trước và sau
 ded40f|Chân trang
 08bd36|Cột tiện ích ở chân trang
@@ -110,7 +109,6 @@ c33d77|Nền menu con
 00cf17|Để trống sẽ dùng các màu ở trên.
 ce8ae9|Email
 7c491b|Lên đầu trang
-e221d5|Chia sẻ:
 686db5|Cài đặt SmokyFrame
 7a1920|Mặc định
 c6574f|Ẩn tiêu đề (trình đọc màn hình vẫn đọc)

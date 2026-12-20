@@ -66,7 +66,6 @@ f7be75|Kivonat hossza (szó)
 a352d8|Szerző megjelenítése
 8e5679|Kategóriák megjelenítése
 18e47b|Szerzői doboz megjelenítése az önálló bejegyzések alatt
-4622a6|Megosztó gombok megjelenítése az önálló bejegyzések alatt
 475d58|Hivatkozások az előző és a következő bejegyzésre
 ded40f|Lábléc
 08bd36|Widgetoszlopok a láblécben
@@ -110,7 +109,6 @@ c33d77|Almenü háttere
 00cf17|Üresen hagyva a fenti színeket használja.
 ce8ae9|E-mail
 7c491b|Vissza a tetejére
-e221d5|Megosztás:
 686db5|SmokyFrame beállítások
 7a1920|Alapértelmezett
 c6574f|Cím elrejtése (a képernyőolvasók továbbra is felolvassák)

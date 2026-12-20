@@ -66,7 +66,6 @@ f7be75|Dolžina izvlečka (besede)
 a352d8|Prikaži avtorja
 8e5679|Prikaži kategorije
 18e47b|Prikaži polje o avtorju pod posameznimi objavami
-4622a6|Prikaži gumbe za deljenje pod posameznimi objavami
 475d58|Prikaži povezave do prejšnje in naslednje objave
 ded40f|Noga
 08bd36|Stolpci gradnikov v nogi
@@ -110,7 +109,6 @@ c33d77|Ozadje podmenija
 00cf17|Če je prazno, se uporabijo zgornje barve.
 ce8ae9|E-pošta
 7c491b|Na vrh
-e221d5|Deli:
 686db5|Nastavitve teme SmokyFrame
 7a1920|Privzeto
 c6574f|Skrij naslov (bralniki zaslona ga še vedno preberejo)

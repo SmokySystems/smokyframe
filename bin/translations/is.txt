@@ -66,7 +66,6 @@ f7be75|Lengd útdráttar (orð)
 a352d8|Sýna höfund
 8e5679|Sýna flokka
 18e47b|Sýna höfundarkassa undir stökum færslum
-4622a6|Sýna deilingarhnappa undir stökum færslum
 475d58|Sýna tengla á fyrri og næstu færslu
 ded40f|Fótur
 08bd36|Græjudálkar í fæti
@@ -110,7 +109,6 @@ c33d77|Bakgrunnur undirvalmyndar
 00cf17|Autt notar litina hér að ofan.
 ce8ae9|Netfang
 7c491b|Efst
-e221d5|Deila:
 686db5|Stillingar SmokyFrame
 7a1920|Sjálfgefið
 c6574f|Fela titilinn (skjálesarar lesa hann samt)

@@ -66,7 +66,6 @@ f7be75|Lunghezza dell’estratto (parole)
 a352d8|Mostra l’autore
 8e5679|Mostra le categorie
 18e47b|Mostra un riquadro autore sotto gli articoli singoli
-4622a6|Mostra i pulsanti di condivisione sotto gli articoli singoli
 475d58|Mostra i link all’articolo precedente e successivo
 ded40f|Footer
 08bd36|Colonne di widget del footer
@@ -110,7 +109,6 @@ c33d77|Sfondo del sottomenu
 00cf17|Se vuoto, vengono usati i colori sopra.
 ce8ae9|E-mail
 7c491b|Torna su
-e221d5|Condividi:
 686db5|Impostazioni di SmokyFrame
 7a1920|Predefinito
 c6574f|Nascondi il titolo (gli screen reader lo leggono comunque)

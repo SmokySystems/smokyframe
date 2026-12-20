@@ -1,0 +1,490 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: lt_LT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && (n%100<11 || n%100>19)) ? 0 : (n%10>=2 && n%10<=9 && (n%100<11 || n%100>19)) ? 1 : 2;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Puslapis nerastas"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Šiuo adresu nieko nerasta. Pabandykite paiešką."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s komentaras"
+msgstr[1] "%s komentarai"
+msgstr[2] "%s komentarų"
+
+msgid "Comments are closed."
+msgstr "Komentarai uždaryti."
+
+msgid "Skip to content"
+msgstr "Eiti prie turinio"
+
+msgid "Soft"
+msgstr "Švelnus"
+
+msgid "Card"
+msgstr "Kortelė"
+
+msgid "Boxed"
+msgstr "Su rėmeliu"
+
+msgid "Soft corners"
+msgstr "Suapvalinti kampai"
+
+msgid "Underlined links"
+msgstr "Pabrauktos nuorodos"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logotipo plotis (px, 0 = automatiškai)"
+
+msgid "Show the site title next to the logo"
+msgstr "Rodyti svetainės pavadinimą šalia logotipo"
+
+msgid "Show the tagline under the site title"
+msgstr "Rodyti paantraštę po svetainės pavadinimu"
+
+msgid "Typography"
+msgstr "Tipografija"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Šrifto dydžiai pikseliais. Palikite 0, jei norite išlaikyti temos dydį."
+
+msgid "Text"
+msgstr "Tekstas"
+
+msgid "Heading %d"
+msgstr "%d antraštė"
+
+msgid "Heading %d on mobile"
+msgstr "%d antraštė mobiliuosiuose"
+
+msgid "Menu weight"
+msgstr "Meniu šrifto storis"
+
+msgid "Theme default"
+msgstr "Numatytoji temos reikšmė"
+
+msgid "Normal"
+msgstr "Įprastas"
+
+msgid "Medium"
+msgstr "Vidutinis"
+
+msgid "Semi-bold"
+msgstr "Pusjuodis"
+
+msgid "Bold"
+msgstr "Juodas"
+
+msgid "Layout"
+msgstr "Išdėstymas"
+
+msgid "Site layout"
+msgstr "Svetainės išdėstymas"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Platus (antraštė ir poraštė per visą plotį)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Su rėmeliu (visa svetainė centruotame lauke)"
+
+msgid "Full width (no side margins)"
+msgstr "Visas plotis (be šoninių paraščių)"
+
+msgid "Container width (px)"
+msgstr "Konteinerio plotis (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Šoninės juostos plotis (px)"
+
+msgid "Content and right sidebar"
+msgstr "Turinys ir dešinioji šoninė juosta"
+
+msgid "Left sidebar and content"
+msgstr "Kairioji šoninė juosta ir turinys"
+
+msgid "Content only"
+msgstr "Tik turinys"
+
+msgid "Blog, archives and search"
+msgstr "Tinklaraštis, archyvai ir paieška"
+
+msgid "Single posts"
+msgstr "Pavieniai įrašai"
+
+msgid "Pages"
+msgstr "Puslapiai"
+
+msgid "Header"
+msgstr "Antraštė"
+
+msgid "Header layout"
+msgstr "Antraštės išdėstymas"
+
+msgid "Logo left, menu right"
+msgstr "Logotipas kairėje, meniu dešinėje"
+
+msgid "Logo centered, menu below"
+msgstr "Logotipas centre, meniu žemiau"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Vertikali antraštė kairėje (plačiuose ekranuose)"
+
+msgid "Vertical header width (px)"
+msgstr "Vertikalios antraštės plotis (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Palikti antraštę matomą slenkant (prilipusi antraštė)"
+
+msgid "Space above the header content (px)"
+msgstr "Tarpas virš antraštės turinio (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Tarpas po antraštės turiniu (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Tarpas kairėje nuo antraštės turinio (px, 0 = automatiškai)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Tarpas dešinėje nuo antraštės turinio (px, 0 = automatiškai)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Tarpas kairėje ir dešinėje nuo kiekvienos meniu nuorodos (px, 0 = "
+"automatiškai)"
+
+msgid "Show a search icon in the header"
+msgstr "Rodyti paieškos piktogramą antraštėje"
+
+msgid "Show the social links in the header"
+msgstr "Rodyti socialinių tinklų nuorodas antraštėje"
+
+msgid "Header button text (empty = no button)"
+msgstr "Antraštės mygtuko tekstas (tuščia = be mygtuko)"
+
+msgid "Header button link"
+msgstr "Antraštės mygtuko nuoroda"
+
+msgid "Open the header button in a new tab"
+msgstr "Atidaryti antraštės mygtuką naujame skirtuke"
+
+msgid "Customizer layout (fastest)"
+msgstr "Tinkintuvo išdėstymas (greičiausias)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Blokų šablono dalis (redaguojama blokais)"
+
+msgid "Build the header with"
+msgstr "Sukurti antraštę naudojant"
+
+msgid "Build the footer with"
+msgstr "Sukurti poraštę naudojant"
+
+msgid "Blog"
+msgstr "Tinklaraštis"
+
+msgid "Columns in post lists"
+msgstr "Stulpeliai įrašų sąrašuose"
+
+msgid "1 column"
+msgstr "1 stulpelis"
+
+msgid "2 columns"
+msgstr "2 stulpeliai"
+
+msgid "3 columns"
+msgstr "3 stulpeliai"
+
+msgid "Excerpt length (words)"
+msgstr "Ištraukos ilgis (žodžiai)"
+
+msgid "Show the date"
+msgstr "Rodyti datą"
+
+msgid "Show the author"
+msgstr "Rodyti autorių"
+
+msgid "Show the categories"
+msgstr "Rodyti kategorijas"
+
+msgid "Show an author box under single posts"
+msgstr "Rodyti autoriaus langelį po pavieniais įrašais"
+
+msgid "Show previous and next post links"
+msgstr "Rodyti nuorodas į ankstesnį ir kitą įrašą"
+
+msgid "Footer"
+msgstr "Poraštė"
+
+msgid "Footer widget columns"
+msgstr "Įskiepių stulpeliai poraštėje"
+
+msgid "No widget columns"
+msgstr "Be įskiepių stulpelių"
+
+msgid "Show the social links in the footer"
+msgstr "Rodyti socialinių tinklų nuorodas poraštėje"
+
+msgid "Show a back-to-top button"
+msgstr "Rodyti mygtuką „Į viršų“"
+
+msgid "Back-to-top button position"
+msgstr "Mygtuko „Į viršų“ vieta"
+
+msgid "Bottom right"
+msgstr "Apačioje dešinėje"
+
+msgid "Bottom left"
+msgstr "Apačioje kairėje"
+
+msgid "Copyright text"
+msgstr "Autorių teisių tekstas"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Kaip vietos žymeklius naudokite {year} ir {site_title}."
+
+msgid "Social links"
+msgstr "Socialinių tinklų nuorodos"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Užpildykite naudojamus profilius. Įjunkite juos skyriuose Antraštė ir "
+"Poraštė."
+
+msgid "Page title bar"
+msgstr "Puslapio pavadinimo juosta"
+
+msgid "Show a title bar under the header"
+msgstr "Rodyti pavadinimo juostą po antraštė"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Rodyti naršymo kelią pavadinimo juostoje"
+
+msgid "Text alignment"
+msgstr "Teksto lygiavimas"
+
+msgid "Left"
+msgstr "Kairėje"
+
+msgid "Center"
+msgstr "Centre"
+
+msgid "Right"
+msgstr "Dešinėje"
+
+msgid "Space above and below (px)"
+msgstr "Tarpas viršuje ir apačioje (px)"
+
+msgid "Background color"
+msgstr "Fono spalva"
+
+msgid "Text color"
+msgstr "Teksto spalva"
+
+msgid "Background image"
+msgstr "Fono paveikslėlis"
+
+msgid "Background"
+msgstr "Fonas"
+
+msgid "Alternative background"
+msgstr "Alternatyvus fonas"
+
+msgid "Muted text"
+msgstr "Pritemdytas tekstas"
+
+msgid "Links and buttons"
+msgstr "Nuorodos ir mygtukai"
+
+msgid "Links and buttons on hover"
+msgstr "Nuorodos ir mygtukai užvedus pelę"
+
+msgid "Borders"
+msgstr "Kraštinės"
+
+msgid "Underline links in text"
+msgstr "Pabraukti nuorodas tekste"
+
+msgid "Header background"
+msgstr "Antraštės fonas"
+
+msgid "Header text and site title"
+msgstr "Antraštės tekstas ir svetainės pavadinimas"
+
+msgid "Menu links"
+msgstr "Meniu nuorodos"
+
+msgid "Menu links on hover"
+msgstr "Meniu nuorodos užvedus pelę"
+
+msgid "Menu link of the current page"
+msgstr "Dabartinio puslapio meniu nuoroda"
+
+msgid "Submenu background"
+msgstr "Submeniu fonas"
+
+msgid "Button background"
+msgstr "Mygtuko fonas"
+
+msgid "Button text"
+msgstr "Mygtuko tekstas"
+
+msgid "Button background on hover"
+msgstr "Mygtuko fonas užvedus pelę"
+
+msgid "Button text on hover"
+msgstr "Mygtuko tekstas užvedus pelę"
+
+msgid "Empty uses the colors above."
+msgstr "Jei tuščia, naudojamos pirmiau nurodytos spalvos."
+
+msgid "Email"
+msgstr "El. paštas"
+
+msgid "Back to top"
+msgstr "Į viršų"
+
+msgid "Previous"
+msgstr "Ankstesnis"
+
+msgid "Next"
+msgstr "Kitas"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame nustatymai"
+
+msgid "Default"
+msgstr "Numatytasis"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Slėpti pavadinimą (ekrano skaitytuvai jį vis tiek skaito)"
+
+msgid "Transparent header over the content"
+msgstr "Permatoma antraštė virš turinio"
+
+msgid "Widgets shown next to your content."
+msgstr "Įskiepiai, rodomi šalia jūsų turinio."
+
+msgid "Footer column %d"
+msgstr "Poraštės stulpelis %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Rodoma poraštėje. Stulpelių skaičius nustatomas Tinkintuve."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Autorius:"
+
+msgid "Home"
+msgstr "Pradžia"
+
+msgid "Breadcrumb"
+msgstr "Naršymo kelias"
+
+msgid "Call to action"
+msgstr "Raginimas veikti"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Trumpas pranešimas su mygtuku spalvotame fone."
+
+msgid "Ready to talk?"
+msgstr "Pasiruošę pasikalbėti?"
+
+msgid "Contact us"
+msgstr "Susisiekite su mumis"
+
+msgid "Three features"
+msgstr "Trys privalumai"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Trys stulpeliai, kiekvienas su antrašte ir trumpu tekstu."
+
+msgid "First feature"
+msgstr "Pirmas privalumas"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Aprašykite naudą vienu ar dviem trumpais sakiniais."
+
+msgid "Second feature"
+msgstr "Antras privalumas"
+
+msgid "Third feature"
+msgstr "Trečias privalumas"
+
+msgid "Hero with background image"
+msgstr "„Hero“ su fono paveikslėliu"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Viso pločio viršelis puslapio viršuje. Pasirinkite fono paveikslėlį ir šiame"
+" puslapyje įjunkite „Permatoma antraštė virš turinio“."
+
+msgid "A clear headline that says what you do"
+msgstr "Aiški antraštė, kuri sako, ką darote"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Vienas ar du sakiniai, paaiškinantys, kam tai skirta ir kodėl tai svarbu."
+
+msgid "Get started"
+msgstr "Pradėti"
+
+msgid "Hero"
+msgstr "„Hero“"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Didelė antraštė, trumpas tekstas ir du mygtukai."
+
+msgid "Learn more"
+msgstr "Sužinoti daugiau"
+
+msgid "Search results for: %s"
+msgstr "Paieškos rezultatai: %s"
+
+msgid "Sidebar"
+msgstr "Šoninė juosta"
+
+msgid "Nothing found"
+msgstr "Nieko nerasta"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Nieko neatitiko jūsų paieškos. Pabandykite kitus raktažodžius."
+
+msgid "There is nothing here yet."
+msgstr "Čia dar nieko nėra."
+
+msgid "Page"
+msgstr "Puslapis"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Skaityti toliau<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Poraštės meniu"
+
+msgid "Search"
+msgstr "Paieška"
+
+msgid "Primary menu"
+msgstr "Pagrindinis meniu"
+
+msgid "Menu"
+msgstr "Meniu"

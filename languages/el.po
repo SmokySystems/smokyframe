@@ -1,0 +1,493 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: el\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Η σελίδα δεν βρέθηκε"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr ""
+"Δεν βρέθηκε τίποτα σε αυτή τη διεύθυνση. Δοκιμάστε να κάνετε αναζήτηση."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s σχόλιο"
+msgstr[1] "%s σχόλια"
+
+msgid "Comments are closed."
+msgstr "Τα σχόλια είναι κλειστά."
+
+msgid "Skip to content"
+msgstr "Μετάβαση στο περιεχόμενο"
+
+msgid "Soft"
+msgstr "Απαλό"
+
+msgid "Card"
+msgstr "Κάρτα"
+
+msgid "Boxed"
+msgstr "Με πλαίσιο"
+
+msgid "Soft corners"
+msgstr "Απαλές γωνίες"
+
+msgid "Underlined links"
+msgstr "Υπογραμμισμένοι σύνδεσμοι"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Πλάτος λογοτύπου (px, 0 = αυτόματο)"
+
+msgid "Show the site title next to the logo"
+msgstr "Εμφάνιση του τίτλου του ιστότοπου δίπλα στο λογότυπο"
+
+msgid "Show the tagline under the site title"
+msgstr "Εμφάνιση του υπότιτλου κάτω από τον τίτλο του ιστότοπου"
+
+msgid "Typography"
+msgstr "Τυπογραφία"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Μεγέθη γραμματοσειράς σε εικονοστοιχεία. Αφήστε 0 για να διατηρηθεί το "
+"μέγεθος του θέματος."
+
+msgid "Text"
+msgstr "Κείμενο"
+
+msgid "Heading %d"
+msgstr "Επικεφαλίδα %d"
+
+msgid "Heading %d on mobile"
+msgstr "Επικεφαλίδα %d σε κινητά"
+
+msgid "Menu weight"
+msgstr "Πάχος γραμματοσειράς μενού"
+
+msgid "Theme default"
+msgstr "Προεπιλογή θέματος"
+
+msgid "Normal"
+msgstr "Κανονικό"
+
+msgid "Medium"
+msgstr "Μεσαίο"
+
+msgid "Semi-bold"
+msgstr "Ημίεντονο"
+
+msgid "Bold"
+msgstr "Έντονο"
+
+msgid "Layout"
+msgstr "Διάταξη"
+
+msgid "Site layout"
+msgstr "Διάταξη ιστότοπου"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Πλατιά (κεφαλίδα και υποσέλιδο σε πλήρες πλάτος)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Με πλαίσιο (ολόκληρος ο ιστότοπος σε κεντραρισμένο πλαίσιο)"
+
+msgid "Full width (no side margins)"
+msgstr "Πλήρες πλάτος (χωρίς πλαϊνά περιθώρια)"
+
+msgid "Container width (px)"
+msgstr "Πλάτος περιέχοντος (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Πλάτος πλαϊνής στήλης (px)"
+
+msgid "Content and right sidebar"
+msgstr "Περιεχόμενο και δεξιά πλαϊνή στήλη"
+
+msgid "Left sidebar and content"
+msgstr "Αριστερή πλαϊνή στήλη και περιεχόμενο"
+
+msgid "Content only"
+msgstr "Μόνο περιεχόμενο"
+
+msgid "Blog, archives and search"
+msgstr "Ιστολόγιο, αρχεία και αναζήτηση"
+
+msgid "Single posts"
+msgstr "Μεμονωμένα άρθρα"
+
+msgid "Pages"
+msgstr "Σελίδες"
+
+msgid "Header"
+msgstr "Κεφαλίδα"
+
+msgid "Header layout"
+msgstr "Διάταξη κεφαλίδας"
+
+msgid "Logo left, menu right"
+msgstr "Λογότυπο αριστερά, μενού δεξιά"
+
+msgid "Logo centered, menu below"
+msgstr "Λογότυπο στο κέντρο, μενού από κάτω"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Κάθετη κεφαλίδα αριστερά (φαρδιές οθόνες)"
+
+msgid "Vertical header width (px)"
+msgstr "Πλάτος κάθετης κεφαλίδας (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Διατήρηση της κεφαλίδας ορατής κατά την κύλιση (κολλητική κεφαλίδα)"
+
+msgid "Space above the header content (px)"
+msgstr "Κενό πάνω από το περιεχόμενο της κεφαλίδας (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Κενό κάτω από το περιεχόμενο της κεφαλίδας (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Κενό αριστερά από το περιεχόμενο της κεφαλίδας (px, 0 = αυτόματο)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Κενό δεξιά από το περιεχόμενο της κεφαλίδας (px, 0 = αυτόματο)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Κενό αριστερά και δεξιά από κάθε σύνδεσμο μενού (px, 0 = αυτόματο)"
+
+msgid "Show a search icon in the header"
+msgstr "Εμφάνιση εικονιδίου αναζήτησης στην κεφαλίδα"
+
+msgid "Show the social links in the header"
+msgstr "Εμφάνιση των συνδέσμων κοινωνικής δικτύωσης στην κεφαλίδα"
+
+msgid "Header button text (empty = no button)"
+msgstr "Κείμενο του κουμπιού κεφαλίδας (κενό = χωρίς κουμπί)"
+
+msgid "Header button link"
+msgstr "Σύνδεσμος του κουμπιού κεφαλίδας"
+
+msgid "Open the header button in a new tab"
+msgstr "Άνοιγμα του κουμπιού κεφαλίδας σε νέα καρτέλα"
+
+msgid "Customizer layout (fastest)"
+msgstr "Διάταξη Προσαρμογέα (η ταχύτερη)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Τμήμα προτύπου μπλοκ (επεξεργασία με μπλοκ)"
+
+msgid "Build the header with"
+msgstr "Δημιουργία της κεφαλίδας με"
+
+msgid "Build the footer with"
+msgstr "Δημιουργία του υποσέλιδου με"
+
+msgid "Blog"
+msgstr "Ιστολόγιο"
+
+msgid "Columns in post lists"
+msgstr "Στήλες στις λίστες άρθρων"
+
+msgid "1 column"
+msgstr "1 στήλη"
+
+msgid "2 columns"
+msgstr "2 στήλες"
+
+msgid "3 columns"
+msgstr "3 στήλες"
+
+msgid "Excerpt length (words)"
+msgstr "Μήκος περίληψης (λέξεις)"
+
+msgid "Show the date"
+msgstr "Εμφάνιση ημερομηνίας"
+
+msgid "Show the author"
+msgstr "Εμφάνιση συγγραφέα"
+
+msgid "Show the categories"
+msgstr "Εμφάνιση κατηγοριών"
+
+msgid "Show an author box under single posts"
+msgstr "Εμφάνιση πλαισίου συγγραφέα κάτω από τα μεμονωμένα άρθρα"
+
+msgid "Show previous and next post links"
+msgstr "Εμφάνιση συνδέσμων προς το προηγούμενο και το επόμενο άρθρο"
+
+msgid "Footer"
+msgstr "Υποσέλιδο"
+
+msgid "Footer widget columns"
+msgstr "Στήλες γραφικών στοιχείων υποσέλιδου"
+
+msgid "No widget columns"
+msgstr "Χωρίς στήλες γραφικών στοιχείων"
+
+msgid "Show the social links in the footer"
+msgstr "Εμφάνιση των συνδέσμων κοινωνικής δικτύωσης στο υποσέλιδο"
+
+msgid "Show a back-to-top button"
+msgstr "Εμφάνιση κουμπιού επιστροφής στην κορυφή"
+
+msgid "Back-to-top button position"
+msgstr "Θέση του κουμπιού επιστροφής στην κορυφή"
+
+msgid "Bottom right"
+msgstr "Κάτω δεξιά"
+
+msgid "Bottom left"
+msgstr "Κάτω αριστερά"
+
+msgid "Copyright text"
+msgstr "Κείμενο πνευματικών δικαιωμάτων"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Χρησιμοποιήστε τα {year} και {site_title} ως σύμβολα κράτησης θέσης."
+
+msgid "Social links"
+msgstr "Σύνδεσμοι κοινωνικής δικτύωσης"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Συμπληρώστε τα προφίλ που χρησιμοποιείτε. Ενεργοποιήστε τα στις ενότητες "
+"Κεφαλίδα και Υποσέλιδο."
+
+msgid "Page title bar"
+msgstr "Γραμμή τίτλου σελίδας"
+
+msgid "Show a title bar under the header"
+msgstr "Εμφάνιση γραμμής τίτλου κάτω από την κεφαλίδα"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Εμφάνιση διαδρομής πλοήγησης στη γραμμή τίτλου"
+
+msgid "Text alignment"
+msgstr "Στοίχιση κειμένου"
+
+msgid "Left"
+msgstr "Αριστερά"
+
+msgid "Center"
+msgstr "Κέντρο"
+
+msgid "Right"
+msgstr "Δεξιά"
+
+msgid "Space above and below (px)"
+msgstr "Κενό πάνω και κάτω (px)"
+
+msgid "Background color"
+msgstr "Χρώμα φόντου"
+
+msgid "Text color"
+msgstr "Χρώμα κειμένου"
+
+msgid "Background image"
+msgstr "Εικόνα φόντου"
+
+msgid "Background"
+msgstr "Φόντο"
+
+msgid "Alternative background"
+msgstr "Εναλλακτικό φόντο"
+
+msgid "Muted text"
+msgstr "Αχνό κείμενο"
+
+msgid "Links and buttons"
+msgstr "Σύνδεσμοι και κουμπιά"
+
+msgid "Links and buttons on hover"
+msgstr "Σύνδεσμοι και κουμπιά στο πέρασμα του ποντικιού"
+
+msgid "Borders"
+msgstr "Περιγράμματα"
+
+msgid "Underline links in text"
+msgstr "Υπογράμμιση συνδέσμων στο κείμενο"
+
+msgid "Header background"
+msgstr "Φόντο κεφαλίδας"
+
+msgid "Header text and site title"
+msgstr "Κείμενο κεφαλίδας και τίτλος ιστότοπου"
+
+msgid "Menu links"
+msgstr "Σύνδεσμοι μενού"
+
+msgid "Menu links on hover"
+msgstr "Σύνδεσμοι μενού στο πέρασμα του ποντικιού"
+
+msgid "Menu link of the current page"
+msgstr "Σύνδεσμος μενού της τρέχουσας σελίδας"
+
+msgid "Submenu background"
+msgstr "Φόντο υπομενού"
+
+msgid "Button background"
+msgstr "Φόντο κουμπιού"
+
+msgid "Button text"
+msgstr "Κείμενο κουμπιού"
+
+msgid "Button background on hover"
+msgstr "Φόντο κουμπιού στο πέρασμα του ποντικιού"
+
+msgid "Button text on hover"
+msgstr "Κείμενο κουμπιού στο πέρασμα του ποντικιού"
+
+msgid "Empty uses the colors above."
+msgstr "Αν είναι κενό, χρησιμοποιούνται τα παραπάνω χρώματα."
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Back to top"
+msgstr "Επιστροφή στην κορυφή"
+
+msgid "Previous"
+msgstr "Προηγούμενο"
+
+msgid "Next"
+msgstr "Επόμενο"
+
+msgid "SmokyFrame settings"
+msgstr "Ρυθμίσεις SmokyFrame"
+
+msgid "Default"
+msgstr "Προεπιλογή"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Απόκρυψη τίτλου (οι αναγνώστες οθόνης τον διαβάζουν ακόμη)"
+
+msgid "Transparent header over the content"
+msgstr "Διαφανής κεφαλίδα πάνω από το περιεχόμενο"
+
+msgid "Widgets shown next to your content."
+msgstr "Γραφικά στοιχεία που εμφανίζονται δίπλα στο περιεχόμενό σας."
+
+msgid "Footer column %d"
+msgstr "Στήλη υποσέλιδου %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr ""
+"Εμφανίζεται στο υποσέλιδο. Ο αριθμός των στηλών ορίζεται στον Προσαρμογέα."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Από"
+
+msgid "Home"
+msgstr "Αρχική"
+
+msgid "Breadcrumb"
+msgstr "Διαδρομή πλοήγησης"
+
+msgid "Call to action"
+msgstr "Πρόσκληση για δράση"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Ένα σύντομο μήνυμα με κουμπί σε έγχρωμο φόντο."
+
+msgid "Ready to talk?"
+msgstr "Έτοιμοι να μιλήσουμε;"
+
+msgid "Contact us"
+msgstr "Επικοινωνήστε μαζί μας"
+
+msgid "Three features"
+msgstr "Τρία πλεονεκτήματα"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Τρεις στήλες, καθεμία με επικεφαλίδα και σύντομο κείμενο."
+
+msgid "First feature"
+msgstr "Πρώτο πλεονέκτημα"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Περιγράψτε το όφελος με μία ή δύο σύντομες προτάσεις."
+
+msgid "Second feature"
+msgstr "Δεύτερο πλεονέκτημα"
+
+msgid "Third feature"
+msgstr "Τρίτο πλεονέκτημα"
+
+msgid "Hero with background image"
+msgstr "Hero με εικόνα φόντου"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Ένα εξώφυλλο πλήρους πλάτους για το πάνω μέρος μιας σελίδας. Επιλέξτε εικόνα"
+" φόντου και ενεργοποιήστε το «Διαφανής κεφαλίδα πάνω από το περιεχόμενο» για"
+" αυτή τη σελίδα."
+
+msgid "A clear headline that says what you do"
+msgstr "Μια καθαρή επικεφαλίδα που λέει τι κάνετε"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Μία ή δύο προτάσεις που εξηγούν σε ποιον απευθύνεται και γιατί έχει σημασία."
+
+msgid "Get started"
+msgstr "Ξεκινήστε"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Μια μεγάλη επικεφαλίδα, ένα σύντομο κείμενο και δύο κουμπιά."
+
+msgid "Learn more"
+msgstr "Μάθετε περισσότερα"
+
+msgid "Search results for: %s"
+msgstr "Αποτελέσματα αναζήτησης για: %s"
+
+msgid "Sidebar"
+msgstr "Πλαϊνή στήλη"
+
+msgid "Nothing found"
+msgstr "Δεν βρέθηκε τίποτα"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr ""
+"Τίποτα δεν ταιριάζει με την αναζήτησή σας. Δοκιμάστε άλλες λέξεις-κλειδιά."
+
+msgid "There is nothing here yet."
+msgstr "Δεν υπάρχει ακόμη τίποτα εδώ."
+
+msgid "Page"
+msgstr "Σελίδα"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Συνέχεια ανάγνωσης<span class=\"screen-reader-text\"> "
+"&#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Μενού υποσέλιδου"
+
+msgid "Search"
+msgstr "Αναζήτηση"
+
+msgid "Primary menu"
+msgstr "Κύριο μενού"
+
+msgid "Menu"
+msgstr "Μενού"

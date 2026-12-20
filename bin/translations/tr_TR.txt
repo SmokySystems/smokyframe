@@ -151,6 +151,4 @@ bf6bee|Metin hizası
 69ee1a|Arka plan görseli
 81c33d|Soldaki dikey header (geniş ekranlarda)
 ef6936|Dikey header genişliği (px)
-4622a6|Yazıların altında paylaşım butonları göster
-e221d5|Paylaş:
 d64bc0|Üzerine gelince buton metni

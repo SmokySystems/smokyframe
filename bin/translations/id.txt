@@ -66,7 +66,6 @@ f7be75|Panjang kutipan (kata)
 a352d8|Tampilkan penulis
 8e5679|Tampilkan kategori
 18e47b|Tampilkan kotak penulis di bawah tulisan tunggal
-4622a6|Tampilkan tombol bagikan di bawah tulisan tunggal
 475d58|Tampilkan tautan tulisan sebelumnya dan berikutnya
 ded40f|Footer
 08bd36|Kolom widget footer
@@ -110,7 +109,6 @@ c33d77|Latar submenu
 00cf17|Jika kosong, warna di atas akan dipakai.
 ce8ae9|Email
 7c491b|Kembali ke atas
-e221d5|Bagikan:
 686db5|Pengaturan SmokyFrame
 7a1920|Bawaan
 c6574f|Sembunyikan judul (pembaca layar tetap membacanya)

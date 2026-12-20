@@ -1,0 +1,488 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Страница не найдена"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr ""
+"По этому адресу ничего не найдено. Попробуйте воспользоваться поиском."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s комментарий"
+msgstr[1] "%s комментария"
+msgstr[2] "%s комментариев"
+
+msgid "Comments are closed."
+msgstr "Комментарии закрыты."
+
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+msgid "Soft"
+msgstr "Мягкий"
+
+msgid "Card"
+msgstr "Карточка"
+
+msgid "Boxed"
+msgstr "В рамке"
+
+msgid "Soft corners"
+msgstr "Скруглённые углы"
+
+msgid "Underlined links"
+msgstr "Подчёркнутые ссылки"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Ширина логотипа (px, 0 = автоматически)"
+
+msgid "Show the site title next to the logo"
+msgstr "Показывать название сайта рядом с логотипом"
+
+msgid "Show the tagline under the site title"
+msgstr "Показывать подзаголовок под названием сайта"
+
+msgid "Typography"
+msgstr "Типографика"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Размеры шрифта в пикселях. Оставьте 0, чтобы сохранить размер темы."
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Heading %d"
+msgstr "Заголовок %d"
+
+msgid "Heading %d on mobile"
+msgstr "Заголовок %d на мобильных"
+
+msgid "Menu weight"
+msgstr "Насыщенность шрифта меню"
+
+msgid "Theme default"
+msgstr "По умолчанию в теме"
+
+msgid "Normal"
+msgstr "Обычная"
+
+msgid "Medium"
+msgstr "Средняя"
+
+msgid "Semi-bold"
+msgstr "Полужирная"
+
+msgid "Bold"
+msgstr "Жирная"
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Site layout"
+msgstr "Макет сайта"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Широкий (шапка и подвал на всю ширину)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "В рамке (весь сайт в центрированной рамке)"
+
+msgid "Full width (no side margins)"
+msgstr "На всю ширину (без боковых полей)"
+
+msgid "Container width (px)"
+msgstr "Ширина контейнера (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Ширина боковой колонки (px)"
+
+msgid "Content and right sidebar"
+msgstr "Содержимое и правая боковая колонка"
+
+msgid "Left sidebar and content"
+msgstr "Левая боковая колонка и содержимое"
+
+msgid "Content only"
+msgstr "Только содержимое"
+
+msgid "Blog, archives and search"
+msgstr "Блог, архивы и поиск"
+
+msgid "Single posts"
+msgstr "Отдельные записи"
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "Header"
+msgstr "Шапка"
+
+msgid "Header layout"
+msgstr "Макет шапки"
+
+msgid "Logo left, menu right"
+msgstr "Логотип слева, меню справа"
+
+msgid "Logo centered, menu below"
+msgstr "Логотип по центру, меню ниже"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Вертикальная шапка слева (широкие экраны)"
+
+msgid "Vertical header width (px)"
+msgstr "Ширина вертикальной шапки (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Оставлять шапку видимой при прокрутке (закреплённая шапка)"
+
+msgid "Space above the header content (px)"
+msgstr "Отступ над содержимым шапки (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Отступ под содержимым шапки (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Отступ слева от содержимого шапки (px, 0 = автоматически)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Отступ справа от содержимого шапки (px, 0 = автоматически)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Отступ слева и справа от каждой ссылки меню (px, 0 = автоматически)"
+
+msgid "Show a search icon in the header"
+msgstr "Показывать значок поиска в шапке"
+
+msgid "Show the social links in the header"
+msgstr "Показывать ссылки на соцсети в шапке"
+
+msgid "Header button text (empty = no button)"
+msgstr "Текст кнопки в шапке (пусто = без кнопки)"
+
+msgid "Header button link"
+msgstr "Ссылка кнопки в шапке"
+
+msgid "Open the header button in a new tab"
+msgstr "Открывать кнопку в шапке в новой вкладке"
+
+msgid "Customizer layout (fastest)"
+msgstr "Макет настройщика (самый быстрый)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Часть блочного шаблона (редактируется блоками)"
+
+msgid "Build the header with"
+msgstr "Создавать шапку с помощью"
+
+msgid "Build the footer with"
+msgstr "Создавать подвал с помощью"
+
+msgid "Blog"
+msgstr "Блог"
+
+msgid "Columns in post lists"
+msgstr "Колонки в списках записей"
+
+msgid "1 column"
+msgstr "1 колонка"
+
+msgid "2 columns"
+msgstr "2 колонки"
+
+msgid "3 columns"
+msgstr "3 колонки"
+
+msgid "Excerpt length (words)"
+msgstr "Длина анонса (слов)"
+
+msgid "Show the date"
+msgstr "Показывать дату"
+
+msgid "Show the author"
+msgstr "Показывать автора"
+
+msgid "Show the categories"
+msgstr "Показывать рубрики"
+
+msgid "Show an author box under single posts"
+msgstr "Показывать блок об авторе под отдельными записями"
+
+msgid "Show previous and next post links"
+msgstr "Показывать ссылки на предыдущую и следующую записи"
+
+msgid "Footer"
+msgstr "Подвал"
+
+msgid "Footer widget columns"
+msgstr "Колонки виджетов в подвале"
+
+msgid "No widget columns"
+msgstr "Без колонок виджетов"
+
+msgid "Show the social links in the footer"
+msgstr "Показывать ссылки на соцсети в подвале"
+
+msgid "Show a back-to-top button"
+msgstr "Показывать кнопку «Наверх»"
+
+msgid "Back-to-top button position"
+msgstr "Положение кнопки «Наверх»"
+
+msgid "Bottom right"
+msgstr "Справа внизу"
+
+msgid "Bottom left"
+msgstr "Слева внизу"
+
+msgid "Copyright text"
+msgstr "Текст об авторских правах"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Используйте {year} и {site_title} как заполнители."
+
+msgid "Social links"
+msgstr "Ссылки на соцсети"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Заполните профили, которыми вы пользуетесь. Включите их в разделах «Шапка» и"
+" «Подвал»."
+
+msgid "Page title bar"
+msgstr "Заголовок страницы"
+
+msgid "Show a title bar under the header"
+msgstr "Показывать полосу заголовка под шапкой"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Показывать хлебные крошки в полосе заголовка"
+
+msgid "Text alignment"
+msgstr "Выравнивание текста"
+
+msgid "Left"
+msgstr "По левому краю"
+
+msgid "Center"
+msgstr "По центру"
+
+msgid "Right"
+msgstr "По правому краю"
+
+msgid "Space above and below (px)"
+msgstr "Отступ сверху и снизу (px)"
+
+msgid "Background color"
+msgstr "Цвет фона"
+
+msgid "Text color"
+msgstr "Цвет текста"
+
+msgid "Background image"
+msgstr "Фоновое изображение"
+
+msgid "Background"
+msgstr "Фон"
+
+msgid "Alternative background"
+msgstr "Альтернативный фон"
+
+msgid "Muted text"
+msgstr "Приглушённый текст"
+
+msgid "Links and buttons"
+msgstr "Ссылки и кнопки"
+
+msgid "Links and buttons on hover"
+msgstr "Ссылки и кнопки при наведении"
+
+msgid "Borders"
+msgstr "Границы"
+
+msgid "Underline links in text"
+msgstr "Подчёркивать ссылки в тексте"
+
+msgid "Header background"
+msgstr "Фон шапки"
+
+msgid "Header text and site title"
+msgstr "Текст шапки и название сайта"
+
+msgid "Menu links"
+msgstr "Ссылки меню"
+
+msgid "Menu links on hover"
+msgstr "Ссылки меню при наведении"
+
+msgid "Menu link of the current page"
+msgstr "Ссылка меню текущей страницы"
+
+msgid "Submenu background"
+msgstr "Фон подменю"
+
+msgid "Button background"
+msgstr "Фон кнопки"
+
+msgid "Button text"
+msgstr "Текст кнопки"
+
+msgid "Button background on hover"
+msgstr "Фон кнопки при наведении"
+
+msgid "Button text on hover"
+msgstr "Текст кнопки при наведении"
+
+msgid "Empty uses the colors above."
+msgstr "Если пусто, используются цвета выше."
+
+msgid "Email"
+msgstr "Эл. почта"
+
+msgid "Back to top"
+msgstr "Наверх"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "SmokyFrame settings"
+msgstr "Настройки SmokyFrame"
+
+msgid "Default"
+msgstr "По умолчанию"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Скрыть заголовок (программы чтения с экрана его всё равно прочитают)"
+
+msgid "Transparent header over the content"
+msgstr "Прозрачная шапка поверх содержимого"
+
+msgid "Widgets shown next to your content."
+msgstr "Виджеты, которые показываются рядом с вашим содержимым."
+
+msgid "Footer column %d"
+msgstr "Колонка подвала %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Показывается в подвале. Количество колонок задаётся в настройщике."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Автор:"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "Breadcrumb"
+msgstr "Хлебные крошки"
+
+msgid "Call to action"
+msgstr "Призыв к действию"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Короткое сообщение с кнопкой на цветном фоне."
+
+msgid "Ready to talk?"
+msgstr "Готовы поговорить?"
+
+msgid "Contact us"
+msgstr "Свяжитесь с нами"
+
+msgid "Three features"
+msgstr "Три преимущества"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Три колонки, в каждой заголовок и короткий текст."
+
+msgid "First feature"
+msgstr "Первое преимущество"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Опишите выгоду одним-двумя короткими предложениями."
+
+msgid "Second feature"
+msgstr "Второе преимущество"
+
+msgid "Third feature"
+msgstr "Третье преимущество"
+
+msgid "Hero with background image"
+msgstr "Главный блок с фоновым изображением"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Обложка на всю ширину для верхней части страницы. Выберите фоновое "
+"изображение и включите для этой страницы «Прозрачная шапка поверх "
+"содержимого»."
+
+msgid "A clear headline that says what you do"
+msgstr "Чёткий заголовок, который говорит, чем вы занимаетесь"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "Одно-два предложения о том, для кого это и почему это важно."
+
+msgid "Get started"
+msgstr "Начать"
+
+msgid "Hero"
+msgstr "Главный блок"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Большой заголовок, короткий текст и две кнопки."
+
+msgid "Learn more"
+msgstr "Подробнее"
+
+msgid "Search results for: %s"
+msgstr "Результаты поиска: %s"
+
+msgid "Sidebar"
+msgstr "Боковая колонка"
+
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr ""
+"По вашему запросу ничего не найдено. Попробуйте другие ключевые слова."
+
+msgid "There is nothing here yet."
+msgstr "Здесь пока ничего нет."
+
+msgid "Page"
+msgstr "Страница"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Читать далее<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Меню подвала"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "Primary menu"
+msgstr "Главное меню"
+
+msgid "Menu"
+msgstr "Меню"

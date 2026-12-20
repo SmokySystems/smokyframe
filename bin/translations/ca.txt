@@ -66,7 +66,6 @@ f7be75|Llargada de l’extracte (paraules)
 a352d8|Mostra l’autor
 8e5679|Mostra les categories
 18e47b|Mostra un quadre d’autor sota les entrades individuals
-4622a6|Mostra botons per compartir sota les entrades individuals
 475d58|Mostra enllaços a l’entrada anterior i la següent
 ded40f|Peu de pàgina
 08bd36|Columnes de ginys al peu de pàgina
@@ -110,7 +109,6 @@ c33d77|Fons del submenú
 00cf17|Si és buit, s’usen els colors anteriors.
 ce8ae9|Correu electrònic
 7c491b|Torna amunt
-e221d5|Comparteix:
 686db5|Configuració de SmokyFrame
 7a1920|Per defecte
 c6574f|Amaga el títol (els lectors de pantalla encara el llegeixen)

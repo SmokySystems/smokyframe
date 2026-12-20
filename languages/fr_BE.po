@@ -1,0 +1,492 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: fr_BE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Page introuvable"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Rien n’a été trouvé à cette adresse. Essayez plutôt une recherche."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s commentaire"
+msgstr[1] "%s commentaires"
+
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+msgid "Skip to content"
+msgstr "Aller au contenu"
+
+msgid "Soft"
+msgstr "Doux"
+
+msgid "Card"
+msgstr "Carte"
+
+msgid "Boxed"
+msgstr "Encadré"
+
+msgid "Soft corners"
+msgstr "Coins arrondis"
+
+msgid "Underlined links"
+msgstr "Liens soulignés"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Largeur du logo (px, 0 = automatique)"
+
+msgid "Show the site title next to the logo"
+msgstr "Afficher le titre du site à côté du logo"
+
+msgid "Show the tagline under the site title"
+msgstr "Afficher le slogan sous le titre du site"
+
+msgid "Typography"
+msgstr "Typographie"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr ""
+"Tailles de police en pixels. Laissez 0 pour conserver la taille du thème."
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "Heading %d"
+msgstr "Titre %d"
+
+msgid "Heading %d on mobile"
+msgstr "Titre %d sur mobile"
+
+msgid "Menu weight"
+msgstr "Graisse du menu"
+
+msgid "Theme default"
+msgstr "Valeur par défaut du thème"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Moyen"
+
+msgid "Semi-bold"
+msgstr "Demi-gras"
+
+msgid "Bold"
+msgstr "Gras"
+
+msgid "Layout"
+msgstr "Mise en page"
+
+msgid "Site layout"
+msgstr "Mise en page du site"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Large (en-tête et pied de page pleine largeur)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Encadré (tout le site dans un cadre centré)"
+
+msgid "Full width (no side margins)"
+msgstr "Pleine largeur (sans marges latérales)"
+
+msgid "Container width (px)"
+msgstr "Largeur du conteneur (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Largeur de la barre latérale (px)"
+
+msgid "Content and right sidebar"
+msgstr "Contenu et barre latérale à droite"
+
+msgid "Left sidebar and content"
+msgstr "Barre latérale à gauche et contenu"
+
+msgid "Content only"
+msgstr "Contenu seul"
+
+msgid "Blog, archives and search"
+msgstr "Blog, archives et recherche"
+
+msgid "Single posts"
+msgstr "Articles seuls"
+
+msgid "Pages"
+msgstr "Pages"
+
+msgid "Header"
+msgstr "En-tête"
+
+msgid "Header layout"
+msgstr "Mise en page de l’en-tête"
+
+msgid "Logo left, menu right"
+msgstr "Logo à gauche, menu à droite"
+
+msgid "Logo centered, menu below"
+msgstr "Logo centré, menu en dessous"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "En-tête vertical à gauche (grands écrans)"
+
+msgid "Vertical header width (px)"
+msgstr "Largeur de l’en-tête vertical (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Garder l’en-tête visible pendant le défilement (en-tête fixe)"
+
+msgid "Space above the header content (px)"
+msgstr "Espace au-dessus du contenu de l’en-tête (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Espace sous le contenu de l’en-tête (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Espace à gauche du contenu de l’en-tête (px, 0 = automatique)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Espace à droite du contenu de l’en-tête (px, 0 = automatique)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Espace à gauche et à droite de chaque lien du menu (px, 0 = automatique)"
+
+msgid "Show a search icon in the header"
+msgstr "Afficher une icône de recherche dans l’en-tête"
+
+msgid "Show the social links in the header"
+msgstr "Afficher les liens de réseaux sociaux dans l’en-tête"
+
+msgid "Header button text (empty = no button)"
+msgstr "Texte du bouton de l’en-tête (vide = pas de bouton)"
+
+msgid "Header button link"
+msgstr "Lien du bouton de l’en-tête"
+
+msgid "Open the header button in a new tab"
+msgstr "Ouvrir le bouton de l’en-tête dans un nouvel onglet"
+
+msgid "Customizer layout (fastest)"
+msgstr "Mise en page du Personnalisateur (la plus rapide)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Partie de modèle de blocs (modifiable avec les blocs)"
+
+msgid "Build the header with"
+msgstr "Créer l’en-tête avec"
+
+msgid "Build the footer with"
+msgstr "Créer le pied de page avec"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Colonnes dans les listes d’articles"
+
+msgid "1 column"
+msgstr "1 colonne"
+
+msgid "2 columns"
+msgstr "2 colonnes"
+
+msgid "3 columns"
+msgstr "3 colonnes"
+
+msgid "Excerpt length (words)"
+msgstr "Longueur de l’extrait (mots)"
+
+msgid "Show the date"
+msgstr "Afficher la date"
+
+msgid "Show the author"
+msgstr "Afficher l’auteur"
+
+msgid "Show the categories"
+msgstr "Afficher les catégories"
+
+msgid "Show an author box under single posts"
+msgstr "Afficher un encadré d’auteur sous les articles"
+
+msgid "Show previous and next post links"
+msgstr "Afficher les liens vers l’article précédent et suivant"
+
+msgid "Footer"
+msgstr "Pied de page"
+
+msgid "Footer widget columns"
+msgstr "Colonnes de widgets du pied de page"
+
+msgid "No widget columns"
+msgstr "Aucune colonne de widgets"
+
+msgid "Show the social links in the footer"
+msgstr "Afficher les liens de réseaux sociaux dans le pied de page"
+
+msgid "Show a back-to-top button"
+msgstr "Afficher un bouton de retour en haut"
+
+msgid "Back-to-top button position"
+msgstr "Position du bouton de retour en haut"
+
+msgid "Bottom right"
+msgstr "En bas à droite"
+
+msgid "Bottom left"
+msgstr "En bas à gauche"
+
+msgid "Copyright text"
+msgstr "Texte de copyright"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Utilisez {year} et {site_title} comme espaces réservés."
+
+msgid "Social links"
+msgstr "Réseaux sociaux"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Renseignez les profils que vous utilisez. Activez-les dans les sections En-"
+"tête et Pied de page."
+
+msgid "Page title bar"
+msgstr "Barre de titre de la page"
+
+msgid "Show a title bar under the header"
+msgstr "Afficher une barre de titre sous l’en-tête"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Afficher le fil d’Ariane dans la barre de titre"
+
+msgid "Text alignment"
+msgstr "Alignement du texte"
+
+msgid "Left"
+msgstr "Gauche"
+
+msgid "Center"
+msgstr "Centre"
+
+msgid "Right"
+msgstr "Droite"
+
+msgid "Space above and below (px)"
+msgstr "Espace au-dessus et en dessous (px)"
+
+msgid "Background color"
+msgstr "Couleur d’arrière-plan"
+
+msgid "Text color"
+msgstr "Couleur du texte"
+
+msgid "Background image"
+msgstr "Image d’arrière-plan"
+
+msgid "Background"
+msgstr "Arrière-plan"
+
+msgid "Alternative background"
+msgstr "Arrière-plan alternatif"
+
+msgid "Muted text"
+msgstr "Texte atténué"
+
+msgid "Links and buttons"
+msgstr "Liens et boutons"
+
+msgid "Links and buttons on hover"
+msgstr "Liens et boutons au survol"
+
+msgid "Borders"
+msgstr "Bordures"
+
+msgid "Underline links in text"
+msgstr "Souligner les liens dans le texte"
+
+msgid "Header background"
+msgstr "Arrière-plan de l’en-tête"
+
+msgid "Header text and site title"
+msgstr "Texte de l’en-tête et titre du site"
+
+msgid "Menu links"
+msgstr "Liens du menu"
+
+msgid "Menu links on hover"
+msgstr "Liens du menu au survol"
+
+msgid "Menu link of the current page"
+msgstr "Lien du menu de la page courante"
+
+msgid "Submenu background"
+msgstr "Arrière-plan du sous-menu"
+
+msgid "Button background"
+msgstr "Arrière-plan du bouton"
+
+msgid "Button text"
+msgstr "Texte du bouton"
+
+msgid "Button background on hover"
+msgstr "Arrière-plan du bouton au survol"
+
+msgid "Button text on hover"
+msgstr "Texte du bouton au survol"
+
+msgid "Empty uses the colors above."
+msgstr "Si vide, les couleurs ci-dessus sont utilisées."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Back to top"
+msgstr "Haut de page"
+
+msgid "Previous"
+msgstr "Précédent"
+
+msgid "Next"
+msgstr "Suivant"
+
+msgid "SmokyFrame settings"
+msgstr "Réglages de SmokyFrame"
+
+msgid "Default"
+msgstr "Par défaut"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Masquer le titre (les lecteurs d’écran le lisent toujours)"
+
+msgid "Transparent header over the content"
+msgstr "En-tête transparent sur le contenu"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgets affichés à côté de votre contenu."
+
+msgid "Footer column %d"
+msgstr "Colonne du pied de page %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr ""
+"Affiché dans le pied de page. Le nombre de colonnes se règle dans le "
+"Personnalisateur."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Par"
+
+msgid "Home"
+msgstr "Accueil"
+
+msgid "Breadcrumb"
+msgstr "Fil d’Ariane"
+
+msgid "Call to action"
+msgstr "Appel à l’action"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Un court message avec un bouton sur un fond coloré."
+
+msgid "Ready to talk?"
+msgstr "Prêt à échanger ?"
+
+msgid "Contact us"
+msgstr "Contactez-nous"
+
+msgid "Three features"
+msgstr "Trois atouts"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Trois colonnes avec un titre et un court texte chacune."
+
+msgid "First feature"
+msgstr "Premier atout"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Décrivez l’avantage en une ou deux phrases courtes."
+
+msgid "Second feature"
+msgstr "Deuxième atout"
+
+msgid "Third feature"
+msgstr "Troisième atout"
+
+msgid "Hero with background image"
+msgstr "Bandeau avec image d’arrière-plan"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Un bandeau pleine largeur pour le haut d’une page. Choisissez une image "
+"d’arrière-plan et activez « En-tête transparent sur le contenu » pour cette "
+"page."
+
+msgid "A clear headline that says what you do"
+msgstr "Un titre clair qui dit ce que vous faites"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Une ou deux phrases qui expliquent à qui cela s’adresse et pourquoi c’est "
+"important."
+
+msgid "Get started"
+msgstr "Commencer"
+
+msgid "Hero"
+msgstr "Bandeau"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Un grand titre, un court texte et deux boutons."
+
+msgid "Learn more"
+msgstr "En savoir plus"
+
+msgid "Search results for: %s"
+msgstr "Résultats de recherche pour : %s"
+
+msgid "Sidebar"
+msgstr "Barre latérale"
+
+msgid "Nothing found"
+msgstr "Aucun résultat"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr ""
+"Aucun résultat ne correspond à votre recherche. Essayez d’autres mots-clés."
+
+msgid "There is nothing here yet."
+msgstr "Il n’y a encore rien ici."
+
+msgid "Page"
+msgstr "Page"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Lire la suite<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Menu du pied de page"
+
+msgid "Search"
+msgstr "Recherche"
+
+msgid "Primary menu"
+msgstr "Menu principal"
+
+msgid "Menu"
+msgstr "Menu"

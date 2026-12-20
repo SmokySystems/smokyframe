@@ -1,0 +1,482 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Không tìm thấy trang"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Không tìm thấy gì tại địa chỉ này. Hãy thử tìm kiếm."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s bình luận"
+
+msgid "Comments are closed."
+msgstr "Bình luận đã bị đóng."
+
+msgid "Skip to content"
+msgstr "Chuyển đến nội dung"
+
+msgid "Soft"
+msgstr "Mềm mại"
+
+msgid "Card"
+msgstr "Thẻ"
+
+msgid "Boxed"
+msgstr "Có khung"
+
+msgid "Soft corners"
+msgstr "Góc bo mềm"
+
+msgid "Underlined links"
+msgstr "Liên kết có gạch chân"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Chiều rộng logo (px, 0 = tự động)"
+
+msgid "Show the site title next to the logo"
+msgstr "Hiển thị tiêu đề trang bên cạnh logo"
+
+msgid "Show the tagline under the site title"
+msgstr "Hiển thị khẩu hiệu dưới tiêu đề trang"
+
+msgid "Typography"
+msgstr "Kiểu chữ"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Cỡ chữ tính bằng pixel. Để 0 để giữ cỡ của giao diện."
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Heading %d"
+msgstr "Tiêu đề %d"
+
+msgid "Heading %d on mobile"
+msgstr "Tiêu đề %d trên di động"
+
+msgid "Menu weight"
+msgstr "Độ đậm chữ của menu"
+
+msgid "Theme default"
+msgstr "Mặc định của giao diện"
+
+msgid "Normal"
+msgstr "Thường"
+
+msgid "Medium"
+msgstr "Vừa"
+
+msgid "Semi-bold"
+msgstr "Bán đậm"
+
+msgid "Bold"
+msgstr "Đậm"
+
+msgid "Layout"
+msgstr "Bố cục"
+
+msgid "Site layout"
+msgstr "Bố cục trang"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Rộng (đầu trang và chân trang full-width)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Có khung (toàn bộ trang trong một hộp căn giữa)"
+
+msgid "Full width (no side margins)"
+msgstr "Toàn chiều rộng (không có lề hai bên)"
+
+msgid "Container width (px)"
+msgstr "Chiều rộng vùng chứa (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Chiều rộng thanh bên (px)"
+
+msgid "Content and right sidebar"
+msgstr "Nội dung và thanh bên phải"
+
+msgid "Left sidebar and content"
+msgstr "Thanh bên trái và nội dung"
+
+msgid "Content only"
+msgstr "Chỉ nội dung"
+
+msgid "Blog, archives and search"
+msgstr "Blog, lưu trữ và tìm kiếm"
+
+msgid "Single posts"
+msgstr "Bài viết đơn"
+
+msgid "Pages"
+msgstr "Trang"
+
+msgid "Header"
+msgstr "Đầu trang"
+
+msgid "Header layout"
+msgstr "Bố cục đầu trang"
+
+msgid "Logo left, menu right"
+msgstr "Logo bên trái, menu bên phải"
+
+msgid "Logo centered, menu below"
+msgstr "Logo ở giữa, menu bên dưới"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Đầu trang dọc bên trái (màn hình rộng)"
+
+msgid "Vertical header width (px)"
+msgstr "Chiều rộng đầu trang dọc (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Giữ đầu trang luôn hiển thị khi cuộn (đầu trang cố định)"
+
+msgid "Space above the header content (px)"
+msgstr "Khoảng cách phía trên nội dung đầu trang (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Khoảng cách phía dưới nội dung đầu trang (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Khoảng cách bên trái nội dung đầu trang (px, 0 = tự động)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Khoảng cách bên phải nội dung đầu trang (px, 0 = tự động)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Khoảng cách bên trái và bên phải mỗi liên kết menu (px, 0 = tự động)"
+
+msgid "Show a search icon in the header"
+msgstr "Hiển thị biểu tượng tìm kiếm trên đầu trang"
+
+msgid "Show the social links in the header"
+msgstr "Hiển thị các liên kết mạng xã hội trên đầu trang"
+
+msgid "Header button text (empty = no button)"
+msgstr "Văn bản nút trên đầu trang (để trống = không có nút)"
+
+msgid "Header button link"
+msgstr "Liên kết của nút trên đầu trang"
+
+msgid "Open the header button in a new tab"
+msgstr "Mở nút trên đầu trang trong tab mới"
+
+msgid "Customizer layout (fastest)"
+msgstr "Bố cục Trình tùy biến (nhanh nhất)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Phần mẫu khối (chỉnh sửa bằng khối)"
+
+msgid "Build the header with"
+msgstr "Tạo đầu trang bằng"
+
+msgid "Build the footer with"
+msgstr "Tạo chân trang bằng"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Số cột trong danh sách bài viết"
+
+msgid "1 column"
+msgstr "1 cột"
+
+msgid "2 columns"
+msgstr "2 cột"
+
+msgid "3 columns"
+msgstr "3 cột"
+
+msgid "Excerpt length (words)"
+msgstr "Độ dài đoạn trích (từ)"
+
+msgid "Show the date"
+msgstr "Hiển thị ngày"
+
+msgid "Show the author"
+msgstr "Hiển thị tác giả"
+
+msgid "Show the categories"
+msgstr "Hiển thị chuyên mục"
+
+msgid "Show an author box under single posts"
+msgstr "Hiển thị hộp tác giả bên dưới bài viết đơn"
+
+msgid "Show previous and next post links"
+msgstr "Hiển thị liên kết bài viết trước và sau"
+
+msgid "Footer"
+msgstr "Chân trang"
+
+msgid "Footer widget columns"
+msgstr "Cột tiện ích ở chân trang"
+
+msgid "No widget columns"
+msgstr "Không có cột tiện ích"
+
+msgid "Show the social links in the footer"
+msgstr "Hiển thị các liên kết mạng xã hội ở chân trang"
+
+msgid "Show a back-to-top button"
+msgstr "Hiển thị nút lên đầu trang"
+
+msgid "Back-to-top button position"
+msgstr "Vị trí nút lên đầu trang"
+
+msgid "Bottom right"
+msgstr "Phía dưới bên phải"
+
+msgid "Bottom left"
+msgstr "Phía dưới bên trái"
+
+msgid "Copyright text"
+msgstr "Văn bản bản quyền"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Dùng {year} và {site_title} làm phần giữ chỗ."
+
+msgid "Social links"
+msgstr "Liên kết mạng xã hội"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Điền các hồ sơ bạn sử dụng. Bật chúng trong các mục Đầu trang và Chân trang."
+
+msgid "Page title bar"
+msgstr "Thanh tiêu đề trang"
+
+msgid "Show a title bar under the header"
+msgstr "Hiển thị thanh tiêu đề bên dưới đầu trang"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Hiển thị đường dẫn breadcrumb trong thanh tiêu đề"
+
+msgid "Text alignment"
+msgstr "Căn lề văn bản"
+
+msgid "Left"
+msgstr "Trái"
+
+msgid "Center"
+msgstr "Giữa"
+
+msgid "Right"
+msgstr "Phải"
+
+msgid "Space above and below (px)"
+msgstr "Khoảng cách phía trên và phía dưới (px)"
+
+msgid "Background color"
+msgstr "Màu nền"
+
+msgid "Text color"
+msgstr "Màu chữ"
+
+msgid "Background image"
+msgstr "Ảnh nền"
+
+msgid "Background"
+msgstr "Nền"
+
+msgid "Alternative background"
+msgstr "Nền thay thế"
+
+msgid "Muted text"
+msgstr "Chữ mờ"
+
+msgid "Links and buttons"
+msgstr "Liên kết và nút"
+
+msgid "Links and buttons on hover"
+msgstr "Liên kết và nút khi di chuột"
+
+msgid "Borders"
+msgstr "Đường viền"
+
+msgid "Underline links in text"
+msgstr "Gạch chân liên kết trong văn bản"
+
+msgid "Header background"
+msgstr "Nền đầu trang"
+
+msgid "Header text and site title"
+msgstr "Chữ đầu trang và tiêu đề trang"
+
+msgid "Menu links"
+msgstr "Liên kết menu"
+
+msgid "Menu links on hover"
+msgstr "Liên kết menu khi di chuột"
+
+msgid "Menu link of the current page"
+msgstr "Liên kết menu của trang hiện tại"
+
+msgid "Submenu background"
+msgstr "Nền menu con"
+
+msgid "Button background"
+msgstr "Nền nút"
+
+msgid "Button text"
+msgstr "Chữ nút"
+
+msgid "Button background on hover"
+msgstr "Nền nút khi di chuột"
+
+msgid "Button text on hover"
+msgstr "Chữ nút khi di chuột"
+
+msgid "Empty uses the colors above."
+msgstr "Để trống sẽ dùng các màu ở trên."
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Back to top"
+msgstr "Lên đầu trang"
+
+msgid "Previous"
+msgstr "Trước"
+
+msgid "Next"
+msgstr "Tiếp"
+
+msgid "SmokyFrame settings"
+msgstr "Cài đặt SmokyFrame"
+
+msgid "Default"
+msgstr "Mặc định"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Ẩn tiêu đề (trình đọc màn hình vẫn đọc)"
+
+msgid "Transparent header over the content"
+msgstr "Đầu trang trong suốt phủ lên nội dung"
+
+msgid "Widgets shown next to your content."
+msgstr "Các tiện ích hiển thị bên cạnh nội dung của bạn."
+
+msgid "Footer column %d"
+msgstr "Cột chân trang %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Hiển thị ở chân trang. Số cột được đặt trong Trình tùy biến."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Bởi"
+
+msgid "Home"
+msgstr "Trang chủ"
+
+msgid "Breadcrumb"
+msgstr "Đường dẫn breadcrumb"
+
+msgid "Call to action"
+msgstr "Lời kêu gọi hành động"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Một thông điệp ngắn kèm nút trên nền màu."
+
+msgid "Ready to talk?"
+msgstr "Sẵn sàng trò chuyện?"
+
+msgid "Contact us"
+msgstr "Liên hệ với chúng tôi"
+
+msgid "Three features"
+msgstr "Ba ưu điểm"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Ba cột, mỗi cột có tiêu đề và đoạn văn ngắn."
+
+msgid "First feature"
+msgstr "Ưu điểm thứ nhất"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Mô tả lợi ích trong một hoặc hai câu ngắn."
+
+msgid "Second feature"
+msgstr "Ưu điểm thứ hai"
+
+msgid "Third feature"
+msgstr "Ưu điểm thứ ba"
+
+msgid "Hero with background image"
+msgstr "Hero với ảnh nền"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Ảnh bìa toàn chiều rộng cho phần đầu trang. Chọn ảnh nền và bật “Đầu trang "
+"trong suốt phủ lên nội dung” cho trang này."
+
+msgid "A clear headline that says what you do"
+msgstr "Một tiêu đề rõ ràng nói lên bạn làm gì"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "Một hoặc hai câu giải thích dành cho ai và vì sao quan trọng."
+
+msgid "Get started"
+msgstr "Bắt đầu"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Một tiêu đề lớn, đoạn văn ngắn và hai nút."
+
+msgid "Learn more"
+msgstr "Tìm hiểu thêm"
+
+msgid "Search results for: %s"
+msgstr "Kết quả tìm kiếm cho: %s"
+
+msgid "Sidebar"
+msgstr "Thanh bên"
+
+msgid "Nothing found"
+msgstr "Không tìm thấy gì"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Không có kết quả khớp với tìm kiếm của bạn. Hãy thử từ khóa khác."
+
+msgid "There is nothing here yet."
+msgstr "Chưa có gì ở đây."
+
+msgid "Page"
+msgstr "Trang"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Đọc tiếp<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Menu chân trang"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Primary menu"
+msgstr "Menu chính"
+
+msgid "Menu"
+msgstr "Menu"

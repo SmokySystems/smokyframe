@@ -1,0 +1,490 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Sivua ei löytynyt"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Tästä osoitteesta ei löytynyt mitään. Kokeile hakua."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s kommentti"
+msgstr[1] "%s kommenttia"
+
+msgid "Comments are closed."
+msgstr "Kommentointi on suljettu."
+
+msgid "Skip to content"
+msgstr "Siirry sisältöön"
+
+msgid "Soft"
+msgstr "Pehmeä"
+
+msgid "Card"
+msgstr "Kortti"
+
+msgid "Boxed"
+msgstr "Kehystetty"
+
+msgid "Soft corners"
+msgstr "Pehmeät kulmat"
+
+msgid "Underlined links"
+msgstr "Alleviivatut linkit"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logon leveys (px, 0 = automaattinen)"
+
+msgid "Show the site title next to the logo"
+msgstr "Näytä sivuston nimi logon vieressä"
+
+msgid "Show the tagline under the site title"
+msgstr "Näytä sivuston kuvaus nimen alla"
+
+msgid "Typography"
+msgstr "Typografia"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Fonttikoot pikseleinä. Jätä 0, jos haluat käyttää teeman kokoa."
+
+msgid "Text"
+msgstr "Teksti"
+
+msgid "Heading %d"
+msgstr "Otsikko %d"
+
+msgid "Heading %d on mobile"
+msgstr "Otsikko %d mobiilissa"
+
+msgid "Menu weight"
+msgstr "Valikon fontin paksuus"
+
+msgid "Theme default"
+msgstr "Teeman oletus"
+
+msgid "Normal"
+msgstr "Normaali"
+
+msgid "Medium"
+msgstr "Keskipaksu"
+
+msgid "Semi-bold"
+msgstr "Puolilihava"
+
+msgid "Bold"
+msgstr "Lihavoitu"
+
+msgid "Layout"
+msgstr "Asettelu"
+
+msgid "Site layout"
+msgstr "Sivuston asettelu"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Leveä (ylä- ja alatunniste koko leveydeltä)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Kehystetty (koko sivusto keskitetyssä laatikossa)"
+
+msgid "Full width (no side margins)"
+msgstr "Koko leveys (ei sivumarginaaleja)"
+
+msgid "Container width (px)"
+msgstr "Säiliön leveys (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Sivupalkin leveys (px)"
+
+msgid "Content and right sidebar"
+msgstr "Sisältö ja oikea sivupalkki"
+
+msgid "Left sidebar and content"
+msgstr "Vasen sivupalkki ja sisältö"
+
+msgid "Content only"
+msgstr "Vain sisältö"
+
+msgid "Blog, archives and search"
+msgstr "Blogi, arkistot ja haku"
+
+msgid "Single posts"
+msgstr "Yksittäiset artikkelit"
+
+msgid "Pages"
+msgstr "Sivut"
+
+msgid "Header"
+msgstr "Ylätunniste"
+
+msgid "Header layout"
+msgstr "Ylätunnisteen asettelu"
+
+msgid "Logo left, menu right"
+msgstr "Logo vasemmalla, valikko oikealla"
+
+msgid "Logo centered, menu below"
+msgstr "Logo keskellä, valikko alla"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Pystysuuntainen ylätunniste vasemmalla (leveät näytöt)"
+
+msgid "Vertical header width (px)"
+msgstr "Pystysuuntaisen ylätunnisteen leveys (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Pidä ylätunniste näkyvissä vieritettäessä (kiinteä ylätunniste)"
+
+msgid "Space above the header content (px)"
+msgstr "Tila ylätunnisteen sisällön yläpuolella (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Tila ylätunnisteen sisällön alapuolella (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr ""
+"Tila ylätunnisteen sisällön vasemmalla puolella (px, 0 = automaattinen)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Tila ylätunnisteen sisällön oikealla puolella (px, 0 = automaattinen)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Tila kunkin valikkolinkin vasemmalla ja oikealla puolella (px, 0 = "
+"automaattinen)"
+
+msgid "Show a search icon in the header"
+msgstr "Näytä hakukuvake ylätunnisteessa"
+
+msgid "Show the social links in the header"
+msgstr "Näytä sosiaalisen median linkit ylätunnisteessa"
+
+msgid "Header button text (empty = no button)"
+msgstr "Ylätunnisteen painikkeen teksti (tyhjä = ei painiketta)"
+
+msgid "Header button link"
+msgstr "Ylätunnisteen painikkeen linkki"
+
+msgid "Open the header button in a new tab"
+msgstr "Avaa ylätunnisteen painike uudessa välilehdessä"
+
+msgid "Customizer layout (fastest)"
+msgstr "Mukautuksen asettelu (nopein)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Lohkomallin osa (muokkaus lohkoilla)"
+
+msgid "Build the header with"
+msgstr "Rakenna ylätunniste käyttäen"
+
+msgid "Build the footer with"
+msgstr "Rakenna alatunniste käyttäen"
+
+msgid "Blog"
+msgstr "Blogi"
+
+msgid "Columns in post lists"
+msgstr "Sarakkeet artikkelilistoissa"
+
+msgid "1 column"
+msgstr "1 sarake"
+
+msgid "2 columns"
+msgstr "2 saraketta"
+
+msgid "3 columns"
+msgstr "3 saraketta"
+
+msgid "Excerpt length (words)"
+msgstr "Katkelman pituus (sanaa)"
+
+msgid "Show the date"
+msgstr "Näytä päivämäärä"
+
+msgid "Show the author"
+msgstr "Näytä kirjoittaja"
+
+msgid "Show the categories"
+msgstr "Näytä kategoriat"
+
+msgid "Show an author box under single posts"
+msgstr "Näytä kirjoittajalaatikko yksittäisten artikkelien alla"
+
+msgid "Show previous and next post links"
+msgstr "Näytä linkit edelliseen ja seuraavaan artikkeliin"
+
+msgid "Footer"
+msgstr "Alatunniste"
+
+msgid "Footer widget columns"
+msgstr "Alatunnisteen vimpainsarakkeet"
+
+msgid "No widget columns"
+msgstr "Ei vimpainsarakkeita"
+
+msgid "Show the social links in the footer"
+msgstr "Näytä sosiaalisen median linkit alatunnisteessa"
+
+msgid "Show a back-to-top button"
+msgstr "Näytä Takaisin ylös -painike"
+
+msgid "Back-to-top button position"
+msgstr "Takaisin ylös -painikkeen sijainti"
+
+msgid "Bottom right"
+msgstr "Oikea alakulma"
+
+msgid "Bottom left"
+msgstr "Vasen alakulma"
+
+msgid "Copyright text"
+msgstr "Tekijänoikeusteksti"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Käytä paikkamerkkeinä {year} ja {site_title}."
+
+msgid "Social links"
+msgstr "Sosiaalisen median linkit"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Täytä käyttämäsi profiilit. Ota ne käyttöön Ylätunniste- ja Alatunniste-"
+"osioissa."
+
+msgid "Page title bar"
+msgstr "Sivun otsikkopalkki"
+
+msgid "Show a title bar under the header"
+msgstr "Näytä otsikkopalkki ylätunnisteen alla"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Näytä leivänmurupolku otsikkopalkissa"
+
+msgid "Text alignment"
+msgstr "Tekstin tasaus"
+
+msgid "Left"
+msgstr "Vasen"
+
+msgid "Center"
+msgstr "Keskitetty"
+
+msgid "Right"
+msgstr "Oikea"
+
+msgid "Space above and below (px)"
+msgstr "Tila ylä- ja alapuolella (px)"
+
+msgid "Background color"
+msgstr "Taustaväri"
+
+msgid "Text color"
+msgstr "Tekstin väri"
+
+msgid "Background image"
+msgstr "Taustakuva"
+
+msgid "Background"
+msgstr "Tausta"
+
+msgid "Alternative background"
+msgstr "Vaihtoehtoinen tausta"
+
+msgid "Muted text"
+msgstr "Himmeä teksti"
+
+msgid "Links and buttons"
+msgstr "Linkit ja painikkeet"
+
+msgid "Links and buttons on hover"
+msgstr "Linkit ja painikkeet osoitettaessa"
+
+msgid "Borders"
+msgstr "Reunat"
+
+msgid "Underline links in text"
+msgstr "Alleviivaa linkit tekstissä"
+
+msgid "Header background"
+msgstr "Ylätunnisteen tausta"
+
+msgid "Header text and site title"
+msgstr "Ylätunnisteen teksti ja sivuston nimi"
+
+msgid "Menu links"
+msgstr "Valikon linkit"
+
+msgid "Menu links on hover"
+msgstr "Valikon linkit osoitettaessa"
+
+msgid "Menu link of the current page"
+msgstr "Nykyisen sivun valikkolinkki"
+
+msgid "Submenu background"
+msgstr "Alavalikon tausta"
+
+msgid "Button background"
+msgstr "Painikkeen tausta"
+
+msgid "Button text"
+msgstr "Painikkeen teksti"
+
+msgid "Button background on hover"
+msgstr "Painikkeen tausta osoitettaessa"
+
+msgid "Button text on hover"
+msgstr "Painikkeen teksti osoitettaessa"
+
+msgid "Empty uses the colors above."
+msgstr "Tyhjä käyttää yllä olevia värejä."
+
+msgid "Email"
+msgstr "Sähköposti"
+
+msgid "Back to top"
+msgstr "Takaisin ylös"
+
+msgid "Previous"
+msgstr "Edellinen"
+
+msgid "Next"
+msgstr "Seuraava"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFramen asetukset"
+
+msgid "Default"
+msgstr "Oletus"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Piilota otsikko (ruudunlukijat lukevat sen silti)"
+
+msgid "Transparent header over the content"
+msgstr "Läpinäkyvä ylätunniste sisällön päällä"
+
+msgid "Widgets shown next to your content."
+msgstr "Sisällön viereen näytettävät vimpaimet."
+
+msgid "Footer column %d"
+msgstr "Alatunnisteen sarake %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Näytetään alatunnisteessa. Sarakkeiden määrä asetetaan Mukauttimessa."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Kirjoittaja:"
+
+msgid "Home"
+msgstr "Etusivu"
+
+msgid "Breadcrumb"
+msgstr "Leivänmurupolku"
+
+msgid "Call to action"
+msgstr "Toimintakehotus"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Lyhyt viesti ja painike värillisellä taustalla."
+
+msgid "Ready to talk?"
+msgstr "Valmis keskustelemaan?"
+
+msgid "Contact us"
+msgstr "Ota yhteyttä"
+
+msgid "Three features"
+msgstr "Kolme etua"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Kolme saraketta, joissa kussakin otsikko ja lyhyt teksti."
+
+msgid "First feature"
+msgstr "Ensimmäinen etu"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Kuvaile hyöty yhdellä tai kahdella lyhyellä lauseella."
+
+msgid "Second feature"
+msgstr "Toinen etu"
+
+msgid "Third feature"
+msgstr "Kolmas etu"
+
+msgid "Hero with background image"
+msgstr "Hero-osio taustakuvalla"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Koko leveyden kansikuva sivun yläosaan. Valitse taustakuva ja ota tälle "
+"sivulle käyttöön ”Läpinäkyvä ylätunniste sisällön päällä”."
+
+msgid "A clear headline that says what you do"
+msgstr "Selkeä otsikko, joka kertoo mitä teet"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Yksi tai kaksi lausetta, jotka kertovat kenelle tämä on ja miksi sillä on "
+"merkitystä."
+
+msgid "Get started"
+msgstr "Aloita"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Suuri otsikko, lyhyt teksti ja kaksi painiketta."
+
+msgid "Learn more"
+msgstr "Lue lisää"
+
+msgid "Search results for: %s"
+msgstr "Hakutulokset haulle: %s"
+
+msgid "Sidebar"
+msgstr "Sivupalkki"
+
+msgid "Nothing found"
+msgstr "Ei löytynyt mitään"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Mikään ei vastannut hakuasi. Kokeile muita hakusanoja."
+
+msgid "There is nothing here yet."
+msgstr "Täällä ei ole vielä mitään."
+
+msgid "Page"
+msgstr "Sivu"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Jatka lukemista<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Alatunnisteen valikko"
+
+msgid "Search"
+msgstr "Haku"
+
+msgid "Primary menu"
+msgstr "Päävalikko"
+
+msgid "Menu"
+msgstr "Valikko"

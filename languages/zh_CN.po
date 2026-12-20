@@ -1,0 +1,479 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "未找到页面"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "在此地址未找到任何内容。请尝试搜索。"
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s 条评论"
+
+msgid "Comments are closed."
+msgstr "评论已关闭。"
+
+msgid "Skip to content"
+msgstr "跳至内容"
+
+msgid "Soft"
+msgstr "柔和"
+
+msgid "Card"
+msgstr "卡片"
+
+msgid "Boxed"
+msgstr "带边框"
+
+msgid "Soft corners"
+msgstr "圆角"
+
+msgid "Underlined links"
+msgstr "链接加下划线"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logo 宽度（px，0 = 自动）"
+
+msgid "Show the site title next to the logo"
+msgstr "在 Logo 旁显示站点标题"
+
+msgid "Show the tagline under the site title"
+msgstr "在站点标题下显示站点副标题"
+
+msgid "Typography"
+msgstr "字体排版"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "字号以像素为单位。保持为 0 将沿用主题的字号。"
+
+msgid "Text"
+msgstr "文本"
+
+msgid "Heading %d"
+msgstr "标题 %d"
+
+msgid "Heading %d on mobile"
+msgstr "移动端标题 %d"
+
+msgid "Menu weight"
+msgstr "菜单字重"
+
+msgid "Theme default"
+msgstr "主题默认"
+
+msgid "Normal"
+msgstr "常规"
+
+msgid "Medium"
+msgstr "中等"
+
+msgid "Semi-bold"
+msgstr "半粗"
+
+msgid "Bold"
+msgstr "粗体"
+
+msgid "Layout"
+msgstr "布局"
+
+msgid "Site layout"
+msgstr "站点布局"
+
+msgid "Wide (full-width header and footer)"
+msgstr "宽屏（页眉和页脚全宽）"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "带边框（整个站点位于居中的方框内）"
+
+msgid "Full width (no side margins)"
+msgstr "全宽（无左右边距）"
+
+msgid "Container width (px)"
+msgstr "容器宽度（px）"
+
+msgid "Sidebar width (px)"
+msgstr "侧边栏宽度（px）"
+
+msgid "Content and right sidebar"
+msgstr "内容和右侧边栏"
+
+msgid "Left sidebar and content"
+msgstr "左侧边栏和内容"
+
+msgid "Content only"
+msgstr "仅内容"
+
+msgid "Blog, archives and search"
+msgstr "博客、归档和搜索"
+
+msgid "Single posts"
+msgstr "单篇文章"
+
+msgid "Pages"
+msgstr "页面"
+
+msgid "Header"
+msgstr "页眉"
+
+msgid "Header layout"
+msgstr "页眉布局"
+
+msgid "Logo left, menu right"
+msgstr "Logo 在左，菜单在右"
+
+msgid "Logo centered, menu below"
+msgstr "Logo 居中，菜单在下"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "左侧垂直页眉（宽屏）"
+
+msgid "Vertical header width (px)"
+msgstr "垂直页眉宽度（px）"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "滚动时保持页眉可见（固定页眉）"
+
+msgid "Space above the header content (px)"
+msgstr "页眉内容上方间距（px）"
+
+msgid "Space below the header content (px)"
+msgstr "页眉内容下方间距（px）"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "页眉内容左侧间距（px，0 = 自动）"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "页眉内容右侧间距（px，0 = 自动）"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "每个菜单链接左右间距（px，0 = 自动）"
+
+msgid "Show a search icon in the header"
+msgstr "在页眉显示搜索图标"
+
+msgid "Show the social links in the header"
+msgstr "在页眉显示社交链接"
+
+msgid "Header button text (empty = no button)"
+msgstr "页眉按钮文字（留空 = 不显示按钮）"
+
+msgid "Header button link"
+msgstr "页眉按钮链接"
+
+msgid "Open the header button in a new tab"
+msgstr "在新标签页中打开页眉按钮"
+
+msgid "Customizer layout (fastest)"
+msgstr "自定义器布局（最快）"
+
+msgid "Block template part (edit with blocks)"
+msgstr "区块模板部件（使用区块编辑）"
+
+msgid "Build the header with"
+msgstr "页眉构建方式"
+
+msgid "Build the footer with"
+msgstr "页脚构建方式"
+
+msgid "Blog"
+msgstr "博客"
+
+msgid "Columns in post lists"
+msgstr "文章列表的列数"
+
+msgid "1 column"
+msgstr "1 列"
+
+msgid "2 columns"
+msgstr "2 列"
+
+msgid "3 columns"
+msgstr "3 列"
+
+msgid "Excerpt length (words)"
+msgstr "摘要长度（词数）"
+
+msgid "Show the date"
+msgstr "显示日期"
+
+msgid "Show the author"
+msgstr "显示作者"
+
+msgid "Show the categories"
+msgstr "显示分类"
+
+msgid "Show an author box under single posts"
+msgstr "在单篇文章下方显示作者信息框"
+
+msgid "Show previous and next post links"
+msgstr "显示上一篇和下一篇文章链接"
+
+msgid "Footer"
+msgstr "页脚"
+
+msgid "Footer widget columns"
+msgstr "页脚小工具列数"
+
+msgid "No widget columns"
+msgstr "无小工具列"
+
+msgid "Show the social links in the footer"
+msgstr "在页脚显示社交链接"
+
+msgid "Show a back-to-top button"
+msgstr "显示返回顶部按钮"
+
+msgid "Back-to-top button position"
+msgstr "返回顶部按钮位置"
+
+msgid "Bottom right"
+msgstr "右下角"
+
+msgid "Bottom left"
+msgstr "左下角"
+
+msgid "Copyright text"
+msgstr "版权文字"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "可使用 {year} 和 {site_title} 作为占位符。"
+
+msgid "Social links"
+msgstr "社交链接"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr "填写您使用的账号资料。在“页眉”和“页脚”部分启用它们。"
+
+msgid "Page title bar"
+msgstr "页面标题栏"
+
+msgid "Show a title bar under the header"
+msgstr "在页眉下方显示标题栏"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "在标题栏中显示面包屑导航"
+
+msgid "Text alignment"
+msgstr "文本对齐"
+
+msgid "Left"
+msgstr "左对齐"
+
+msgid "Center"
+msgstr "居中"
+
+msgid "Right"
+msgstr "右对齐"
+
+msgid "Space above and below (px)"
+msgstr "上下间距（px）"
+
+msgid "Background color"
+msgstr "背景色"
+
+msgid "Text color"
+msgstr "文字颜色"
+
+msgid "Background image"
+msgstr "背景图片"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Alternative background"
+msgstr "备用背景"
+
+msgid "Muted text"
+msgstr "淡化文字"
+
+msgid "Links and buttons"
+msgstr "链接和按钮"
+
+msgid "Links and buttons on hover"
+msgstr "悬停时的链接和按钮"
+
+msgid "Borders"
+msgstr "边框"
+
+msgid "Underline links in text"
+msgstr "为正文中的链接添加下划线"
+
+msgid "Header background"
+msgstr "页眉背景"
+
+msgid "Header text and site title"
+msgstr "页眉文字和站点标题"
+
+msgid "Menu links"
+msgstr "菜单链接"
+
+msgid "Menu links on hover"
+msgstr "悬停时的菜单链接"
+
+msgid "Menu link of the current page"
+msgstr "当前页面的菜单链接"
+
+msgid "Submenu background"
+msgstr "子菜单背景"
+
+msgid "Button background"
+msgstr "按钮背景"
+
+msgid "Button text"
+msgstr "按钮文字"
+
+msgid "Button background on hover"
+msgstr "悬停时的按钮背景"
+
+msgid "Button text on hover"
+msgstr "悬停时的按钮文字"
+
+msgid "Empty uses the colors above."
+msgstr "留空则使用上面的颜色。"
+
+msgid "Email"
+msgstr "电子邮件"
+
+msgid "Back to top"
+msgstr "返回顶部"
+
+msgid "Previous"
+msgstr "上一页"
+
+msgid "Next"
+msgstr "下一页"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame 设置"
+
+msgid "Default"
+msgstr "默认"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "隐藏标题（屏幕阅读器仍会朗读）"
+
+msgid "Transparent header over the content"
+msgstr "覆盖在内容上的透明页眉"
+
+msgid "Widgets shown next to your content."
+msgstr "显示在内容旁边的小工具。"
+
+msgid "Footer column %d"
+msgstr "页脚第 %d 列"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "显示在页脚。列数在自定义器中设置。"
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "作者："
+
+msgid "Home"
+msgstr "首页"
+
+msgid "Breadcrumb"
+msgstr "面包屑导航"
+
+msgid "Call to action"
+msgstr "行动号召"
+
+msgid "A short message with a button on a coloured background."
+msgstr "在彩色背景上带按钮的简短信息。"
+
+msgid "Ready to talk?"
+msgstr "准备好聊聊了吗？"
+
+msgid "Contact us"
+msgstr "联系我们"
+
+msgid "Three features"
+msgstr "三大特色"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "三列，每列有标题和简短文字。"
+
+msgid "First feature"
+msgstr "特色一"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "用一两句简短的话描述好处。"
+
+msgid "Second feature"
+msgstr "特色二"
+
+msgid "Third feature"
+msgstr "特色三"
+
+msgid "Hero with background image"
+msgstr "带背景图片的主视觉区"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr "用于页面顶部的全宽封面。选择背景图片，并为此页面开启“覆盖在内容上的透明页眉”。"
+
+msgid "A clear headline that says what you do"
+msgstr "一个说明您做什么的清晰标题"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "一两句话，说明适合谁以及为什么重要。"
+
+msgid "Get started"
+msgstr "开始使用"
+
+msgid "Hero"
+msgstr "主视觉区"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "一个大标题、一段简短文字和两个按钮。"
+
+msgid "Learn more"
+msgstr "了解更多"
+
+msgid "Search results for: %s"
+msgstr "“%s”的搜索结果"
+
+msgid "Sidebar"
+msgstr "侧边栏"
+
+msgid "Nothing found"
+msgstr "未找到内容"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "没有与您的搜索匹配的内容。请尝试其他关键词。"
+
+msgid "There is nothing here yet."
+msgstr "这里还没有内容。"
+
+msgid "Page"
+msgstr "页面"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "继续阅读<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "页脚菜单"
+
+msgid "Search"
+msgstr "搜索"
+
+msgid "Primary menu"
+msgstr "主菜单"
+
+msgid "Menu"
+msgstr "菜单"

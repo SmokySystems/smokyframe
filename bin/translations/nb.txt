@@ -66,7 +66,6 @@ f7be75|Utdragets lengde (ord)
 a352d8|Vis forfatteren
 8e5679|Vis kategoriene
 18e47b|Vis en forfatterboks under enkeltinnlegg
-4622a6|Vis delingsknapper under enkeltinnlegg
 475d58|Vis lenker til forrige og neste innlegg
 ded40f|Bunntekst
 08bd36|Widgetkolonner i bunnteksten
@@ -110,7 +109,6 @@ c33d77|Undermenyens bakgrunn
 00cf17|Tomt felt bruker fargene ovenfor.
 ce8ae9|E-post
 7c491b|Til toppen
-e221d5|Del:
 686db5|SmokyFrame-innstillinger
 7a1920|Standard
 c6574f|Skjul tittelen (skjermlesere leser den fortsatt)

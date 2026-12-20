@@ -66,7 +66,6 @@ f7be75|Longitud del extracto (palabras)
 a352d8|Mostrar el autor
 8e5679|Mostrar las categorías
 18e47b|Mostrar un cuadro de autor bajo las entradas individuales
-4622a6|Mostrar botones para compartir bajo las entradas individuales
 475d58|Mostrar enlaces a la entrada anterior y siguiente
 ded40f|Pie de página
 08bd36|Columnas de widgets del pie de página
@@ -110,7 +109,6 @@ c33d77|Fondo del submenú
 00cf17|Si está vacío, se usan los colores anteriores.
 ce8ae9|Correo electrónico
 7c491b|Volver arriba
-e221d5|Compartir:
 686db5|Ajustes de SmokyFrame
 7a1920|Predeterminado
 c6574f|Ocultar el título (los lectores de pantalla lo siguen leyendo)

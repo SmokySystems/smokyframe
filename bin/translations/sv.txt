@@ -66,7 +66,6 @@ f7be75|Utdragets längd (ord)
 a352d8|Visa författare
 8e5679|Visa kategorier
 18e47b|Visa en författarruta under enskilda inlägg
-4622a6|Visa delningsknappar under enskilda inlägg
 475d58|Visa länkar till föregående och nästa inlägg
 ded40f|Sidfot
 08bd36|Widgetkolumner i sidfoten
@@ -110,7 +109,6 @@ c33d77|Undermenyns bakgrund
 00cf17|Tomt fält använder färgerna ovan.
 ce8ae9|E-post
 7c491b|Till toppen
-e221d5|Dela:
 686db5|SmokyFrame-inställningar
 7a1920|Standard
 c6574f|Dölj rubriken (skärmläsare läser den fortfarande)

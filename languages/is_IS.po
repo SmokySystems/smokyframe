@@ -1,0 +1,488 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: is_IS\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n%10!=1 || n%100==11);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Síðan fannst ekki"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Ekkert fannst á þessu vistfangi. Prófaðu frekar leit."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s athugasemd"
+msgstr[1] "%s athugasemdir"
+
+msgid "Comments are closed."
+msgstr "Lokað er fyrir athugasemdir."
+
+msgid "Skip to content"
+msgstr "Fara í efni"
+
+msgid "Soft"
+msgstr "Mjúkt"
+
+msgid "Card"
+msgstr "Spjald"
+
+msgid "Boxed"
+msgstr "Með ramma"
+
+msgid "Soft corners"
+msgstr "Mjúk horn"
+
+msgid "Underlined links"
+msgstr "Undirstrikaðir tenglar"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Breidd lógós (px, 0 = sjálfvirkt)"
+
+msgid "Show the site title next to the logo"
+msgstr "Sýna titil vefsins við hlið lógósins"
+
+msgid "Show the tagline under the site title"
+msgstr "Sýna undirtitil undir titli vefsins"
+
+msgid "Typography"
+msgstr "Leturgerð"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Leturstærðir í dílum. Skildu eftir 0 til að halda stærð þemans."
+
+msgid "Text"
+msgstr "Texti"
+
+msgid "Heading %d"
+msgstr "Fyrirsögn %d"
+
+msgid "Heading %d on mobile"
+msgstr "Fyrirsögn %d í farsíma"
+
+msgid "Menu weight"
+msgstr "Leturþykkt valmyndar"
+
+msgid "Theme default"
+msgstr "Sjálfgildi þemans"
+
+msgid "Normal"
+msgstr "Venjulegt"
+
+msgid "Medium"
+msgstr "Miðlungs"
+
+msgid "Semi-bold"
+msgstr "Hálffeitletrað"
+
+msgid "Bold"
+msgstr "Feitletrað"
+
+msgid "Layout"
+msgstr "Útlit"
+
+msgid "Site layout"
+msgstr "Útlit vefsins"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Breitt (haus og fótur í fullri breidd)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Með ramma (allur vefurinn í miðjuðum kassa)"
+
+msgid "Full width (no side margins)"
+msgstr "Full breidd (engar hliðarspássíur)"
+
+msgid "Container width (px)"
+msgstr "Breidd íláts (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Breidd hliðarstikunnar (px)"
+
+msgid "Content and right sidebar"
+msgstr "Efni og hliðarstika til hægri"
+
+msgid "Left sidebar and content"
+msgstr "Hliðarstika til vinstri og efni"
+
+msgid "Content only"
+msgstr "Aðeins efni"
+
+msgid "Blog, archives and search"
+msgstr "Blogg, skjalasöfn og leit"
+
+msgid "Single posts"
+msgstr "Stakar færslur"
+
+msgid "Pages"
+msgstr "Síður"
+
+msgid "Header"
+msgstr "Haus"
+
+msgid "Header layout"
+msgstr "Útlit hauss"
+
+msgid "Logo left, menu right"
+msgstr "Lógó til vinstri, valmynd til hægri"
+
+msgid "Logo centered, menu below"
+msgstr "Lógó í miðju, valmynd fyrir neðan"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Lóðréttur haus til vinstri (breiðir skjáir)"
+
+msgid "Vertical header width (px)"
+msgstr "Breidd lóðrétts hauss (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Hafa hausinn sýnilegan við skrun (fastur haus)"
+
+msgid "Space above the header content (px)"
+msgstr "Bil fyrir ofan efni hauss (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Bil fyrir neðan efni hauss (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Bil vinstra megin við efni hauss (px, 0 = sjálfvirkt)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Bil hægra megin við efni hauss (px, 0 = sjálfvirkt)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Bil vinstra og hægra megin við hvern valmyndartengil (px, 0 = sjálfvirkt)"
+
+msgid "Show a search icon in the header"
+msgstr "Sýna leitartákn í hausnum"
+
+msgid "Show the social links in the header"
+msgstr "Sýna samfélagsmiðlatengla í hausnum"
+
+msgid "Header button text (empty = no button)"
+msgstr "Texti hnapps í haus (autt = enginn hnappur)"
+
+msgid "Header button link"
+msgstr "Tengill hnapps í haus"
+
+msgid "Open the header button in a new tab"
+msgstr "Opna hnapp í haus í nýjum flipa"
+
+msgid "Customizer layout (fastest)"
+msgstr "Útlit sérsniðsins (hraðast)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Hluti blokkarsniðmáts (breytt með blokkum)"
+
+msgid "Build the header with"
+msgstr "Smíða hausinn með"
+
+msgid "Build the footer with"
+msgstr "Smíða fótinn með"
+
+msgid "Blog"
+msgstr "Blogg"
+
+msgid "Columns in post lists"
+msgstr "Dálkar í færslulistum"
+
+msgid "1 column"
+msgstr "1 dálkur"
+
+msgid "2 columns"
+msgstr "2 dálkar"
+
+msgid "3 columns"
+msgstr "3 dálkar"
+
+msgid "Excerpt length (words)"
+msgstr "Lengd útdráttar (orð)"
+
+msgid "Show the date"
+msgstr "Sýna dagsetningu"
+
+msgid "Show the author"
+msgstr "Sýna höfund"
+
+msgid "Show the categories"
+msgstr "Sýna flokka"
+
+msgid "Show an author box under single posts"
+msgstr "Sýna höfundarkassa undir stökum færslum"
+
+msgid "Show previous and next post links"
+msgstr "Sýna tengla á fyrri og næstu færslu"
+
+msgid "Footer"
+msgstr "Fótur"
+
+msgid "Footer widget columns"
+msgstr "Græjudálkar í fæti"
+
+msgid "No widget columns"
+msgstr "Engir græjudálkar"
+
+msgid "Show the social links in the footer"
+msgstr "Sýna samfélagsmiðlatengla í fætinum"
+
+msgid "Show a back-to-top button"
+msgstr "Sýna hnapp til að fara efst"
+
+msgid "Back-to-top button position"
+msgstr "Staðsetning hnapps til að fara efst"
+
+msgid "Bottom right"
+msgstr "Neðst til hægri"
+
+msgid "Bottom left"
+msgstr "Neðst til vinstri"
+
+msgid "Copyright text"
+msgstr "Höfundarréttartexti"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Notaðu {year} og {site_title} sem staðgengla."
+
+msgid "Social links"
+msgstr "Samfélagsmiðlatenglar"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Fylltu út þá prófíla sem þú notar. Kveiktu á þeim í hlutunum Haus og Fótur."
+
+msgid "Page title bar"
+msgstr "Titilstika síðu"
+
+msgid "Show a title bar under the header"
+msgstr "Sýna titilstiku undir hausnum"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Sýna brauðmylsnur í titilstikunni"
+
+msgid "Text alignment"
+msgstr "Textajöfnun"
+
+msgid "Left"
+msgstr "Vinstri"
+
+msgid "Center"
+msgstr "Miðja"
+
+msgid "Right"
+msgstr "Hægri"
+
+msgid "Space above and below (px)"
+msgstr "Bil fyrir ofan og neðan (px)"
+
+msgid "Background color"
+msgstr "Bakgrunnslitur"
+
+msgid "Text color"
+msgstr "Textalitur"
+
+msgid "Background image"
+msgstr "Bakgrunnsmynd"
+
+msgid "Background"
+msgstr "Bakgrunnur"
+
+msgid "Alternative background"
+msgstr "Annar bakgrunnur"
+
+msgid "Muted text"
+msgstr "Daufur texti"
+
+msgid "Links and buttons"
+msgstr "Tenglar og hnappar"
+
+msgid "Links and buttons on hover"
+msgstr "Tenglar og hnappar við yfirsvif"
+
+msgid "Borders"
+msgstr "Rammar"
+
+msgid "Underline links in text"
+msgstr "Undirstrika tengla í texta"
+
+msgid "Header background"
+msgstr "Bakgrunnur hauss"
+
+msgid "Header text and site title"
+msgstr "Texti hauss og titill vefsins"
+
+msgid "Menu links"
+msgstr "Valmyndartenglar"
+
+msgid "Menu links on hover"
+msgstr "Valmyndartenglar við yfirsvif"
+
+msgid "Menu link of the current page"
+msgstr "Valmyndartengill núverandi síðu"
+
+msgid "Submenu background"
+msgstr "Bakgrunnur undirvalmyndar"
+
+msgid "Button background"
+msgstr "Bakgrunnur hnapps"
+
+msgid "Button text"
+msgstr "Texti hnapps"
+
+msgid "Button background on hover"
+msgstr "Bakgrunnur hnapps við yfirsvif"
+
+msgid "Button text on hover"
+msgstr "Texti hnapps við yfirsvif"
+
+msgid "Empty uses the colors above."
+msgstr "Autt notar litina hér að ofan."
+
+msgid "Email"
+msgstr "Netfang"
+
+msgid "Back to top"
+msgstr "Efst"
+
+msgid "Previous"
+msgstr "Fyrri"
+
+msgid "Next"
+msgstr "Næsta"
+
+msgid "SmokyFrame settings"
+msgstr "Stillingar SmokyFrame"
+
+msgid "Default"
+msgstr "Sjálfgefið"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Fela titilinn (skjálesarar lesa hann samt)"
+
+msgid "Transparent header over the content"
+msgstr "Gegnsær haus yfir efninu"
+
+msgid "Widgets shown next to your content."
+msgstr "Græjur sem birtast við hlið efnisins þíns."
+
+msgid "Footer column %d"
+msgstr "Fótardálkur %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Birtist í fætinum. Fjöldi dálka er stilltur í Sérsniðinu."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Eftir"
+
+msgid "Home"
+msgstr "Forsíða"
+
+msgid "Breadcrumb"
+msgstr "Brauðmylsnur"
+
+msgid "Call to action"
+msgstr "Ákall til aðgerða"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Stutt skilaboð með hnappi á lituðum bakgrunni."
+
+msgid "Ready to talk?"
+msgstr "Tilbúin að spjalla?"
+
+msgid "Contact us"
+msgstr "Hafðu samband"
+
+msgid "Three features"
+msgstr "Þrír kostir"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Þrír dálkar, hver með fyrirsögn og stuttum texta."
+
+msgid "First feature"
+msgstr "Fyrsti kostur"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Lýstu ávinningnum í einni eða tveimur stuttum setningum."
+
+msgid "Second feature"
+msgstr "Annar kostur"
+
+msgid "Third feature"
+msgstr "Þriðji kostur"
+
+msgid "Hero with background image"
+msgstr "Hetjusvæði með bakgrunnsmynd"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Forsíðumynd í fullri breidd efst á síðu. Veldu bakgrunnsmynd og kveiktu á "
+"„Gegnsær haus yfir efninu“ fyrir þessa síðu."
+
+msgid "A clear headline that says what you do"
+msgstr "Skýr fyrirsögn sem segir hvað þú gerir"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Ein eða tvær setningar sem útskýra fyrir hvern þetta er og hvers vegna það "
+"skiptir máli."
+
+msgid "Get started"
+msgstr "Byrja"
+
+msgid "Hero"
+msgstr "Hetjusvæði"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Stór fyrirsögn, stuttur texti og tveir hnappar."
+
+msgid "Learn more"
+msgstr "Lesa meira"
+
+msgid "Search results for: %s"
+msgstr "Leitarniðurstöður fyrir: %s"
+
+msgid "Sidebar"
+msgstr "Hliðarstika"
+
+msgid "Nothing found"
+msgstr "Ekkert fannst"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Ekkert passaði við leitina. Prófaðu önnur leitarorð."
+
+msgid "There is nothing here yet."
+msgstr "Hér er ekkert ennþá."
+
+msgid "Page"
+msgstr "Síða"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Halda áfram að lesa<span class=\"screen-reader-text\"> "
+"&#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Fótarvalmynd"
+
+msgid "Search"
+msgstr "Leita"
+
+msgid "Primary menu"
+msgstr "Aðalvalmynd"
+
+msgid "Menu"
+msgstr "Valmynd"

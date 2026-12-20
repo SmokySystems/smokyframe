@@ -66,7 +66,6 @@ f7be75|Ištraukos ilgis (žodžiai)
 a352d8|Rodyti autorių
 8e5679|Rodyti kategorijas
 18e47b|Rodyti autoriaus langelį po pavieniais įrašais
-4622a6|Rodyti bendrinimo mygtukus po pavieniais įrašais
 475d58|Rodyti nuorodas į ankstesnį ir kitą įrašą
 ded40f|Poraštė
 08bd36|Įskiepių stulpeliai poraštėje
@@ -110,7 +109,6 @@ c33d77|Submeniu fonas
 00cf17|Jei tuščia, naudojamos pirmiau nurodytos spalvos.
 ce8ae9|El. paštas
 7c491b|Į viršų
-e221d5|Dalytis:
 686db5|SmokyFrame nustatymai
 7a1920|Numatytasis
 c6574f|Slėpti pavadinimą (ekrano skaitytuvai jį vis tiek skaito)

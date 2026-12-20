@@ -1,0 +1,487 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: sk_SK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Stránka nebola nájdená"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Na tejto adrese sa nič nenašlo. Skúste namiesto toho vyhľadávanie."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s komentár"
+msgstr[1] "%s komentáre"
+msgstr[2] "%s komentárov"
+
+msgid "Comments are closed."
+msgstr "Komentáre sú zatvorené."
+
+msgid "Skip to content"
+msgstr "Prejsť na obsah"
+
+msgid "Soft"
+msgstr "Jemný"
+
+msgid "Card"
+msgstr "Karta"
+
+msgid "Boxed"
+msgstr "V rámčeku"
+
+msgid "Soft corners"
+msgstr "Zaoblené rohy"
+
+msgid "Underlined links"
+msgstr "Podčiarknuté odkazy"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Šírka loga (px, 0 = automaticky)"
+
+msgid "Show the site title next to the logo"
+msgstr "Zobraziť názov webu vedľa loga"
+
+msgid "Show the tagline under the site title"
+msgstr "Zobraziť popis webu pod názvom webu"
+
+msgid "Typography"
+msgstr "Typografia"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Veľkosti písma v pixeloch. Ponechajte 0 pre veľkosť z témy."
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Heading %d"
+msgstr "Nadpis %d"
+
+msgid "Heading %d on mobile"
+msgstr "Nadpis %d na mobile"
+
+msgid "Menu weight"
+msgstr "Hrúbka písma menu"
+
+msgid "Theme default"
+msgstr "Predvolené z témy"
+
+msgid "Normal"
+msgstr "Normálne"
+
+msgid "Medium"
+msgstr "Stredné"
+
+msgid "Semi-bold"
+msgstr "Polotučné"
+
+msgid "Bold"
+msgstr "Tučné"
+
+msgid "Layout"
+msgstr "Rozloženie"
+
+msgid "Site layout"
+msgstr "Rozloženie webu"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Široké (hlavička a pätička na celú šírku)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "V rámčeku (celý web v zarovnanom rámčeku)"
+
+msgid "Full width (no side margins)"
+msgstr "Celá šírka (bez bočných okrajov)"
+
+msgid "Container width (px)"
+msgstr "Šírka kontajnera (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Šírka bočného panela (px)"
+
+msgid "Content and right sidebar"
+msgstr "Obsah a pravý bočný panel"
+
+msgid "Left sidebar and content"
+msgstr "Ľavý bočný panel a obsah"
+
+msgid "Content only"
+msgstr "Iba obsah"
+
+msgid "Blog, archives and search"
+msgstr "Blog, archívy a vyhľadávanie"
+
+msgid "Single posts"
+msgstr "Jednotlivé príspevky"
+
+msgid "Pages"
+msgstr "Stránky"
+
+msgid "Header"
+msgstr "Hlavička"
+
+msgid "Header layout"
+msgstr "Rozloženie hlavičky"
+
+msgid "Logo left, menu right"
+msgstr "Logo vľavo, menu vpravo"
+
+msgid "Logo centered, menu below"
+msgstr "Logo v strede, menu pod ním"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Zvislá hlavička vľavo (široké obrazovky)"
+
+msgid "Vertical header width (px)"
+msgstr "Šírka zvislej hlavičky (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Ponechať hlavičku viditeľnú pri posúvaní (prilepená hlavička)"
+
+msgid "Space above the header content (px)"
+msgstr "Medzera nad obsahom hlavičky (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Medzera pod obsahom hlavičky (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Medzera vľavo od obsahu hlavičky (px, 0 = automaticky)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Medzera vpravo od obsahu hlavičky (px, 0 = automaticky)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Medzera vľavo a vpravo od každého odkazu menu (px, 0 = automaticky)"
+
+msgid "Show a search icon in the header"
+msgstr "Zobraziť ikonu vyhľadávania v hlavičke"
+
+msgid "Show the social links in the header"
+msgstr "Zobraziť odkazy na sociálne siete v hlavičke"
+
+msgid "Header button text (empty = no button)"
+msgstr "Text tlačidla v hlavičke (prázdne = bez tlačidla)"
+
+msgid "Header button link"
+msgstr "Odkaz tlačidla v hlavičke"
+
+msgid "Open the header button in a new tab"
+msgstr "Otvoriť tlačidlo v hlavičke v novej karte"
+
+msgid "Customizer layout (fastest)"
+msgstr "Rozloženie v Prispôsobení (najrýchlejšie)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Časť blokovej šablóny (úpravy pomocou blokov)"
+
+msgid "Build the header with"
+msgstr "Vytvoriť hlavičku pomocou"
+
+msgid "Build the footer with"
+msgstr "Vytvoriť pätičku pomocou"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Stĺpce v zoznamoch príspevkov"
+
+msgid "1 column"
+msgstr "1 stĺpec"
+
+msgid "2 columns"
+msgstr "2 stĺpce"
+
+msgid "3 columns"
+msgstr "3 stĺpce"
+
+msgid "Excerpt length (words)"
+msgstr "Dĺžka úryvku (slová)"
+
+msgid "Show the date"
+msgstr "Zobraziť dátum"
+
+msgid "Show the author"
+msgstr "Zobraziť autora"
+
+msgid "Show the categories"
+msgstr "Zobraziť kategórie"
+
+msgid "Show an author box under single posts"
+msgstr "Zobraziť box autora pod jednotlivými príspevkami"
+
+msgid "Show previous and next post links"
+msgstr "Zobraziť odkazy na predchádzajúci a ďalší príspevok"
+
+msgid "Footer"
+msgstr "Pätička"
+
+msgid "Footer widget columns"
+msgstr "Stĺpce widgetov v pätičke"
+
+msgid "No widget columns"
+msgstr "Žiadne stĺpce widgetov"
+
+msgid "Show the social links in the footer"
+msgstr "Zobraziť odkazy na sociálne siete v pätičke"
+
+msgid "Show a back-to-top button"
+msgstr "Zobraziť tlačidlo späť hore"
+
+msgid "Back-to-top button position"
+msgstr "Pozícia tlačidla späť hore"
+
+msgid "Bottom right"
+msgstr "Vpravo dole"
+
+msgid "Bottom left"
+msgstr "Vľavo dole"
+
+msgid "Copyright text"
+msgstr "Text autorských práv"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Ako zástupné symboly použite {year} a {site_title}."
+
+msgid "Social links"
+msgstr "Odkazy na sociálne siete"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Vyplňte profily, ktoré používate. Zapnite ich v sekciách Hlavička a Pätička."
+
+msgid "Page title bar"
+msgstr "Lišta s názvom stránky"
+
+msgid "Show a title bar under the header"
+msgstr "Zobraziť lištu s názvom pod hlavičkou"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Zobraziť omrvinkovú navigáciu v lište s názvom"
+
+msgid "Text alignment"
+msgstr "Zarovnanie textu"
+
+msgid "Left"
+msgstr "Vľavo"
+
+msgid "Center"
+msgstr "Na stred"
+
+msgid "Right"
+msgstr "Vpravo"
+
+msgid "Space above and below (px)"
+msgstr "Medzera nad a pod (px)"
+
+msgid "Background color"
+msgstr "Farba pozadia"
+
+msgid "Text color"
+msgstr "Farba textu"
+
+msgid "Background image"
+msgstr "Obrázok na pozadí"
+
+msgid "Background"
+msgstr "Pozadie"
+
+msgid "Alternative background"
+msgstr "Alternatívne pozadie"
+
+msgid "Muted text"
+msgstr "Tlmený text"
+
+msgid "Links and buttons"
+msgstr "Odkazy a tlačidlá"
+
+msgid "Links and buttons on hover"
+msgstr "Odkazy a tlačidlá pri prejdení myšou"
+
+msgid "Borders"
+msgstr "Orámovania"
+
+msgid "Underline links in text"
+msgstr "Podčiarkovať odkazy v texte"
+
+msgid "Header background"
+msgstr "Pozadie hlavičky"
+
+msgid "Header text and site title"
+msgstr "Text hlavičky a názov webu"
+
+msgid "Menu links"
+msgstr "Odkazy menu"
+
+msgid "Menu links on hover"
+msgstr "Odkazy menu pri prejdení myšou"
+
+msgid "Menu link of the current page"
+msgstr "Odkaz menu aktuálnej stránky"
+
+msgid "Submenu background"
+msgstr "Pozadie podmenu"
+
+msgid "Button background"
+msgstr "Pozadie tlačidla"
+
+msgid "Button text"
+msgstr "Text tlačidla"
+
+msgid "Button background on hover"
+msgstr "Pozadie tlačidla pri prejdení myšou"
+
+msgid "Button text on hover"
+msgstr "Text tlačidla pri prejdení myšou"
+
+msgid "Empty uses the colors above."
+msgstr "Prázdne pole použije vyššie uvedené farby."
+
+msgid "Email"
+msgstr "E-mail"
+
+msgid "Back to top"
+msgstr "Hore"
+
+msgid "Previous"
+msgstr "Predchádzajúce"
+
+msgid "Next"
+msgstr "Ďalšie"
+
+msgid "SmokyFrame settings"
+msgstr "Nastavenia SmokyFrame"
+
+msgid "Default"
+msgstr "Predvolené"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Skryť nadpis (čítačky obrazovky ho stále prečítajú)"
+
+msgid "Transparent header over the content"
+msgstr "Priehľadná hlavička nad obsahom"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgety zobrazené vedľa vášho obsahu."
+
+msgid "Footer column %d"
+msgstr "Stĺpec pätičky %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Zobrazuje sa v pätičke. Počet stĺpcov sa nastavuje v Prispôsobení."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Autor:"
+
+msgid "Home"
+msgstr "Domov"
+
+msgid "Breadcrumb"
+msgstr "Omrvinková navigácia"
+
+msgid "Call to action"
+msgstr "Výzva na akciu"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Krátka správa s tlačidlom na farebnom pozadí."
+
+msgid "Ready to talk?"
+msgstr "Chcete sa porozprávať?"
+
+msgid "Contact us"
+msgstr "Kontaktujte nás"
+
+msgid "Three features"
+msgstr "Tri prednosti"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Tri stĺpce, každý s nadpisom a krátkym textom."
+
+msgid "First feature"
+msgstr "Prvá prednosť"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Opíšte prínos jednou alebo dvoma krátkymi vetami."
+
+msgid "Second feature"
+msgstr "Druhá prednosť"
+
+msgid "Third feature"
+msgstr "Tretia prednosť"
+
+msgid "Hero with background image"
+msgstr "Úvodná sekcia s obrázkom na pozadí"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Úvodný obrázok cez celú šírku pre hornú časť stránky. Vyberte obrázok na "
+"pozadí a pre túto stránku zapnite „Priehľadná hlavička nad obsahom“."
+
+msgid "A clear headline that says what you do"
+msgstr "Jasný nadpis, ktorý hovorí, čo robíte"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Jedna alebo dve vety, ktoré vysvetlia, pre koho to je a prečo na tom záleží."
+
+msgid "Get started"
+msgstr "Začať"
+
+msgid "Hero"
+msgstr "Úvodná sekcia"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Veľký nadpis, krátky text a dve tlačidlá."
+
+msgid "Learn more"
+msgstr "Zistiť viac"
+
+msgid "Search results for: %s"
+msgstr "Výsledky hľadania pre: %s"
+
+msgid "Sidebar"
+msgstr "Bočný panel"
+
+msgid "Nothing found"
+msgstr "Nič sa nenašlo"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Vášmu hľadaniu nič nezodpovedá. Skúste iné kľúčové slová."
+
+msgid "There is nothing here yet."
+msgstr "Zatiaľ tu nič nie je."
+
+msgid "Page"
+msgstr "Stránka"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Pokračovať v čítaní<span class=\"screen-reader-text\"> "
+"&#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Menu v pätičke"
+
+msgid "Search"
+msgstr "Hľadať"
+
+msgid "Primary menu"
+msgstr "Hlavné menu"
+
+msgid "Menu"
+msgstr "Menu"

@@ -1,0 +1,489 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Lapa nav atrasta"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Šajā adresē nekas nav atrasts. Izmēģiniet meklēšanu."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s komentārs"
+msgstr[1] "%s komentāri"
+msgstr[2] "%s komentāru"
+
+msgid "Comments are closed."
+msgstr "Komentāri ir slēgti."
+
+msgid "Skip to content"
+msgstr "Pāriet uz saturu"
+
+msgid "Soft"
+msgstr "Maigs"
+
+msgid "Card"
+msgstr "Kartīte"
+
+msgid "Boxed"
+msgstr "Ar rāmi"
+
+msgid "Soft corners"
+msgstr "Noapaļoti stūri"
+
+msgid "Underlined links"
+msgstr "Pasvītrotas saites"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logotipa platums (px, 0 = automātiski)"
+
+msgid "Show the site title next to the logo"
+msgstr "Rādīt vietnes nosaukumu blakus logotipam"
+
+msgid "Show the tagline under the site title"
+msgstr "Rādīt apakšvirsrakstu zem vietnes nosaukuma"
+
+msgid "Typography"
+msgstr "Tipogrāfija"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Fontu izmēri pikseļos. Atstājiet 0, lai saglabātu motīva izmēru."
+
+msgid "Text"
+msgstr "Teksts"
+
+msgid "Heading %d"
+msgstr "%d. virsraksts"
+
+msgid "Heading %d on mobile"
+msgstr "%d. virsraksts mobilajās ierīcēs"
+
+msgid "Menu weight"
+msgstr "Izvēlnes fonta biezums"
+
+msgid "Theme default"
+msgstr "Motīva noklusējums"
+
+msgid "Normal"
+msgstr "Parasts"
+
+msgid "Medium"
+msgstr "Vidējs"
+
+msgid "Semi-bold"
+msgstr "Pustrekns"
+
+msgid "Bold"
+msgstr "Trekns"
+
+msgid "Layout"
+msgstr "Izkārtojums"
+
+msgid "Site layout"
+msgstr "Vietnes izkārtojums"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Plats (galvene un kājene pilnā platumā)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Ar rāmi (visa vietne centrētā rāmī)"
+
+msgid "Full width (no side margins)"
+msgstr "Pilns platums (bez sānu malām)"
+
+msgid "Container width (px)"
+msgstr "Konteinera platums (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Sānjoslas platums (px)"
+
+msgid "Content and right sidebar"
+msgstr "Saturs un sānjosla labajā pusē"
+
+msgid "Left sidebar and content"
+msgstr "Sānjosla kreisajā pusē un saturs"
+
+msgid "Content only"
+msgstr "Tikai saturs"
+
+msgid "Blog, archives and search"
+msgstr "Emuārs, arhīvi un meklēšana"
+
+msgid "Single posts"
+msgstr "Atsevišķi ieraksti"
+
+msgid "Pages"
+msgstr "Lapas"
+
+msgid "Header"
+msgstr "Galvene"
+
+msgid "Header layout"
+msgstr "Galvenes izkārtojums"
+
+msgid "Logo left, menu right"
+msgstr "Logotips pa kreisi, izvēlne pa labi"
+
+msgid "Logo centered, menu below"
+msgstr "Logotips centrā, izvēlne zem tā"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Vertikāla galvene pa kreisi (platiem ekrāniem)"
+
+msgid "Vertical header width (px)"
+msgstr "Vertikālās galvenes platums (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Saglabāt galveni redzamu ritināšanas laikā (piesprausta galvene)"
+
+msgid "Space above the header content (px)"
+msgstr "Atstarpe virs galvenes satura (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Atstarpe zem galvenes satura (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Atstarpe pa kreisi no galvenes satura (px, 0 = automātiski)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Atstarpe pa labi no galvenes satura (px, 0 = automātiski)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Atstarpe pa kreisi un pa labi no katras izvēlnes saites (px, 0 = "
+"automātiski)"
+
+msgid "Show a search icon in the header"
+msgstr "Rādīt meklēšanas ikonu galvenē"
+
+msgid "Show the social links in the header"
+msgstr "Rādīt sociālo tīklu saites galvenē"
+
+msgid "Header button text (empty = no button)"
+msgstr "Galvenes pogas teksts (tukšs = bez pogas)"
+
+msgid "Header button link"
+msgstr "Galvenes pogas saite"
+
+msgid "Open the header button in a new tab"
+msgstr "Atvērt galvenes pogu jaunā cilnē"
+
+msgid "Customizer layout (fastest)"
+msgstr "Pielāgotāja izkārtojums (ātrākais)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Bloku veidnes daļa (rediģē ar blokiem)"
+
+msgid "Build the header with"
+msgstr "Veidot galveni, izmantojot"
+
+msgid "Build the footer with"
+msgstr "Veidot kājeni, izmantojot"
+
+msgid "Blog"
+msgstr "Emuārs"
+
+msgid "Columns in post lists"
+msgstr "Kolonnas ierakstu sarakstos"
+
+msgid "1 column"
+msgstr "1 kolonna"
+
+msgid "2 columns"
+msgstr "2 kolonnas"
+
+msgid "3 columns"
+msgstr "3 kolonnas"
+
+msgid "Excerpt length (words)"
+msgstr "Izvilkuma garums (vārdi)"
+
+msgid "Show the date"
+msgstr "Rādīt datumu"
+
+msgid "Show the author"
+msgstr "Rādīt autoru"
+
+msgid "Show the categories"
+msgstr "Rādīt kategorijas"
+
+msgid "Show an author box under single posts"
+msgstr "Rādīt autora lodziņu zem atsevišķiem ierakstiem"
+
+msgid "Show previous and next post links"
+msgstr "Rādīt saites uz iepriekšējo un nākamo ierakstu"
+
+msgid "Footer"
+msgstr "Kājene"
+
+msgid "Footer widget columns"
+msgstr "Logrīku kolonnas kājenē"
+
+msgid "No widget columns"
+msgstr "Bez logrīku kolonnām"
+
+msgid "Show the social links in the footer"
+msgstr "Rādīt sociālo tīklu saites kājenē"
+
+msgid "Show a back-to-top button"
+msgstr "Rādīt pogu “Uz augšu”"
+
+msgid "Back-to-top button position"
+msgstr "Pogas “Uz augšu” novietojums"
+
+msgid "Bottom right"
+msgstr "Apakšā pa labi"
+
+msgid "Bottom left"
+msgstr "Apakšā pa kreisi"
+
+msgid "Copyright text"
+msgstr "Autortiesību teksts"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Kā vietturus izmantojiet {year} un {site_title}."
+
+msgid "Social links"
+msgstr "Sociālo tīklu saites"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Aizpildiet profilus, kurus izmantojat. Ieslēdziet tos sadaļās Galvene un "
+"Kājene."
+
+msgid "Page title bar"
+msgstr "Lapas nosaukuma josla"
+
+msgid "Show a title bar under the header"
+msgstr "Rādīt nosaukuma joslu zem galvenes"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Rādīt navigācijas ceļu nosaukuma joslā"
+
+msgid "Text alignment"
+msgstr "Teksta līdzinājums"
+
+msgid "Left"
+msgstr "Pa kreisi"
+
+msgid "Center"
+msgstr "Centrā"
+
+msgid "Right"
+msgstr "Pa labi"
+
+msgid "Space above and below (px)"
+msgstr "Atstarpe virs un zem (px)"
+
+msgid "Background color"
+msgstr "Fona krāsa"
+
+msgid "Text color"
+msgstr "Teksta krāsa"
+
+msgid "Background image"
+msgstr "Fona attēls"
+
+msgid "Background"
+msgstr "Fons"
+
+msgid "Alternative background"
+msgstr "Alternatīvs fons"
+
+msgid "Muted text"
+msgstr "Pelēcināts teksts"
+
+msgid "Links and buttons"
+msgstr "Saites un pogas"
+
+msgid "Links and buttons on hover"
+msgstr "Saites un pogas, virzot peli virsū"
+
+msgid "Borders"
+msgstr "Apmales"
+
+msgid "Underline links in text"
+msgstr "Pasvītrot saites tekstā"
+
+msgid "Header background"
+msgstr "Galvenes fons"
+
+msgid "Header text and site title"
+msgstr "Galvenes teksts un vietnes nosaukums"
+
+msgid "Menu links"
+msgstr "Izvēlnes saites"
+
+msgid "Menu links on hover"
+msgstr "Izvēlnes saites, virzot peli virsū"
+
+msgid "Menu link of the current page"
+msgstr "Pašreizējās lapas izvēlnes saite"
+
+msgid "Submenu background"
+msgstr "Apakšizvēlnes fons"
+
+msgid "Button background"
+msgstr "Pogas fons"
+
+msgid "Button text"
+msgstr "Pogas teksts"
+
+msgid "Button background on hover"
+msgstr "Pogas fons, virzot peli virsū"
+
+msgid "Button text on hover"
+msgstr "Pogas teksts, virzot peli virsū"
+
+msgid "Empty uses the colors above."
+msgstr "Ja tukšs, tiek izmantotas iepriekš norādītās krāsas."
+
+msgid "Email"
+msgstr "E-pasts"
+
+msgid "Back to top"
+msgstr "Uz augšu"
+
+msgid "Previous"
+msgstr "Iepriekšējais"
+
+msgid "Next"
+msgstr "Nākamais"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame iestatījumi"
+
+msgid "Default"
+msgstr "Noklusējums"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Paslēpt virsrakstu (ekrāna lasītāji to joprojām nolasa)"
+
+msgid "Transparent header over the content"
+msgstr "Caurspīdīga galvene virs satura"
+
+msgid "Widgets shown next to your content."
+msgstr "Logrīki, kas tiek rādīti blakus jūsu saturam."
+
+msgid "Footer column %d"
+msgstr "Kājenes kolonna %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Tiek rādīts kājenē. Kolonnu skaitu iestata Pielāgotājā."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Autors:"
+
+msgid "Home"
+msgstr "Sākums"
+
+msgid "Breadcrumb"
+msgstr "Navigācijas ceļš"
+
+msgid "Call to action"
+msgstr "Aicinājums uz darbību"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Īss ziņojums ar pogu krāsainā fonā."
+
+msgid "Ready to talk?"
+msgstr "Gatavi aprunāties?"
+
+msgid "Contact us"
+msgstr "Sazinieties ar mums"
+
+msgid "Three features"
+msgstr "Trīs priekšrocības"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Trīs kolonnas, katrā virsraksts un īss teksts."
+
+msgid "First feature"
+msgstr "Pirmā priekšrocība"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Aprakstiet ieguvumu vienā vai divos īsos teikumos."
+
+msgid "Second feature"
+msgstr "Otrā priekšrocība"
+
+msgid "Third feature"
+msgstr "Trešā priekšrocība"
+
+msgid "Hero with background image"
+msgstr "Hero ar fona attēlu"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Pilna platuma vāks lapas augšdaļai. Izvēlieties fona attēlu un šai lapai "
+"ieslēdziet “Caurspīdīga galvene virs satura”."
+
+msgid "A clear headline that says what you do"
+msgstr "Skaidrs virsraksts, kas pasaka, ko jūs darāt"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Viens vai divi teikumi, kas izskaidro, kam tas paredzēts un kāpēc tas ir "
+"svarīgi."
+
+msgid "Get started"
+msgstr "Sākt"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Liels virsraksts, īss teksts un divas pogas."
+
+msgid "Learn more"
+msgstr "Uzzināt vairāk"
+
+msgid "Search results for: %s"
+msgstr "Meklēšanas rezultāti: %s"
+
+msgid "Sidebar"
+msgstr "Sānjosla"
+
+msgid "Nothing found"
+msgstr "Nekas nav atrasts"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Nekas neatbilda jūsu meklējumam. Izmēģiniet citus atslēgvārdus."
+
+msgid "There is nothing here yet."
+msgstr "Šeit vēl nekā nav."
+
+msgid "Page"
+msgstr "Lapa"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Turpināt lasīt<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Kājenes izvēlne"
+
+msgid "Search"
+msgstr "Meklēt"
+
+msgid "Primary menu"
+msgstr "Galvenā izvēlne"
+
+msgid "Menu"
+msgstr "Izvēlne"

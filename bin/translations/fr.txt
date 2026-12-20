@@ -66,7 +66,6 @@ f7be75|Longueur de l’extrait (mots)
 a352d8|Afficher l’auteur
 8e5679|Afficher les catégories
 18e47b|Afficher un encadré d’auteur sous les articles
-4622a6|Afficher des boutons de partage sous les articles
 475d58|Afficher les liens vers l’article précédent et suivant
 ded40f|Pied de page
 08bd36|Colonnes de widgets du pied de page
@@ -110,7 +109,6 @@ c33d77|Arrière-plan du sous-menu
 00cf17|Si vide, les couleurs ci-dessus sont utilisées.
 ce8ae9|E-mail
 7c491b|Haut de page
-e221d5|Partager :
 686db5|Réglages de SmokyFrame
 7a1920|Par défaut
 c6574f|Masquer le titre (les lecteurs d’écran le lisent toujours)

@@ -66,7 +66,6 @@ f7be75|Tamanho do excerto (palavras)
 a352d8|Mostrar o autor
 8e5679|Mostrar as categorias
 18e47b|Mostrar uma caixa do autor por baixo dos artigos individuais
-4622a6|Mostrar botões de partilha por baixo dos artigos individuais
 475d58|Mostrar ligações para o artigo anterior e seguinte
 ded40f|Rodapé
 08bd36|Colunas de widgets do rodapé
@@ -110,7 +109,6 @@ c33d77|Fundo do submenu
 00cf17|Se estiver vazio, usa as cores acima.
 ce8ae9|E-mail
 7c491b|Voltar ao topo
-e221d5|Partilhar:
 686db5|Definições do SmokyFrame
 7a1920|Predefinição
 c6574f|Ocultar o título (os leitores de ecrã continuam a lê-lo)

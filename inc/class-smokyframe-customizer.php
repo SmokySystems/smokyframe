@@ -238,7 +238,6 @@ class SmokyFrame_Customizer {
 		$this->add_checkbox( $wp_customize, 'show_author', 'smokyframe_blog', __( 'Show the author', 'smokyframe' ) );
 		$this->add_checkbox( $wp_customize, 'show_categories', 'smokyframe_blog', __( 'Show the categories', 'smokyframe' ) );
 		$this->add_checkbox( $wp_customize, 'author_box', 'smokyframe_blog', __( 'Show an author box under single posts', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'share_buttons', 'smokyframe_blog', __( 'Show share buttons under single posts', 'smokyframe' ) );
 		$this->add_checkbox( $wp_customize, 'post_navigation', 'smokyframe_blog', __( 'Show previous and next post links', 'smokyframe' ) );
 	}
 

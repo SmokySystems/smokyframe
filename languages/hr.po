@@ -1,0 +1,488 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Stranica nije pronađena"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Na ovoj adresi nije pronađeno ništa. Pokušajte s pretraživanjem."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s komentar"
+msgstr[1] "%s komentara"
+msgstr[2] "%s komentara"
+
+msgid "Comments are closed."
+msgstr "Komentari su zatvoreni."
+
+msgid "Skip to content"
+msgstr "Preskoči na sadržaj"
+
+msgid "Soft"
+msgstr "Mekano"
+
+msgid "Card"
+msgstr "Kartica"
+
+msgid "Boxed"
+msgstr "S okvirom"
+
+msgid "Soft corners"
+msgstr "Zaobljeni kutovi"
+
+msgid "Underlined links"
+msgstr "Podcrtane poveznice"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Širina logotipa (px, 0 = automatski)"
+
+msgid "Show the site title next to the logo"
+msgstr "Prikaži naslov web-mjesta pokraj logotipa"
+
+msgid "Show the tagline under the site title"
+msgstr "Prikaži podnaslov ispod naslova web-mjesta"
+
+msgid "Typography"
+msgstr "Tipografija"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Veličine fonta u pikselima. Ostavite 0 za veličinu iz teme."
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Heading %d"
+msgstr "Naslov %d"
+
+msgid "Heading %d on mobile"
+msgstr "Naslov %d na mobilnom uređaju"
+
+msgid "Menu weight"
+msgstr "Debljina fonta izbornika"
+
+msgid "Theme default"
+msgstr "Zadano u temi"
+
+msgid "Normal"
+msgstr "Normalno"
+
+msgid "Medium"
+msgstr "Srednje"
+
+msgid "Semi-bold"
+msgstr "Poludebelo"
+
+msgid "Bold"
+msgstr "Podebljano"
+
+msgid "Layout"
+msgstr "Raspored"
+
+msgid "Site layout"
+msgstr "Raspored web-mjesta"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Široko (zaglavlje i podnožje preko cijele širine)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "S okvirom (cijelo web-mjesto u centriranom okviru)"
+
+msgid "Full width (no side margins)"
+msgstr "Puna širina (bez bočnih margina)"
+
+msgid "Container width (px)"
+msgstr "Širina spremnika (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Širina bočne trake (px)"
+
+msgid "Content and right sidebar"
+msgstr "Sadržaj i desna bočna traka"
+
+msgid "Left sidebar and content"
+msgstr "Lijeva bočna traka i sadržaj"
+
+msgid "Content only"
+msgstr "Samo sadržaj"
+
+msgid "Blog, archives and search"
+msgstr "Blog, arhive i pretraživanje"
+
+msgid "Single posts"
+msgstr "Pojedinačni članci"
+
+msgid "Pages"
+msgstr "Stranice"
+
+msgid "Header"
+msgstr "Zaglavlje"
+
+msgid "Header layout"
+msgstr "Raspored zaglavlja"
+
+msgid "Logo left, menu right"
+msgstr "Logotip lijevo, izbornik desno"
+
+msgid "Logo centered, menu below"
+msgstr "Logotip u sredini, izbornik ispod"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Okomito zaglavlje lijevo (široki zasloni)"
+
+msgid "Vertical header width (px)"
+msgstr "Širina okomitog zaglavlja (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Zadrži zaglavlje vidljivim pri pomicanju (zalijepljeno zaglavlje)"
+
+msgid "Space above the header content (px)"
+msgstr "Razmak iznad sadržaja zaglavlja (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Razmak ispod sadržaja zaglavlja (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Razmak lijevo od sadržaja zaglavlja (px, 0 = automatski)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Razmak desno od sadržaja zaglavlja (px, 0 = automatski)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Razmak lijevo i desno od svake poveznice izbornika (px, 0 = automatski)"
+
+msgid "Show a search icon in the header"
+msgstr "Prikaži ikonu pretraživanja u zaglavlju"
+
+msgid "Show the social links in the header"
+msgstr "Prikaži poveznice na društvene mreže u zaglavlju"
+
+msgid "Header button text (empty = no button)"
+msgstr "Tekst gumba u zaglavlju (prazno = bez gumba)"
+
+msgid "Header button link"
+msgstr "Poveznica gumba u zaglavlju"
+
+msgid "Open the header button in a new tab"
+msgstr "Otvori gumb u zaglavlju u novoj kartici"
+
+msgid "Customizer layout (fastest)"
+msgstr "Raspored iz Prilagodbe (najbrže)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Dio predloška blokova (uređuje se blokovima)"
+
+msgid "Build the header with"
+msgstr "Izradi zaglavlje pomoću"
+
+msgid "Build the footer with"
+msgstr "Izradi podnožje pomoću"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Stupci u popisima članaka"
+
+msgid "1 column"
+msgstr "1 stupac"
+
+msgid "2 columns"
+msgstr "2 stupca"
+
+msgid "3 columns"
+msgstr "3 stupca"
+
+msgid "Excerpt length (words)"
+msgstr "Duljina sažetka (riječi)"
+
+msgid "Show the date"
+msgstr "Prikaži datum"
+
+msgid "Show the author"
+msgstr "Prikaži autora"
+
+msgid "Show the categories"
+msgstr "Prikaži kategorije"
+
+msgid "Show an author box under single posts"
+msgstr "Prikaži okvir o autoru ispod pojedinačnih članaka"
+
+msgid "Show previous and next post links"
+msgstr "Prikaži poveznice na prethodni i sljedeći članak"
+
+msgid "Footer"
+msgstr "Podnožje"
+
+msgid "Footer widget columns"
+msgstr "Stupci widgeta u podnožju"
+
+msgid "No widget columns"
+msgstr "Bez stupaca widgeta"
+
+msgid "Show the social links in the footer"
+msgstr "Prikaži poveznice na društvene mreže u podnožju"
+
+msgid "Show a back-to-top button"
+msgstr "Prikaži gumb za povratak na vrh"
+
+msgid "Back-to-top button position"
+msgstr "Položaj gumba za povratak na vrh"
+
+msgid "Bottom right"
+msgstr "Dolje desno"
+
+msgid "Bottom left"
+msgstr "Dolje lijevo"
+
+msgid "Copyright text"
+msgstr "Tekst autorskih prava"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Kao rezervirana mjesta upotrijebite {year} i {site_title}."
+
+msgid "Social links"
+msgstr "Poveznice na društvene mreže"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Unesite profile koje koristite. Uključite ih u odjeljcima Zaglavlje i "
+"Podnožje."
+
+msgid "Page title bar"
+msgstr "Naslovna traka stranice"
+
+msgid "Show a title bar under the header"
+msgstr "Prikaži naslovnu traku ispod zaglavlja"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Prikaži putanju navigacije u naslovnoj traci"
+
+msgid "Text alignment"
+msgstr "Poravnanje teksta"
+
+msgid "Left"
+msgstr "Lijevo"
+
+msgid "Center"
+msgstr "Sredina"
+
+msgid "Right"
+msgstr "Desno"
+
+msgid "Space above and below (px)"
+msgstr "Razmak iznad i ispod (px)"
+
+msgid "Background color"
+msgstr "Boja pozadine"
+
+msgid "Text color"
+msgstr "Boja teksta"
+
+msgid "Background image"
+msgstr "Slika pozadine"
+
+msgid "Background"
+msgstr "Pozadina"
+
+msgid "Alternative background"
+msgstr "Alternativna pozadina"
+
+msgid "Muted text"
+msgstr "Prigušeni tekst"
+
+msgid "Links and buttons"
+msgstr "Poveznice i gumbi"
+
+msgid "Links and buttons on hover"
+msgstr "Poveznice i gumbi pri prelasku mišem"
+
+msgid "Borders"
+msgstr "Obrubi"
+
+msgid "Underline links in text"
+msgstr "Podcrtaj poveznice u tekstu"
+
+msgid "Header background"
+msgstr "Pozadina zaglavlja"
+
+msgid "Header text and site title"
+msgstr "Tekst zaglavlja i naslov web-mjesta"
+
+msgid "Menu links"
+msgstr "Poveznice izbornika"
+
+msgid "Menu links on hover"
+msgstr "Poveznice izbornika pri prelasku mišem"
+
+msgid "Menu link of the current page"
+msgstr "Poveznica izbornika trenutačne stranice"
+
+msgid "Submenu background"
+msgstr "Pozadina podizbornika"
+
+msgid "Button background"
+msgstr "Pozadina gumba"
+
+msgid "Button text"
+msgstr "Tekst gumba"
+
+msgid "Button background on hover"
+msgstr "Pozadina gumba pri prelasku mišem"
+
+msgid "Button text on hover"
+msgstr "Tekst gumba pri prelasku mišem"
+
+msgid "Empty uses the colors above."
+msgstr "Ako je prazno, koriste se gornje boje."
+
+msgid "Email"
+msgstr "E-pošta"
+
+msgid "Back to top"
+msgstr "Na vrh"
+
+msgid "Previous"
+msgstr "Prethodno"
+
+msgid "Next"
+msgstr "Sljedeće"
+
+msgid "SmokyFrame settings"
+msgstr "Postavke teme SmokyFrame"
+
+msgid "Default"
+msgstr "Zadano"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Sakrij naslov (čitači zaslona ga i dalje čitaju)"
+
+msgid "Transparent header over the content"
+msgstr "Prozirno zaglavlje preko sadržaja"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgeti koji se prikazuju pokraj vašeg sadržaja."
+
+msgid "Footer column %d"
+msgstr "Stupac podnožja %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Prikazuje se u podnožju. Broj stupaca postavlja se u Prilagodbi."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Autor:"
+
+msgid "Home"
+msgstr "Početna"
+
+msgid "Breadcrumb"
+msgstr "Putanja navigacije"
+
+msgid "Call to action"
+msgstr "Poziv na akciju"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Kratka poruka s gumbom na obojenoj pozadini."
+
+msgid "Ready to talk?"
+msgstr "Spremni za razgovor?"
+
+msgid "Contact us"
+msgstr "Kontaktirajte nas"
+
+msgid "Three features"
+msgstr "Tri prednosti"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Tri stupca, svaki s naslovom i kratkim tekstom."
+
+msgid "First feature"
+msgstr "Prva prednost"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Opišite korist u jednoj ili dvije kratke rečenice."
+
+msgid "Second feature"
+msgstr "Druga prednost"
+
+msgid "Third feature"
+msgstr "Treća prednost"
+
+msgid "Hero with background image"
+msgstr "Hero sa slikom pozadine"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Naslovnica preko cijele širine za vrh stranice. Odaberite sliku pozadine i "
+"za ovu stranicu uključite „Prozirno zaglavlje preko sadržaja”."
+
+msgid "A clear headline that says what you do"
+msgstr "Jasan naslov koji kaže što radite"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Jedna ili dvije rečenice koje objašnjavaju za koga je i zašto je važno."
+
+msgid "Get started"
+msgstr "Započnite"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Veliki naslov, kratki tekst i dva gumba."
+
+msgid "Learn more"
+msgstr "Saznajte više"
+
+msgid "Search results for: %s"
+msgstr "Rezultati pretraživanja za: %s"
+
+msgid "Sidebar"
+msgstr "Bočna traka"
+
+msgid "Nothing found"
+msgstr "Ništa nije pronađeno"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr ""
+"Ništa ne odgovara vašem pretraživanju. Pokušajte s drugim ključnim riječima."
+
+msgid "There is nothing here yet."
+msgstr "Ovdje još nema ničega."
+
+msgid "Page"
+msgstr "Stranica"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Nastavi čitati<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Izbornik podnožja"
+
+msgid "Search"
+msgstr "Traži"
+
+msgid "Primary menu"
+msgstr "Glavni izbornik"
+
+msgid "Menu"
+msgstr "Izbornik"

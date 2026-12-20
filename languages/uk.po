@@ -1,0 +1,487 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Сторінку не знайдено"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "За цією адресою нічого не знайдено. Спробуйте скористатися пошуком."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s коментар"
+msgstr[1] "%s коментарі"
+msgstr[2] "%s коментарів"
+
+msgid "Comments are closed."
+msgstr "Коментарі закрито."
+
+msgid "Skip to content"
+msgstr "Перейти до вмісту"
+
+msgid "Soft"
+msgstr "М’який"
+
+msgid "Card"
+msgstr "Картка"
+
+msgid "Boxed"
+msgstr "У рамці"
+
+msgid "Soft corners"
+msgstr "Заокруглені кути"
+
+msgid "Underlined links"
+msgstr "Підкреслені посилання"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Ширина логотипа (px, 0 = автоматично)"
+
+msgid "Show the site title next to the logo"
+msgstr "Показувати назву сайту поруч із логотипом"
+
+msgid "Show the tagline under the site title"
+msgstr "Показувати підзаголовок під назвою сайту"
+
+msgid "Typography"
+msgstr "Типографіка"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Розміри шрифту в пікселях. Залиште 0, щоб зберегти розмір теми."
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Heading %d"
+msgstr "Заголовок %d"
+
+msgid "Heading %d on mobile"
+msgstr "Заголовок %d на мобільних"
+
+msgid "Menu weight"
+msgstr "Насиченість шрифту меню"
+
+msgid "Theme default"
+msgstr "Типове для теми"
+
+msgid "Normal"
+msgstr "Звичайна"
+
+msgid "Medium"
+msgstr "Середня"
+
+msgid "Semi-bold"
+msgstr "Напівжирна"
+
+msgid "Bold"
+msgstr "Жирна"
+
+msgid "Layout"
+msgstr "Макет"
+
+msgid "Site layout"
+msgstr "Макет сайту"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Широкий (шапка й підвал на всю ширину)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "У рамці (весь сайт у рамці по центру)"
+
+msgid "Full width (no side margins)"
+msgstr "На всю ширину (без бічних полів)"
+
+msgid "Container width (px)"
+msgstr "Ширина контейнера (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Ширина бічної колонки (px)"
+
+msgid "Content and right sidebar"
+msgstr "Вміст і права бічна колонка"
+
+msgid "Left sidebar and content"
+msgstr "Ліва бічна колонка й вміст"
+
+msgid "Content only"
+msgstr "Лише вміст"
+
+msgid "Blog, archives and search"
+msgstr "Блог, архіви та пошук"
+
+msgid "Single posts"
+msgstr "Окремі записи"
+
+msgid "Pages"
+msgstr "Сторінки"
+
+msgid "Header"
+msgstr "Шапка"
+
+msgid "Header layout"
+msgstr "Макет шапки"
+
+msgid "Logo left, menu right"
+msgstr "Логотип ліворуч, меню праворуч"
+
+msgid "Logo centered, menu below"
+msgstr "Логотип по центру, меню нижче"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Вертикальна шапка ліворуч (широкі екрани)"
+
+msgid "Vertical header width (px)"
+msgstr "Ширина вертикальної шапки (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Залишати шапку видимою під час прокручування (закріплена шапка)"
+
+msgid "Space above the header content (px)"
+msgstr "Відступ над вмістом шапки (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Відступ під вмістом шапки (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Відступ ліворуч від вмісту шапки (px, 0 = автоматично)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Відступ праворуч від вмісту шапки (px, 0 = автоматично)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr ""
+"Відступ ліворуч і праворуч від кожного посилання меню (px, 0 = автоматично)"
+
+msgid "Show a search icon in the header"
+msgstr "Показувати значок пошуку в шапці"
+
+msgid "Show the social links in the header"
+msgstr "Показувати посилання на соцмережі в шапці"
+
+msgid "Header button text (empty = no button)"
+msgstr "Текст кнопки в шапці (порожньо = без кнопки)"
+
+msgid "Header button link"
+msgstr "Посилання кнопки в шапці"
+
+msgid "Open the header button in a new tab"
+msgstr "Відкривати кнопку в шапці в новій вкладці"
+
+msgid "Customizer layout (fastest)"
+msgstr "Макет Налаштовувача (найшвидший)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Частина блочного шаблону (редагується блоками)"
+
+msgid "Build the header with"
+msgstr "Створювати шапку за допомогою"
+
+msgid "Build the footer with"
+msgstr "Створювати підвал за допомогою"
+
+msgid "Blog"
+msgstr "Блог"
+
+msgid "Columns in post lists"
+msgstr "Колонки в списках записів"
+
+msgid "1 column"
+msgstr "1 колонка"
+
+msgid "2 columns"
+msgstr "2 колонки"
+
+msgid "3 columns"
+msgstr "3 колонки"
+
+msgid "Excerpt length (words)"
+msgstr "Довжина анонса (слів)"
+
+msgid "Show the date"
+msgstr "Показувати дату"
+
+msgid "Show the author"
+msgstr "Показувати автора"
+
+msgid "Show the categories"
+msgstr "Показувати рубрики"
+
+msgid "Show an author box under single posts"
+msgstr "Показувати блок про автора під окремими записами"
+
+msgid "Show previous and next post links"
+msgstr "Показувати посилання на попередній і наступний записи"
+
+msgid "Footer"
+msgstr "Підвал"
+
+msgid "Footer widget columns"
+msgstr "Колонки віджетів у підвалі"
+
+msgid "No widget columns"
+msgstr "Без колонок віджетів"
+
+msgid "Show the social links in the footer"
+msgstr "Показувати посилання на соцмережі в підвалі"
+
+msgid "Show a back-to-top button"
+msgstr "Показувати кнопку «Нагору»"
+
+msgid "Back-to-top button position"
+msgstr "Розташування кнопки «Нагору»"
+
+msgid "Bottom right"
+msgstr "Праворуч унизу"
+
+msgid "Bottom left"
+msgstr "Ліворуч унизу"
+
+msgid "Copyright text"
+msgstr "Текст про авторські права"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Використовуйте {year} і {site_title} як заповнювачі."
+
+msgid "Social links"
+msgstr "Посилання на соцмережі"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Заповніть профілі, якими ви користуєтеся. Увімкніть їх у розділах «Шапка» та"
+" «Підвал»."
+
+msgid "Page title bar"
+msgstr "Смуга заголовка сторінки"
+
+msgid "Show a title bar under the header"
+msgstr "Показувати смугу заголовка під шапкою"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Показувати «хлібні крихти» у смузі заголовка"
+
+msgid "Text alignment"
+msgstr "Вирівнювання тексту"
+
+msgid "Left"
+msgstr "По лівому краю"
+
+msgid "Center"
+msgstr "По центру"
+
+msgid "Right"
+msgstr "По правому краю"
+
+msgid "Space above and below (px)"
+msgstr "Відступ зверху й знизу (px)"
+
+msgid "Background color"
+msgstr "Колір тла"
+
+msgid "Text color"
+msgstr "Колір тексту"
+
+msgid "Background image"
+msgstr "Зображення тла"
+
+msgid "Background"
+msgstr "Тло"
+
+msgid "Alternative background"
+msgstr "Альтернативне тло"
+
+msgid "Muted text"
+msgstr "Приглушений текст"
+
+msgid "Links and buttons"
+msgstr "Посилання та кнопки"
+
+msgid "Links and buttons on hover"
+msgstr "Посилання та кнопки під час наведення"
+
+msgid "Borders"
+msgstr "Межі"
+
+msgid "Underline links in text"
+msgstr "Підкреслювати посилання в тексті"
+
+msgid "Header background"
+msgstr "Тло шапки"
+
+msgid "Header text and site title"
+msgstr "Текст шапки та назва сайту"
+
+msgid "Menu links"
+msgstr "Посилання меню"
+
+msgid "Menu links on hover"
+msgstr "Посилання меню під час наведення"
+
+msgid "Menu link of the current page"
+msgstr "Посилання меню поточної сторінки"
+
+msgid "Submenu background"
+msgstr "Тло підменю"
+
+msgid "Button background"
+msgstr "Тло кнопки"
+
+msgid "Button text"
+msgstr "Текст кнопки"
+
+msgid "Button background on hover"
+msgstr "Тло кнопки під час наведення"
+
+msgid "Button text on hover"
+msgstr "Текст кнопки під час наведення"
+
+msgid "Empty uses the colors above."
+msgstr "Якщо порожньо, використовуються кольори вище."
+
+msgid "Email"
+msgstr "Ел. пошта"
+
+msgid "Back to top"
+msgstr "Нагору"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Next"
+msgstr "Далі"
+
+msgid "SmokyFrame settings"
+msgstr "Налаштування SmokyFrame"
+
+msgid "Default"
+msgstr "Типово"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr ""
+"Приховати заголовок (програми екранного читання його все одно прочитають)"
+
+msgid "Transparent header over the content"
+msgstr "Прозора шапка поверх вмісту"
+
+msgid "Widgets shown next to your content."
+msgstr "Віджети, що показуються поруч із вашим вмістом."
+
+msgid "Footer column %d"
+msgstr "Колонка підвалу %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Показується в підвалі. Кількість колонок задається в Налаштовувачі."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Автор:"
+
+msgid "Home"
+msgstr "Головна"
+
+msgid "Breadcrumb"
+msgstr "«Хлібні крихти»"
+
+msgid "Call to action"
+msgstr "Заклик до дії"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Коротке повідомлення з кнопкою на кольоровому тлі."
+
+msgid "Ready to talk?"
+msgstr "Готові поговорити?"
+
+msgid "Contact us"
+msgstr "Зв’яжіться з нами"
+
+msgid "Three features"
+msgstr "Три переваги"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Три колонки, у кожній заголовок і короткий текст."
+
+msgid "First feature"
+msgstr "Перша перевага"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Опишіть користь одним-двома короткими реченнями."
+
+msgid "Second feature"
+msgstr "Друга перевага"
+
+msgid "Third feature"
+msgstr "Третя перевага"
+
+msgid "Hero with background image"
+msgstr "Головний блок із фоновим зображенням"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Обкладинка на всю ширину для верхньої частини сторінки. Виберіть фонове "
+"зображення й увімкніть для цієї сторінки «Прозора шапка поверх вмісту»."
+
+msgid "A clear headline that says what you do"
+msgstr "Чіткий заголовок, який говорить, чим ви займаєтеся"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "Одне-два речення про те, для кого це і чому це важливо."
+
+msgid "Get started"
+msgstr "Почати"
+
+msgid "Hero"
+msgstr "Головний блок"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Великий заголовок, короткий текст і дві кнопки."
+
+msgid "Learn more"
+msgstr "Докладніше"
+
+msgid "Search results for: %s"
+msgstr "Результати пошуку: %s"
+
+msgid "Sidebar"
+msgstr "Бічна колонка"
+
+msgid "Nothing found"
+msgstr "Нічого не знайдено"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "За вашим запитом нічого не знайдено. Спробуйте інші ключові слова."
+
+msgid "There is nothing here yet."
+msgstr "Тут поки що нічого немає."
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "Читати далі<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Меню підвалу"
+
+msgid "Search"
+msgstr "Пошук"
+
+msgid "Primary menu"
+msgstr "Головне меню"
+
+msgid "Menu"
+msgstr "Меню"

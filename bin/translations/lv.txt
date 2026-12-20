@@ -66,7 +66,6 @@ f7be75|Izvilkuma garums (vārdi)
 a352d8|Rādīt autoru
 8e5679|Rādīt kategorijas
 18e47b|Rādīt autora lodziņu zem atsevišķiem ierakstiem
-4622a6|Rādīt kopīgošanas pogas zem atsevišķiem ierakstiem
 475d58|Rādīt saites uz iepriekšējo un nākamo ierakstu
 ded40f|Kājene
 08bd36|Logrīku kolonnas kājenē
@@ -110,7 +109,6 @@ c33d77|Apakšizvēlnes fons
 00cf17|Ja tukšs, tiek izmantotas iepriekš norādītās krāsas.
 ce8ae9|E-pasts
 7c491b|Uz augšu
-e221d5|Kopīgot:
 686db5|SmokyFrame iestatījumi
 7a1920|Noklusējums
 c6574f|Paslēpt virsrakstu (ekrāna lasītāji to joprojām nolasa)

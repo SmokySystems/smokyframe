@@ -1,0 +1,486 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: nb_NO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Siden ble ikke funnet"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Ingenting ble funnet på denne adressen. Prøv å søke i stedet."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s kommentar"
+msgstr[1] "%s kommentarer"
+
+msgid "Comments are closed."
+msgstr "Kommentarer er stengt."
+
+msgid "Skip to content"
+msgstr "Gå til innhold"
+
+msgid "Soft"
+msgstr "Myk"
+
+msgid "Card"
+msgstr "Kort"
+
+msgid "Boxed"
+msgstr "Innrammet"
+
+msgid "Soft corners"
+msgstr "Myke hjørner"
+
+msgid "Underlined links"
+msgstr "Understrekede lenker"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Logobredde (px, 0 = automatisk)"
+
+msgid "Show the site title next to the logo"
+msgstr "Vis nettstedets tittel ved siden av logoen"
+
+msgid "Show the tagline under the site title"
+msgstr "Vis undertittelen under nettstedets tittel"
+
+msgid "Typography"
+msgstr "Typografi"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Skriftstørrelser i piksler. La 0 stå for å beholde temaets størrelse."
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Heading %d"
+msgstr "Overskrift %d"
+
+msgid "Heading %d on mobile"
+msgstr "Overskrift %d på mobil"
+
+msgid "Menu weight"
+msgstr "Menyens skrifttykkelse"
+
+msgid "Theme default"
+msgstr "Temaets standard"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Medium"
+
+msgid "Semi-bold"
+msgstr "Halvfet"
+
+msgid "Bold"
+msgstr "Fet"
+
+msgid "Layout"
+msgstr "Oppsett"
+
+msgid "Site layout"
+msgstr "Nettstedets oppsett"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Bred (topptekst og bunntekst i full bredde)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Innrammet (hele nettstedet i en sentrert boks)"
+
+msgid "Full width (no side margins)"
+msgstr "Full bredde (ingen sidemarger)"
+
+msgid "Container width (px)"
+msgstr "Beholderbredde (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Sidefeltets bredde (px)"
+
+msgid "Content and right sidebar"
+msgstr "Innhold og sidefelt til høyre"
+
+msgid "Left sidebar and content"
+msgstr "Sidefelt til venstre og innhold"
+
+msgid "Content only"
+msgstr "Bare innhold"
+
+msgid "Blog, archives and search"
+msgstr "Blogg, arkiver og søk"
+
+msgid "Single posts"
+msgstr "Enkeltinnlegg"
+
+msgid "Pages"
+msgstr "Sider"
+
+msgid "Header"
+msgstr "Topptekst"
+
+msgid "Header layout"
+msgstr "Topptekstoppsett"
+
+msgid "Logo left, menu right"
+msgstr "Logo til venstre, meny til høyre"
+
+msgid "Logo centered, menu below"
+msgstr "Logo sentrert, meny under"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Vertikal topptekst til venstre (brede skjermer)"
+
+msgid "Vertical header width (px)"
+msgstr "Bredde på vertikal topptekst (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Behold topptekstens synlighet ved rulling (fast topptekst)"
+
+msgid "Space above the header content (px)"
+msgstr "Avstand over topptekstens innhold (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Avstand under topptekstens innhold (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Avstand til venstre for topptekstens innhold (px, 0 = automatisk)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Avstand til høyre for topptekstens innhold (px, 0 = automatisk)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Avstand til venstre og høyre for hver menylenke (px, 0 = automatisk)"
+
+msgid "Show a search icon in the header"
+msgstr "Vis et søkeikon i topptekst"
+
+msgid "Show the social links in the header"
+msgstr "Vis sosiale lenker i topptekst"
+
+msgid "Header button text (empty = no button)"
+msgstr "Tekst på knappen i topptekst (tom = ingen knapp)"
+
+msgid "Header button link"
+msgstr "Lenke for knappen i topptekst"
+
+msgid "Open the header button in a new tab"
+msgstr "Åpne knappen i topptekst i en ny fane"
+
+msgid "Customizer layout (fastest)"
+msgstr "Tilpasserens oppsett (raskest)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Blokkmaldel (redigeres med blokker)"
+
+msgid "Build the header with"
+msgstr "Bygg topptekst med"
+
+msgid "Build the footer with"
+msgstr "Bygg bunntekst med"
+
+msgid "Blog"
+msgstr "Blogg"
+
+msgid "Columns in post lists"
+msgstr "Kolonner i innleggslister"
+
+msgid "1 column"
+msgstr "1 kolonne"
+
+msgid "2 columns"
+msgstr "2 kolonner"
+
+msgid "3 columns"
+msgstr "3 kolonner"
+
+msgid "Excerpt length (words)"
+msgstr "Utdragets lengde (ord)"
+
+msgid "Show the date"
+msgstr "Vis datoen"
+
+msgid "Show the author"
+msgstr "Vis forfatteren"
+
+msgid "Show the categories"
+msgstr "Vis kategoriene"
+
+msgid "Show an author box under single posts"
+msgstr "Vis en forfatterboks under enkeltinnlegg"
+
+msgid "Show previous and next post links"
+msgstr "Vis lenker til forrige og neste innlegg"
+
+msgid "Footer"
+msgstr "Bunntekst"
+
+msgid "Footer widget columns"
+msgstr "Widgetkolonner i bunnteksten"
+
+msgid "No widget columns"
+msgstr "Ingen widgetkolonner"
+
+msgid "Show the social links in the footer"
+msgstr "Vis sosiale lenker i bunnteksten"
+
+msgid "Show a back-to-top button"
+msgstr "Vis en knapp for å gå til toppen"
+
+msgid "Back-to-top button position"
+msgstr "Plassering av knappen for å gå til toppen"
+
+msgid "Bottom right"
+msgstr "Nederst til høyre"
+
+msgid "Bottom left"
+msgstr "Nederst til venstre"
+
+msgid "Copyright text"
+msgstr "Opphavsrettstekst"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Bruk {year} og {site_title} som plassholdere."
+
+msgid "Social links"
+msgstr "Sosiale lenker"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"Fyll inn profilene du bruker. Slå dem på i delene Topptekst og Bunntekst."
+
+msgid "Page title bar"
+msgstr "Sidens tittellinje"
+
+msgid "Show a title bar under the header"
+msgstr "Vis en tittellinje under topptekst"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Vis brødsmulesti i tittellinjen"
+
+msgid "Text alignment"
+msgstr "Tekstjustering"
+
+msgid "Left"
+msgstr "Venstre"
+
+msgid "Center"
+msgstr "Sentrert"
+
+msgid "Right"
+msgstr "Høyre"
+
+msgid "Space above and below (px)"
+msgstr "Avstand over og under (px)"
+
+msgid "Background color"
+msgstr "Bakgrunnsfarge"
+
+msgid "Text color"
+msgstr "Tekstfarge"
+
+msgid "Background image"
+msgstr "Bakgrunnsbilde"
+
+msgid "Background"
+msgstr "Bakgrunn"
+
+msgid "Alternative background"
+msgstr "Alternativ bakgrunn"
+
+msgid "Muted text"
+msgstr "Dempet tekst"
+
+msgid "Links and buttons"
+msgstr "Lenker og knapper"
+
+msgid "Links and buttons on hover"
+msgstr "Lenker og knapper ved hovring"
+
+msgid "Borders"
+msgstr "Kantlinjer"
+
+msgid "Underline links in text"
+msgstr "Understrek lenker i tekst"
+
+msgid "Header background"
+msgstr "Topptekstens bakgrunn"
+
+msgid "Header text and site title"
+msgstr "Topptekstens tekst og nettstedets tittel"
+
+msgid "Menu links"
+msgstr "Menylenker"
+
+msgid "Menu links on hover"
+msgstr "Menylenker ved hovring"
+
+msgid "Menu link of the current page"
+msgstr "Menylenke for gjeldende side"
+
+msgid "Submenu background"
+msgstr "Undermenyens bakgrunn"
+
+msgid "Button background"
+msgstr "Knappens bakgrunn"
+
+msgid "Button text"
+msgstr "Knappens tekst"
+
+msgid "Button background on hover"
+msgstr "Knappens bakgrunn ved hovring"
+
+msgid "Button text on hover"
+msgstr "Knappens tekst ved hovring"
+
+msgid "Empty uses the colors above."
+msgstr "Tomt felt bruker fargene ovenfor."
+
+msgid "Email"
+msgstr "E-post"
+
+msgid "Back to top"
+msgstr "Til toppen"
+
+msgid "Previous"
+msgstr "Forrige"
+
+msgid "Next"
+msgstr "Neste"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame-innstillinger"
+
+msgid "Default"
+msgstr "Standard"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Skjul tittelen (skjermlesere leser den fortsatt)"
+
+msgid "Transparent header over the content"
+msgstr "Gjennomsiktig topptekst over innholdet"
+
+msgid "Widgets shown next to your content."
+msgstr "Widgeter som vises ved siden av innholdet ditt."
+
+msgid "Footer column %d"
+msgstr "Bunntekstkolonne %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Vises i bunnteksten. Antall kolonner angis i Tilpasseren."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Av"
+
+msgid "Home"
+msgstr "Forside"
+
+msgid "Breadcrumb"
+msgstr "Brødsmulesti"
+
+msgid "Call to action"
+msgstr "Oppfordring til handling"
+
+msgid "A short message with a button on a coloured background."
+msgstr "En kort melding med en knapp på en farget bakgrunn."
+
+msgid "Ready to talk?"
+msgstr "Klar for en prat?"
+
+msgid "Contact us"
+msgstr "Kontakt oss"
+
+msgid "Three features"
+msgstr "Tre fordeler"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Tre kolonner med en overskrift og en kort tekst i hver."
+
+msgid "First feature"
+msgstr "Første fordel"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Beskriv nytten i en eller to korte setninger."
+
+msgid "Second feature"
+msgstr "Andre fordel"
+
+msgid "Third feature"
+msgstr "Tredje fordel"
+
+msgid "Hero with background image"
+msgstr "Hero med bakgrunnsbilde"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Et omslag i full bredde for toppen av en side. Velg et bakgrunnsbilde og slå"
+" på «Gjennomsiktig topptekst over innholdet» for denne siden."
+
+msgid "A clear headline that says what you do"
+msgstr "En tydelig overskrift som sier hva du gjør"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"En eller to setninger som forklarer hvem det er for og hvorfor det betyr "
+"noe."
+
+msgid "Get started"
+msgstr "Kom i gang"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "En stor overskrift, en kort tekst og to knapper."
+
+msgid "Learn more"
+msgstr "Les mer"
+
+msgid "Search results for: %s"
+msgstr "Søkeresultater for: %s"
+
+msgid "Sidebar"
+msgstr "Sidefelt"
+
+msgid "Nothing found"
+msgstr "Ingenting funnet"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Ingenting passet med søket ditt. Prøv andre søkeord."
+
+msgid "There is nothing here yet."
+msgstr "Det er ingenting her ennå."
+
+msgid "Page"
+msgstr "Side"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Fortsett å lese<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Bunntekstmeny"
+
+msgid "Search"
+msgstr "Søk"
+
+msgid "Primary menu"
+msgstr "Hovedmeny"
+
+msgid "Menu"
+msgstr "Meny"

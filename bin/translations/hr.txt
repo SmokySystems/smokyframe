@@ -66,7 +66,6 @@ f7be75|Duljina sažetka (riječi)
 a352d8|Prikaži autora
 8e5679|Prikaži kategorije
 18e47b|Prikaži okvir o autoru ispod pojedinačnih članaka
-4622a6|Prikaži gumbe za dijeljenje ispod pojedinačnih članaka
 475d58|Prikaži poveznice na prethodni i sljedeći članak
 ded40f|Podnožje
 08bd36|Stupci widgeta u podnožju
@@ -110,7 +109,6 @@ c33d77|Pozadina podizbornika
 00cf17|Ako je prazno, koriste se gornje boje.
 ce8ae9|E-pošta
 7c491b|Na vrh
-e221d5|Podijeli:
 686db5|Postavke teme SmokyFrame
 7a1920|Zadano
 c6574f|Sakrij naslov (čitači zaslona ga i dalje čitaju)

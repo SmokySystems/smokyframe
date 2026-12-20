@@ -1,0 +1,484 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: he_IL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "הדף לא נמצא"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "לא נמצא דבר בכתובת זו. נסו לחפש במקום זאת."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "תגובה %s"
+msgstr[1] "%s תגובות"
+
+msgid "Comments are closed."
+msgstr "התגובות סגורות."
+
+msgid "Skip to content"
+msgstr "דלג לתוכן"
+
+msgid "Soft"
+msgstr "רך"
+
+msgid "Card"
+msgstr "כרטיס"
+
+msgid "Boxed"
+msgstr "במסגרת"
+
+msgid "Soft corners"
+msgstr "פינות רכות"
+
+msgid "Underlined links"
+msgstr "קישורים עם קו תחתון"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "רוחב הלוגו (px, 0 = אוטומטי)"
+
+msgid "Show the site title next to the logo"
+msgstr "הצג את שם האתר ליד הלוגו"
+
+msgid "Show the tagline under the site title"
+msgstr "הצג את הסלוגן מתחת לשם האתר"
+
+msgid "Typography"
+msgstr "טיפוגרפיה"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "גדלי גופן בפיקסלים. השאירו 0 כדי לשמור על גודל ערכת העיצוב."
+
+msgid "Text"
+msgstr "טקסט"
+
+msgid "Heading %d"
+msgstr "כותרת %d"
+
+msgid "Heading %d on mobile"
+msgstr "כותרת %d בנייד"
+
+msgid "Menu weight"
+msgstr "עובי הגופן בתפריט"
+
+msgid "Theme default"
+msgstr "ברירת המחדל של ערכת העיצוב"
+
+msgid "Normal"
+msgstr "רגיל"
+
+msgid "Medium"
+msgstr "בינוני"
+
+msgid "Semi-bold"
+msgstr "מודגש למחצה"
+
+msgid "Bold"
+msgstr "מודגש"
+
+msgid "Layout"
+msgstr "פריסה"
+
+msgid "Site layout"
+msgstr "פריסת האתר"
+
+msgid "Wide (full-width header and footer)"
+msgstr "רחב (כותרת עליונה ותחתונה ברוחב מלא)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "במסגרת (כל האתר בתיבה ממורכזת)"
+
+msgid "Full width (no side margins)"
+msgstr "רוחב מלא (ללא שוליים בצדדים)"
+
+msgid "Container width (px)"
+msgstr "רוחב המכל (px)"
+
+msgid "Sidebar width (px)"
+msgstr "רוחב סרגל הצד (px)"
+
+msgid "Content and right sidebar"
+msgstr "תוכן וסרגל צד ימני"
+
+msgid "Left sidebar and content"
+msgstr "סרגל צד שמאלי ותוכן"
+
+msgid "Content only"
+msgstr "תוכן בלבד"
+
+msgid "Blog, archives and search"
+msgstr "בלוג, ארכיונים וחיפוש"
+
+msgid "Single posts"
+msgstr "פוסטים בודדים"
+
+msgid "Pages"
+msgstr "עמודים"
+
+msgid "Header"
+msgstr "כותרת עליונה"
+
+msgid "Header layout"
+msgstr "פריסת הכותרת העליונה"
+
+msgid "Logo left, menu right"
+msgstr "לוגו משמאל, תפריט מימין"
+
+msgid "Logo centered, menu below"
+msgstr "לוגו במרכז, תפריט מתחת"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "כותרת עליונה אנכית בצד שמאל (מסכים רחבים)"
+
+msgid "Vertical header width (px)"
+msgstr "רוחב הכותרת העליונה האנכית (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "השאר את הכותרת העליונה גלויה בגלילה (כותרת דביקה)"
+
+msgid "Space above the header content (px)"
+msgstr "רווח מעל תוכן הכותרת העליונה (px)"
+
+msgid "Space below the header content (px)"
+msgstr "רווח מתחת לתוכן הכותרת העליונה (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "רווח משמאל לתוכן הכותרת העליונה (px, 0 = אוטומטי)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "רווח מימין לתוכן הכותרת העליונה (px, 0 = אוטומטי)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "רווח משמאל ומימין לכל קישור בתפריט (px, 0 = אוטומטי)"
+
+msgid "Show a search icon in the header"
+msgstr "הצג סמל חיפוש בכותרת העליונה"
+
+msgid "Show the social links in the header"
+msgstr "הצג את הקישורים לרשתות החברתיות בכותרת העליונה"
+
+msgid "Header button text (empty = no button)"
+msgstr "טקסט הכפתור בכותרת העליונה (ריק = ללא כפתור)"
+
+msgid "Header button link"
+msgstr "קישור הכפתור בכותרת העליונה"
+
+msgid "Open the header button in a new tab"
+msgstr "פתח את הכפתור בכותרת העליונה בלשונית חדשה"
+
+msgid "Customizer layout (fastest)"
+msgstr "פריסת המתאים (המהירה ביותר)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "חלק תבנית בלוקים (עריכה באמצעות בלוקים)"
+
+msgid "Build the header with"
+msgstr "בנה את הכותרת העליונה באמצעות"
+
+msgid "Build the footer with"
+msgstr "בנה את הכותרת התחתונה באמצעות"
+
+msgid "Blog"
+msgstr "בלוג"
+
+msgid "Columns in post lists"
+msgstr "עמודות ברשימות פוסטים"
+
+msgid "1 column"
+msgstr "עמודה אחת"
+
+msgid "2 columns"
+msgstr "2 עמודות"
+
+msgid "3 columns"
+msgstr "3 עמודות"
+
+msgid "Excerpt length (words)"
+msgstr "אורך התקציר (מילים)"
+
+msgid "Show the date"
+msgstr "הצג את התאריך"
+
+msgid "Show the author"
+msgstr "הצג את הכותב"
+
+msgid "Show the categories"
+msgstr "הצג את הקטגוריות"
+
+msgid "Show an author box under single posts"
+msgstr "הצג תיבת כותב מתחת לפוסטים בודדים"
+
+msgid "Show previous and next post links"
+msgstr "הצג קישורים לפוסט הקודם והבא"
+
+msgid "Footer"
+msgstr "כותרת תחתונה"
+
+msgid "Footer widget columns"
+msgstr "עמודות ווידג׳טים בכותרת התחתונה"
+
+msgid "No widget columns"
+msgstr "ללא עמודות ווידג׳טים"
+
+msgid "Show the social links in the footer"
+msgstr "הצג את הקישורים לרשתות החברתיות בכותרת התחתונה"
+
+msgid "Show a back-to-top button"
+msgstr "הצג כפתור חזרה למעלה"
+
+msgid "Back-to-top button position"
+msgstr "מיקום כפתור החזרה למעלה"
+
+msgid "Bottom right"
+msgstr "למטה מימין"
+
+msgid "Bottom left"
+msgstr "למטה משמאל"
+
+msgid "Copyright text"
+msgstr "טקסט זכויות יוצרים"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "השתמשו ב-{year} וב-{site_title} כמציני מקום."
+
+msgid "Social links"
+msgstr "קישורים לרשתות חברתיות"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr ""
+"מלאו את הפרופילים שאתם משתמשים בהם. הפעילו אותם בחלקים כותרת עליונה וכותרת "
+"תחתונה."
+
+msgid "Page title bar"
+msgstr "שורת כותרת העמוד"
+
+msgid "Show a title bar under the header"
+msgstr "הצג שורת כותרת מתחת לכותרת העליונה"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "הצג שביל ניווט בשורת הכותרת"
+
+msgid "Text alignment"
+msgstr "יישור טקסט"
+
+msgid "Left"
+msgstr "שמאל"
+
+msgid "Center"
+msgstr "מרכז"
+
+msgid "Right"
+msgstr "ימין"
+
+msgid "Space above and below (px)"
+msgstr "רווח מעל ומתחת (px)"
+
+msgid "Background color"
+msgstr "צבע רקע"
+
+msgid "Text color"
+msgstr "צבע טקסט"
+
+msgid "Background image"
+msgstr "תמונת רקע"
+
+msgid "Background"
+msgstr "רקע"
+
+msgid "Alternative background"
+msgstr "רקע חלופי"
+
+msgid "Muted text"
+msgstr "טקסט עמום"
+
+msgid "Links and buttons"
+msgstr "קישורים וכפתורים"
+
+msgid "Links and buttons on hover"
+msgstr "קישורים וכפתורים במעבר עכבר"
+
+msgid "Borders"
+msgstr "גבולות"
+
+msgid "Underline links in text"
+msgstr "הוסף קו תחתון לקישורים בטקסט"
+
+msgid "Header background"
+msgstr "רקע הכותרת העליונה"
+
+msgid "Header text and site title"
+msgstr "טקסט הכותרת העליונה ושם האתר"
+
+msgid "Menu links"
+msgstr "קישורי תפריט"
+
+msgid "Menu links on hover"
+msgstr "קישורי תפריט במעבר עכבר"
+
+msgid "Menu link of the current page"
+msgstr "קישור התפריט של העמוד הנוכחי"
+
+msgid "Submenu background"
+msgstr "רקע תפריט המשנה"
+
+msgid "Button background"
+msgstr "רקע הכפתור"
+
+msgid "Button text"
+msgstr "טקסט הכפתור"
+
+msgid "Button background on hover"
+msgstr "רקע הכפתור במעבר עכבר"
+
+msgid "Button text on hover"
+msgstr "טקסט הכפתור במעבר עכבר"
+
+msgid "Empty uses the colors above."
+msgstr "אם השדה ריק, ייעשה שימוש בצבעים שלמעלה."
+
+msgid "Email"
+msgstr "אימייל"
+
+msgid "Back to top"
+msgstr "חזרה למעלה"
+
+msgid "Previous"
+msgstr "הקודם"
+
+msgid "Next"
+msgstr "הבא"
+
+msgid "SmokyFrame settings"
+msgstr "הגדרות SmokyFrame"
+
+msgid "Default"
+msgstr "ברירת מחדל"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "הסתר את הכותרת (קוראי מסך עדיין יקראו אותה)"
+
+msgid "Transparent header over the content"
+msgstr "כותרת עליונה שקופה מעל התוכן"
+
+msgid "Widgets shown next to your content."
+msgstr "ווידג׳טים שמוצגים לצד התוכן שלכם."
+
+msgid "Footer column %d"
+msgstr "עמודת כותרת תחתונה %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "מוצג בכותרת התחתונה. מספר העמודות נקבע במתאים."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "מאת"
+
+msgid "Home"
+msgstr "דף הבית"
+
+msgid "Breadcrumb"
+msgstr "שביל ניווט"
+
+msgid "Call to action"
+msgstr "קריאה לפעולה"
+
+msgid "A short message with a button on a coloured background."
+msgstr "הודעה קצרה עם כפתור על רקע צבעוני."
+
+msgid "Ready to talk?"
+msgstr "מוכנים לשוחח?"
+
+msgid "Contact us"
+msgstr "צרו קשר"
+
+msgid "Three features"
+msgstr "שלושה יתרונות"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "שלוש עמודות, בכל אחת כותרת וטקסט קצר."
+
+msgid "First feature"
+msgstr "יתרון ראשון"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "תארו את התועלת במשפט או שניים קצרים."
+
+msgid "Second feature"
+msgstr "יתרון שני"
+
+msgid "Third feature"
+msgstr "יתרון שלישי"
+
+msgid "Hero with background image"
+msgstr "אזור גיבור עם תמונת רקע"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"כיסוי ברוחב מלא לראש העמוד. בחרו תמונת רקע והפעילו את “כותרת עליונה שקופה "
+"מעל התוכן” בעמוד זה."
+
+msgid "A clear headline that says what you do"
+msgstr "כותרת ברורה שאומרת מה אתם עושים"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "משפט או שניים שמסבירים למי זה מיועד ולמה זה חשוב."
+
+msgid "Get started"
+msgstr "בואו נתחיל"
+
+msgid "Hero"
+msgstr "אזור גיבור"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "כותרת גדולה, טקסט קצר ושני כפתורים."
+
+msgid "Learn more"
+msgstr "למידע נוסף"
+
+msgid "Search results for: %s"
+msgstr "תוצאות חיפוש עבור: %s"
+
+msgid "Sidebar"
+msgstr "סרגל צד"
+
+msgid "Nothing found"
+msgstr "לא נמצא דבר"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "שום דבר לא תאם לחיפוש שלכם. נסו מילות מפתח אחרות."
+
+msgid "There is nothing here yet."
+msgstr "עדיין אין כאן דבר."
+
+msgid "Page"
+msgstr "עמוד"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "המשך קריאה<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "תפריט הכותרת התחתונה"
+
+msgid "Search"
+msgstr "חיפוש"
+
+msgid "Primary menu"
+msgstr "תפריט ראשי"
+
+msgid "Menu"
+msgstr "תפריט"

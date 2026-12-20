@@ -1,0 +1,486 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "الصفحة غير موجودة"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "لم يتم العثور على أي شيء في هذا العنوان. جرّب البحث بدلاً من ذلك."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "لا تعليقات"
+msgstr[1] "تعليق واحد"
+msgstr[2] "تعليقان"
+msgstr[3] "%s تعليقات"
+msgstr[4] "%s تعليقًا"
+msgstr[5] "%s تعليق"
+
+msgid "Comments are closed."
+msgstr "التعليقات مغلقة."
+
+msgid "Skip to content"
+msgstr "انتقل إلى المحتوى"
+
+msgid "Soft"
+msgstr "ناعم"
+
+msgid "Card"
+msgstr "بطاقة"
+
+msgid "Boxed"
+msgstr "بإطار"
+
+msgid "Soft corners"
+msgstr "زوايا ناعمة"
+
+msgid "Underlined links"
+msgstr "روابط تحتها خط"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "عرض الشعار (بكسل، 0 = تلقائي)"
+
+msgid "Show the site title next to the logo"
+msgstr "إظهار عنوان الموقع بجانب الشعار"
+
+msgid "Show the tagline under the site title"
+msgstr "إظهار الوصف المختصر تحت عنوان الموقع"
+
+msgid "Typography"
+msgstr "الخطوط"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "أحجام الخطوط بالبكسل. اترك 0 للإبقاء على حجم القالب."
+
+msgid "Text"
+msgstr "النص"
+
+msgid "Heading %d"
+msgstr "العنوان %d"
+
+msgid "Heading %d on mobile"
+msgstr "العنوان %d على الجوال"
+
+msgid "Menu weight"
+msgstr "سُمك خط القائمة"
+
+msgid "Theme default"
+msgstr "افتراضي القالب"
+
+msgid "Normal"
+msgstr "عادي"
+
+msgid "Medium"
+msgstr "متوسط"
+
+msgid "Semi-bold"
+msgstr "شبه عريض"
+
+msgid "Bold"
+msgstr "عريض"
+
+msgid "Layout"
+msgstr "التخطيط"
+
+msgid "Site layout"
+msgstr "تخطيط الموقع"
+
+msgid "Wide (full-width header and footer)"
+msgstr "عريض (ترويسة وتذييل بعرض كامل)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "بإطار (الموقع كله في صندوق متوسّط)"
+
+msgid "Full width (no side margins)"
+msgstr "عرض كامل (بلا هوامش جانبية)"
+
+msgid "Container width (px)"
+msgstr "عرض الحاوية (بكسل)"
+
+msgid "Sidebar width (px)"
+msgstr "عرض الشريط الجانبي (بكسل)"
+
+msgid "Content and right sidebar"
+msgstr "المحتوى وشريط جانبي أيمن"
+
+msgid "Left sidebar and content"
+msgstr "شريط جانبي أيسر والمحتوى"
+
+msgid "Content only"
+msgstr "المحتوى فقط"
+
+msgid "Blog, archives and search"
+msgstr "المدونة والأرشيف والبحث"
+
+msgid "Single posts"
+msgstr "المقالات المفردة"
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "Header"
+msgstr "الترويسة"
+
+msgid "Header layout"
+msgstr "تخطيط الترويسة"
+
+msgid "Logo left, menu right"
+msgstr "الشعار يسارًا والقائمة يمينًا"
+
+msgid "Logo centered, menu below"
+msgstr "الشعار في الوسط والقائمة تحته"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "ترويسة عمودية على اليسار (الشاشات العريضة)"
+
+msgid "Vertical header width (px)"
+msgstr "عرض الترويسة العمودية (بكسل)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "إبقاء الترويسة ظاهرة أثناء التمرير (ترويسة ثابتة)"
+
+msgid "Space above the header content (px)"
+msgstr "مسافة فوق محتوى الترويسة (بكسل)"
+
+msgid "Space below the header content (px)"
+msgstr "مسافة تحت محتوى الترويسة (بكسل)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "مسافة على يسار محتوى الترويسة (بكسل، 0 = تلقائي)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "مسافة على يمين محتوى الترويسة (بكسل، 0 = تلقائي)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "مسافة على يسار ويمين كل رابط في القائمة (بكسل، 0 = تلقائي)"
+
+msgid "Show a search icon in the header"
+msgstr "إظهار أيقونة بحث في الترويسة"
+
+msgid "Show the social links in the header"
+msgstr "إظهار روابط التواصل الاجتماعي في الترويسة"
+
+msgid "Header button text (empty = no button)"
+msgstr "نص زر الترويسة (فارغ = بدون زر)"
+
+msgid "Header button link"
+msgstr "رابط زر الترويسة"
+
+msgid "Open the header button in a new tab"
+msgstr "فتح زر الترويسة في علامة تبويب جديدة"
+
+msgid "Customizer layout (fastest)"
+msgstr "تخطيط المخصّص (الأسرع)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "جزء قالب كتل (يُحرَّر بالكتل)"
+
+msgid "Build the header with"
+msgstr "بناء الترويسة باستخدام"
+
+msgid "Build the footer with"
+msgstr "بناء التذييل باستخدام"
+
+msgid "Blog"
+msgstr "المدونة"
+
+msgid "Columns in post lists"
+msgstr "الأعمدة في قوائم المقالات"
+
+msgid "1 column"
+msgstr "عمود واحد"
+
+msgid "2 columns"
+msgstr "عمودان"
+
+msgid "3 columns"
+msgstr "3 أعمدة"
+
+msgid "Excerpt length (words)"
+msgstr "طول المقتطف (كلمات)"
+
+msgid "Show the date"
+msgstr "إظهار التاريخ"
+
+msgid "Show the author"
+msgstr "إظهار الكاتب"
+
+msgid "Show the categories"
+msgstr "إظهار التصنيفات"
+
+msgid "Show an author box under single posts"
+msgstr "إظهار مربع الكاتب تحت المقالات المفردة"
+
+msgid "Show previous and next post links"
+msgstr "إظهار رابطي المقال السابق والتالي"
+
+msgid "Footer"
+msgstr "التذييل"
+
+msgid "Footer widget columns"
+msgstr "أعمدة الودجات في التذييل"
+
+msgid "No widget columns"
+msgstr "بلا أعمدة ودجات"
+
+msgid "Show the social links in the footer"
+msgstr "إظهار روابط التواصل الاجتماعي في التذييل"
+
+msgid "Show a back-to-top button"
+msgstr "إظهار زر العودة للأعلى"
+
+msgid "Back-to-top button position"
+msgstr "موضع زر العودة للأعلى"
+
+msgid "Bottom right"
+msgstr "أسفل اليمين"
+
+msgid "Bottom left"
+msgstr "أسفل اليسار"
+
+msgid "Copyright text"
+msgstr "نص حقوق النشر"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "استخدم {year} و{site_title} كعناصر نائبة."
+
+msgid "Social links"
+msgstr "روابط التواصل الاجتماعي"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr "املأ الحسابات التي تستخدمها. فعّلها في قسمي الترويسة والتذييل."
+
+msgid "Page title bar"
+msgstr "شريط عنوان الصفحة"
+
+msgid "Show a title bar under the header"
+msgstr "إظهار شريط عنوان تحت الترويسة"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "إظهار مسار التنقل في شريط العنوان"
+
+msgid "Text alignment"
+msgstr "محاذاة النص"
+
+msgid "Left"
+msgstr "يسار"
+
+msgid "Center"
+msgstr "وسط"
+
+msgid "Right"
+msgstr "يمين"
+
+msgid "Space above and below (px)"
+msgstr "مسافة فوق وتحت (بكسل)"
+
+msgid "Background color"
+msgstr "لون الخلفية"
+
+msgid "Text color"
+msgstr "لون النص"
+
+msgid "Background image"
+msgstr "صورة الخلفية"
+
+msgid "Background"
+msgstr "الخلفية"
+
+msgid "Alternative background"
+msgstr "خلفية بديلة"
+
+msgid "Muted text"
+msgstr "نص باهت"
+
+msgid "Links and buttons"
+msgstr "الروابط والأزرار"
+
+msgid "Links and buttons on hover"
+msgstr "الروابط والأزرار عند التمرير"
+
+msgid "Borders"
+msgstr "الحدود"
+
+msgid "Underline links in text"
+msgstr "وضع خط تحت الروابط في النص"
+
+msgid "Header background"
+msgstr "خلفية الترويسة"
+
+msgid "Header text and site title"
+msgstr "نص الترويسة وعنوان الموقع"
+
+msgid "Menu links"
+msgstr "روابط القائمة"
+
+msgid "Menu links on hover"
+msgstr "روابط القائمة عند التمرير"
+
+msgid "Menu link of the current page"
+msgstr "رابط القائمة للصفحة الحالية"
+
+msgid "Submenu background"
+msgstr "خلفية القائمة الفرعية"
+
+msgid "Button background"
+msgstr "خلفية الزر"
+
+msgid "Button text"
+msgstr "نص الزر"
+
+msgid "Button background on hover"
+msgstr "خلفية الزر عند التمرير"
+
+msgid "Button text on hover"
+msgstr "نص الزر عند التمرير"
+
+msgid "Empty uses the colors above."
+msgstr "إذا تُرك فارغًا فسيتم استخدام الألوان أعلاه."
+
+msgid "Email"
+msgstr "البريد الإلكتروني"
+
+msgid "Back to top"
+msgstr "العودة للأعلى"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "SmokyFrame settings"
+msgstr "إعدادات SmokyFrame"
+
+msgid "Default"
+msgstr "الافتراضي"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "إخفاء العنوان (ما زالت قارئات الشاشة تقرؤه)"
+
+msgid "Transparent header over the content"
+msgstr "ترويسة شفافة فوق المحتوى"
+
+msgid "Widgets shown next to your content."
+msgstr "ودجات تظهر بجانب المحتوى."
+
+msgid "Footer column %d"
+msgstr "عمود التذييل %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "يظهر في التذييل. يُحدَّد عدد الأعمدة في المخصّص."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "بواسطة"
+
+msgid "Home"
+msgstr "الرئيسية"
+
+msgid "Breadcrumb"
+msgstr "مسار التنقل"
+
+msgid "Call to action"
+msgstr "دعوة لاتخاذ إجراء"
+
+msgid "A short message with a button on a coloured background."
+msgstr "رسالة قصيرة مع زر على خلفية ملوّنة."
+
+msgid "Ready to talk?"
+msgstr "هل أنت مستعد للتحدث؟"
+
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+msgid "Three features"
+msgstr "ثلاث مزايا"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "ثلاثة أعمدة، في كل منها عنوان ونص قصير."
+
+msgid "First feature"
+msgstr "الميزة الأولى"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "صف الفائدة في جملة أو جملتين قصيرتين."
+
+msgid "Second feature"
+msgstr "الميزة الثانية"
+
+msgid "Third feature"
+msgstr "الميزة الثالثة"
+
+msgid "Hero with background image"
+msgstr "قسم رئيسي مع صورة خلفية"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"غلاف بعرض كامل لأعلى الصفحة. اختر صورة خلفية وفعّل «ترويسة شفافة فوق "
+"المحتوى» لهذه الصفحة."
+
+msgid "A clear headline that says what you do"
+msgstr "عنوان واضح يوضح ما تقدمه"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "جملة أو جملتان توضحان لمن هو وما أهميته."
+
+msgid "Get started"
+msgstr "ابدأ الآن"
+
+msgid "Hero"
+msgstr "قسم رئيسي"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "عنوان كبير ونص قصير وزران."
+
+msgid "Learn more"
+msgstr "اعرف المزيد"
+
+msgid "Search results for: %s"
+msgstr "نتائج البحث عن: %s"
+
+msgid "Sidebar"
+msgstr "الشريط الجانبي"
+
+msgid "Nothing found"
+msgstr "لم يتم العثور على شيء"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "لا شيء يطابق بحثك. جرّب كلمات مفتاحية مختلفة."
+
+msgid "There is nothing here yet."
+msgstr "لا يوجد شيء هنا بعد."
+
+msgid "Page"
+msgstr "الصفحة"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "متابعة القراءة<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "قائمة التذييل"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Primary menu"
+msgstr "القائمة الرئيسية"
+
+msgid "Menu"
+msgstr "القائمة"

@@ -57,6 +57,18 @@
 	box-shadow: 0 8px 24px rgb(0 0 0 / 12%);
 }
 
+/* Small screens: the form spans the header, so none of it is outside the screen. */
+@media (max-width: 600px) {
+	.header-search {
+		position: static;
+	}
+
+	.header-search__form {
+		inset-inline: 0;
+		min-width: 0;
+	}
+}
+
 .header-search__form .search-form {
 	display: flex;
 	gap: 0.5rem;
@@ -234,30 +246,4 @@
 		position: static;
 		box-shadow: none;
 	}
-}
-
-.st-share {
-	display: flex;
-	flex-wrap: wrap;
-	align-items: center;
-	gap: 0.5rem;
-	margin-block: 1.5rem;
-}
-
-.st-share__label {
-	margin-inline-end: 0.25rem;
-	font-weight: 700;
-}
-
-.st-share a {
-	display: inline-flex;
-	padding: 0.5rem;
-	border: 1px solid var(--wp--preset--color--border);
-	border-radius: 4px;
-	color: inherit;
-	line-height: 0;
-}
-
-.st-share a:hover {
-	background: var(--wp--preset--color--base-alt);
 }

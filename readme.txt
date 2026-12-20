@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.1
+Stable tag: 0.4.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -31,6 +31,14 @@ SmokyFrame is built for speed, especially on mobile. Its styles are printed inli
 
 == Changelog ==
 
+= 0.4.2 =
+* Share buttons removed from the theme. A plugin can print them through the smokyframe_after_entry action.
+* Previous and next post links are printed once; the Customizer option turns them on and off.
+* The header search form stays inside the screen on small screens.
+* A search without results has one h1 only.
+* The .po source file of every translation is included.
+* The readme lists the bundled icons with license and source.
+
 = 0.4.1 =
 * New color setting in Customize > Colors: Button text on hover.
 
@@ -55,7 +63,7 @@ SmokyFrame is built for speed, especially on mobile. Its styles are printed inli
 
 = 0.3.0 =
 * New: vertical header on the left for wide screens, with its own width setting.
-* New: share buttons under single posts (plain links, no scripts).
+* New: share buttons under single posts (removed in 0.4.2).
 
 = 0.2.0 =
 * New: back-to-top button, social links (header and footer), search icon and button in the header.
@@ -97,6 +105,13 @@ SmokyFrame is built for speed, especially on mobile. Its styles are printed inli
 
 = 0.1.0 =
 * First development version.
+
+== Resources ==
+
+Icons (social, search, back-to-top, email, messaging): Feather, https://github.com/feathericons/feather, MIT License, Copyright (c) 2013-2023 Cole Bemis. Some paths are changed slightly. License text: https://github.com/feathericons/feather/blob/main/LICENSE
+The GitHub, YouTube, Facebook, Instagram and LinkedIn icons are Feather icons as well.
+Fonts and scripts: none are bundled.
+Theme screenshot and all other files: (C) SmokySystems, GNU GPL v2 or later.
 
 == Copyright ==
 

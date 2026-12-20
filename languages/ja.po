@@ -1,0 +1,479 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "ページが見つかりません"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "このアドレスには何も見つかりませんでした。代わりに検索をお試しください。"
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s件のコメント"
+
+msgid "Comments are closed."
+msgstr "コメントは受け付けていません。"
+
+msgid "Skip to content"
+msgstr "コンテンツへスキップ"
+
+msgid "Soft"
+msgstr "ソフト"
+
+msgid "Card"
+msgstr "カード"
+
+msgid "Boxed"
+msgstr "枠付き"
+
+msgid "Soft corners"
+msgstr "角を丸くする"
+
+msgid "Underlined links"
+msgstr "リンクに下線を付ける"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "ロゴの幅（px、0 = 自動）"
+
+msgid "Show the site title next to the logo"
+msgstr "ロゴの横にサイトタイトルを表示"
+
+msgid "Show the tagline under the site title"
+msgstr "サイトタイトルの下にキャッチフレーズを表示"
+
+msgid "Typography"
+msgstr "タイポグラフィ"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "フォントサイズ（ピクセル）。テーマのサイズを使うには 0 のままにしてください。"
+
+msgid "Text"
+msgstr "テキスト"
+
+msgid "Heading %d"
+msgstr "見出し %d"
+
+msgid "Heading %d on mobile"
+msgstr "モバイルでの見出し %d"
+
+msgid "Menu weight"
+msgstr "メニューの太さ"
+
+msgid "Theme default"
+msgstr "テーマの既定"
+
+msgid "Normal"
+msgstr "標準"
+
+msgid "Medium"
+msgstr "ミディアム"
+
+msgid "Semi-bold"
+msgstr "セミボールド"
+
+msgid "Bold"
+msgstr "ボールド"
+
+msgid "Layout"
+msgstr "レイアウト"
+
+msgid "Site layout"
+msgstr "サイトレイアウト"
+
+msgid "Wide (full-width header and footer)"
+msgstr "ワイド（ヘッダーとフッターを全幅に）"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "枠付き（サイト全体を中央のボックスに）"
+
+msgid "Full width (no side margins)"
+msgstr "全幅（左右の余白なし）"
+
+msgid "Container width (px)"
+msgstr "コンテナの幅（px）"
+
+msgid "Sidebar width (px)"
+msgstr "サイドバーの幅（px）"
+
+msgid "Content and right sidebar"
+msgstr "コンテンツと右サイドバー"
+
+msgid "Left sidebar and content"
+msgstr "左サイドバーとコンテンツ"
+
+msgid "Content only"
+msgstr "コンテンツのみ"
+
+msgid "Blog, archives and search"
+msgstr "ブログ、アーカイブ、検索"
+
+msgid "Single posts"
+msgstr "個別投稿"
+
+msgid "Pages"
+msgstr "固定ページ"
+
+msgid "Header"
+msgstr "ヘッダー"
+
+msgid "Header layout"
+msgstr "ヘッダーのレイアウト"
+
+msgid "Logo left, menu right"
+msgstr "ロゴを左、メニューを右"
+
+msgid "Logo centered, menu below"
+msgstr "ロゴを中央、メニューを下"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "左側の縦型ヘッダー（広い画面）"
+
+msgid "Vertical header width (px)"
+msgstr "縦型ヘッダーの幅（px）"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "スクロール中もヘッダーを表示する（固定ヘッダー）"
+
+msgid "Space above the header content (px)"
+msgstr "ヘッダー内容の上の余白（px）"
+
+msgid "Space below the header content (px)"
+msgstr "ヘッダー内容の下の余白（px）"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "ヘッダー内容の左の余白（px、0 = 自動）"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "ヘッダー内容の右の余白（px、0 = 自動）"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "各メニューリンクの左右の余白（px、0 = 自動）"
+
+msgid "Show a search icon in the header"
+msgstr "ヘッダーに検索アイコンを表示"
+
+msgid "Show the social links in the header"
+msgstr "ヘッダーにソーシャルリンクを表示"
+
+msgid "Header button text (empty = no button)"
+msgstr "ヘッダーボタンのテキスト（空 = ボタンなし）"
+
+msgid "Header button link"
+msgstr "ヘッダーボタンのリンク"
+
+msgid "Open the header button in a new tab"
+msgstr "ヘッダーボタンを新しいタブで開く"
+
+msgid "Customizer layout (fastest)"
+msgstr "カスタマイザーのレイアウト（最速）"
+
+msgid "Block template part (edit with blocks)"
+msgstr "ブロックテンプレートパーツ（ブロックで編集）"
+
+msgid "Build the header with"
+msgstr "ヘッダーの作成方法"
+
+msgid "Build the footer with"
+msgstr "フッターの作成方法"
+
+msgid "Blog"
+msgstr "ブログ"
+
+msgid "Columns in post lists"
+msgstr "投稿一覧の列数"
+
+msgid "1 column"
+msgstr "1列"
+
+msgid "2 columns"
+msgstr "2列"
+
+msgid "3 columns"
+msgstr "3列"
+
+msgid "Excerpt length (words)"
+msgstr "抜粋の長さ（語数）"
+
+msgid "Show the date"
+msgstr "日付を表示"
+
+msgid "Show the author"
+msgstr "投稿者を表示"
+
+msgid "Show the categories"
+msgstr "カテゴリーを表示"
+
+msgid "Show an author box under single posts"
+msgstr "個別投稿の下に投稿者ボックスを表示"
+
+msgid "Show previous and next post links"
+msgstr "前後の投稿へのリンクを表示"
+
+msgid "Footer"
+msgstr "フッター"
+
+msgid "Footer widget columns"
+msgstr "フッターのウィジェット列"
+
+msgid "No widget columns"
+msgstr "ウィジェット列なし"
+
+msgid "Show the social links in the footer"
+msgstr "フッターにソーシャルリンクを表示"
+
+msgid "Show a back-to-top button"
+msgstr "ページ上部へ戻るボタンを表示"
+
+msgid "Back-to-top button position"
+msgstr "ページ上部へ戻るボタンの位置"
+
+msgid "Bottom right"
+msgstr "右下"
+
+msgid "Bottom left"
+msgstr "左下"
+
+msgid "Copyright text"
+msgstr "著作権テキスト"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "プレースホルダーとして {year} と {site_title} を使えます。"
+
+msgid "Social links"
+msgstr "ソーシャルリンク"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr "使っているプロフィールを入力してください。ヘッダーとフッターのセクションで有効にします。"
+
+msgid "Page title bar"
+msgstr "ページタイトルバー"
+
+msgid "Show a title bar under the header"
+msgstr "ヘッダーの下にタイトルバーを表示"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "タイトルバーにパンくずリストを表示"
+
+msgid "Text alignment"
+msgstr "テキストの配置"
+
+msgid "Left"
+msgstr "左"
+
+msgid "Center"
+msgstr "中央"
+
+msgid "Right"
+msgstr "右"
+
+msgid "Space above and below (px)"
+msgstr "上下の余白（px）"
+
+msgid "Background color"
+msgstr "背景色"
+
+msgid "Text color"
+msgstr "文字色"
+
+msgid "Background image"
+msgstr "背景画像"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Alternative background"
+msgstr "代替の背景"
+
+msgid "Muted text"
+msgstr "薄いテキスト"
+
+msgid "Links and buttons"
+msgstr "リンクとボタン"
+
+msgid "Links and buttons on hover"
+msgstr "ホバー時のリンクとボタン"
+
+msgid "Borders"
+msgstr "境界線"
+
+msgid "Underline links in text"
+msgstr "本文中のリンクに下線を付ける"
+
+msgid "Header background"
+msgstr "ヘッダーの背景"
+
+msgid "Header text and site title"
+msgstr "ヘッダーの文字とサイトタイトル"
+
+msgid "Menu links"
+msgstr "メニューリンク"
+
+msgid "Menu links on hover"
+msgstr "ホバー時のメニューリンク"
+
+msgid "Menu link of the current page"
+msgstr "現在のページのメニューリンク"
+
+msgid "Submenu background"
+msgstr "サブメニューの背景"
+
+msgid "Button background"
+msgstr "ボタンの背景"
+
+msgid "Button text"
+msgstr "ボタンの文字"
+
+msgid "Button background on hover"
+msgstr "ホバー時のボタンの背景"
+
+msgid "Button text on hover"
+msgstr "ホバー時のボタンの文字"
+
+msgid "Empty uses the colors above."
+msgstr "空欄の場合は上の色が使われます。"
+
+msgid "Email"
+msgstr "メール"
+
+msgid "Back to top"
+msgstr "トップへ戻る"
+
+msgid "Previous"
+msgstr "前へ"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "SmokyFrame settings"
+msgstr "SmokyFrame の設定"
+
+msgid "Default"
+msgstr "デフォルト"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "タイトルを非表示（スクリーンリーダーでは読み上げられます）"
+
+msgid "Transparent header over the content"
+msgstr "コンテンツに重なる透明ヘッダー"
+
+msgid "Widgets shown next to your content."
+msgstr "コンテンツの横に表示されるウィジェット。"
+
+msgid "Footer column %d"
+msgstr "フッター列 %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "フッターに表示されます。列数はカスタマイザーで設定します。"
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "投稿者:"
+
+msgid "Home"
+msgstr "ホーム"
+
+msgid "Breadcrumb"
+msgstr "パンくずリスト"
+
+msgid "Call to action"
+msgstr "行動喚起"
+
+msgid "A short message with a button on a coloured background."
+msgstr "色付きの背景にボタンを置いた短いメッセージ。"
+
+msgid "Ready to talk?"
+msgstr "お気軽にご相談ください"
+
+msgid "Contact us"
+msgstr "お問い合わせ"
+
+msgid "Three features"
+msgstr "3つの特長"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "見出しと短い文章を持つ3つの列。"
+
+msgid "First feature"
+msgstr "特長1"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "メリットを1〜2文で簡潔に説明してください。"
+
+msgid "Second feature"
+msgstr "特長2"
+
+msgid "Third feature"
+msgstr "特長3"
+
+msgid "Hero with background image"
+msgstr "背景画像付きヒーロー"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr "ページ上部用の全幅カバー。背景画像を選び、このページで「コンテンツに重なる透明ヘッダー」をオンにしてください。"
+
+msgid "A clear headline that says what you do"
+msgstr "何をしているかが伝わる明確な見出し"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr "誰のためのもので、なぜ重要なのかを1〜2文で説明します。"
+
+msgid "Get started"
+msgstr "はじめる"
+
+msgid "Hero"
+msgstr "ヒーロー"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "大きな見出し、短い文章、2つのボタン。"
+
+msgid "Learn more"
+msgstr "詳しく見る"
+
+msgid "Search results for: %s"
+msgstr "「%s」の検索結果"
+
+msgid "Sidebar"
+msgstr "サイドバー"
+
+msgid "Nothing found"
+msgstr "見つかりませんでした"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "検索に一致するものはありませんでした。別のキーワードをお試しください。"
+
+msgid "There is nothing here yet."
+msgstr "ここにはまだ何もありません。"
+
+msgid "Page"
+msgstr "ページ"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr "続きを読む<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "フッターメニュー"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Primary menu"
+msgstr "メインメニュー"
+
+msgid "Menu"
+msgstr "メニュー"

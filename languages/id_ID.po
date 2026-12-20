@@ -1,0 +1,483 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: SmokyFrame\n"
+"Language: id_ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Domain: smokyframe\n"
+
+msgid "Page not found"
+msgstr "Halaman tidak ditemukan"
+
+msgid "Nothing was found at this address. Try a search instead."
+msgstr "Tidak ada yang ditemukan di alamat ini. Coba lakukan pencarian."
+
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s komentar"
+
+msgid "Comments are closed."
+msgstr "Komentar ditutup."
+
+msgid "Skip to content"
+msgstr "Langsung ke konten"
+
+msgid "Soft"
+msgstr "Lembut"
+
+msgid "Card"
+msgstr "Kartu"
+
+msgid "Boxed"
+msgstr "Berbingkai"
+
+msgid "Soft corners"
+msgstr "Sudut lembut"
+
+msgid "Underlined links"
+msgstr "Tautan bergaris bawah"
+
+msgid "Logo width (px, 0 = automatic)"
+msgstr "Lebar logo (px, 0 = otomatis)"
+
+msgid "Show the site title next to the logo"
+msgstr "Tampilkan judul situs di samping logo"
+
+msgid "Show the tagline under the site title"
+msgstr "Tampilkan tagline di bawah judul situs"
+
+msgid "Typography"
+msgstr "Tipografi"
+
+msgid "Font sizes in pixels. Leave 0 to keep the theme size."
+msgstr "Ukuran font dalam piksel. Biarkan 0 untuk memakai ukuran tema."
+
+msgid "Text"
+msgstr "Teks"
+
+msgid "Heading %d"
+msgstr "Judul %d"
+
+msgid "Heading %d on mobile"
+msgstr "Judul %d di ponsel"
+
+msgid "Menu weight"
+msgstr "Ketebalan font menu"
+
+msgid "Theme default"
+msgstr "Bawaan tema"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Medium"
+msgstr "Sedang"
+
+msgid "Semi-bold"
+msgstr "Semi tebal"
+
+msgid "Bold"
+msgstr "Tebal"
+
+msgid "Layout"
+msgstr "Tata letak"
+
+msgid "Site layout"
+msgstr "Tata letak situs"
+
+msgid "Wide (full-width header and footer)"
+msgstr "Lebar (header dan footer selebar layar)"
+
+msgid "Boxed (the whole site in a centered box)"
+msgstr "Berbingkai (seluruh situs dalam kotak di tengah)"
+
+msgid "Full width (no side margins)"
+msgstr "Lebar penuh (tanpa margin samping)"
+
+msgid "Container width (px)"
+msgstr "Lebar kontainer (px)"
+
+msgid "Sidebar width (px)"
+msgstr "Lebar sidebar (px)"
+
+msgid "Content and right sidebar"
+msgstr "Konten dan sidebar kanan"
+
+msgid "Left sidebar and content"
+msgstr "Sidebar kiri dan konten"
+
+msgid "Content only"
+msgstr "Hanya konten"
+
+msgid "Blog, archives and search"
+msgstr "Blog, arsip, dan pencarian"
+
+msgid "Single posts"
+msgstr "Tulisan tunggal"
+
+msgid "Pages"
+msgstr "Halaman"
+
+msgid "Header"
+msgstr "Header"
+
+msgid "Header layout"
+msgstr "Tata letak header"
+
+msgid "Logo left, menu right"
+msgstr "Logo di kiri, menu di kanan"
+
+msgid "Logo centered, menu below"
+msgstr "Logo di tengah, menu di bawah"
+
+msgid "Vertical header on the left (wide screens)"
+msgstr "Header vertikal di kiri (layar lebar)"
+
+msgid "Vertical header width (px)"
+msgstr "Lebar header vertikal (px)"
+
+msgid "Keep the header visible while scrolling (sticky header)"
+msgstr "Pertahankan header tetap terlihat saat menggulir (header lengket)"
+
+msgid "Space above the header content (px)"
+msgstr "Jarak di atas konten header (px)"
+
+msgid "Space below the header content (px)"
+msgstr "Jarak di bawah konten header (px)"
+
+msgid "Space left of the header content (px, 0 = automatic)"
+msgstr "Jarak di kiri konten header (px, 0 = otomatis)"
+
+msgid "Space right of the header content (px, 0 = automatic)"
+msgstr "Jarak di kanan konten header (px, 0 = otomatis)"
+
+msgid "Space left and right of each menu link (px, 0 = automatic)"
+msgstr "Jarak di kiri dan kanan setiap tautan menu (px, 0 = otomatis)"
+
+msgid "Show a search icon in the header"
+msgstr "Tampilkan ikon pencarian di header"
+
+msgid "Show the social links in the header"
+msgstr "Tampilkan tautan sosial di header"
+
+msgid "Header button text (empty = no button)"
+msgstr "Teks tombol header (kosong = tanpa tombol)"
+
+msgid "Header button link"
+msgstr "Tautan tombol header"
+
+msgid "Open the header button in a new tab"
+msgstr "Buka tombol header di tab baru"
+
+msgid "Customizer layout (fastest)"
+msgstr "Tata letak Penyesuai (tercepat)"
+
+msgid "Block template part (edit with blocks)"
+msgstr "Bagian templat blok (edit dengan blok)"
+
+msgid "Build the header with"
+msgstr "Buat header dengan"
+
+msgid "Build the footer with"
+msgstr "Buat footer dengan"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Columns in post lists"
+msgstr "Kolom pada daftar tulisan"
+
+msgid "1 column"
+msgstr "1 kolom"
+
+msgid "2 columns"
+msgstr "2 kolom"
+
+msgid "3 columns"
+msgstr "3 kolom"
+
+msgid "Excerpt length (words)"
+msgstr "Panjang kutipan (kata)"
+
+msgid "Show the date"
+msgstr "Tampilkan tanggal"
+
+msgid "Show the author"
+msgstr "Tampilkan penulis"
+
+msgid "Show the categories"
+msgstr "Tampilkan kategori"
+
+msgid "Show an author box under single posts"
+msgstr "Tampilkan kotak penulis di bawah tulisan tunggal"
+
+msgid "Show previous and next post links"
+msgstr "Tampilkan tautan tulisan sebelumnya dan berikutnya"
+
+msgid "Footer"
+msgstr "Footer"
+
+msgid "Footer widget columns"
+msgstr "Kolom widget footer"
+
+msgid "No widget columns"
+msgstr "Tanpa kolom widget"
+
+msgid "Show the social links in the footer"
+msgstr "Tampilkan tautan sosial di footer"
+
+msgid "Show a back-to-top button"
+msgstr "Tampilkan tombol kembali ke atas"
+
+msgid "Back-to-top button position"
+msgstr "Posisi tombol kembali ke atas"
+
+msgid "Bottom right"
+msgstr "Kanan bawah"
+
+msgid "Bottom left"
+msgstr "Kiri bawah"
+
+msgid "Copyright text"
+msgstr "Teks hak cipta"
+
+msgid "Use {year} and {site_title} as placeholders."
+msgstr "Gunakan {year} dan {site_title} sebagai placeholder."
+
+msgid "Social links"
+msgstr "Tautan sosial"
+
+msgid ""
+"Fill in the profiles you use. Switch them on in the Header and Footer "
+"sections."
+msgstr "Isi profil yang Anda gunakan. Aktifkan di bagian Header dan Footer."
+
+msgid "Page title bar"
+msgstr "Bilah judul halaman"
+
+msgid "Show a title bar under the header"
+msgstr "Tampilkan bilah judul di bawah header"
+
+msgid "Show breadcrumbs in the title bar"
+msgstr "Tampilkan breadcrumb di bilah judul"
+
+msgid "Text alignment"
+msgstr "Perataan teks"
+
+msgid "Left"
+msgstr "Kiri"
+
+msgid "Center"
+msgstr "Tengah"
+
+msgid "Right"
+msgstr "Kanan"
+
+msgid "Space above and below (px)"
+msgstr "Jarak di atas dan di bawah (px)"
+
+msgid "Background color"
+msgstr "Warna latar"
+
+msgid "Text color"
+msgstr "Warna teks"
+
+msgid "Background image"
+msgstr "Gambar latar"
+
+msgid "Background"
+msgstr "Latar"
+
+msgid "Alternative background"
+msgstr "Latar alternatif"
+
+msgid "Muted text"
+msgstr "Teks redup"
+
+msgid "Links and buttons"
+msgstr "Tautan dan tombol"
+
+msgid "Links and buttons on hover"
+msgstr "Tautan dan tombol saat kursor di atasnya"
+
+msgid "Borders"
+msgstr "Garis tepi"
+
+msgid "Underline links in text"
+msgstr "Garis bawahi tautan di dalam teks"
+
+msgid "Header background"
+msgstr "Latar header"
+
+msgid "Header text and site title"
+msgstr "Teks header dan judul situs"
+
+msgid "Menu links"
+msgstr "Tautan menu"
+
+msgid "Menu links on hover"
+msgstr "Tautan menu saat kursor di atasnya"
+
+msgid "Menu link of the current page"
+msgstr "Tautan menu halaman saat ini"
+
+msgid "Submenu background"
+msgstr "Latar submenu"
+
+msgid "Button background"
+msgstr "Latar tombol"
+
+msgid "Button text"
+msgstr "Teks tombol"
+
+msgid "Button background on hover"
+msgstr "Latar tombol saat kursor di atasnya"
+
+msgid "Button text on hover"
+msgstr "Teks tombol saat kursor di atasnya"
+
+msgid "Empty uses the colors above."
+msgstr "Jika kosong, warna di atas akan dipakai."
+
+msgid "Email"
+msgstr "Email"
+
+msgid "Back to top"
+msgstr "Kembali ke atas"
+
+msgid "Previous"
+msgstr "Sebelumnya"
+
+msgid "Next"
+msgstr "Berikutnya"
+
+msgid "SmokyFrame settings"
+msgstr "Pengaturan SmokyFrame"
+
+msgid "Default"
+msgstr "Bawaan"
+
+msgid "Hide the title (screen readers still read it)"
+msgstr "Sembunyikan judul (pembaca layar tetap membacanya)"
+
+msgid "Transparent header over the content"
+msgstr "Header transparan di atas konten"
+
+msgid "Widgets shown next to your content."
+msgstr "Widget yang ditampilkan di samping konten Anda."
+
+msgid "Footer column %d"
+msgstr "Kolom footer %d"
+
+msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgstr "Ditampilkan di footer. Jumlah kolom diatur di Penyesuai."
+
+msgid "SmokyFrame"
+msgstr "SmokyFrame"
+
+msgctxt "post author"
+msgid "By"
+msgstr "Oleh"
+
+msgid "Home"
+msgstr "Beranda"
+
+msgid "Breadcrumb"
+msgstr "Breadcrumb"
+
+msgid "Call to action"
+msgstr "Ajakan bertindak"
+
+msgid "A short message with a button on a coloured background."
+msgstr "Pesan singkat dengan tombol di atas latar berwarna."
+
+msgid "Ready to talk?"
+msgstr "Siap mengobrol?"
+
+msgid "Contact us"
+msgstr "Hubungi kami"
+
+msgid "Three features"
+msgstr "Tiga keunggulan"
+
+msgid "Three columns with a heading and a short text each."
+msgstr "Tiga kolom, masing-masing dengan judul dan teks singkat."
+
+msgid "First feature"
+msgstr "Keunggulan pertama"
+
+msgid "Describe the benefit in one or two short sentences."
+msgstr "Jelaskan manfaatnya dalam satu atau dua kalimat pendek."
+
+msgid "Second feature"
+msgstr "Keunggulan kedua"
+
+msgid "Third feature"
+msgstr "Keunggulan ketiga"
+
+msgid "Hero with background image"
+msgstr "Hero dengan gambar latar"
+
+msgid ""
+"A full-width cover for the top of a page. Choose a background image and turn"
+" on \"Transparent header over the content\" for this page."
+msgstr ""
+"Sampul selebar layar untuk bagian atas halaman. Pilih gambar latar dan "
+"aktifkan “Header transparan di atas konten” untuk halaman ini."
+
+msgid "A clear headline that says what you do"
+msgstr "Judul jelas yang menyatakan apa yang Anda kerjakan"
+
+msgid "One or two sentences that explain who it is for and why it matters."
+msgstr ""
+"Satu atau dua kalimat yang menjelaskan untuk siapa ini dan mengapa penting."
+
+msgid "Get started"
+msgstr "Mulai"
+
+msgid "Hero"
+msgstr "Hero"
+
+msgid "A large heading, a short text and two buttons."
+msgstr "Judul besar, teks singkat, dan dua tombol."
+
+msgid "Learn more"
+msgstr "Pelajari lebih lanjut"
+
+msgid "Search results for: %s"
+msgstr "Hasil pencarian untuk: %s"
+
+msgid "Sidebar"
+msgstr "Sidebar"
+
+msgid "Nothing found"
+msgstr "Tidak ditemukan"
+
+msgid "Nothing matched your search. Try different keywords."
+msgstr "Tidak ada yang cocok dengan pencarian Anda. Coba kata kunci lain."
+
+msgid "There is nothing here yet."
+msgstr "Belum ada apa pun di sini."
+
+msgid "Page"
+msgstr "Halaman"
+
+msgid ""
+"Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+msgstr ""
+"Lanjutkan membaca<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
+
+msgid "Footer menu"
+msgstr "Menu footer"
+
+msgid "Search"
+msgstr "Cari"
+
+msgid "Primary menu"
+msgstr "Menu utama"
+
+msgid "Menu"
+msgstr "Menu"

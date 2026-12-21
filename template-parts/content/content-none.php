@@ -8,6 +8,10 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
+
+if ( smokyframe_template( 'no-results' ) ) {
+	return;
+}
 ?>
 <section class="no-results not-found">
 	<header class="page-header">

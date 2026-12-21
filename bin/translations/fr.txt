@@ -8,75 +8,23 @@ b58273|Aller au contenu
 6d1ca8|Encadré
 787905|Coins arrondis
 b82bd6|Liens soulignés
-280022|Largeur du logo (px, 0 = automatique)
-53b919|Afficher le titre du site à côté du logo
-c22227|Afficher le slogan sous le titre du site
+4b836b|Masquer le titre du site
+425f98|Masquer le slogan du site
+d3973e|Logo Retina
+c52975|Largeur du logo
+43d7d6|Placer le logo à côté du titre
 603850|Typographie
-ab2c0c|Tailles de police en pixels. Laissez 0 pour conserver la taille du thème.
-9dffbf|Texte
-ac67fc|Titre %d
-89082e|Titre %d sur mobile
-40e8d8|Graisse du menu
-618ace|Valeur par défaut du thème
-960b44|Normal
-87f8a6|Moyen
-ae4cf6|Demi-gras
-114c30|Gras
-ebd9be|Mise en page
-266d22|Mise en page du site
-899930|Large (en-tête et pied de page pleine largeur)
-a016fc|Encadré (tout le site dans un cadre centré)
-bf3201|Pleine largeur (sans marges latérales)
-984cc2|Largeur du conteneur (px)
-bf8ab4|Largeur de la barre latérale (px)
-c2e6cf|Contenu et barre latérale à droite
-2ae9d7|Barre latérale à gauche et contenu
-5b89bf|Contenu seul
-37af42|Blog, archives et recherche
-c29dd5|Articles seuls
-453ace|Pages
-bf50d5|En-tête
-95d057|Mise en page de l’en-tête
-b05ecf|Logo à gauche, menu à droite
-f5fd86|Logo centré, menu en dessous
-81c33d|En-tête vertical à gauche (grands écrans)
-ef6936|Largeur de l’en-tête vertical (px)
-0e0cf6|Garder l’en-tête visible pendant le défilement (en-tête fixe)
-1b98ea|Espace au-dessus du contenu de l’en-tête (px)
-85bccf|Espace sous le contenu de l’en-tête (px)
-cc580f|Espace à gauche du contenu de l’en-tête (px, 0 = automatique)
-ee3bd7|Espace à droite du contenu de l’en-tête (px, 0 = automatique)
-6a4b49|Espace à gauche et à droite de chaque lien du menu (px, 0 = automatique)
-30459d|Afficher une icône de recherche dans l’en-tête
-cd8398|Afficher les liens de réseaux sociaux dans l’en-tête
-e78674|Texte du bouton de l’en-tête (vide = pas de bouton)
-b52965|Lien du bouton de l’en-tête
-6a6868|Ouvrir le bouton de l’en-tête dans un nouvel onglet
+b72a79|Gestionnaire de polices
+d4067f|Choisir une police
+f6a802|Gestionnaire de typographie
+f1206f|Configurer
 25365d|Mise en page du Personnalisateur (la plus rapide)
 345238|Partie de modèle de blocs (modifiable avec les blocs)
 724d29|Créer l’en-tête avec
 cf6dbc|Créer le pied de page avec
-be8df1|Blog
-98bfb2|Colonnes dans les listes d’articles
-9d2923|1 colonne
-fc3e36|2 colonnes
-7f6ed1|3 colonnes
-f7be75|Longueur de l’extrait (mots)
-92d824|Afficher la date
-a352d8|Afficher l’auteur
-8e5679|Afficher les catégories
-18e47b|Afficher un encadré d’auteur sous les articles
-475d58|Afficher les liens vers l’article précédent et suivant
-ded40f|Pied de page
-08bd36|Colonnes de widgets du pied de page
-2a8997|Aucune colonne de widgets
 08c1b3|Afficher les liens de réseaux sociaux dans le pied de page
-7f9a2f|Afficher un bouton de retour en haut
-936ca8|Position du bouton de retour en haut
-5968e3|En bas à droite
-b67554|En bas à gauche
 705215|Texte de copyright
-c2b5d5|Utilisez {year} et {site_title} comme espaces réservés.
+e9e94f|Utilisez %1$s, %2$s et %3$s comme espaces réservés.
 07c279|Réseaux sociaux
 f3c0f1|Renseignez les profils que vous utilisez. Activez-les dans les sections En-tête et Pied de page.
 a3b8bc|Barre de titre de la page
@@ -90,33 +38,192 @@ bf6bee|Alignement du texte
 368d9a|Couleur d’arrière-plan
 5f111a|Couleur du texte
 69ee1a|Image d’arrière-plan
-a9ded1|Arrière-plan
-9aa482|Arrière-plan alternatif
-19dc8d|Texte atténué
-02acbf|Liens et boutons
-2b32ef|Liens et boutons au survol
-e31350|Bordures
-846cfb|Souligner les liens dans le texte
-607010|Arrière-plan de l’en-tête
-c47d98|Texte de l’en-tête et titre du site
-f16e55|Liens du menu
-88ff8e|Liens du menu au survol
-62f8b3|Lien du menu de la page courante
-c33d77|Arrière-plan du sous-menu
-626ded|Arrière-plan du bouton
-111082|Texte du bouton
-5a14be|Arrière-plan du bouton au survol
-00cf17|Si vide, les couleurs ci-dessus sont utilisées.
+0db377|Général
+84a5b6|Souligner les liens
+68eec4|Toujours
+31bfb5|Au survol
+f28785|Pas au survol
+6e7b34|Jamais
+015266|Souligne les liens dans les zones de contenu principales.
+a10237|Mettre en cache le CSS dynamique
+2f2383|Met en cache le CSS généré par vos options pour améliorer les performances.
 ce8ae9|E-mail
 7c491b|Haut de page
+dd1f77|Précédent
+10ac3d|Suivant
 686db5|Réglages de SmokyFrame
 7a1920|Par défaut
+ebd9be|Mise en page
 c6574f|Masquer le titre (les lecteurs d’écran le lisent toujours)
 525a68|En-tête transparent sur le contenu
-135754|Widgets affichés à côté de votre contenu.
-3efa3f|Colonne du pied de page %d
-6eb4fb|Affiché dans le pied de page. Le nombre de colonnes se règle dans le Personnalisateur.
+42759b|Widgets affichés à droite de votre contenu.
+afddfd|Widgets affichés à gauche de votre contenu.
+81d28a|Barre supérieure
+4cddb8|Widgets affichés dans une barre au-dessus de l'en-tête.
+bf50d5|En-tête
+855c62|Widgets affichés dans l'en-tête.
+c0f1ab|Barre de pied de page
+3eb2a9|Widgets affichés dans la barre tout en bas du pied de page.
+bfb1ca|Widget de pied de page %d
+5a5499|Affiché dans le pied de page. Le nombre de zones de widgets se règle dans le Personnalisateur.
 7eddfc|SmokyFrame
+095a1b|Base
+062e23|Navigation principale
+f15c1c|Contenu
+fa0765|Widgets
+ded40f|Pied de page
+6311ae|Autre
+ac101b|Corps
+1c30ff|Titre du site
+22d6a3|Description du site
+29fcbf|Éléments du menu principal
+62df69|Sous-éléments du menu principal
+5f5f8e|Bouton du menu mobile principal
+5b3ec1|Boutons
+45f2be|Tous les titres
+57ba2a|Titre 1 (H1)
+cd91e3|Titre d’un contenu seul (H1)
+c3b08e|Titre 2 (H2)
+925c43|Titre de contenu en archive (H2)
+32363b|Titre 3 (H3)
+9c09b2|Titre 4 (H4)
+f96e30|Titre 5 (H5)
+303d98|Titre 6 (H6)
+af955a|Titres des widgets
+90589c|Personnalisé
+526d68|Réinitialiser
+49ee30|Nom
+0c9085|Identifiant
+9dae6f|Ajouter une couleur
+1063e3|Supprimer
+231040|Ordinateur
+36384a|Tablette
+87d17f|Mobile
+ef9cc4|Ajouter une police
+dd4618|Ajouter une typographie
+f7c1da|Rechercher des polices…
+3504ca|Rechercher des éléments…
+d79181|Polices système
+ae28df|Bibliothèque de polices
+a5c441|Nom de la famille de polices
+3714a2|Supprimer la famille de polices
+e428d8|Supprimer l’élément typographique
+d0e767|Saisissez un sélecteur CSS personnalisé.
+db40a5|Famille de polices
+618414|Graisse de la police
+ea91ab|Casse du texte
+766a3c|Décoration du texte
+3f428d|Style de police
+c49430|Taille de police
+1ef005|Hauteur de ligne
+81cb1a|Espacement des lettres
+3d9eb5|Marge inférieure
+3ed254|Marge inférieure des paragraphes
+960b44|Normal
+114c30|Gras
+6adf97|Aucune
+621e7b|Majuscules
+dc1ff9|Minuscules
+97a62b|Initiales en majuscules
+852721|Souligné
+1d8747|Italique
+12a8e4|Oblique
+c49484|Hériter
+d24938|Choisir l’unité
+80f7e2|Ouvrir les réglages de typographie
+c7bff5|Ouvrir les réglages de la famille de polices
+3f2453|Aucun résultat.
+a9ded1|Arrière-plan
+9dffbf|Texte
+97e7c9|Lien
+4197f0|Lien au survol
+5a6066|Lien visité
+122a05|Slogan
+37a06f|Arrière-plan au survol
+fa8f24|Texte au survol
+1a2a72|Arrière-plan actuel
+fbeb35|Texte actuel
+74c0ed|Sous-menu de navigation principale
+9ac51b|Recherche dans la navigation
+1e85f5|Fenêtre de recherche
+76bd9b|Arrière-plan de la superposition
+262eb3|Titre du contenu
+9b5b0a|Titre de l’article
+03d32d|Titre de l’article au survol
+8f75f0|Texte des métadonnées
+bbb35d|Liens des métadonnées
+4254a2|Liens des métadonnées au survol
+645024|Formulaires
+ab3990|Arrière-plan au focus
+469c4f|Texte au focus
+070554|Bordure
+10d365|Bordure au focus
+701b54|Widgets de la barre latérale
+a76301|Titre du widget
+144ce7|Widgets du pied de page
+e58c27|Retour en haut
+5d5088|Couleurs
+fa4b16|Couleurs globales
+1d92fc|Barre latérale / Contenu
+bd2118|Contenu / Barre latérale
+512b8b|Contenu (sans barre latérale)
+1f56df|Barre latérale / Contenu / Barre latérale
+38c465|Barre latérale / Barre latérale / Contenu
+ac3f43|Contenu / Barre latérale / Barre latérale
+0e7278|Conteneur
+62f5f4|Barres latérales
+be8df1|Blog
+bbd471|Pleine largeur
+09b0f4|Contenu limité
+ff46a9|Largeur du conteneur
+4cdb4e|Mise en page du contenu
+50692a|Conteneurs séparés
+5105d6|Un seul conteneur
+4084a1|Alignement du conteneur
+185ec3|Boîtes
+b5c816|Largeur de la barre supérieure
+c3ff73|Largeur interne de la barre supérieure
+406502|Alignement de la barre supérieure
+65fd6c|Préréglages d'en-tête
+222a26|Actuel
+d35b51|Classique
+bfbfcc|Navigation avant
+448839|Navigation après
+f971b0|Navigation avant - centrée
+af4d3a|Navigation après - centrée
+024a44|Navigation à gauche
+c9cf96|Largeur de l'en-tête
+9278b8|Largeur interne de l'en-tête
+c5f5ac|Alignement de l'en-tête
+7d1108|Largeur de la navigation
+b8e3d4|Largeur interne de la navigation
+a612b5|Alignement de la navigation
+f05305|Emplacement de la navigation
+38f181|Sous l'en-tête
+d7156a|Au-dessus de l'en-tête
+8047de|Flottante à droite
+a3703e|Flottante à gauche
+25d6ff|Aucune navigation
+fc75e3|Point de rupture de la navigation
+ac61e9|La largeur à partir de laquelle la navigation cesse de flotter et passe sous votre logo.
+5ebe8f|Menu déroulant de la navigation
+eee016|Survol
+64a39a|Clic - Élément de menu
+fbd09a|Clic - Flèche
+8be8d7|Direction du menu déroulant
+2faec1|Activer
+bcfacc|Désactiver
+3df799|Activer la fenêtre modale de recherche de la navigation
+3e45aa|Disposition de la barre latérale
+3ce199|Disposition de la barre latérale du blog
+9b0f2a|Disposition de la barre latérale des articles
+660693|Largeur du pied de page
+ece87c|Largeur interne du pied de page
+0efe7d|Alignement de la barre de pied de page
+a14f20|Bouton de retour en haut
+2effa5|Type de contenu
+6ba848|Contenu complet
+6ca8bf|Extrait
 5522b7|Par
 8cf04a|Accueil
 1cdb52|Fil d’Ariane
@@ -139,16 +246,15 @@ e0a67c|Bandeau
 33fbf1|Un grand titre, un court texte et deux boutons.
 d59048|En savoir plus
 cfac2b|Résultats de recherche pour : %s
-219ff7|Barre latérale
-dd1f77|Précédent
-10ac3d|Suivant
+698471|Barre latérale gauche
+e2888b|Barre latérale droite
 9076cb|Aucun résultat
 8f409f|Aucun résultat ne correspond à votre recherche. Essayez d’autres mots-clés.
 52edbb|Il n’y a encore rien ici.
 193cfc|Page
 9997e1|Lire la suite<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu du pied de page
-133484|Recherche
 b59d0d|Menu principal
 b61541|Menu
-d64bc0|Texte du bouton au survol
+133484|Recherche
+250720|Largeur du conteneur (px)

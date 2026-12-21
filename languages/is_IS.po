@@ -41,138 +41,35 @@ msgstr "Mjúk horn"
 msgid "Underlined links"
 msgstr "Undirstrikaðir tenglar"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Breidd lógós (px, 0 = sjálfvirkt)"
+msgid "Hide site title"
+msgstr "Fela titil vefsins"
 
-msgid "Show the site title next to the logo"
-msgstr "Sýna titil vefsins við hlið lógósins"
+msgid "Hide site tagline"
+msgstr "Fela undirtitil vefsins"
 
-msgid "Show the tagline under the site title"
-msgstr "Sýna undirtitil undir titli vefsins"
+msgid "Retina Logo"
+msgstr "Retina-merki"
+
+msgid "Logo Width"
+msgstr "Breidd merkis"
+
+msgid "Place logo next to title"
+msgstr "Setja merkið við hliðina á titlinum"
 
 msgid "Typography"
 msgstr "Leturgerð"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Leturstærðir í dílum. Skildu eftir 0 til að halda stærð þemans."
+msgid "Font Manager"
+msgstr "Leturstjóri"
 
-msgid "Text"
-msgstr "Texti"
+msgid "Choose Font"
+msgstr "Veldu letur"
 
-msgid "Heading %d"
-msgstr "Fyrirsögn %d"
+msgid "Typography Manager"
+msgstr "Leturgerðarstjóri"
 
-msgid "Heading %d on mobile"
-msgstr "Fyrirsögn %d í farsíma"
-
-msgid "Menu weight"
-msgstr "Leturþykkt valmyndar"
-
-msgid "Theme default"
-msgstr "Sjálfgildi þemans"
-
-msgid "Normal"
-msgstr "Venjulegt"
-
-msgid "Medium"
-msgstr "Miðlungs"
-
-msgid "Semi-bold"
-msgstr "Hálffeitletrað"
-
-msgid "Bold"
-msgstr "Feitletrað"
-
-msgid "Layout"
-msgstr "Útlit"
-
-msgid "Site layout"
-msgstr "Útlit vefsins"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Breitt (haus og fótur í fullri breidd)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Með ramma (allur vefurinn í miðjuðum kassa)"
-
-msgid "Full width (no side margins)"
-msgstr "Full breidd (engar hliðarspássíur)"
-
-msgid "Container width (px)"
-msgstr "Breidd íláts (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Breidd hliðarstikunnar (px)"
-
-msgid "Content and right sidebar"
-msgstr "Efni og hliðarstika til hægri"
-
-msgid "Left sidebar and content"
-msgstr "Hliðarstika til vinstri og efni"
-
-msgid "Content only"
-msgstr "Aðeins efni"
-
-msgid "Blog, archives and search"
-msgstr "Blogg, skjalasöfn og leit"
-
-msgid "Single posts"
-msgstr "Stakar færslur"
-
-msgid "Pages"
-msgstr "Síður"
-
-msgid "Header"
-msgstr "Haus"
-
-msgid "Header layout"
-msgstr "Útlit hauss"
-
-msgid "Logo left, menu right"
-msgstr "Lógó til vinstri, valmynd til hægri"
-
-msgid "Logo centered, menu below"
-msgstr "Lógó í miðju, valmynd fyrir neðan"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Lóðréttur haus til vinstri (breiðir skjáir)"
-
-msgid "Vertical header width (px)"
-msgstr "Breidd lóðrétts hauss (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Hafa hausinn sýnilegan við skrun (fastur haus)"
-
-msgid "Space above the header content (px)"
-msgstr "Bil fyrir ofan efni hauss (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Bil fyrir neðan efni hauss (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Bil vinstra megin við efni hauss (px, 0 = sjálfvirkt)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Bil hægra megin við efni hauss (px, 0 = sjálfvirkt)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Bil vinstra og hægra megin við hvern valmyndartengil (px, 0 = sjálfvirkt)"
-
-msgid "Show a search icon in the header"
-msgstr "Sýna leitartákn í hausnum"
-
-msgid "Show the social links in the header"
-msgstr "Sýna samfélagsmiðlatengla í hausnum"
-
-msgid "Header button text (empty = no button)"
-msgstr "Texti hnapps í haus (autt = enginn hnappur)"
-
-msgid "Header button link"
-msgstr "Tengill hnapps í haus"
-
-msgid "Open the header button in a new tab"
-msgstr "Opna hnapp í haus í nýjum flipa"
+msgid "Configure"
+msgstr "Stilla"
 
 msgid "Customizer layout (fastest)"
 msgstr "Útlit sérsniðsins (hraðast)"
@@ -186,68 +83,14 @@ msgstr "Smíða hausinn með"
 msgid "Build the footer with"
 msgstr "Smíða fótinn með"
 
-msgid "Blog"
-msgstr "Blogg"
-
-msgid "Columns in post lists"
-msgstr "Dálkar í færslulistum"
-
-msgid "1 column"
-msgstr "1 dálkur"
-
-msgid "2 columns"
-msgstr "2 dálkar"
-
-msgid "3 columns"
-msgstr "3 dálkar"
-
-msgid "Excerpt length (words)"
-msgstr "Lengd útdráttar (orð)"
-
-msgid "Show the date"
-msgstr "Sýna dagsetningu"
-
-msgid "Show the author"
-msgstr "Sýna höfund"
-
-msgid "Show the categories"
-msgstr "Sýna flokka"
-
-msgid "Show an author box under single posts"
-msgstr "Sýna höfundarkassa undir stökum færslum"
-
-msgid "Show previous and next post links"
-msgstr "Sýna tengla á fyrri og næstu færslu"
-
-msgid "Footer"
-msgstr "Fótur"
-
-msgid "Footer widget columns"
-msgstr "Græjudálkar í fæti"
-
-msgid "No widget columns"
-msgstr "Engir græjudálkar"
-
 msgid "Show the social links in the footer"
 msgstr "Sýna samfélagsmiðlatengla í fætinum"
-
-msgid "Show a back-to-top button"
-msgstr "Sýna hnapp til að fara efst"
-
-msgid "Back-to-top button position"
-msgstr "Staðsetning hnapps til að fara efst"
-
-msgid "Bottom right"
-msgstr "Neðst til hægri"
-
-msgid "Bottom left"
-msgstr "Neðst til vinstri"
 
 msgid "Copyright text"
 msgstr "Höfundarréttartexti"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Notaðu {year} og {site_title} sem staðgengla."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Notaðu %1$s, %2$s og %3$s sem staðgengla."
 
 msgid "Social links"
 msgstr "Samfélagsmiðlatenglar"
@@ -291,59 +134,35 @@ msgstr "Textalitur"
 msgid "Background image"
 msgstr "Bakgrunnsmynd"
 
-msgid "Background"
-msgstr "Bakgrunnur"
+msgid "General"
+msgstr "Almennt"
 
-msgid "Alternative background"
-msgstr "Annar bakgrunnur"
+msgid "Container Width (px)"
+msgstr "Breidd íláts (px)"
 
-msgid "Muted text"
-msgstr "Daufur texti"
+msgid "Underline Links"
+msgstr "Undirstrika hlekki"
 
-msgid "Links and buttons"
-msgstr "Tenglar og hnappar"
+msgid "Always"
+msgstr "Alltaf"
 
-msgid "Links and buttons on hover"
-msgstr "Tenglar og hnappar við yfirsvif"
+msgid "On hover"
+msgstr "Við yfirsveim"
 
-msgid "Borders"
-msgstr "Rammar"
+msgid "Not on hover"
+msgstr "Ekki við yfirsveim"
 
-msgid "Underline links in text"
-msgstr "Undirstrika tengla í texta"
+msgid "Never"
+msgstr "Aldrei"
 
-msgid "Header background"
-msgstr "Bakgrunnur hauss"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Undirstrikar hlekki á helstu efnissvæðum."
 
-msgid "Header text and site title"
-msgstr "Texti hauss og titill vefsins"
+msgid "Cache dynamic CSS"
+msgstr "Skyndivista kvikt CSS"
 
-msgid "Menu links"
-msgstr "Valmyndartenglar"
-
-msgid "Menu links on hover"
-msgstr "Valmyndartenglar við yfirsvif"
-
-msgid "Menu link of the current page"
-msgstr "Valmyndartengill núverandi síðu"
-
-msgid "Submenu background"
-msgstr "Bakgrunnur undirvalmyndar"
-
-msgid "Button background"
-msgstr "Bakgrunnur hnapps"
-
-msgid "Button text"
-msgstr "Texti hnapps"
-
-msgid "Button background on hover"
-msgstr "Bakgrunnur hnapps við yfirsvif"
-
-msgid "Button text on hover"
-msgstr "Texti hnapps við yfirsvif"
-
-msgid "Empty uses the colors above."
-msgstr "Autt notar litina hér að ofan."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "Skyndivistar CSS sem stillingar þínar búa til til að bæta afköst."
 
 msgid "Email"
 msgstr "Netfang"
@@ -363,23 +182,520 @@ msgstr "Stillingar SmokyFrame"
 msgid "Default"
 msgstr "Sjálfgefið"
 
+msgid "Layout"
+msgstr "Útlit"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Fela titilinn (skjálesarar lesa hann samt)"
 
 msgid "Transparent header over the content"
 msgstr "Gegnsær haus yfir efninu"
 
-msgid "Widgets shown next to your content."
-msgstr "Græjur sem birtast við hlið efnisins þíns."
+msgid "Widgets shown on the right of your content."
+msgstr "Viðmótshlutar sem birtast hægra megin við efnið."
 
-msgid "Footer column %d"
-msgstr "Fótardálkur %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Viðmótshlutar sem birtast vinstra megin við efnið."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Birtist í fætinum. Fjöldi dálka er stilltur í Sérsniðinu."
+msgid "Top Bar"
+msgstr "Efri stika"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Viðmótshlutar sem birtast í stiku fyrir ofan hausinn."
+
+msgid "Header"
+msgstr "Haus"
+
+msgid "Widgets shown in the header."
+msgstr "Viðmótshlutar sem birtast í haus."
+
+msgid "Footer Bar"
+msgstr "Fótarstika"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Viðmótshlutar sem birtast í stikunni neðst í fætinum."
+
+msgid "Footer Widget %d"
+msgstr "Fótarviðmótshluti %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr "Birtist í fætinum. Fjöldi svæða er stilltur í sérsniðnum."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Grunnur"
+
+msgid "Primary Navigation"
+msgstr "Aðalleiðsögn"
+
+msgid "Content"
+msgstr "Efni"
+
+msgid "Widgets"
+msgstr "Smáforrit"
+
+msgid "Footer"
+msgstr "Fótur"
+
+msgid "Other"
+msgstr "Annað"
+
+msgid "Body"
+msgstr "Meginmál"
+
+msgid "Site Title"
+msgstr "Titill vefsvæðis"
+
+msgid "Site Description"
+msgstr "Lýsing vefsvæðis"
+
+msgid "Primary Menu Items"
+msgstr "Atriði aðalvalmyndar"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Undiratriði aðalvalmyndar"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Farsímahnappur aðalvalmyndar"
+
+msgid "Buttons"
+msgstr "Hnappar"
+
+msgid "All Headings"
+msgstr "Allar fyrirsagnir"
+
+msgid "Heading 1 (H1)"
+msgstr "Fyrirsögn 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Titill stakrar færslu (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Fyrirsögn 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Efnistitill í safni (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Fyrirsögn 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Fyrirsögn 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Fyrirsögn 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Fyrirsögn 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Titlar smáforrita"
+
+msgid "Custom"
+msgstr "Sérsniðið"
+
+msgid "Reset"
+msgstr "Endurstilla"
+
+msgid "Name"
+msgstr "Heiti"
+
+msgid "Slug"
+msgstr "Slögg"
+
+msgid "Add Color"
+msgstr "Bæta við lit"
+
+msgid "Remove"
+msgstr "Fjarlægja"
+
+msgid "Desktop"
+msgstr "Tölva"
+
+msgid "Tablet"
+msgstr "Spjaldtölva"
+
+msgid "Mobile"
+msgstr "Sími"
+
+msgid "Add Font"
+msgstr "Bæta við letri"
+
+msgid "Add Typography"
+msgstr "Bæta við leturgerð"
+
+msgid "Search fonts…"
+msgstr "Leita að letri…"
+
+msgid "Search elements…"
+msgstr "Leita að þáttum…"
+
+msgid "System fonts"
+msgstr "Kerfisletur"
+
+msgid "Font Library"
+msgstr "Letursafn"
+
+msgid "Font family name"
+msgstr "Heiti leturfjölskyldu"
+
+msgid "Delete Font Family"
+msgstr "Eyða leturfjölskyldu"
+
+msgid "Delete Typography Element"
+msgstr "Eyða leturgerðarþætti"
+
+msgid "Enter custom CSS selector."
+msgstr "Sláðu inn sérsniðinn CSS-veljara."
+
+msgid "Font Family"
+msgstr "Leturfjölskylda"
+
+msgid "Font Weight"
+msgstr "Letursþykkt"
+
+msgid "Text Transform"
+msgstr "Textabreyting"
+
+msgid "Text Decoration"
+msgstr "Textaskreyting"
+
+msgid "Font Style"
+msgstr "Letursstíll"
+
+msgid "Font size"
+msgstr "Letursstærð"
+
+msgid "Line Height"
+msgstr "Línuhæð"
+
+msgid "Letter Spacing"
+msgstr "Stafabil"
+
+msgid "Bottom Margin"
+msgstr "Neðri spássía"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Neðri spássía málsgreinar"
+
+msgid "Normal"
+msgstr "Venjulegt"
+
+msgid "Bold"
+msgstr "Feitletrað"
+
+msgid "None"
+msgstr "Ekkert"
+
+msgid "Uppercase"
+msgstr "Hástafir"
+
+msgid "Lowercase"
+msgstr "Lágstafir"
+
+msgid "Capitalize"
+msgstr "Stór upphafsstafur"
+
+msgid "Underline"
+msgstr "Undirstrikað"
+
+msgid "Italic"
+msgstr "Skáletrað"
+
+msgid "Oblique"
+msgstr "Hallandi"
+
+msgid "Inherit"
+msgstr "Erfa"
+
+msgid "Select Units"
+msgstr "Veldu einingar"
+
+msgid "Open Typography Settings"
+msgstr "Opna stillingar leturgerðar"
+
+msgid "Open Font Family Settings"
+msgstr "Opna stillingar leturfjölskyldu"
+
+msgid "No results found."
+msgstr "Engar niðurstöður fundust."
+
+msgid "Background"
+msgstr "Bakgrunnur"
+
+msgid "Text"
+msgstr "Texti"
+
+msgid "Link"
+msgstr "Hlekkur"
+
+msgid "Link Hover"
+msgstr "Hlekkur við yfirsveim"
+
+msgid "Link Visited"
+msgstr "Heimsóttur hlekkur"
+
+msgid "Tagline"
+msgstr "Slagorð"
+
+msgid "Background Hover"
+msgstr "Bakgrunnur við yfirsveim"
+
+msgid "Text Hover"
+msgstr "Texti við yfirsveim"
+
+msgid "Background Current"
+msgstr "Bakgrunnur núverandi"
+
+msgid "Text Current"
+msgstr "Texti núverandi"
+
+msgid "Primary Sub-Navigation"
+msgstr "Undirvalmynd aðalvalmyndar"
+
+msgid "Navigation Search"
+msgstr "Leit í leiðsögn"
+
+msgid "Search Modal"
+msgstr "Leitargluggi"
+
+msgid "Overlay Background"
+msgstr "Bakgrunnur yfirlags"
+
+msgid "Content Title"
+msgstr "Efnisheiti"
+
+msgid "Blog Post Title"
+msgstr "Færsluheiti"
+
+msgid "Blog Post Title Hover"
+msgstr "Færsluheiti við yfirsveim"
+
+msgid "Entry Meta Text"
+msgstr "Metatexti færslu"
+
+msgid "Entry Meta Links"
+msgstr "Metahlekkir færslu"
+
+msgid "Entry Meta Links Hover"
+msgstr "Metahlekkir færslu við yfirsveim"
+
+msgid "Forms"
+msgstr "Eyðublöð"
+
+msgid "Background Focus"
+msgstr "Bakgrunnur í fókus"
+
+msgid "Text Focus"
+msgstr "Texti í fókus"
+
+msgid "Border"
+msgstr "Rammi"
+
+msgid "Border Focus"
+msgstr "Rammi í fókus"
+
+msgid "Sidebar Widgets"
+msgstr "Smáforrit hliðarstikunnar"
+
+msgid "Widget Title"
+msgstr "Heiti smáforrits"
+
+msgid "Footer Widgets"
+msgstr "Fótarviðmótshlutar"
+
+msgid "Back to Top"
+msgstr "Efst á síðu"
+
+msgid "Colors"
+msgstr "Litir"
+
+msgid "Global Colors"
+msgstr "Altækir litir"
+
+msgid "Sidebar / Content"
+msgstr "Hliðarstika / Efni"
+
+msgid "Content / Sidebar"
+msgstr "Efni / Hliðarstika"
+
+msgid "Content (no sidebars)"
+msgstr "Efni (engar hliðarstikur)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Hliðarstika / Efni / Hliðarstika"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Hliðarstika / Hliðarstika / Efni"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Efni / Hliðarstika / Hliðarstika"
+
+msgid "Container"
+msgstr "Ílát"
+
+msgid "Sidebars"
+msgstr "Hliðarstikur"
+
+msgid "Blog"
+msgstr "Blogg"
+
+msgid "Full"
+msgstr "Full breidd"
+
+msgid "Contained"
+msgstr "Afmarkað"
+
+msgid "Container Width"
+msgstr "Breidd íláts"
+
+msgid "Content Layout"
+msgstr "Útlit efnis"
+
+msgid "Separate Containers"
+msgstr "Aðskilin ílát"
+
+msgid "One Container"
+msgstr "Eitt ílát"
+
+msgid "Container Alignment"
+msgstr "Röðun íláts"
+
+msgid "Boxes"
+msgstr "Kassar"
+
+msgid "Top Bar Width"
+msgstr "Breidd efri stiku"
+
+msgid "Top Bar Inner Width"
+msgstr "Innri breidd efri stiku"
+
+msgid "Top Bar Alignment"
+msgstr "Röðun efri stiku"
+
+msgid "Header Presets"
+msgstr "Forstillingar hauss"
+
+msgid "Current"
+msgstr "Núverandi"
+
+msgid "Classic"
+msgstr "Klassískt"
+
+msgid "Navigation Before"
+msgstr "Leiðsögn á undan"
+
+msgid "Navigation After"
+msgstr "Leiðsögn á eftir"
+
+msgid "Navigation Before - Centered"
+msgstr "Leiðsögn á undan - miðjuð"
+
+msgid "Navigation After - Centered"
+msgstr "Leiðsögn á eftir - miðjuð"
+
+msgid "Navigation Left"
+msgstr "Leiðsögn til vinstri"
+
+msgid "Header Width"
+msgstr "Breidd hauss"
+
+msgid "Inner Header Width"
+msgstr "Innri breidd hauss"
+
+msgid "Header Alignment"
+msgstr "Röðun hauss"
+
+msgid "Navigation Width"
+msgstr "Breidd leiðsagnar"
+
+msgid "Inner Navigation Width"
+msgstr "Innri breidd leiðsagnar"
+
+msgid "Navigation Alignment"
+msgstr "Röðun leiðsagnar"
+
+msgid "Navigation Location"
+msgstr "Staðsetning leiðsagnar"
+
+msgid "Below Header"
+msgstr "Fyrir neðan haus"
+
+msgid "Above Header"
+msgstr "Fyrir ofan haus"
+
+msgid "Float Right"
+msgstr "Fljótandi til hægri"
+
+msgid "Float Left"
+msgstr "Fljótandi til vinstri"
+
+msgid "No Navigation"
+msgstr "Engin leiðsögn"
+
+msgid "Navigation Drop Point"
+msgstr "Fallpunktur leiðsagnar"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Breiddin þar sem leiðsögnin hættir að fljóta og fellur undir merkið."
+
+msgid "Navigation Dropdown"
+msgstr "Fellivalmynd leiðsagnar"
+
+msgid "Hover"
+msgstr "Sveima"
+
+msgid "Click - Menu Item"
+msgstr "Smella - valmyndaratriði"
+
+msgid "Click - Arrow"
+msgstr "Smella - ör"
+
+msgid "Dropdown Direction"
+msgstr "Stefna fellivalmyndar"
+
+msgid "Enable"
+msgstr "Virkja"
+
+msgid "Disable"
+msgstr "Slökkva"
+
+msgid "Enable navigation search modal"
+msgstr "Virkja leitarglugga leiðsagnar"
+
+msgid "Sidebar Layout"
+msgstr "Útlit hliðarstiku"
+
+msgid "Blog Sidebar Layout"
+msgstr "Útlit hliðarstiku bloggs"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Útlit hliðarstiku stakrar færslu"
+
+msgid "Footer Width"
+msgstr "Breidd fótar"
+
+msgid "Inner Footer Width"
+msgstr "Innri breidd fótar"
+
+msgid "Footer Bar Alignment"
+msgstr "Röðun fótarstiku"
+
+msgid "Back to Top Button"
+msgstr "Hnappur upp á topp"
+
+msgid "Content Type"
+msgstr "Efnistegund"
+
+msgid "Full Content"
+msgstr "Allt efnið"
+
+msgid "Excerpt"
+msgstr "Útdráttur"
 
 msgctxt "post author"
 msgid "By"
@@ -454,8 +770,11 @@ msgstr "Lesa meira"
 msgid "Search results for: %s"
 msgstr "Leitarniðurstöður fyrir: %s"
 
-msgid "Sidebar"
-msgstr "Hliðarstika"
+msgid "Left Sidebar"
+msgstr "Vinstri hliðarstika"
+
+msgid "Right Sidebar"
+msgstr "Hægri hliðarstika"
 
 msgid "Nothing found"
 msgstr "Ekkert fannst"
@@ -478,11 +797,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Fótarvalmynd"
 
-msgid "Search"
-msgstr "Leita"
-
 msgid "Primary menu"
 msgstr "Aðalvalmynd"
 
 msgid "Menu"
 msgstr "Valmynd"
+
+msgid "Search"
+msgstr "Leita"

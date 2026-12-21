@@ -33,16 +33,22 @@ get_header();
 		<?php if ( have_posts() ) : ?>
 			<?php do_action( 'smokyframe_before_posts' ); ?>
 
-			<div class="posts">
-				<?php
-				while ( have_posts() ) {
-					the_post();
-					get_template_part( 'template-parts/content/content', 'search' );
-				}
-				?>
-			</div>
+			<?php if ( ! smokyframe_template( 'loop' ) ) : ?>
+				<div class="posts">
+					<?php
+					while ( have_posts() ) {
+						the_post();
+						get_template_part( 'template-parts/content/content', 'search' );
+					}
+					?>
+				</div>
+			<?php endif; ?>
 
-			<?php the_posts_pagination(); ?>
+			<?php
+			if ( ! smokyframe_template( 'archive-navigation' ) ) {
+				the_posts_pagination();
+			}
+			?>
 
 		<?php else : ?>
 			<?php get_template_part( 'template-parts/content/content', 'none' ); ?>

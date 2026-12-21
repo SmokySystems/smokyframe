@@ -8,75 +8,23 @@ b58273|Przejdź do treści
 6d1ca8|W ramce
 787905|Miękkie rogi
 b82bd6|Podkreślone linki
-280022|Szerokość logo (px, 0 = automatycznie)
-53b919|Pokaż tytuł witryny obok logo
-c22227|Pokaż opis witryny pod tytułem
+4b836b|Ukryj tytuł witryny
+425f98|Ukryj opis witryny
+d3973e|Logo Retina
+c52975|Szerokość logo
+43d7d6|Umieść logo obok tytułu
 603850|Typografia
-ab2c0c|Rozmiary czcionek w pikselach. Zostaw 0, aby zachować rozmiar motywu.
-9dffbf|Tekst
-ac67fc|Nagłówek %d
-89082e|Nagłówek %d na urządzeniach mobilnych
-40e8d8|Grubość czcionki menu
-618ace|Domyślne z motywu
-960b44|Normalna
-87f8a6|Średnia
-ae4cf6|Półgruba
-114c30|Pogrubiona
-ebd9be|Układ
-266d22|Układ witryny
-899930|Szeroki (nagłówek i stopka na całą szerokość)
-a016fc|W ramce (cała witryna w wyśrodkowanej ramce)
-bf3201|Pełna szerokość (bez marginesów bocznych)
-984cc2|Szerokość kontenera (px)
-bf8ab4|Szerokość paska bocznego (px)
-c2e6cf|Treść i prawy pasek boczny
-2ae9d7|Lewy pasek boczny i treść
-5b89bf|Tylko treść
-37af42|Blog, archiwa i wyszukiwanie
-c29dd5|Pojedyncze wpisy
-453ace|Strony
-bf50d5|Nagłówek
-95d057|Układ nagłówka
-b05ecf|Logo po lewej, menu po prawej
-f5fd86|Logo na środku, menu poniżej
-81c33d|Pionowy nagłówek po lewej (szerokie ekrany)
-ef6936|Szerokość pionowego nagłówka (px)
-0e0cf6|Zachowaj widoczny nagłówek podczas przewijania (przyklejony nagłówek)
-1b98ea|Odstęp nad zawartością nagłówka (px)
-85bccf|Odstęp pod zawartością nagłówka (px)
-cc580f|Odstęp po lewej stronie zawartości nagłówka (px, 0 = automatycznie)
-ee3bd7|Odstęp po prawej stronie zawartości nagłówka (px, 0 = automatycznie)
-6a4b49|Odstęp po lewej i prawej stronie każdego linku menu (px, 0 = automatycznie)
-30459d|Pokaż ikonę wyszukiwania w nagłówku
-cd8398|Pokaż linki do mediów społecznościowych w nagłówku
-e78674|Tekst przycisku w nagłówku (puste = bez przycisku)
-b52965|Link przycisku w nagłówku
-6a6868|Otwieraj przycisk w nagłówku w nowej karcie
+b72a79|Menedżer czcionek
+d4067f|Wybierz czcionkę
+f6a802|Menedżer typografii
+f1206f|Konfiguruj
 25365d|Układ w Personalizatorze (najszybszy)
 345238|Część szablonu blokowego (edytuj blokami)
 724d29|Twórz nagłówek za pomocą
 cf6dbc|Twórz stopkę za pomocą
-be8df1|Blog
-98bfb2|Kolumny na listach wpisów
-9d2923|1 kolumna
-fc3e36|2 kolumny
-7f6ed1|3 kolumny
-f7be75|Długość zajawki (słowa)
-92d824|Pokaż datę
-a352d8|Pokaż autora
-8e5679|Pokaż kategorie
-18e47b|Pokaż ramkę autora pod pojedynczymi wpisami
-475d58|Pokaż linki do poprzedniego i następnego wpisu
-ded40f|Stopka
-08bd36|Kolumny widżetów w stopce
-2a8997|Brak kolumn widżetów
 08c1b3|Pokaż linki do mediów społecznościowych w stopce
-7f9a2f|Pokaż przycisk powrotu na górę
-936ca8|Pozycja przycisku powrotu na górę
-5968e3|Prawy dolny róg
-b67554|Lewy dolny róg
 705215|Tekst praw autorskich
-c2b5d5|Użyj {year} i {site_title} jako symboli zastępczych.
+e9e94f|Użyj %1$s, %2$s i %3$s jako symboli zastępczych.
 07c279|Linki społecznościowe
 f3c0f1|Wpisz profile, z których korzystasz. Włącz je w sekcjach Nagłówek i Stopka.
 a3b8bc|Pasek tytułu strony
@@ -90,33 +38,192 @@ bf6bee|Wyrównanie tekstu
 368d9a|Kolor tła
 5f111a|Kolor tekstu
 69ee1a|Obraz tła
-a9ded1|Tło
-9aa482|Alternatywne tło
-19dc8d|Przygaszony tekst
-02acbf|Linki i przyciski
-2b32ef|Linki i przyciski po najechaniu
-e31350|Obramowania
-846cfb|Podkreślaj linki w tekście
-607010|Tło nagłówka
-c47d98|Tekst nagłówka i tytuł witryny
-f16e55|Linki menu
-88ff8e|Linki menu po najechaniu
-62f8b3|Link menu bieżącej strony
-c33d77|Tło podmenu
-626ded|Tło przycisku
-111082|Tekst przycisku
-5a14be|Tło przycisku po najechaniu
-00cf17|Puste pole oznacza użycie kolorów powyżej.
+0db377|Ogólne
+84a5b6|Podkreślaj linki
+68eec4|Zawsze
+31bfb5|Po najechaniu
+f28785|Nie po najechaniu
+6e7b34|Nigdy
+015266|Podkreśla linki w głównych obszarach treści.
+a10237|Buforuj dynamiczny CSS
+2f2383|Buforuje CSS generowany na podstawie ustawień, aby poprawić wydajność.
 ce8ae9|E-mail
 7c491b|Do góry
+dd1f77|Poprzedni
+10ac3d|Następny
 686db5|Ustawienia SmokyFrame
 7a1920|Domyślny
+ebd9be|Układ
 c6574f|Ukryj tytuł (czytniki ekranu nadal go odczytują)
 525a68|Przezroczysty nagłówek nad treścią
-135754|Widżety wyświetlane obok treści.
-3efa3f|Kolumna stopki %d
-6eb4fb|Wyświetlane w stopce. Liczbę kolumn ustawia się w Personalizatorze.
+42759b|Widżety wyświetlane po prawej stronie treści.
+afddfd|Widżety wyświetlane po lewej stronie treści.
+81d28a|Górny pasek
+4cddb8|Widżety wyświetlane na pasku nad nagłówkiem.
+bf50d5|Nagłówek
+855c62|Widżety wyświetlane w nagłówku.
+c0f1ab|Pasek stopki
+3eb2a9|Widżety wyświetlane na pasku na samym dole stopki.
+bfb1ca|Widżet stopki %d
+5a5499|Wyświetlany w stopce. Liczbę obszarów widżetów ustawia się w Personalizatorze.
 7eddfc|SmokyFrame
+095a1b|Podstawowe
+062e23|Nawigacja główna
+f15c1c|Zawartość
+fa0765|Widżety
+ded40f|Stopka
+6311ae|Inne
+ac101b|Treść strony (body)
+1c30ff|Tytuł witryny
+22d6a3|Opis witryny
+29fcbf|Elementy menu głównego
+62df69|Podelementy menu głównego
+5f5f8e|Przycisk menu mobilnego głównego
+5b3ec1|Przyciski
+45f2be|Wszystkie nagłówki
+57ba2a|Nagłówek 1 (H1)
+cd91e3|Tytuł pojedynczej treści (H1)
+c3b08e|Nagłówek 2 (H2)
+925c43|Tytuł treści w archiwum (H2)
+32363b|Nagłówek 3 (H3)
+9c09b2|Nagłówek 4 (H4)
+f96e30|Nagłówek 5 (H5)
+303d98|Nagłówek 6 (H6)
+af955a|Tytuły widżetów
+90589c|Niestandardowe
+526d68|Resetuj
+49ee30|Nazwa
+0c9085|Slug
+9dae6f|Dodaj kolor
+1063e3|Usuń
+231040|Komputer
+36384a|Tablet
+87d17f|Telefon
+ef9cc4|Dodaj czcionkę
+dd4618|Dodaj typografię
+f7c1da|Szukaj czcionek…
+3504ca|Szukaj elementów…
+d79181|Czcionki systemowe
+ae28df|Biblioteka czcionek
+a5c441|Nazwa rodziny czcionek
+3714a2|Usuń rodzinę czcionek
+e428d8|Usuń element typografii
+d0e767|Wpisz własny selektor CSS.
+db40a5|Rodzina czcionek
+618414|Grubość czcionki
+ea91ab|Transformacja tekstu
+766a3c|Dekoracja tekstu
+3f428d|Styl czcionki
+c49430|Rozmiar czcionki
+1ef005|Wysokość linii
+81cb1a|Odstęp między literami
+3d9eb5|Margines dolny
+3ed254|Dolny margines akapitu
+960b44|Normalna
+114c30|Pogrubiona
+6adf97|Brak
+621e7b|Wielkie litery
+dc1ff9|Małe litery
+97a62b|Wielkie litery na początku słów
+852721|Podkreślenie
+1d8747|Kursywa
+12a8e4|Pochylenie
+c49484|Dziedzicz
+d24938|Wybierz jednostki
+80f7e2|Otwórz ustawienia typografii
+c7bff5|Otwórz ustawienia rodziny czcionek
+3f2453|Nie znaleziono wyników.
+a9ded1|Tło
+9dffbf|Tekst
+97e7c9|Link
+4197f0|Link po najechaniu
+5a6066|Odwiedzony link
+122a05|Opis witryny
+37a06f|Tło po najechaniu
+fa8f24|Tekst po najechaniu
+1a2a72|Tło bieżącej pozycji
+fbeb35|Tekst bieżącej pozycji
+74c0ed|Podmenu nawigacji głównej
+9ac51b|Wyszukiwanie w nawigacji
+1e85f5|Okno wyszukiwania
+76bd9b|Tło nakładki
+262eb3|Tytuł treści
+9b5b0a|Tytuł wpisu
+03d32d|Tytuł wpisu po najechaniu
+8f75f0|Tekst metadanych wpisu
+bbb35d|Linki metadanych wpisu
+4254a2|Linki metadanych wpisu po najechaniu
+645024|Formularze
+ab3990|Tło po aktywacji
+469c4f|Tekst po aktywacji
+070554|Obramowanie
+10d365|Obramowanie po aktywacji
+701b54|Widżety paska bocznego
+a76301|Tytuł widżetu
+144ce7|Widżety stopki
+e58c27|Do góry
+5d5088|Kolory
+fa4b16|Kolory globalne
+1d92fc|Pasek boczny / Treść
+bd2118|Treść / Pasek boczny
+512b8b|Treść (bez pasków bocznych)
+1f56df|Pasek boczny / Treść / Pasek boczny
+38c465|Pasek boczny / Pasek boczny / Treść
+ac3f43|Treść / Pasek boczny / Pasek boczny
+0e7278|Kontener
+62f5f4|Paski boczne
+be8df1|Blog
+bbd471|Pełna
+09b0f4|Ograniczona
+ff46a9|Szerokość kontenera
+4cdb4e|Układ treści
+50692a|Osobne kontenery
+5105d6|Jeden kontener
+4084a1|Wyrównanie kontenera
+185ec3|Pola
+b5c816|Szerokość górnego paska
+c3ff73|Wewnętrzna szerokość górnego paska
+406502|Wyrównanie górnego paska
+65fd6c|Ustawienia wstępne nagłówka
+222a26|Bieżące
+d35b51|Klasyczne
+bfbfcc|Nawigacja przed
+448839|Nawigacja po
+f971b0|Nawigacja przed - wyśrodkowana
+af4d3a|Nawigacja po - wyśrodkowana
+024a44|Nawigacja po lewej
+c9cf96|Szerokość nagłówka
+9278b8|Wewnętrzna szerokość nagłówka
+c5f5ac|Wyrównanie nagłówka
+7d1108|Szerokość nawigacji
+b8e3d4|Wewnętrzna szerokość nawigacji
+a612b5|Wyrównanie nawigacji
+f05305|Położenie nawigacji
+38f181|Pod nagłówkiem
+d7156a|Nad nagłówkiem
+8047de|Pływająca po prawej
+a3703e|Pływająca po lewej
+25d6ff|Bez nawigacji
+fc75e3|Punkt przełamania nawigacji
+ac61e9|Szerokość, przy której nawigacja przestaje pływać i przechodzi pod logo.
+5ebe8f|Menu rozwijane nawigacji
+eee016|Najechanie
+64a39a|Kliknięcie - element menu
+fbd09a|Kliknięcie - strzałka
+8be8d7|Kierunek menu rozwijanego
+2faec1|Włącz
+bcfacc|Wyłącz
+3df799|Włącz okno modalne wyszukiwania w nawigacji
+3e45aa|Układ paska bocznego
+3ce199|Układ paska bocznego bloga
+9b0f2a|Układ paska bocznego pojedynczego wpisu
+660693|Szerokość stopki
+ece87c|Wewnętrzna szerokość stopki
+0efe7d|Wyrównanie paska stopki
+a14f20|Przycisk powrotu na górę
+2effa5|Typ treści
+6ba848|Pełna treść
+6ca8bf|Zajawka
 5522b7|Autor:
 8cf04a|Strona główna
 1cdb52|Ścieżka nawigacji
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Duży nagłówek, krótki tekst i dwa przyciski.
 d59048|Dowiedz się więcej
 cfac2b|Wyniki wyszukiwania dla: %s
-219ff7|Pasek boczny
-dd1f77|Poprzedni
-10ac3d|Następny
+698471|Lewy pasek boczny
+e2888b|Prawy pasek boczny
 9076cb|Nic nie znaleziono
 8f409f|Nic nie pasuje do wyszukiwanego hasła. Spróbuj innych słów kluczowych.
 52edbb|Nie ma tu jeszcze niczego.
 193cfc|Strona
 9997e1|Czytaj dalej<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu w stopce
-133484|Szukaj
 b59d0d|Menu główne
 b61541|Menu
-d64bc0|Tekst przycisku po najechaniu
+133484|Szukaj
+250720|Szerokość kontenera (px)

@@ -41,138 +41,35 @@ msgstr "Cantonades suaus"
 msgid "Underlined links"
 msgstr "Enllaços subratllats"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Amplada del logotip (px, 0 = automàtica)"
+msgid "Hide site title"
+msgstr "Amaga el títol del lloc"
 
-msgid "Show the site title next to the logo"
-msgstr "Mostra el títol del lloc al costat del logotip"
+msgid "Hide site tagline"
+msgstr "Amaga el lema del lloc"
 
-msgid "Show the tagline under the site title"
-msgstr "Mostra el lema sota el títol del lloc"
+msgid "Retina Logo"
+msgstr "Logotip Retina"
+
+msgid "Logo Width"
+msgstr "Amplada del logotip"
+
+msgid "Place logo next to title"
+msgstr "Posa el logotip al costat del títol"
 
 msgid "Typography"
 msgstr "Tipografia"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Mides de lletra en píxels. Deixa 0 per mantenir la mida del tema."
+msgid "Font Manager"
+msgstr "Gestor de tipus de lletra"
 
-msgid "Text"
-msgstr "Text"
+msgid "Choose Font"
+msgstr "Tria el tipus de lletra"
 
-msgid "Heading %d"
-msgstr "Encapçalament %d"
+msgid "Typography Manager"
+msgstr "Gestor de tipografia"
 
-msgid "Heading %d on mobile"
-msgstr "Encapçalament %d al mòbil"
-
-msgid "Menu weight"
-msgstr "Gruix del menú"
-
-msgid "Theme default"
-msgstr "Valor per defecte del tema"
-
-msgid "Normal"
-msgstr "Normal"
-
-msgid "Medium"
-msgstr "Mitjà"
-
-msgid "Semi-bold"
-msgstr "Seminegreta"
-
-msgid "Bold"
-msgstr "Negreta"
-
-msgid "Layout"
-msgstr "Disseny"
-
-msgid "Site layout"
-msgstr "Disseny del lloc"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Ample (capçalera i peu a tota l’amplada)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Amb marc (tot el lloc en una caixa centrada)"
-
-msgid "Full width (no side margins)"
-msgstr "Amplada completa (sense marges laterals)"
-
-msgid "Container width (px)"
-msgstr "Amplada del contenidor (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Amplada de la barra lateral (px)"
-
-msgid "Content and right sidebar"
-msgstr "Contingut i barra lateral a la dreta"
-
-msgid "Left sidebar and content"
-msgstr "Barra lateral a l’esquerra i contingut"
-
-msgid "Content only"
-msgstr "Només contingut"
-
-msgid "Blog, archives and search"
-msgstr "Blog, arxius i cerca"
-
-msgid "Single posts"
-msgstr "Entrades individuals"
-
-msgid "Pages"
-msgstr "Pàgines"
-
-msgid "Header"
-msgstr "Capçalera"
-
-msgid "Header layout"
-msgstr "Disseny de la capçalera"
-
-msgid "Logo left, menu right"
-msgstr "Logotip a l’esquerra, menú a la dreta"
-
-msgid "Logo centered, menu below"
-msgstr "Logotip centrat, menú a sota"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Capçalera vertical a l’esquerra (pantalles amples)"
-
-msgid "Vertical header width (px)"
-msgstr "Amplada de la capçalera vertical (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Mantén la capçalera visible en desplaçar-se (capçalera fixa)"
-
-msgid "Space above the header content (px)"
-msgstr "Espai sobre el contingut de la capçalera (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Espai sota el contingut de la capçalera (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Espai a l’esquerra del contingut de la capçalera (px, 0 = automàtic)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Espai a la dreta del contingut de la capçalera (px, 0 = automàtic)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Espai a l’esquerra i a la dreta de cada enllaç del menú (px, 0 = automàtic)"
-
-msgid "Show a search icon in the header"
-msgstr "Mostra una icona de cerca a la capçalera"
-
-msgid "Show the social links in the header"
-msgstr "Mostra els enllaços socials a la capçalera"
-
-msgid "Header button text (empty = no button)"
-msgstr "Text del botó de la capçalera (buit = sense botó)"
-
-msgid "Header button link"
-msgstr "Enllaç del botó de la capçalera"
-
-msgid "Open the header button in a new tab"
-msgstr "Obre el botó de la capçalera en una pestanya nova"
+msgid "Configure"
+msgstr "Configura"
 
 msgid "Customizer layout (fastest)"
 msgstr "Disseny del Personalitzador (el més ràpid)"
@@ -186,68 +83,14 @@ msgstr "Crea la capçalera amb"
 msgid "Build the footer with"
 msgstr "Crea el peu de pàgina amb"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Columnes a les llistes d’entrades"
-
-msgid "1 column"
-msgstr "1 columna"
-
-msgid "2 columns"
-msgstr "2 columnes"
-
-msgid "3 columns"
-msgstr "3 columnes"
-
-msgid "Excerpt length (words)"
-msgstr "Llargada de l’extracte (paraules)"
-
-msgid "Show the date"
-msgstr "Mostra la data"
-
-msgid "Show the author"
-msgstr "Mostra l’autor"
-
-msgid "Show the categories"
-msgstr "Mostra les categories"
-
-msgid "Show an author box under single posts"
-msgstr "Mostra un quadre d’autor sota les entrades individuals"
-
-msgid "Show previous and next post links"
-msgstr "Mostra enllaços a l’entrada anterior i la següent"
-
-msgid "Footer"
-msgstr "Peu de pàgina"
-
-msgid "Footer widget columns"
-msgstr "Columnes de ginys al peu de pàgina"
-
-msgid "No widget columns"
-msgstr "Sense columnes de ginys"
-
 msgid "Show the social links in the footer"
 msgstr "Mostra els enllaços socials al peu de pàgina"
-
-msgid "Show a back-to-top button"
-msgstr "Mostra un botó per tornar amunt"
-
-msgid "Back-to-top button position"
-msgstr "Posició del botó per tornar amunt"
-
-msgid "Bottom right"
-msgstr "A baix a la dreta"
-
-msgid "Bottom left"
-msgstr "A baix a l’esquerra"
 
 msgid "Copyright text"
 msgstr "Text de copyright"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Utilitza {year} i {site_title} com a marcadors."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Utilitza %1$s, %2$s i %3$s com a marcadors."
 
 msgid "Social links"
 msgstr "Enllaços socials"
@@ -292,59 +135,37 @@ msgstr "Color del text"
 msgid "Background image"
 msgstr "Imatge de fons"
 
-msgid "Background"
-msgstr "Fons"
+msgid "General"
+msgstr "General"
 
-msgid "Alternative background"
-msgstr "Fons alternatiu"
+msgid "Container Width (px)"
+msgstr "Amplada del contenidor (px)"
 
-msgid "Muted text"
-msgstr "Text atenuat"
+msgid "Underline Links"
+msgstr "Subratlla els enllaços"
 
-msgid "Links and buttons"
-msgstr "Enllaços i botons"
+msgid "Always"
+msgstr "Sempre"
 
-msgid "Links and buttons on hover"
-msgstr "Enllaços i botons en passar-hi per sobre"
+msgid "On hover"
+msgstr "En passar el cursor"
 
-msgid "Borders"
-msgstr "Vores"
+msgid "Not on hover"
+msgstr "No en passar el cursor"
 
-msgid "Underline links in text"
-msgstr "Subratlla els enllaços del text"
+msgid "Never"
+msgstr "Mai"
 
-msgid "Header background"
-msgstr "Fons de la capçalera"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Subratlla els enllaços de les àrees de contingut principals."
 
-msgid "Header text and site title"
-msgstr "Text de la capçalera i títol del lloc"
+msgid "Cache dynamic CSS"
+msgstr "Desa a la memòria cau el CSS dinàmic"
 
-msgid "Menu links"
-msgstr "Enllaços del menú"
-
-msgid "Menu links on hover"
-msgstr "Enllaços del menú en passar-hi per sobre"
-
-msgid "Menu link of the current page"
-msgstr "Enllaç del menú de la pàgina actual"
-
-msgid "Submenu background"
-msgstr "Fons del submenú"
-
-msgid "Button background"
-msgstr "Fons del botó"
-
-msgid "Button text"
-msgstr "Text del botó"
-
-msgid "Button background on hover"
-msgstr "Fons del botó en passar-hi per sobre"
-
-msgid "Button text on hover"
-msgstr "Text del botó en passar-hi per sobre"
-
-msgid "Empty uses the colors above."
-msgstr "Si és buit, s’usen els colors anteriors."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Desa a la memòria cau el CSS generat per les teves opcions per millorar el "
+"rendiment."
 
 msgid "Email"
 msgstr "Correu electrònic"
@@ -364,25 +185,524 @@ msgstr "Configuració de SmokyFrame"
 msgid "Default"
 msgstr "Per defecte"
 
+msgid "Layout"
+msgstr "Disseny"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Amaga el títol (els lectors de pantalla encara el llegeixen)"
 
 msgid "Transparent header over the content"
 msgstr "Capçalera transparent sobre el contingut"
 
-msgid "Widgets shown next to your content."
-msgstr "Ginys que es mostren al costat del teu contingut."
+msgid "Widgets shown on the right of your content."
+msgstr "Ginys que es mostren a la dreta del contingut."
 
-msgid "Footer column %d"
-msgstr "Columna del peu de pàgina %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Ginys que es mostren a l'esquerra del contingut."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgid "Top Bar"
+msgstr "Barra superior"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Ginys que es mostren en una barra sobre la capçalera."
+
+msgid "Header"
+msgstr "Capçalera"
+
+msgid "Widgets shown in the header."
+msgstr "Ginys que es mostren a la capçalera."
+
+msgid "Footer Bar"
+msgstr "Barra del peu de pàgina"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Ginys que es mostren a la barra del final del peu de pàgina."
+
+msgid "Footer Widget %d"
+msgstr "Giny del peu de pàgina %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
 msgstr ""
-"Es mostra al peu de pàgina. El nombre de columnes s’estableix al "
+"Es mostra al peu de pàgina. El nombre d'àrees de ginys s'ajusta al "
 "Personalitzador."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Base"
+
+msgid "Primary Navigation"
+msgstr "Navegació principal"
+
+msgid "Content"
+msgstr "Contingut"
+
+msgid "Widgets"
+msgstr "Ginys"
+
+msgid "Footer"
+msgstr "Peu de pàgina"
+
+msgid "Other"
+msgstr "Altres"
+
+msgid "Body"
+msgstr "Cos"
+
+msgid "Site Title"
+msgstr "Títol del lloc"
+
+msgid "Site Description"
+msgstr "Descripció del lloc"
+
+msgid "Primary Menu Items"
+msgstr "Elements del menú principal"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Subelements del menú principal"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Botó del menú mòbil principal"
+
+msgid "Buttons"
+msgstr "Botons"
+
+msgid "All Headings"
+msgstr "Tots els encapçalaments"
+
+msgid "Heading 1 (H1)"
+msgstr "Encapçalament 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Títol de contingut individual (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Encapçalament 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Títol de contingut als arxius (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Encapçalament 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Encapçalament 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Encapçalament 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Encapçalament 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Títols dels ginys"
+
+msgid "Custom"
+msgstr "Personalitzat"
+
+msgid "Reset"
+msgstr "Restableix"
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Slug"
+msgstr "Identificador"
+
+msgid "Add Color"
+msgstr "Afegeix un color"
+
+msgid "Remove"
+msgstr "Elimina"
+
+msgid "Desktop"
+msgstr "Escriptori"
+
+msgid "Tablet"
+msgstr "Tauleta"
+
+msgid "Mobile"
+msgstr "Mòbil"
+
+msgid "Add Font"
+msgstr "Afegeix un tipus de lletra"
+
+msgid "Add Typography"
+msgstr "Afegeix tipografia"
+
+msgid "Search fonts…"
+msgstr "Cerca tipus de lletra…"
+
+msgid "Search elements…"
+msgstr "Cerca elements…"
+
+msgid "System fonts"
+msgstr "Tipus de lletra del sistema"
+
+msgid "Font Library"
+msgstr "Biblioteca de tipus de lletra"
+
+msgid "Font family name"
+msgstr "Nom de la família tipogràfica"
+
+msgid "Delete Font Family"
+msgstr "Elimina la família tipogràfica"
+
+msgid "Delete Typography Element"
+msgstr "Elimina l’element de tipografia"
+
+msgid "Enter custom CSS selector."
+msgstr "Introdueix un selector CSS personalitzat."
+
+msgid "Font Family"
+msgstr "Família tipogràfica"
+
+msgid "Font Weight"
+msgstr "Gruix de la lletra"
+
+msgid "Text Transform"
+msgstr "Transformació del text"
+
+msgid "Text Decoration"
+msgstr "Decoració del text"
+
+msgid "Font Style"
+msgstr "Estil de la lletra"
+
+msgid "Font size"
+msgstr "Mida de la lletra"
+
+msgid "Line Height"
+msgstr "Alçada de línia"
+
+msgid "Letter Spacing"
+msgstr "Espaiat entre lletres"
+
+msgid "Bottom Margin"
+msgstr "Marge inferior"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Marge inferior del paràgraf"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Bold"
+msgstr "Negreta"
+
+msgid "None"
+msgstr "Cap"
+
+msgid "Uppercase"
+msgstr "Majúscules"
+
+msgid "Lowercase"
+msgstr "Minúscules"
+
+msgid "Capitalize"
+msgstr "Primera lletra en majúscula"
+
+msgid "Underline"
+msgstr "Subratllat"
+
+msgid "Italic"
+msgstr "Cursiva"
+
+msgid "Oblique"
+msgstr "Oblic"
+
+msgid "Inherit"
+msgstr "Hereta"
+
+msgid "Select Units"
+msgstr "Selecciona les unitats"
+
+msgid "Open Typography Settings"
+msgstr "Obre els ajustos de tipografia"
+
+msgid "Open Font Family Settings"
+msgstr "Obre els ajustos de la família tipogràfica"
+
+msgid "No results found."
+msgstr "No s’han trobat resultats."
+
+msgid "Background"
+msgstr "Fons"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Link"
+msgstr "Enllaç"
+
+msgid "Link Hover"
+msgstr "Enllaç en passar el cursor"
+
+msgid "Link Visited"
+msgstr "Enllaç visitat"
+
+msgid "Tagline"
+msgstr "Eslògan"
+
+msgid "Background Hover"
+msgstr "Fons en passar el cursor"
+
+msgid "Text Hover"
+msgstr "Text en passar el cursor"
+
+msgid "Background Current"
+msgstr "Fons actual"
+
+msgid "Text Current"
+msgstr "Text actual"
+
+msgid "Primary Sub-Navigation"
+msgstr "Submenú de navegació principal"
+
+msgid "Navigation Search"
+msgstr "Cerca a la navegació"
+
+msgid "Search Modal"
+msgstr "Finestra de cerca"
+
+msgid "Overlay Background"
+msgstr "Fons de la superposició"
+
+msgid "Content Title"
+msgstr "Títol del contingut"
+
+msgid "Blog Post Title"
+msgstr "Títol de l’entrada"
+
+msgid "Blog Post Title Hover"
+msgstr "Títol de l’entrada en passar el cursor"
+
+msgid "Entry Meta Text"
+msgstr "Text de metadades"
+
+msgid "Entry Meta Links"
+msgstr "Enllaços de metadades"
+
+msgid "Entry Meta Links Hover"
+msgstr "Enllaços de metadades en passar el cursor"
+
+msgid "Forms"
+msgstr "Formularis"
+
+msgid "Background Focus"
+msgstr "Fons amb focus"
+
+msgid "Text Focus"
+msgstr "Text amb focus"
+
+msgid "Border"
+msgstr "Vora"
+
+msgid "Border Focus"
+msgstr "Vora amb focus"
+
+msgid "Sidebar Widgets"
+msgstr "Ginys de la barra lateral"
+
+msgid "Widget Title"
+msgstr "Títol del giny"
+
+msgid "Footer Widgets"
+msgstr "Ginys del peu de pàgina"
+
+msgid "Back to Top"
+msgstr "Torna a dalt"
+
+msgid "Colors"
+msgstr "Colors"
+
+msgid "Global Colors"
+msgstr "Colors globals"
+
+msgid "Sidebar / Content"
+msgstr "Barra lateral / Contingut"
+
+msgid "Content / Sidebar"
+msgstr "Contingut / Barra lateral"
+
+msgid "Content (no sidebars)"
+msgstr "Contingut (sense barres laterals)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Barra lateral / Contingut / Barra lateral"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Barra lateral / Barra lateral / Contingut"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Contingut / Barra lateral / Barra lateral"
+
+msgid "Container"
+msgstr "Contenidor"
+
+msgid "Sidebars"
+msgstr "Barres laterals"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Complet"
+
+msgid "Contained"
+msgstr "Contingut"
+
+msgid "Container Width"
+msgstr "Amplada del contenidor"
+
+msgid "Content Layout"
+msgstr "Disseny del contingut"
+
+msgid "Separate Containers"
+msgstr "Contenidors separats"
+
+msgid "One Container"
+msgstr "Un contenidor"
+
+msgid "Container Alignment"
+msgstr "Alineació del contenidor"
+
+msgid "Boxes"
+msgstr "Caixes"
+
+msgid "Top Bar Width"
+msgstr "Amplada de la barra superior"
+
+msgid "Top Bar Inner Width"
+msgstr "Amplada interna de la barra superior"
+
+msgid "Top Bar Alignment"
+msgstr "Alineació de la barra superior"
+
+msgid "Header Presets"
+msgstr "Preajustaments de la capçalera"
+
+msgid "Current"
+msgstr "Actual"
+
+msgid "Classic"
+msgstr "Clàssic"
+
+msgid "Navigation Before"
+msgstr "Navegació abans"
+
+msgid "Navigation After"
+msgstr "Navegació després"
+
+msgid "Navigation Before - Centered"
+msgstr "Navegació abans - centrada"
+
+msgid "Navigation After - Centered"
+msgstr "Navegació després - centrada"
+
+msgid "Navigation Left"
+msgstr "Navegació a l'esquerra"
+
+msgid "Header Width"
+msgstr "Amplada de la capçalera"
+
+msgid "Inner Header Width"
+msgstr "Amplada interna de la capçalera"
+
+msgid "Header Alignment"
+msgstr "Alineació de la capçalera"
+
+msgid "Navigation Width"
+msgstr "Amplada de la navegació"
+
+msgid "Inner Navigation Width"
+msgstr "Amplada interna de la navegació"
+
+msgid "Navigation Alignment"
+msgstr "Alineació de la navegació"
+
+msgid "Navigation Location"
+msgstr "Ubicació de la navegació"
+
+msgid "Below Header"
+msgstr "Sota la capçalera"
+
+msgid "Above Header"
+msgstr "Sobre la capçalera"
+
+msgid "Float Right"
+msgstr "Flotant a la dreta"
+
+msgid "Float Left"
+msgstr "Flotant a l'esquerra"
+
+msgid "No Navigation"
+msgstr "Sense navegació"
+
+msgid "Navigation Drop Point"
+msgstr "Punt de ruptura de la navegació"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"L'amplada a partir de la qual la navegació deixa de flotar i passa sota el "
+"logotip."
+
+msgid "Navigation Dropdown"
+msgstr "Desplegable de la navegació"
+
+msgid "Hover"
+msgstr "Passar el cursor"
+
+msgid "Click - Menu Item"
+msgstr "Clic - Element del menú"
+
+msgid "Click - Arrow"
+msgstr "Clic - Fletxa"
+
+msgid "Dropdown Direction"
+msgstr "Direcció del desplegable"
+
+msgid "Enable"
+msgstr "Activa"
+
+msgid "Disable"
+msgstr "Desactiva"
+
+msgid "Enable navigation search modal"
+msgstr "Activa la finestra modal de cerca de la navegació"
+
+msgid "Sidebar Layout"
+msgstr "Disseny de la barra lateral"
+
+msgid "Blog Sidebar Layout"
+msgstr "Disseny de la barra lateral del blog"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Disseny de la barra lateral de l'entrada"
+
+msgid "Footer Width"
+msgstr "Amplada del peu de pàgina"
+
+msgid "Inner Footer Width"
+msgstr "Amplada interna del peu de pàgina"
+
+msgid "Footer Bar Alignment"
+msgstr "Alineació de la barra del peu de pàgina"
+
+msgid "Back to Top Button"
+msgstr "Botó de tornar amunt"
+
+msgid "Content Type"
+msgstr "Tipus de contingut"
+
+msgid "Full Content"
+msgstr "Contingut complet"
+
+msgid "Excerpt"
+msgstr "Extracte"
 
 msgctxt "post author"
 msgid "By"
@@ -456,8 +776,11 @@ msgstr "Més informació"
 msgid "Search results for: %s"
 msgstr "Resultats de la cerca de: %s"
 
-msgid "Sidebar"
-msgstr "Barra lateral"
+msgid "Left Sidebar"
+msgstr "Barra lateral esquerra"
+
+msgid "Right Sidebar"
+msgstr "Barra lateral dreta"
 
 msgid "Nothing found"
 msgstr "No s’ha trobat res"
@@ -479,11 +802,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Menú del peu de pàgina"
 
-msgid "Search"
-msgstr "Cerca"
-
 msgid "Primary menu"
 msgstr "Menú principal"
 
 msgid "Menu"
 msgstr "Menú"
+
+msgid "Search"
+msgstr "Cerca"

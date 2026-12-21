@@ -42,140 +42,35 @@ msgstr "Angoli arrotondati"
 msgid "Underlined links"
 msgstr "Link sottolineati"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Larghezza del logo (px, 0 = automatica)"
+msgid "Hide site title"
+msgstr "Nascondi il titolo del sito"
 
-msgid "Show the site title next to the logo"
-msgstr "Mostra il titolo del sito accanto al logo"
+msgid "Hide site tagline"
+msgstr "Nascondi il sottotitolo del sito"
 
-msgid "Show the tagline under the site title"
-msgstr "Mostra il sottotitolo sotto il titolo del sito"
+msgid "Retina Logo"
+msgstr "Logo Retina"
+
+msgid "Logo Width"
+msgstr "Larghezza del logo"
+
+msgid "Place logo next to title"
+msgstr "Metti il logo accanto al titolo"
 
 msgid "Typography"
 msgstr "Tipografia"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr ""
-"Dimensioni dei caratteri in pixel. Lascia 0 per mantenere la dimensione del "
-"tema."
+msgid "Font Manager"
+msgstr "Gestione font"
 
-msgid "Text"
-msgstr "Testo"
+msgid "Choose Font"
+msgstr "Scegli font"
 
-msgid "Heading %d"
-msgstr "Titolo %d"
+msgid "Typography Manager"
+msgstr "Gestione tipografia"
 
-msgid "Heading %d on mobile"
-msgstr "Titolo %d su mobile"
-
-msgid "Menu weight"
-msgstr "Spessore del menu"
-
-msgid "Theme default"
-msgstr "Predefinito del tema"
-
-msgid "Normal"
-msgstr "Normale"
-
-msgid "Medium"
-msgstr "Medio"
-
-msgid "Semi-bold"
-msgstr "Semigrassetto"
-
-msgid "Bold"
-msgstr "Grassetto"
-
-msgid "Layout"
-msgstr "Layout"
-
-msgid "Site layout"
-msgstr "Layout del sito"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Largo (header e footer a tutta larghezza)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Con riquadro (l’intero sito in un riquadro centrato)"
-
-msgid "Full width (no side margins)"
-msgstr "Larghezza piena (senza margini laterali)"
-
-msgid "Container width (px)"
-msgstr "Larghezza del contenitore (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Larghezza della barra laterale (px)"
-
-msgid "Content and right sidebar"
-msgstr "Contenuto e barra laterale a destra"
-
-msgid "Left sidebar and content"
-msgstr "Barra laterale a sinistra e contenuto"
-
-msgid "Content only"
-msgstr "Solo contenuto"
-
-msgid "Blog, archives and search"
-msgstr "Blog, archivi e ricerca"
-
-msgid "Single posts"
-msgstr "Articoli singoli"
-
-msgid "Pages"
-msgstr "Pagine"
-
-msgid "Header"
-msgstr "Header"
-
-msgid "Header layout"
-msgstr "Layout dell’header"
-
-msgid "Logo left, menu right"
-msgstr "Logo a sinistra, menu a destra"
-
-msgid "Logo centered, menu below"
-msgstr "Logo centrato, menu sotto"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Header verticale a sinistra (schermi larghi)"
-
-msgid "Vertical header width (px)"
-msgstr "Larghezza dell’header verticale (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Mantieni l’header visibile durante lo scorrimento (header fisso)"
-
-msgid "Space above the header content (px)"
-msgstr "Spazio sopra il contenuto dell’header (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Spazio sotto il contenuto dell’header (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Spazio a sinistra del contenuto dell’header (px, 0 = automatico)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Spazio a destra del contenuto dell’header (px, 0 = automatico)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Spazio a sinistra e a destra di ogni link del menu (px, 0 = automatico)"
-
-msgid "Show a search icon in the header"
-msgstr "Mostra un’icona di ricerca nell’header"
-
-msgid "Show the social links in the header"
-msgstr "Mostra i link social nell’header"
-
-msgid "Header button text (empty = no button)"
-msgstr "Testo del pulsante dell’header (vuoto = nessun pulsante)"
-
-msgid "Header button link"
-msgstr "Link del pulsante dell’header"
-
-msgid "Open the header button in a new tab"
-msgstr "Apri il pulsante dell’header in una nuova scheda"
+msgid "Configure"
+msgstr "Configura"
 
 msgid "Customizer layout (fastest)"
 msgstr "Layout del Personalizza (il più veloce)"
@@ -189,68 +84,14 @@ msgstr "Crea l’header con"
 msgid "Build the footer with"
 msgstr "Crea il footer con"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Colonne negli elenchi di articoli"
-
-msgid "1 column"
-msgstr "1 colonna"
-
-msgid "2 columns"
-msgstr "2 colonne"
-
-msgid "3 columns"
-msgstr "3 colonne"
-
-msgid "Excerpt length (words)"
-msgstr "Lunghezza dell’estratto (parole)"
-
-msgid "Show the date"
-msgstr "Mostra la data"
-
-msgid "Show the author"
-msgstr "Mostra l’autore"
-
-msgid "Show the categories"
-msgstr "Mostra le categorie"
-
-msgid "Show an author box under single posts"
-msgstr "Mostra un riquadro autore sotto gli articoli singoli"
-
-msgid "Show previous and next post links"
-msgstr "Mostra i link all’articolo precedente e successivo"
-
-msgid "Footer"
-msgstr "Footer"
-
-msgid "Footer widget columns"
-msgstr "Colonne di widget del footer"
-
-msgid "No widget columns"
-msgstr "Nessuna colonna di widget"
-
 msgid "Show the social links in the footer"
 msgstr "Mostra i link social nel footer"
-
-msgid "Show a back-to-top button"
-msgstr "Mostra un pulsante per tornare su"
-
-msgid "Back-to-top button position"
-msgstr "Posizione del pulsante per tornare su"
-
-msgid "Bottom right"
-msgstr "In basso a destra"
-
-msgid "Bottom left"
-msgstr "In basso a sinistra"
 
 msgid "Copyright text"
 msgstr "Testo del copyright"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Usa {year} e {site_title} come segnaposto."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Usa %1$s, %2$s e %3$s come segnaposto."
 
 msgid "Social links"
 msgstr "Link social"
@@ -293,59 +134,37 @@ msgstr "Colore del testo"
 msgid "Background image"
 msgstr "Immagine di sfondo"
 
-msgid "Background"
-msgstr "Sfondo"
+msgid "General"
+msgstr "Generale"
 
-msgid "Alternative background"
-msgstr "Sfondo alternativo"
+msgid "Container Width (px)"
+msgstr "Larghezza del contenitore (px)"
 
-msgid "Muted text"
-msgstr "Testo attenuato"
+msgid "Underline Links"
+msgstr "Sottolinea i link"
 
-msgid "Links and buttons"
-msgstr "Link e pulsanti"
+msgid "Always"
+msgstr "Sempre"
 
-msgid "Links and buttons on hover"
-msgstr "Link e pulsanti al passaggio del mouse"
+msgid "On hover"
+msgstr "Al passaggio del mouse"
 
-msgid "Borders"
-msgstr "Bordi"
+msgid "Not on hover"
+msgstr "Non al passaggio del mouse"
 
-msgid "Underline links in text"
-msgstr "Sottolinea i link nel testo"
+msgid "Never"
+msgstr "Mai"
 
-msgid "Header background"
-msgstr "Sfondo dell’header"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Sottolinea i link nelle aree di contenuto principali."
 
-msgid "Header text and site title"
-msgstr "Testo dell’header e titolo del sito"
+msgid "Cache dynamic CSS"
+msgstr "Memorizza in cache il CSS dinamico"
 
-msgid "Menu links"
-msgstr "Link del menu"
-
-msgid "Menu links on hover"
-msgstr "Link del menu al passaggio del mouse"
-
-msgid "Menu link of the current page"
-msgstr "Link del menu della pagina corrente"
-
-msgid "Submenu background"
-msgstr "Sfondo del sottomenu"
-
-msgid "Button background"
-msgstr "Sfondo del pulsante"
-
-msgid "Button text"
-msgstr "Testo del pulsante"
-
-msgid "Button background on hover"
-msgstr "Sfondo del pulsante al passaggio del mouse"
-
-msgid "Button text on hover"
-msgstr "Testo del pulsante al passaggio del mouse"
-
-msgid "Empty uses the colors above."
-msgstr "Se vuoto, vengono usati i colori sopra."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Memorizza in cache il CSS generato dalle tue opzioni per migliorare le "
+"prestazioni."
 
 msgid "Email"
 msgstr "E-mail"
@@ -365,24 +184,524 @@ msgstr "Impostazioni di SmokyFrame"
 msgid "Default"
 msgstr "Predefinito"
 
+msgid "Layout"
+msgstr "Layout"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Nascondi il titolo (gli screen reader lo leggono comunque)"
 
 msgid "Transparent header over the content"
 msgstr "Header trasparente sopra il contenuto"
 
-msgid "Widgets shown next to your content."
-msgstr "Widget mostrati accanto al tuo contenuto."
+msgid "Widgets shown on the right of your content."
+msgstr "Widget mostrati a destra del contenuto."
 
-msgid "Footer column %d"
-msgstr "Colonna del footer %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Widget mostrati a sinistra del contenuto."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgid "Top Bar"
+msgstr "Barra superiore"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Widget mostrati in una barra sopra l'intestazione."
+
+msgid "Header"
+msgstr "Header"
+
+msgid "Widgets shown in the header."
+msgstr "Widget mostrati nell'intestazione."
+
+msgid "Footer Bar"
+msgstr "Barra del piè di pagina"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Widget mostrati nella barra in fondo al piè di pagina."
+
+msgid "Footer Widget %d"
+msgstr "Widget del piè di pagina %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
 msgstr ""
-"Mostrato nel footer. Il numero di colonne si imposta nel Personalizza."
+"Mostrato nel piè di pagina. Il numero di aree widget si imposta nel "
+"Personalizza."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Base"
+
+msgid "Primary Navigation"
+msgstr "Navigazione principale"
+
+msgid "Content"
+msgstr "Contenuto"
+
+msgid "Widgets"
+msgstr "Widget"
+
+msgid "Footer"
+msgstr "Footer"
+
+msgid "Other"
+msgstr "Altro"
+
+msgid "Body"
+msgstr "Body"
+
+msgid "Site Title"
+msgstr "Titolo del sito"
+
+msgid "Site Description"
+msgstr "Descrizione del sito"
+
+msgid "Primary Menu Items"
+msgstr "Voci del menu principale"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Sottovoci del menu principale"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Pulsante del menu mobile principale"
+
+msgid "Buttons"
+msgstr "Pulsanti"
+
+msgid "All Headings"
+msgstr "Tutti i titoli"
+
+msgid "Heading 1 (H1)"
+msgstr "Titolo 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Titolo del contenuto singolo (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Titolo 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Titolo del contenuto negli archivi (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Titolo 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Titolo 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Titolo 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Titolo 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Titoli dei widget"
+
+msgid "Custom"
+msgstr "Personalizzato"
+
+msgid "Reset"
+msgstr "Ripristina"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Add Color"
+msgstr "Aggiungi colore"
+
+msgid "Remove"
+msgstr "Rimuovi"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Cellulare"
+
+msgid "Add Font"
+msgstr "Aggiungi font"
+
+msgid "Add Typography"
+msgstr "Aggiungi tipografia"
+
+msgid "Search fonts…"
+msgstr "Cerca font…"
+
+msgid "Search elements…"
+msgstr "Cerca elementi…"
+
+msgid "System fonts"
+msgstr "Font di sistema"
+
+msgid "Font Library"
+msgstr "Libreria font"
+
+msgid "Font family name"
+msgstr "Nome della famiglia di font"
+
+msgid "Delete Font Family"
+msgstr "Elimina famiglia di font"
+
+msgid "Delete Typography Element"
+msgstr "Elimina elemento tipografico"
+
+msgid "Enter custom CSS selector."
+msgstr "Inserisci un selettore CSS personalizzato."
+
+msgid "Font Family"
+msgstr "Famiglia di font"
+
+msgid "Font Weight"
+msgstr "Spessore del font"
+
+msgid "Text Transform"
+msgstr "Trasformazione del testo"
+
+msgid "Text Decoration"
+msgstr "Decorazione del testo"
+
+msgid "Font Style"
+msgstr "Stile del font"
+
+msgid "Font size"
+msgstr "Dimensione del font"
+
+msgid "Line Height"
+msgstr "Altezza della riga"
+
+msgid "Letter Spacing"
+msgstr "Spaziatura tra le lettere"
+
+msgid "Bottom Margin"
+msgstr "Margine inferiore"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Margine inferiore dei paragrafi"
+
+msgid "Normal"
+msgstr "Normale"
+
+msgid "Bold"
+msgstr "Grassetto"
+
+msgid "None"
+msgstr "Nessuna"
+
+msgid "Uppercase"
+msgstr "Maiuscolo"
+
+msgid "Lowercase"
+msgstr "Minuscolo"
+
+msgid "Capitalize"
+msgstr "Iniziali maiuscole"
+
+msgid "Underline"
+msgstr "Sottolineato"
+
+msgid "Italic"
+msgstr "Corsivo"
+
+msgid "Oblique"
+msgstr "Obliquo"
+
+msgid "Inherit"
+msgstr "Eredita"
+
+msgid "Select Units"
+msgstr "Seleziona unità"
+
+msgid "Open Typography Settings"
+msgstr "Apri impostazioni tipografia"
+
+msgid "Open Font Family Settings"
+msgstr "Apri impostazioni famiglia di font"
+
+msgid "No results found."
+msgstr "Nessun risultato trovato."
+
+msgid "Background"
+msgstr "Sfondo"
+
+msgid "Text"
+msgstr "Testo"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Link Hover"
+msgstr "Link al passaggio del mouse"
+
+msgid "Link Visited"
+msgstr "Link visitato"
+
+msgid "Tagline"
+msgstr "Slogan"
+
+msgid "Background Hover"
+msgstr "Sfondo al passaggio"
+
+msgid "Text Hover"
+msgstr "Testo al passaggio"
+
+msgid "Background Current"
+msgstr "Sfondo corrente"
+
+msgid "Text Current"
+msgstr "Testo corrente"
+
+msgid "Primary Sub-Navigation"
+msgstr "Sottomenu di navigazione principale"
+
+msgid "Navigation Search"
+msgstr "Ricerca nella navigazione"
+
+msgid "Search Modal"
+msgstr "Finestra di ricerca"
+
+msgid "Overlay Background"
+msgstr "Sfondo della sovrapposizione"
+
+msgid "Content Title"
+msgstr "Titolo del contenuto"
+
+msgid "Blog Post Title"
+msgstr "Titolo dell’articolo"
+
+msgid "Blog Post Title Hover"
+msgstr "Titolo dell’articolo al passaggio"
+
+msgid "Entry Meta Text"
+msgstr "Testo dei metadati"
+
+msgid "Entry Meta Links"
+msgstr "Link dei metadati"
+
+msgid "Entry Meta Links Hover"
+msgstr "Link dei metadati al passaggio"
+
+msgid "Forms"
+msgstr "Moduli"
+
+msgid "Background Focus"
+msgstr "Sfondo con focus"
+
+msgid "Text Focus"
+msgstr "Testo con focus"
+
+msgid "Border"
+msgstr "Bordo"
+
+msgid "Border Focus"
+msgstr "Bordo con focus"
+
+msgid "Sidebar Widgets"
+msgstr "Widget della barra laterale"
+
+msgid "Widget Title"
+msgstr "Titolo del widget"
+
+msgid "Footer Widgets"
+msgstr "Widget del piè di pagina"
+
+msgid "Back to Top"
+msgstr "Torna su"
+
+msgid "Colors"
+msgstr "Colori"
+
+msgid "Global Colors"
+msgstr "Colori globali"
+
+msgid "Sidebar / Content"
+msgstr "Barra laterale / Contenuto"
+
+msgid "Content / Sidebar"
+msgstr "Contenuto / Barra laterale"
+
+msgid "Content (no sidebars)"
+msgstr "Contenuto (senza barre laterali)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Barra laterale / Contenuto / Barra laterale"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Barra laterale / Barra laterale / Contenuto"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Contenuto / Barra laterale / Barra laterale"
+
+msgid "Container"
+msgstr "Contenitore"
+
+msgid "Sidebars"
+msgstr "Barre laterali"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Intera"
+
+msgid "Contained"
+msgstr "Contenuta"
+
+msgid "Container Width"
+msgstr "Larghezza del contenitore"
+
+msgid "Content Layout"
+msgstr "Layout del contenuto"
+
+msgid "Separate Containers"
+msgstr "Contenitori separati"
+
+msgid "One Container"
+msgstr "Un solo contenitore"
+
+msgid "Container Alignment"
+msgstr "Allineamento del contenitore"
+
+msgid "Boxes"
+msgstr "Box"
+
+msgid "Top Bar Width"
+msgstr "Larghezza della barra superiore"
+
+msgid "Top Bar Inner Width"
+msgstr "Larghezza interna della barra superiore"
+
+msgid "Top Bar Alignment"
+msgstr "Allineamento della barra superiore"
+
+msgid "Header Presets"
+msgstr "Preimpostazioni dell'intestazione"
+
+msgid "Current"
+msgstr "Attuale"
+
+msgid "Classic"
+msgstr "Classica"
+
+msgid "Navigation Before"
+msgstr "Navigazione prima"
+
+msgid "Navigation After"
+msgstr "Navigazione dopo"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigazione prima - centrata"
+
+msgid "Navigation After - Centered"
+msgstr "Navigazione dopo - centrata"
+
+msgid "Navigation Left"
+msgstr "Navigazione a sinistra"
+
+msgid "Header Width"
+msgstr "Larghezza dell'intestazione"
+
+msgid "Inner Header Width"
+msgstr "Larghezza interna dell'intestazione"
+
+msgid "Header Alignment"
+msgstr "Allineamento dell'intestazione"
+
+msgid "Navigation Width"
+msgstr "Larghezza della navigazione"
+
+msgid "Inner Navigation Width"
+msgstr "Larghezza interna della navigazione"
+
+msgid "Navigation Alignment"
+msgstr "Allineamento della navigazione"
+
+msgid "Navigation Location"
+msgstr "Posizione della navigazione"
+
+msgid "Below Header"
+msgstr "Sotto l'intestazione"
+
+msgid "Above Header"
+msgstr "Sopra l'intestazione"
+
+msgid "Float Right"
+msgstr "Flottante a destra"
+
+msgid "Float Left"
+msgstr "Flottante a sinistra"
+
+msgid "No Navigation"
+msgstr "Nessuna navigazione"
+
+msgid "Navigation Drop Point"
+msgstr "Punto di rottura della navigazione"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"La larghezza oltre la quale la navigazione smette di flottare e scende sotto"
+" il logo."
+
+msgid "Navigation Dropdown"
+msgstr "Menu a discesa della navigazione"
+
+msgid "Hover"
+msgstr "Al passaggio del mouse"
+
+msgid "Click - Menu Item"
+msgstr "Clic - Voce di menu"
+
+msgid "Click - Arrow"
+msgstr "Clic - Freccia"
+
+msgid "Dropdown Direction"
+msgstr "Direzione del menu a discesa"
+
+msgid "Enable"
+msgstr "Attiva"
+
+msgid "Disable"
+msgstr "Disattiva"
+
+msgid "Enable navigation search modal"
+msgstr "Attiva la finestra modale di ricerca della navigazione"
+
+msgid "Sidebar Layout"
+msgstr "Layout della barra laterale"
+
+msgid "Blog Sidebar Layout"
+msgstr "Layout della barra laterale del blog"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Layout della barra laterale dell'articolo singolo"
+
+msgid "Footer Width"
+msgstr "Larghezza del piè di pagina"
+
+msgid "Inner Footer Width"
+msgstr "Larghezza interna del piè di pagina"
+
+msgid "Footer Bar Alignment"
+msgstr "Allineamento della barra del piè di pagina"
+
+msgid "Back to Top Button"
+msgstr "Pulsante Torna su"
+
+msgid "Content Type"
+msgstr "Tipo di contenuto"
+
+msgid "Full Content"
+msgstr "Contenuto completo"
+
+msgid "Excerpt"
+msgstr "Riassunto"
 
 msgctxt "post author"
 msgid "By"
@@ -456,8 +775,11 @@ msgstr "Scopri di più"
 msgid "Search results for: %s"
 msgstr "Risultati della ricerca per: %s"
 
-msgid "Sidebar"
-msgstr "Barra laterale"
+msgid "Left Sidebar"
+msgstr "Barra laterale sinistra"
+
+msgid "Right Sidebar"
+msgstr "Barra laterale destra"
 
 msgid "Nothing found"
 msgstr "Nessun risultato"
@@ -482,11 +804,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Menu del footer"
 
-msgid "Search"
-msgstr "Cerca"
-
 msgid "Primary menu"
 msgstr "Menu principale"
 
 msgid "Menu"
 msgstr "Menu"
+
+msgid "Search"
+msgstr "Cerca"

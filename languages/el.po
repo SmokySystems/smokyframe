@@ -42,139 +42,35 @@ msgstr "Απαλές γωνίες"
 msgid "Underlined links"
 msgstr "Υπογραμμισμένοι σύνδεσμοι"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Πλάτος λογοτύπου (px, 0 = αυτόματο)"
+msgid "Hide site title"
+msgstr "Απόκρυψη τίτλου ιστότοπου"
 
-msgid "Show the site title next to the logo"
-msgstr "Εμφάνιση του τίτλου του ιστότοπου δίπλα στο λογότυπο"
+msgid "Hide site tagline"
+msgstr "Απόκρυψη περιγραφής ιστότοπου"
 
-msgid "Show the tagline under the site title"
-msgstr "Εμφάνιση του υπότιτλου κάτω από τον τίτλο του ιστότοπου"
+msgid "Retina Logo"
+msgstr "Λογότυπο Retina"
+
+msgid "Logo Width"
+msgstr "Πλάτος λογοτύπου"
+
+msgid "Place logo next to title"
+msgstr "Τοποθέτηση λογοτύπου δίπλα στον τίτλο"
 
 msgid "Typography"
 msgstr "Τυπογραφία"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr ""
-"Μεγέθη γραμματοσειράς σε εικονοστοιχεία. Αφήστε 0 για να διατηρηθεί το "
-"μέγεθος του θέματος."
+msgid "Font Manager"
+msgstr "Διαχείριση γραμματοσειρών"
 
-msgid "Text"
-msgstr "Κείμενο"
+msgid "Choose Font"
+msgstr "Επιλογή γραμματοσειράς"
 
-msgid "Heading %d"
-msgstr "Επικεφαλίδα %d"
+msgid "Typography Manager"
+msgstr "Διαχείριση τυπογραφίας"
 
-msgid "Heading %d on mobile"
-msgstr "Επικεφαλίδα %d σε κινητά"
-
-msgid "Menu weight"
-msgstr "Πάχος γραμματοσειράς μενού"
-
-msgid "Theme default"
-msgstr "Προεπιλογή θέματος"
-
-msgid "Normal"
-msgstr "Κανονικό"
-
-msgid "Medium"
-msgstr "Μεσαίο"
-
-msgid "Semi-bold"
-msgstr "Ημίεντονο"
-
-msgid "Bold"
-msgstr "Έντονο"
-
-msgid "Layout"
-msgstr "Διάταξη"
-
-msgid "Site layout"
-msgstr "Διάταξη ιστότοπου"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Πλατιά (κεφαλίδα και υποσέλιδο σε πλήρες πλάτος)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Με πλαίσιο (ολόκληρος ο ιστότοπος σε κεντραρισμένο πλαίσιο)"
-
-msgid "Full width (no side margins)"
-msgstr "Πλήρες πλάτος (χωρίς πλαϊνά περιθώρια)"
-
-msgid "Container width (px)"
-msgstr "Πλάτος περιέχοντος (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Πλάτος πλαϊνής στήλης (px)"
-
-msgid "Content and right sidebar"
-msgstr "Περιεχόμενο και δεξιά πλαϊνή στήλη"
-
-msgid "Left sidebar and content"
-msgstr "Αριστερή πλαϊνή στήλη και περιεχόμενο"
-
-msgid "Content only"
-msgstr "Μόνο περιεχόμενο"
-
-msgid "Blog, archives and search"
-msgstr "Ιστολόγιο, αρχεία και αναζήτηση"
-
-msgid "Single posts"
-msgstr "Μεμονωμένα άρθρα"
-
-msgid "Pages"
-msgstr "Σελίδες"
-
-msgid "Header"
-msgstr "Κεφαλίδα"
-
-msgid "Header layout"
-msgstr "Διάταξη κεφαλίδας"
-
-msgid "Logo left, menu right"
-msgstr "Λογότυπο αριστερά, μενού δεξιά"
-
-msgid "Logo centered, menu below"
-msgstr "Λογότυπο στο κέντρο, μενού από κάτω"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Κάθετη κεφαλίδα αριστερά (φαρδιές οθόνες)"
-
-msgid "Vertical header width (px)"
-msgstr "Πλάτος κάθετης κεφαλίδας (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Διατήρηση της κεφαλίδας ορατής κατά την κύλιση (κολλητική κεφαλίδα)"
-
-msgid "Space above the header content (px)"
-msgstr "Κενό πάνω από το περιεχόμενο της κεφαλίδας (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Κενό κάτω από το περιεχόμενο της κεφαλίδας (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Κενό αριστερά από το περιεχόμενο της κεφαλίδας (px, 0 = αυτόματο)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Κενό δεξιά από το περιεχόμενο της κεφαλίδας (px, 0 = αυτόματο)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Κενό αριστερά και δεξιά από κάθε σύνδεσμο μενού (px, 0 = αυτόματο)"
-
-msgid "Show a search icon in the header"
-msgstr "Εμφάνιση εικονιδίου αναζήτησης στην κεφαλίδα"
-
-msgid "Show the social links in the header"
-msgstr "Εμφάνιση των συνδέσμων κοινωνικής δικτύωσης στην κεφαλίδα"
-
-msgid "Header button text (empty = no button)"
-msgstr "Κείμενο του κουμπιού κεφαλίδας (κενό = χωρίς κουμπί)"
-
-msgid "Header button link"
-msgstr "Σύνδεσμος του κουμπιού κεφαλίδας"
-
-msgid "Open the header button in a new tab"
-msgstr "Άνοιγμα του κουμπιού κεφαλίδας σε νέα καρτέλα"
+msgid "Configure"
+msgstr "Ρύθμιση"
 
 msgid "Customizer layout (fastest)"
 msgstr "Διάταξη Προσαρμογέα (η ταχύτερη)"
@@ -188,68 +84,14 @@ msgstr "Δημιουργία της κεφαλίδας με"
 msgid "Build the footer with"
 msgstr "Δημιουργία του υποσέλιδου με"
 
-msgid "Blog"
-msgstr "Ιστολόγιο"
-
-msgid "Columns in post lists"
-msgstr "Στήλες στις λίστες άρθρων"
-
-msgid "1 column"
-msgstr "1 στήλη"
-
-msgid "2 columns"
-msgstr "2 στήλες"
-
-msgid "3 columns"
-msgstr "3 στήλες"
-
-msgid "Excerpt length (words)"
-msgstr "Μήκος περίληψης (λέξεις)"
-
-msgid "Show the date"
-msgstr "Εμφάνιση ημερομηνίας"
-
-msgid "Show the author"
-msgstr "Εμφάνιση συγγραφέα"
-
-msgid "Show the categories"
-msgstr "Εμφάνιση κατηγοριών"
-
-msgid "Show an author box under single posts"
-msgstr "Εμφάνιση πλαισίου συγγραφέα κάτω από τα μεμονωμένα άρθρα"
-
-msgid "Show previous and next post links"
-msgstr "Εμφάνιση συνδέσμων προς το προηγούμενο και το επόμενο άρθρο"
-
-msgid "Footer"
-msgstr "Υποσέλιδο"
-
-msgid "Footer widget columns"
-msgstr "Στήλες γραφικών στοιχείων υποσέλιδου"
-
-msgid "No widget columns"
-msgstr "Χωρίς στήλες γραφικών στοιχείων"
-
 msgid "Show the social links in the footer"
 msgstr "Εμφάνιση των συνδέσμων κοινωνικής δικτύωσης στο υποσέλιδο"
-
-msgid "Show a back-to-top button"
-msgstr "Εμφάνιση κουμπιού επιστροφής στην κορυφή"
-
-msgid "Back-to-top button position"
-msgstr "Θέση του κουμπιού επιστροφής στην κορυφή"
-
-msgid "Bottom right"
-msgstr "Κάτω δεξιά"
-
-msgid "Bottom left"
-msgstr "Κάτω αριστερά"
 
 msgid "Copyright text"
 msgstr "Κείμενο πνευματικών δικαιωμάτων"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Χρησιμοποιήστε τα {year} και {site_title} ως σύμβολα κράτησης θέσης."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Χρησιμοποιήστε τα %1$s, %2$s και %3$s ως σύμβολα κράτησης θέσης."
 
 msgid "Social links"
 msgstr "Σύνδεσμοι κοινωνικής δικτύωσης"
@@ -294,59 +136,37 @@ msgstr "Χρώμα κειμένου"
 msgid "Background image"
 msgstr "Εικόνα φόντου"
 
-msgid "Background"
-msgstr "Φόντο"
+msgid "General"
+msgstr "Γενικά"
 
-msgid "Alternative background"
-msgstr "Εναλλακτικό φόντο"
+msgid "Container Width (px)"
+msgstr "Πλάτος κοντέινερ (px)"
 
-msgid "Muted text"
-msgstr "Αχνό κείμενο"
+msgid "Underline Links"
+msgstr "Υπογράμμιση συνδέσμων"
 
-msgid "Links and buttons"
-msgstr "Σύνδεσμοι και κουμπιά"
+msgid "Always"
+msgstr "Πάντα"
 
-msgid "Links and buttons on hover"
-msgstr "Σύνδεσμοι και κουμπιά στο πέρασμα του ποντικιού"
+msgid "On hover"
+msgstr "Στο πέρασμα"
 
-msgid "Borders"
-msgstr "Περιγράμματα"
+msgid "Not on hover"
+msgstr "Όχι στο πέρασμα"
 
-msgid "Underline links in text"
-msgstr "Υπογράμμιση συνδέσμων στο κείμενο"
+msgid "Never"
+msgstr "Ποτέ"
 
-msgid "Header background"
-msgstr "Φόντο κεφαλίδας"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Υπογραμμίζει τους συνδέσμους στις κύριες περιοχές περιεχομένου."
 
-msgid "Header text and site title"
-msgstr "Κείμενο κεφαλίδας και τίτλος ιστότοπου"
+msgid "Cache dynamic CSS"
+msgstr "Προσωρινή αποθήκευση δυναμικού CSS"
 
-msgid "Menu links"
-msgstr "Σύνδεσμοι μενού"
-
-msgid "Menu links on hover"
-msgstr "Σύνδεσμοι μενού στο πέρασμα του ποντικιού"
-
-msgid "Menu link of the current page"
-msgstr "Σύνδεσμος μενού της τρέχουσας σελίδας"
-
-msgid "Submenu background"
-msgstr "Φόντο υπομενού"
-
-msgid "Button background"
-msgstr "Φόντο κουμπιού"
-
-msgid "Button text"
-msgstr "Κείμενο κουμπιού"
-
-msgid "Button background on hover"
-msgstr "Φόντο κουμπιού στο πέρασμα του ποντικιού"
-
-msgid "Button text on hover"
-msgstr "Κείμενο κουμπιού στο πέρασμα του ποντικιού"
-
-msgid "Empty uses the colors above."
-msgstr "Αν είναι κενό, χρησιμοποιούνται τα παραπάνω χρώματα."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Αποθηκεύει προσωρινά το CSS που παράγεται από τις επιλογές σας για καλύτερη "
+"απόδοση."
 
 msgid "Email"
 msgstr "Email"
@@ -366,24 +186,525 @@ msgstr "Ρυθμίσεις SmokyFrame"
 msgid "Default"
 msgstr "Προεπιλογή"
 
+msgid "Layout"
+msgstr "Διάταξη"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Απόκρυψη τίτλου (οι αναγνώστες οθόνης τον διαβάζουν ακόμη)"
 
 msgid "Transparent header over the content"
 msgstr "Διαφανής κεφαλίδα πάνω από το περιεχόμενο"
 
-msgid "Widgets shown next to your content."
-msgstr "Γραφικά στοιχεία που εμφανίζονται δίπλα στο περιεχόμενό σας."
+msgid "Widgets shown on the right of your content."
+msgstr "Γραφικά στοιχεία που εμφανίζονται δεξιά από το περιεχόμενο."
 
-msgid "Footer column %d"
-msgstr "Στήλη υποσέλιδου %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Γραφικά στοιχεία που εμφανίζονται αριστερά από το περιεχόμενο."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgid "Top Bar"
+msgstr "Επάνω γραμμή"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Γραφικά στοιχεία που εμφανίζονται σε γραμμή πάνω από την κεφαλίδα."
+
+msgid "Header"
+msgstr "Κεφαλίδα"
+
+msgid "Widgets shown in the header."
+msgstr "Γραφικά στοιχεία που εμφανίζονται στην κεφαλίδα."
+
+msgid "Footer Bar"
+msgstr "Γραμμή υποσέλιδου"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
 msgstr ""
-"Εμφανίζεται στο υποσέλιδο. Ο αριθμός των στηλών ορίζεται στον Προσαρμογέα."
+"Γραφικά στοιχεία που εμφανίζονται στη γραμμή στο κάτω μέρος του υποσέλιδου."
+
+msgid "Footer Widget %d"
+msgstr "Γραφικό στοιχείο υποσέλιδου %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"Εμφανίζεται στο υποσέλιδο. Ο αριθμός των περιοχών γραφικών στοιχείων "
+"ορίζεται στην Προσαρμογή."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Βάση"
+
+msgid "Primary Navigation"
+msgstr "Κύρια πλοήγηση"
+
+msgid "Content"
+msgstr "Περιεχόμενο"
+
+msgid "Widgets"
+msgstr "Γραφικά στοιχεία"
+
+msgid "Footer"
+msgstr "Υποσέλιδο"
+
+msgid "Other"
+msgstr "Άλλα"
+
+msgid "Body"
+msgstr "Σώμα"
+
+msgid "Site Title"
+msgstr "Τίτλος ιστότοπου"
+
+msgid "Site Description"
+msgstr "Περιγραφή ιστότοπου"
+
+msgid "Primary Menu Items"
+msgstr "Στοιχεία κύριου μενού"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Υποστοιχεία κύριου μενού"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Κουμπί κινητού κύριου μενού"
+
+msgid "Buttons"
+msgstr "Κουμπιά"
+
+msgid "All Headings"
+msgstr "Όλες οι επικεφαλίδες"
+
+msgid "Heading 1 (H1)"
+msgstr "Επικεφαλίδα 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Τίτλος μεμονωμένου περιεχομένου (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Επικεφαλίδα 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Τίτλος περιεχομένου σε αρχεία (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Επικεφαλίδα 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Επικεφαλίδα 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Επικεφαλίδα 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Επικεφαλίδα 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Τίτλοι γραφικών στοιχείων"
+
+msgid "Custom"
+msgstr "Προσαρμοσμένο"
+
+msgid "Reset"
+msgstr "Επαναφορά"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Slug"
+msgstr "Σύντομο όνομα"
+
+msgid "Add Color"
+msgstr "Προσθήκη χρώματος"
+
+msgid "Remove"
+msgstr "Αφαίρεση"
+
+msgid "Desktop"
+msgstr "Υπολογιστής"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Κινητό"
+
+msgid "Add Font"
+msgstr "Προσθήκη γραμματοσειράς"
+
+msgid "Add Typography"
+msgstr "Προσθήκη τυπογραφίας"
+
+msgid "Search fonts…"
+msgstr "Αναζήτηση γραμματοσειρών…"
+
+msgid "Search elements…"
+msgstr "Αναζήτηση στοιχείων…"
+
+msgid "System fonts"
+msgstr "Γραμματοσειρές συστήματος"
+
+msgid "Font Library"
+msgstr "Βιβλιοθήκη γραμματοσειρών"
+
+msgid "Font family name"
+msgstr "Όνομα οικογένειας γραμματοσειράς"
+
+msgid "Delete Font Family"
+msgstr "Διαγραφή οικογένειας γραμματοσειράς"
+
+msgid "Delete Typography Element"
+msgstr "Διαγραφή στοιχείου τυπογραφίας"
+
+msgid "Enter custom CSS selector."
+msgstr "Εισαγάγετε προσαρμοσμένο επιλογέα CSS."
+
+msgid "Font Family"
+msgstr "Οικογένεια γραμματοσειράς"
+
+msgid "Font Weight"
+msgstr "Πάχος γραμματοσειράς"
+
+msgid "Text Transform"
+msgstr "Μετατροπή κειμένου"
+
+msgid "Text Decoration"
+msgstr "Διακόσμηση κειμένου"
+
+msgid "Font Style"
+msgstr "Στιλ γραμματοσειράς"
+
+msgid "Font size"
+msgstr "Μέγεθος γραμματοσειράς"
+
+msgid "Line Height"
+msgstr "Ύψος γραμμής"
+
+msgid "Letter Spacing"
+msgstr "Απόσταση γραμμάτων"
+
+msgid "Bottom Margin"
+msgstr "Κάτω περιθώριο"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Κάτω περιθώριο παραγράφου"
+
+msgid "Normal"
+msgstr "Κανονικό"
+
+msgid "Bold"
+msgstr "Έντονο"
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "Uppercase"
+msgstr "Κεφαλαία"
+
+msgid "Lowercase"
+msgstr "Πεζά"
+
+msgid "Capitalize"
+msgstr "Κεφαλαίο αρχικό"
+
+msgid "Underline"
+msgstr "Υπογραμμισμένο"
+
+msgid "Italic"
+msgstr "Πλάγια"
+
+msgid "Oblique"
+msgstr "Λοξά"
+
+msgid "Inherit"
+msgstr "Κληρονόμηση"
+
+msgid "Select Units"
+msgstr "Επιλογή μονάδων"
+
+msgid "Open Typography Settings"
+msgstr "Άνοιγμα ρυθμίσεων τυπογραφίας"
+
+msgid "Open Font Family Settings"
+msgstr "Άνοιγμα ρυθμίσεων οικογένειας γραμματοσειράς"
+
+msgid "No results found."
+msgstr "Δεν βρέθηκαν αποτελέσματα."
+
+msgid "Background"
+msgstr "Φόντο"
+
+msgid "Text"
+msgstr "Κείμενο"
+
+msgid "Link"
+msgstr "Σύνδεσμος"
+
+msgid "Link Hover"
+msgstr "Σύνδεσμος στο πέρασμα"
+
+msgid "Link Visited"
+msgstr "Σύνδεσμος που έχει επισκεφθεί"
+
+msgid "Tagline"
+msgstr "Υπότιτλος"
+
+msgid "Background Hover"
+msgstr "Φόντο στο πέρασμα"
+
+msgid "Text Hover"
+msgstr "Κείμενο στο πέρασμα"
+
+msgid "Background Current"
+msgstr "Φόντο τρέχοντος"
+
+msgid "Text Current"
+msgstr "Κείμενο τρέχοντος"
+
+msgid "Primary Sub-Navigation"
+msgstr "Υπομενού κύριας πλοήγησης"
+
+msgid "Navigation Search"
+msgstr "Αναζήτηση πλοήγησης"
+
+msgid "Search Modal"
+msgstr "Παράθυρο αναζήτησης"
+
+msgid "Overlay Background"
+msgstr "Φόντο επικάλυψης"
+
+msgid "Content Title"
+msgstr "Τίτλος περιεχομένου"
+
+msgid "Blog Post Title"
+msgstr "Τίτλος άρθρου"
+
+msgid "Blog Post Title Hover"
+msgstr "Τίτλος άρθρου στο πέρασμα"
+
+msgid "Entry Meta Text"
+msgstr "Κείμενο μεταδεδομένων άρθρου"
+
+msgid "Entry Meta Links"
+msgstr "Σύνδεσμοι μεταδεδομένων άρθρου"
+
+msgid "Entry Meta Links Hover"
+msgstr "Σύνδεσμοι μεταδεδομένων άρθρου στο πέρασμα"
+
+msgid "Forms"
+msgstr "Φόρμες"
+
+msgid "Background Focus"
+msgstr "Φόντο σε εστίαση"
+
+msgid "Text Focus"
+msgstr "Κείμενο σε εστίαση"
+
+msgid "Border"
+msgstr "Περίγραμμα"
+
+msgid "Border Focus"
+msgstr "Περίγραμμα σε εστίαση"
+
+msgid "Sidebar Widgets"
+msgstr "Γραφικά στοιχεία πλευρικής στήλης"
+
+msgid "Widget Title"
+msgstr "Τίτλος γραφικού στοιχείου"
+
+msgid "Footer Widgets"
+msgstr "Γραφικά στοιχεία υποσέλιδου"
+
+msgid "Back to Top"
+msgstr "Επιστροφή στην κορυφή"
+
+msgid "Colors"
+msgstr "Χρώματα"
+
+msgid "Global Colors"
+msgstr "Καθολικά χρώματα"
+
+msgid "Sidebar / Content"
+msgstr "Πλαϊνή στήλη / Περιεχόμενο"
+
+msgid "Content / Sidebar"
+msgstr "Περιεχόμενο / Πλαϊνή στήλη"
+
+msgid "Content (no sidebars)"
+msgstr "Περιεχόμενο (χωρίς πλαϊνές στήλες)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Πλαϊνή στήλη / Περιεχόμενο / Πλαϊνή στήλη"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Πλαϊνή στήλη / Πλαϊνή στήλη / Περιεχόμενο"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Περιεχόμενο / Πλαϊνή στήλη / Πλαϊνή στήλη"
+
+msgid "Container"
+msgstr "Κοντέινερ"
+
+msgid "Sidebars"
+msgstr "Πλαϊνές στήλες"
+
+msgid "Blog"
+msgstr "Ιστολόγιο"
+
+msgid "Full"
+msgstr "Πλήρες"
+
+msgid "Contained"
+msgstr "Περιορισμένο"
+
+msgid "Container Width"
+msgstr "Πλάτος κοντέινερ"
+
+msgid "Content Layout"
+msgstr "Διάταξη περιεχομένου"
+
+msgid "Separate Containers"
+msgstr "Ξεχωριστά κοντέινερ"
+
+msgid "One Container"
+msgstr "Ένα κοντέινερ"
+
+msgid "Container Alignment"
+msgstr "Στοίχιση κοντέινερ"
+
+msgid "Boxes"
+msgstr "Κουτιά"
+
+msgid "Top Bar Width"
+msgstr "Πλάτος επάνω γραμμής"
+
+msgid "Top Bar Inner Width"
+msgstr "Εσωτερικό πλάτος επάνω γραμμής"
+
+msgid "Top Bar Alignment"
+msgstr "Στοίχιση επάνω γραμμής"
+
+msgid "Header Presets"
+msgstr "Προεπιλογές κεφαλίδας"
+
+msgid "Current"
+msgstr "Τρέχον"
+
+msgid "Classic"
+msgstr "Κλασικό"
+
+msgid "Navigation Before"
+msgstr "Πλοήγηση πριν"
+
+msgid "Navigation After"
+msgstr "Πλοήγηση μετά"
+
+msgid "Navigation Before - Centered"
+msgstr "Πλοήγηση πριν - κεντραρισμένη"
+
+msgid "Navigation After - Centered"
+msgstr "Πλοήγηση μετά - κεντραρισμένη"
+
+msgid "Navigation Left"
+msgstr "Πλοήγηση αριστερά"
+
+msgid "Header Width"
+msgstr "Πλάτος κεφαλίδας"
+
+msgid "Inner Header Width"
+msgstr "Εσωτερικό πλάτος κεφαλίδας"
+
+msgid "Header Alignment"
+msgstr "Στοίχιση κεφαλίδας"
+
+msgid "Navigation Width"
+msgstr "Πλάτος πλοήγησης"
+
+msgid "Inner Navigation Width"
+msgstr "Εσωτερικό πλάτος πλοήγησης"
+
+msgid "Navigation Alignment"
+msgstr "Στοίχιση πλοήγησης"
+
+msgid "Navigation Location"
+msgstr "Θέση πλοήγησης"
+
+msgid "Below Header"
+msgstr "Κάτω από την κεφαλίδα"
+
+msgid "Above Header"
+msgstr "Πάνω από την κεφαλίδα"
+
+msgid "Float Right"
+msgstr "Πλωτή δεξιά"
+
+msgid "Float Left"
+msgstr "Πλωτή αριστερά"
+
+msgid "No Navigation"
+msgstr "Χωρίς πλοήγηση"
+
+msgid "Navigation Drop Point"
+msgstr "Σημείο αλλαγής πλοήγησης"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"Το πλάτος στο οποίο η πλοήγηση σταματά να επιπλέει και πέφτει κάτω από το "
+"λογότυπο."
+
+msgid "Navigation Dropdown"
+msgstr "Αναπτυσσόμενο μενού πλοήγησης"
+
+msgid "Hover"
+msgstr "Αιώρηση"
+
+msgid "Click - Menu Item"
+msgstr "Κλικ - Στοιχείο μενού"
+
+msgid "Click - Arrow"
+msgstr "Κλικ - Βέλος"
+
+msgid "Dropdown Direction"
+msgstr "Κατεύθυνση αναπτυσσόμενου μενού"
+
+msgid "Enable"
+msgstr "Ενεργοποίηση"
+
+msgid "Disable"
+msgstr "Απενεργοποίηση"
+
+msgid "Enable navigation search modal"
+msgstr "Ενεργοποίηση παραθύρου αναζήτησης πλοήγησης"
+
+msgid "Sidebar Layout"
+msgstr "Διάταξη πλαϊνής στήλης"
+
+msgid "Blog Sidebar Layout"
+msgstr "Διάταξη πλαϊνής στήλης ιστολογίου"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Διάταξη πλαϊνής στήλης μεμονωμένης ανάρτησης"
+
+msgid "Footer Width"
+msgstr "Πλάτος υποσέλιδου"
+
+msgid "Inner Footer Width"
+msgstr "Εσωτερικό πλάτος υποσέλιδου"
+
+msgid "Footer Bar Alignment"
+msgstr "Στοίχιση γραμμής υποσέλιδου"
+
+msgid "Back to Top Button"
+msgstr "Κουμπί επιστροφής στην κορυφή"
+
+msgid "Content Type"
+msgstr "Τύπος περιεχομένου"
+
+msgid "Full Content"
+msgstr "Πλήρες περιεχόμενο"
+
+msgid "Excerpt"
+msgstr "Απόσπασμα"
 
 msgctxt "post author"
 msgid "By"
@@ -458,8 +779,11 @@ msgstr "Μάθετε περισσότερα"
 msgid "Search results for: %s"
 msgstr "Αποτελέσματα αναζήτησης για: %s"
 
-msgid "Sidebar"
-msgstr "Πλαϊνή στήλη"
+msgid "Left Sidebar"
+msgstr "Αριστερή πλαϊνή στήλη"
+
+msgid "Right Sidebar"
+msgstr "Δεξιά πλαϊνή στήλη"
 
 msgid "Nothing found"
 msgstr "Δεν βρέθηκε τίποτα"
@@ -483,11 +807,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Μενού υποσέλιδου"
 
-msgid "Search"
-msgstr "Αναζήτηση"
-
 msgid "Primary menu"
 msgstr "Κύριο μενού"
 
 msgid "Menu"
 msgstr "Μενού"
+
+msgid "Search"
+msgstr "Αναζήτηση"

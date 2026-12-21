@@ -43,22 +43,11 @@ class SmokyFrame_Global_Styles {
 		// Depending on the WordPress version the palette is a flat list or keyed by origin.
 		$palette = isset( $data['settings']['color']['palette'] ) ? $data['settings']['color']['palette'] : array();
 		$keyed   = isset( $palette['theme'] ) && is_array( $palette['theme'] );
-		$list    = $keyed ? $palette['theme'] : $palette;
 
-		if ( ! empty( $list ) ) {
-			foreach ( $list as $index => $color ) {
-				if ( ! is_array( $color ) || empty( $color['slug'] ) ) {
-					continue;
-				}
+		$colors = SmokyFrame_Color_Fields::global_colors();
 
-				$custom = sanitize_hex_color( (string) get_theme_mod( 'smokyframe_color_' . $color['slug'], '' ) );
-
-				if ( $custom ) {
-					$list[ $index ]['color'] = $custom;
-				}
-			}
-
-			$update['settings']['color'] = array( 'palette' => $keyed ? array( 'theme' => $list ) : $list );
+		if ( ! empty( $colors ) ) {
+			$update['settings']['color'] = array( 'palette' => $keyed ? array( 'theme' => $colors ) : $colors );
 		}
 
 		return $theme_json->update_with( $update );

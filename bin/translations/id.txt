@@ -8,75 +8,23 @@ b58273|Langsung ke konten
 6d1ca8|Berbingkai
 787905|Sudut lembut
 b82bd6|Tautan bergaris bawah
-280022|Lebar logo (px, 0 = otomatis)
-53b919|Tampilkan judul situs di samping logo
-c22227|Tampilkan tagline di bawah judul situs
+4b836b|Sembunyikan judul situs
+425f98|Sembunyikan tagline situs
+d3973e|Logo Retina
+c52975|Lebar Logo
+43d7d6|Tempatkan logo di samping judul
 603850|Tipografi
-ab2c0c|Ukuran font dalam piksel. Biarkan 0 untuk memakai ukuran tema.
-9dffbf|Teks
-ac67fc|Judul %d
-89082e|Judul %d di ponsel
-40e8d8|Ketebalan font menu
-618ace|Bawaan tema
-960b44|Normal
-87f8a6|Sedang
-ae4cf6|Semi tebal
-114c30|Tebal
-ebd9be|Tata letak
-266d22|Tata letak situs
-899930|Lebar (header dan footer selebar layar)
-a016fc|Berbingkai (seluruh situs dalam kotak di tengah)
-bf3201|Lebar penuh (tanpa margin samping)
-984cc2|Lebar kontainer (px)
-bf8ab4|Lebar sidebar (px)
-c2e6cf|Konten dan sidebar kanan
-2ae9d7|Sidebar kiri dan konten
-5b89bf|Hanya konten
-37af42|Blog, arsip, dan pencarian
-c29dd5|Tulisan tunggal
-453ace|Halaman
-bf50d5|Header
-95d057|Tata letak header
-b05ecf|Logo di kiri, menu di kanan
-f5fd86|Logo di tengah, menu di bawah
-81c33d|Header vertikal di kiri (layar lebar)
-ef6936|Lebar header vertikal (px)
-0e0cf6|Pertahankan header tetap terlihat saat menggulir (header lengket)
-1b98ea|Jarak di atas konten header (px)
-85bccf|Jarak di bawah konten header (px)
-cc580f|Jarak di kiri konten header (px, 0 = otomatis)
-ee3bd7|Jarak di kanan konten header (px, 0 = otomatis)
-6a4b49|Jarak di kiri dan kanan setiap tautan menu (px, 0 = otomatis)
-30459d|Tampilkan ikon pencarian di header
-cd8398|Tampilkan tautan sosial di header
-e78674|Teks tombol header (kosong = tanpa tombol)
-b52965|Tautan tombol header
-6a6868|Buka tombol header di tab baru
+b72a79|Pengelola Font
+d4067f|Pilih Font
+f6a802|Pengelola Tipografi
+f1206f|Konfigurasi
 25365d|Tata letak Penyesuai (tercepat)
 345238|Bagian templat blok (edit dengan blok)
 724d29|Buat header dengan
 cf6dbc|Buat footer dengan
-be8df1|Blog
-98bfb2|Kolom pada daftar tulisan
-9d2923|1 kolom
-fc3e36|2 kolom
-7f6ed1|3 kolom
-f7be75|Panjang kutipan (kata)
-92d824|Tampilkan tanggal
-a352d8|Tampilkan penulis
-8e5679|Tampilkan kategori
-18e47b|Tampilkan kotak penulis di bawah tulisan tunggal
-475d58|Tampilkan tautan tulisan sebelumnya dan berikutnya
-ded40f|Footer
-08bd36|Kolom widget footer
-2a8997|Tanpa kolom widget
 08c1b3|Tampilkan tautan sosial di footer
-7f9a2f|Tampilkan tombol kembali ke atas
-936ca8|Posisi tombol kembali ke atas
-5968e3|Kanan bawah
-b67554|Kiri bawah
 705215|Teks hak cipta
-c2b5d5|Gunakan {year} dan {site_title} sebagai placeholder.
+e9e94f|Gunakan %1$s, %2$s dan %3$s sebagai placeholder.
 07c279|Tautan sosial
 f3c0f1|Isi profil yang Anda gunakan. Aktifkan di bagian Header dan Footer.
 a3b8bc|Bilah judul halaman
@@ -90,33 +38,192 @@ bf6bee|Perataan teks
 368d9a|Warna latar
 5f111a|Warna teks
 69ee1a|Gambar latar
-a9ded1|Latar
-9aa482|Latar alternatif
-19dc8d|Teks redup
-02acbf|Tautan dan tombol
-2b32ef|Tautan dan tombol saat kursor di atasnya
-e31350|Garis tepi
-846cfb|Garis bawahi tautan di dalam teks
-607010|Latar header
-c47d98|Teks header dan judul situs
-f16e55|Tautan menu
-88ff8e|Tautan menu saat kursor di atasnya
-62f8b3|Tautan menu halaman saat ini
-c33d77|Latar submenu
-626ded|Latar tombol
-111082|Teks tombol
-5a14be|Latar tombol saat kursor di atasnya
-00cf17|Jika kosong, warna di atas akan dipakai.
+0db377|Umum
+84a5b6|Garis Bawahi Tautan
+68eec4|Selalu
+31bfb5|Saat disorot
+f28785|Tidak saat disorot
+6e7b34|Tidak pernah
+015266|Memberi garis bawah pada tautan di area konten utama.
+a10237|Cache CSS dinamis
+2f2383|Menyimpan cache CSS yang dihasilkan opsi Anda untuk meningkatkan performa.
 ce8ae9|Email
 7c491b|Kembali ke atas
+dd1f77|Sebelumnya
+10ac3d|Berikutnya
 686db5|Pengaturan SmokyFrame
 7a1920|Bawaan
+ebd9be|Tata letak
 c6574f|Sembunyikan judul (pembaca layar tetap membacanya)
 525a68|Header transparan di atas konten
-135754|Widget yang ditampilkan di samping konten Anda.
-3efa3f|Kolom footer %d
-6eb4fb|Ditampilkan di footer. Jumlah kolom diatur di Penyesuai.
+42759b|Widget yang ditampilkan di sebelah kanan konten.
+afddfd|Widget yang ditampilkan di sebelah kiri konten.
+81d28a|Bilah Atas
+4cddb8|Widget yang ditampilkan di bilah di atas header.
+bf50d5|Header
+855c62|Widget yang ditampilkan di header.
+c0f1ab|Bilah Footer
+3eb2a9|Widget yang ditampilkan di bilah paling bawah footer.
+bfb1ca|Widget Footer %d
+5a5499|Ditampilkan di footer. Jumlah area widget diatur di Customizer.
 7eddfc|SmokyFrame
+095a1b|Dasar
+062e23|Navigasi Utama
+f15c1c|Konten
+fa0765|Widget
+ded40f|Footer
+6311ae|Lainnya
+ac101b|Body
+1c30ff|Judul Situs
+22d6a3|Deskripsi Situs
+29fcbf|Item Menu Utama
+62df69|Sub-item Menu Utama
+5f5f8e|Tombol Menu Seluler Utama
+5b3ec1|Tombol
+45f2be|Semua Judul
+57ba2a|Judul 1 (H1)
+cd91e3|Judul Konten Tunggal (H1)
+c3b08e|Judul 2 (H2)
+925c43|Judul Konten Arsip (H2)
+32363b|Judul 3 (H3)
+9c09b2|Judul 4 (H4)
+f96e30|Judul 5 (H5)
+303d98|Judul 6 (H6)
+af955a|Judul Widget
+90589c|Kustom
+526d68|Atur ulang
+49ee30|Nama
+0c9085|Slug
+9dae6f|Tambah Warna
+1063e3|Hapus
+231040|Desktop
+36384a|Tablet
+87d17f|Seluler
+ef9cc4|Tambah Font
+dd4618|Tambah Tipografi
+f7c1da|Cari font…
+3504ca|Cari elemen…
+d79181|Font sistem
+ae28df|Pustaka Font
+a5c441|Nama keluarga font
+3714a2|Hapus Keluarga Font
+e428d8|Hapus Elemen Tipografi
+d0e767|Masukkan selektor CSS kustom.
+db40a5|Keluarga Font
+618414|Ketebalan Font
+ea91ab|Transformasi Teks
+766a3c|Dekorasi Teks
+3f428d|Gaya Font
+c49430|Ukuran font
+1ef005|Tinggi Baris
+81cb1a|Spasi Huruf
+3d9eb5|Margin Bawah
+3ed254|Margin Bawah Paragraf
+960b44|Normal
+114c30|Tebal
+6adf97|Tidak ada
+621e7b|Huruf besar
+dc1ff9|Huruf kecil
+97a62b|Kapital di awal kata
+852721|Garis bawah
+1d8747|Miring
+12a8e4|Oblik
+c49484|Warisi
+d24938|Pilih Satuan
+80f7e2|Buka Pengaturan Tipografi
+c7bff5|Buka Pengaturan Keluarga Font
+3f2453|Tidak ada hasil.
+a9ded1|Latar
+9dffbf|Teks
+97e7c9|Tautan
+4197f0|Tautan saat disorot
+5a6066|Tautan yang dikunjungi
+122a05|Tagline
+37a06f|Latar belakang saat disorot
+fa8f24|Teks saat disorot
+1a2a72|Latar belakang saat ini
+fbeb35|Teks saat ini
+74c0ed|Submenu navigasi utama
+9ac51b|Pencarian Navigasi
+1e85f5|Jendela pencarian
+76bd9b|Latar belakang lapisan
+262eb3|Judul Konten
+9b5b0a|Judul Pos
+03d32d|Judul Pos saat disorot
+8f75f0|Teks meta entri
+bbb35d|Tautan meta entri
+4254a2|Tautan meta entri saat disorot
+645024|Formulir
+ab3990|Latar belakang saat fokus
+469c4f|Teks saat fokus
+070554|Batas
+10d365|Batas saat fokus
+701b54|Widget sidebar
+a76301|Judul widget
+144ce7|Widget Footer
+e58c27|Kembali ke atas
+5d5088|Warna
+fa4b16|Warna global
+1d92fc|Bilah Samping / Konten
+bd2118|Konten / Bilah Samping
+512b8b|Konten (tanpa bilah samping)
+1f56df|Bilah Samping / Konten / Bilah Samping
+38c465|Bilah Samping / Bilah Samping / Konten
+ac3f43|Konten / Bilah Samping / Bilah Samping
+0e7278|Kontainer
+62f5f4|Bilah Samping
+be8df1|Blog
+bbd471|Penuh
+09b0f4|Terbatas
+ff46a9|Lebar Kontainer
+4cdb4e|Tata Letak Konten
+50692a|Kontainer Terpisah
+5105d6|Satu Kontainer
+4084a1|Perataan Kontainer
+185ec3|Kotak
+b5c816|Lebar Bilah Atas
+c3ff73|Lebar Dalam Bilah Atas
+406502|Perataan Bilah Atas
+65fd6c|Preset Header
+222a26|Saat Ini
+d35b51|Klasik
+bfbfcc|Navigasi Sebelum
+448839|Navigasi Sesudah
+f971b0|Navigasi Sebelum - Tengah
+af4d3a|Navigasi Sesudah - Tengah
+024a44|Navigasi Kiri
+c9cf96|Lebar Header
+9278b8|Lebar Dalam Header
+c5f5ac|Perataan Header
+7d1108|Lebar Navigasi
+b8e3d4|Lebar Dalam Navigasi
+a612b5|Perataan Navigasi
+f05305|Lokasi Navigasi
+38f181|Di Bawah Header
+d7156a|Di Atas Header
+8047de|Mengambang Kanan
+a3703e|Mengambang Kiri
+25d6ff|Tanpa Navigasi
+fc75e3|Titik Jatuh Navigasi
+ac61e9|Lebar saat navigasi berhenti mengambang dan turun di bawah logo Anda.
+5ebe8f|Dropdown Navigasi
+eee016|Arahkan
+64a39a|Klik - Item Menu
+fbd09a|Klik - Panah
+8be8d7|Arah Dropdown
+2faec1|Aktifkan
+bcfacc|Nonaktifkan
+3df799|Aktifkan modal pencarian navigasi
+3e45aa|Tata Letak Bilah Samping
+3ce199|Tata Letak Bilah Samping Blog
+9b0f2a|Tata Letak Bilah Samping Pos Tunggal
+660693|Lebar Footer
+ece87c|Lebar Dalam Footer
+0efe7d|Perataan Bilah Footer
+a14f20|Tombol Kembali ke Atas
+2effa5|Jenis Konten
+6ba848|Konten Penuh
+6ca8bf|Kutipan
 5522b7|Oleh
 8cf04a|Beranda
 1cdb52|Breadcrumb
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Judul besar, teks singkat, dan dua tombol.
 d59048|Pelajari lebih lanjut
 cfac2b|Hasil pencarian untuk: %s
-219ff7|Sidebar
-dd1f77|Sebelumnya
-10ac3d|Berikutnya
+698471|Bilah Samping Kiri
+e2888b|Bilah Samping Kanan
 9076cb|Tidak ditemukan
 8f409f|Tidak ada yang cocok dengan pencarian Anda. Coba kata kunci lain.
 52edbb|Belum ada apa pun di sini.
 193cfc|Halaman
 9997e1|Lanjutkan membaca<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu footer
-133484|Cari
 b59d0d|Menu utama
 b61541|Menu
-d64bc0|Teks tombol saat kursor di atasnya
+133484|Cari
+250720|Lebar Kontainer (px)

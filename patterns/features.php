@@ -13,8 +13,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<!-- wp:group {"style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns -->
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"clamp(2rem,4vw,3rem)","bottom":"clamp(2rem,4vw,3rem)"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group" style="padding-top:clamp(2rem,4vw,3rem);padding-bottom:clamp(2rem,4vw,3rem)"><!-- wp:columns -->
 <div class="wp-block-columns"><!-- wp:column -->
 <div class="wp-block-column"><!-- wp:heading {"level":2} -->
 <h2 class="wp-block-heading"><?php esc_html_e( 'First feature', 'smokyframe' ); ?></h2>

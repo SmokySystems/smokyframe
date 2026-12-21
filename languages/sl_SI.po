@@ -43,137 +43,35 @@ msgstr "Zaobljeni koti"
 msgid "Underlined links"
 msgstr "Podčrtane povezave"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Širina logotipa (px, 0 = samodejno)"
+msgid "Hide site title"
+msgstr "Skrij naslov spletnega mesta"
 
-msgid "Show the site title next to the logo"
-msgstr "Prikaži naslov spletnega mesta ob logotipu"
+msgid "Hide site tagline"
+msgstr "Skrij podnapis spletnega mesta"
 
-msgid "Show the tagline under the site title"
-msgstr "Prikaži podnaslov pod naslovom spletnega mesta"
+msgid "Retina Logo"
+msgstr "Logotip Retina"
+
+msgid "Logo Width"
+msgstr "Širina logotipa"
+
+msgid "Place logo next to title"
+msgstr "Postavi logotip ob naslov"
 
 msgid "Typography"
 msgstr "Tipografija"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Velikosti pisave v pikslih. Pustite 0 za velikost iz teme."
+msgid "Font Manager"
+msgstr "Upravitelj pisav"
 
-msgid "Text"
-msgstr "Besedilo"
+msgid "Choose Font"
+msgstr "Izberi pisavo"
 
-msgid "Heading %d"
-msgstr "Naslov %d"
+msgid "Typography Manager"
+msgstr "Upravitelj tipografije"
 
-msgid "Heading %d on mobile"
-msgstr "Naslov %d na mobilnih napravah"
-
-msgid "Menu weight"
-msgstr "Debelina pisave menija"
-
-msgid "Theme default"
-msgstr "Privzeto iz teme"
-
-msgid "Normal"
-msgstr "Običajno"
-
-msgid "Medium"
-msgstr "Srednje"
-
-msgid "Semi-bold"
-msgstr "Polkrepko"
-
-msgid "Bold"
-msgstr "Krepko"
-
-msgid "Layout"
-msgstr "Postavitev"
-
-msgid "Site layout"
-msgstr "Postavitev spletnega mesta"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Široka (glava in noga čez celotno širino)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Z okvirjem (celotno spletno mesto v osrediščenem okvirju)"
-
-msgid "Full width (no side margins)"
-msgstr "Polna širina (brez stranskih robov)"
-
-msgid "Container width (px)"
-msgstr "Širina vsebnika (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Širina stranske vrstice (px)"
-
-msgid "Content and right sidebar"
-msgstr "Vsebina in desna stranska vrstica"
-
-msgid "Left sidebar and content"
-msgstr "Leva stranska vrstica in vsebina"
-
-msgid "Content only"
-msgstr "Samo vsebina"
-
-msgid "Blog, archives and search"
-msgstr "Blog, arhivi in iskanje"
-
-msgid "Single posts"
-msgstr "Posamezne objave"
-
-msgid "Pages"
-msgstr "Strani"
-
-msgid "Header"
-msgstr "Glava"
-
-msgid "Header layout"
-msgstr "Postavitev glave"
-
-msgid "Logo left, menu right"
-msgstr "Logotip levo, meni desno"
-
-msgid "Logo centered, menu below"
-msgstr "Logotip na sredini, meni pod njim"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Navpična glava levo (široki zasloni)"
-
-msgid "Vertical header width (px)"
-msgstr "Širina navpične glave (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Ohrani glavo vidno med pomikanjem (prilepljena glava)"
-
-msgid "Space above the header content (px)"
-msgstr "Razmik nad vsebino glave (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Razmik pod vsebino glave (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Razmik levo od vsebine glave (px, 0 = samodejno)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Razmik desno od vsebine glave (px, 0 = samodejno)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Razmik levo in desno od vsake povezave menija (px, 0 = samodejno)"
-
-msgid "Show a search icon in the header"
-msgstr "Prikaži ikono iskanja v glavi"
-
-msgid "Show the social links in the header"
-msgstr "Prikaži povezave do družabnih omrežij v glavi"
-
-msgid "Header button text (empty = no button)"
-msgstr "Besedilo gumba v glavi (prazno = brez gumba)"
-
-msgid "Header button link"
-msgstr "Povezava gumba v glavi"
-
-msgid "Open the header button in a new tab"
-msgstr "Odpri gumb v glavi v novem zavihku"
+msgid "Configure"
+msgstr "Nastavi"
 
 msgid "Customizer layout (fastest)"
 msgstr "Postavitev v Prilagajalniku (najhitrejša)"
@@ -187,68 +85,14 @@ msgstr "Ustvari glavo z"
 msgid "Build the footer with"
 msgstr "Ustvari nogo z"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Stolpci na seznamih objav"
-
-msgid "1 column"
-msgstr "1 stolpec"
-
-msgid "2 columns"
-msgstr "2 stolpca"
-
-msgid "3 columns"
-msgstr "3 stolpci"
-
-msgid "Excerpt length (words)"
-msgstr "Dolžina izvlečka (besede)"
-
-msgid "Show the date"
-msgstr "Prikaži datum"
-
-msgid "Show the author"
-msgstr "Prikaži avtorja"
-
-msgid "Show the categories"
-msgstr "Prikaži kategorije"
-
-msgid "Show an author box under single posts"
-msgstr "Prikaži polje o avtorju pod posameznimi objavami"
-
-msgid "Show previous and next post links"
-msgstr "Prikaži povezave do prejšnje in naslednje objave"
-
-msgid "Footer"
-msgstr "Noga"
-
-msgid "Footer widget columns"
-msgstr "Stolpci gradnikov v nogi"
-
-msgid "No widget columns"
-msgstr "Brez stolpcev gradnikov"
-
 msgid "Show the social links in the footer"
 msgstr "Prikaži povezave do družabnih omrežij v nogi"
-
-msgid "Show a back-to-top button"
-msgstr "Prikaži gumb za vrnitev na vrh"
-
-msgid "Back-to-top button position"
-msgstr "Položaj gumba za vrnitev na vrh"
-
-msgid "Bottom right"
-msgstr "Spodaj desno"
-
-msgid "Bottom left"
-msgstr "Spodaj levo"
 
 msgid "Copyright text"
 msgstr "Besedilo o avtorskih pravicah"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Kot nadomestna mesta uporabite {year} in {site_title}."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Kot nadomestna mesta uporabite %1$s, %2$s in %3$s."
 
 msgid "Social links"
 msgstr "Povezave do družabnih omrežij"
@@ -292,59 +136,36 @@ msgstr "Barva besedila"
 msgid "Background image"
 msgstr "Slika ozadja"
 
-msgid "Background"
-msgstr "Ozadje"
+msgid "General"
+msgstr "Splošno"
 
-msgid "Alternative background"
-msgstr "Nadomestno ozadje"
+msgid "Container Width (px)"
+msgstr "Širina vsebnika (px)"
 
-msgid "Muted text"
-msgstr "Zatemnjeno besedilo"
+msgid "Underline Links"
+msgstr "Podčrtaj povezave"
 
-msgid "Links and buttons"
-msgstr "Povezave in gumbi"
+msgid "Always"
+msgstr "Vedno"
 
-msgid "Links and buttons on hover"
-msgstr "Povezave in gumbi ob premiku miške"
+msgid "On hover"
+msgstr "Ob prehodu miške"
 
-msgid "Borders"
-msgstr "Obrobe"
+msgid "Not on hover"
+msgstr "Ne ob prehodu miške"
 
-msgid "Underline links in text"
-msgstr "Podčrtaj povezave v besedilu"
+msgid "Never"
+msgstr "Nikoli"
 
-msgid "Header background"
-msgstr "Ozadje glave"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Podčrta povezave v glavnih območjih vsebine."
 
-msgid "Header text and site title"
-msgstr "Besedilo glave in naslov spletnega mesta"
+msgid "Cache dynamic CSS"
+msgstr "Predpomni dinamični CSS"
 
-msgid "Menu links"
-msgstr "Povezave menija"
-
-msgid "Menu links on hover"
-msgstr "Povezave menija ob premiku miške"
-
-msgid "Menu link of the current page"
-msgstr "Povezava menija trenutne strani"
-
-msgid "Submenu background"
-msgstr "Ozadje podmenija"
-
-msgid "Button background"
-msgstr "Ozadje gumba"
-
-msgid "Button text"
-msgstr "Besedilo gumba"
-
-msgid "Button background on hover"
-msgstr "Ozadje gumba ob premiku miške"
-
-msgid "Button text on hover"
-msgstr "Besedilo gumba ob premiku miške"
-
-msgid "Empty uses the colors above."
-msgstr "Če je prazno, se uporabijo zgornje barve."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Predpomni CSS, ustvarjen z vašimi nastavitvami, za boljšo zmogljivost."
 
 msgid "Email"
 msgstr "E-pošta"
@@ -364,23 +185,521 @@ msgstr "Nastavitve teme SmokyFrame"
 msgid "Default"
 msgstr "Privzeto"
 
+msgid "Layout"
+msgstr "Postavitev"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Skrij naslov (bralniki zaslona ga še vedno preberejo)"
 
 msgid "Transparent header over the content"
 msgstr "Prosojna glava čez vsebino"
 
-msgid "Widgets shown next to your content."
-msgstr "Gradniki, prikazani ob vaši vsebini."
+msgid "Widgets shown on the right of your content."
+msgstr "Pripomočki, prikazani desno od vsebine."
 
-msgid "Footer column %d"
-msgstr "Stolpec noge %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Pripomočki, prikazani levo od vsebine."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Prikazano v nogi. Število stolpcev se nastavi v Prilagajalniku."
+msgid "Top Bar"
+msgstr "Zgornja vrstica"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Pripomočki, prikazani v vrstici nad glavo."
+
+msgid "Header"
+msgstr "Glava"
+
+msgid "Widgets shown in the header."
+msgstr "Pripomočki, prikazani v glavi."
+
+msgid "Footer Bar"
+msgstr "Vrstica noge"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Pripomočki, prikazani v vrstici na dnu noge."
+
+msgid "Footer Widget %d"
+msgstr "Pripomoček noge %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"Prikazan v nogi. Število področij pripomočkov se nastavi v Prilagoditvi."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Osnova"
+
+msgid "Primary Navigation"
+msgstr "Glavna navigacija"
+
+msgid "Content"
+msgstr "Vsebina"
+
+msgid "Widgets"
+msgstr "Pripomočki"
+
+msgid "Footer"
+msgstr "Noga"
+
+msgid "Other"
+msgstr "Drugo"
+
+msgid "Body"
+msgstr "Telo strani"
+
+msgid "Site Title"
+msgstr "Naslov spletnega mesta"
+
+msgid "Site Description"
+msgstr "Opis spletnega mesta"
+
+msgid "Primary Menu Items"
+msgstr "Elementi glavnega menija"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Podelementi glavnega menija"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Gumb mobilnega glavnega menija"
+
+msgid "Buttons"
+msgstr "Gumbi"
+
+msgid "All Headings"
+msgstr "Vsi naslovi"
+
+msgid "Heading 1 (H1)"
+msgstr "Naslov 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Naslov posamezne vsebine (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Naslov 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Naslov vsebine v arhivu (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Naslov 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Naslov 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Naslov 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Naslov 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Naslovi pripomočkov"
+
+msgid "Custom"
+msgstr "Po meri"
+
+msgid "Reset"
+msgstr "Ponastavi"
+
+msgid "Name"
+msgstr "Ime"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Add Color"
+msgstr "Dodaj barvo"
+
+msgid "Remove"
+msgstr "Odstrani"
+
+msgid "Desktop"
+msgstr "Računalnik"
+
+msgid "Tablet"
+msgstr "Tablični računalnik"
+
+msgid "Mobile"
+msgstr "Mobilnik"
+
+msgid "Add Font"
+msgstr "Dodaj pisavo"
+
+msgid "Add Typography"
+msgstr "Dodaj tipografijo"
+
+msgid "Search fonts…"
+msgstr "Išči pisave…"
+
+msgid "Search elements…"
+msgstr "Išči elemente…"
+
+msgid "System fonts"
+msgstr "Sistemske pisave"
+
+msgid "Font Library"
+msgstr "Knjižnica pisav"
+
+msgid "Font family name"
+msgstr "Ime družine pisav"
+
+msgid "Delete Font Family"
+msgstr "Izbriši družino pisav"
+
+msgid "Delete Typography Element"
+msgstr "Izbriši element tipografije"
+
+msgid "Enter custom CSS selector."
+msgstr "Vnesite izbirnik CSS po meri."
+
+msgid "Font Family"
+msgstr "Družina pisav"
+
+msgid "Font Weight"
+msgstr "Debelina pisave"
+
+msgid "Text Transform"
+msgstr "Preoblikovanje besedila"
+
+msgid "Text Decoration"
+msgstr "Okras besedila"
+
+msgid "Font Style"
+msgstr "Slog pisave"
+
+msgid "Font size"
+msgstr "Velikost pisave"
+
+msgid "Line Height"
+msgstr "Višina vrstice"
+
+msgid "Letter Spacing"
+msgstr "Razmik med črkami"
+
+msgid "Bottom Margin"
+msgstr "Spodnji rob"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Spodnji rob odstavka"
+
+msgid "Normal"
+msgstr "Običajno"
+
+msgid "Bold"
+msgstr "Krepko"
+
+msgid "None"
+msgstr "Brez"
+
+msgid "Uppercase"
+msgstr "Velike črke"
+
+msgid "Lowercase"
+msgstr "Male črke"
+
+msgid "Capitalize"
+msgstr "Velike začetnice"
+
+msgid "Underline"
+msgstr "Podčrtano"
+
+msgid "Italic"
+msgstr "Ležeče"
+
+msgid "Oblique"
+msgstr "Poševno"
+
+msgid "Inherit"
+msgstr "Podeduj"
+
+msgid "Select Units"
+msgstr "Izberi enote"
+
+msgid "Open Typography Settings"
+msgstr "Odpri nastavitve tipografije"
+
+msgid "Open Font Family Settings"
+msgstr "Odpri nastavitve družine pisav"
+
+msgid "No results found."
+msgstr "Ni zadetkov."
+
+msgid "Background"
+msgstr "Ozadje"
+
+msgid "Text"
+msgstr "Besedilo"
+
+msgid "Link"
+msgstr "Povezava"
+
+msgid "Link Hover"
+msgstr "Povezava ob prehodu miške"
+
+msgid "Link Visited"
+msgstr "Obiskana povezava"
+
+msgid "Tagline"
+msgstr "Slogan"
+
+msgid "Background Hover"
+msgstr "Ozadje ob prehodu miške"
+
+msgid "Text Hover"
+msgstr "Besedilo ob prehodu miške"
+
+msgid "Background Current"
+msgstr "Ozadje trenutnega elementa"
+
+msgid "Text Current"
+msgstr "Besedilo trenutnega elementa"
+
+msgid "Primary Sub-Navigation"
+msgstr "Podmeni glavne navigacije"
+
+msgid "Navigation Search"
+msgstr "Iskanje v navigaciji"
+
+msgid "Search Modal"
+msgstr "Okno za iskanje"
+
+msgid "Overlay Background"
+msgstr "Ozadje prekrivanja"
+
+msgid "Content Title"
+msgstr "Naslov vsebine"
+
+msgid "Blog Post Title"
+msgstr "Naslov prispevka"
+
+msgid "Blog Post Title Hover"
+msgstr "Naslov prispevka ob prehodu miške"
+
+msgid "Entry Meta Text"
+msgstr "Metabesedilo prispevka"
+
+msgid "Entry Meta Links"
+msgstr "Metapovezave prispevka"
+
+msgid "Entry Meta Links Hover"
+msgstr "Metapovezave prispevka ob prehodu miške"
+
+msgid "Forms"
+msgstr "Obrazci"
+
+msgid "Background Focus"
+msgstr "Ozadje ob fokusu"
+
+msgid "Text Focus"
+msgstr "Besedilo ob fokusu"
+
+msgid "Border"
+msgstr "Obroba"
+
+msgid "Border Focus"
+msgstr "Obroba ob fokusu"
+
+msgid "Sidebar Widgets"
+msgstr "Pripomočki stranske vrstice"
+
+msgid "Widget Title"
+msgstr "Naslov pripomočka"
+
+msgid "Footer Widgets"
+msgstr "Pripomočki noge"
+
+msgid "Back to Top"
+msgstr "Na vrh"
+
+msgid "Colors"
+msgstr "Barve"
+
+msgid "Global Colors"
+msgstr "Globalne barve"
+
+msgid "Sidebar / Content"
+msgstr "Stranska vrstica / Vsebina"
+
+msgid "Content / Sidebar"
+msgstr "Vsebina / Stranska vrstica"
+
+msgid "Content (no sidebars)"
+msgstr "Vsebina (brez stranskih vrstic)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Stranska vrstica / Vsebina / Stranska vrstica"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Stranska vrstica / Stranska vrstica / Vsebina"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Vsebina / Stranska vrstica / Stranska vrstica"
+
+msgid "Container"
+msgstr "Vsebnik"
+
+msgid "Sidebars"
+msgstr "Stranske vrstice"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Polna"
+
+msgid "Contained"
+msgstr "Omejena"
+
+msgid "Container Width"
+msgstr "Širina vsebnika"
+
+msgid "Content Layout"
+msgstr "Postavitev vsebine"
+
+msgid "Separate Containers"
+msgstr "Ločeni vsebniki"
+
+msgid "One Container"
+msgstr "En vsebnik"
+
+msgid "Container Alignment"
+msgstr "Poravnava vsebnika"
+
+msgid "Boxes"
+msgstr "Okvirji"
+
+msgid "Top Bar Width"
+msgstr "Širina zgornje vrstice"
+
+msgid "Top Bar Inner Width"
+msgstr "Notranja širina zgornje vrstice"
+
+msgid "Top Bar Alignment"
+msgstr "Poravnava zgornje vrstice"
+
+msgid "Header Presets"
+msgstr "Prednastavitve glave"
+
+msgid "Current"
+msgstr "Trenutna"
+
+msgid "Classic"
+msgstr "Klasična"
+
+msgid "Navigation Before"
+msgstr "Navigacija pred"
+
+msgid "Navigation After"
+msgstr "Navigacija za"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigacija pred - na sredini"
+
+msgid "Navigation After - Centered"
+msgstr "Navigacija za - na sredini"
+
+msgid "Navigation Left"
+msgstr "Navigacija levo"
+
+msgid "Header Width"
+msgstr "Širina glave"
+
+msgid "Inner Header Width"
+msgstr "Notranja širina glave"
+
+msgid "Header Alignment"
+msgstr "Poravnava glave"
+
+msgid "Navigation Width"
+msgstr "Širina navigacije"
+
+msgid "Inner Navigation Width"
+msgstr "Notranja širina navigacije"
+
+msgid "Navigation Alignment"
+msgstr "Poravnava navigacije"
+
+msgid "Navigation Location"
+msgstr "Mesto navigacije"
+
+msgid "Below Header"
+msgstr "Pod glavo"
+
+msgid "Above Header"
+msgstr "Nad glavo"
+
+msgid "Float Right"
+msgstr "Plavajoča desno"
+
+msgid "Float Left"
+msgstr "Plavajoča levo"
+
+msgid "No Navigation"
+msgstr "Brez navigacije"
+
+msgid "Navigation Drop Point"
+msgstr "Prelomna točka navigacije"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Širina, pri kateri navigacija preneha plavati in pade pod logotip."
+
+msgid "Navigation Dropdown"
+msgstr "Spustni meni navigacije"
+
+msgid "Hover"
+msgstr "Premik miške"
+
+msgid "Click - Menu Item"
+msgstr "Klik - element menija"
+
+msgid "Click - Arrow"
+msgstr "Klik - puščica"
+
+msgid "Dropdown Direction"
+msgstr "Smer spustnega menija"
+
+msgid "Enable"
+msgstr "Omogoči"
+
+msgid "Disable"
+msgstr "Onemogoči"
+
+msgid "Enable navigation search modal"
+msgstr "Omogoči modalno okno iskanja v navigaciji"
+
+msgid "Sidebar Layout"
+msgstr "Postavitev stranske vrstice"
+
+msgid "Blog Sidebar Layout"
+msgstr "Postavitev stranske vrstice bloga"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Postavitev stranske vrstice posameznega prispevka"
+
+msgid "Footer Width"
+msgstr "Širina noge"
+
+msgid "Inner Footer Width"
+msgstr "Notranja širina noge"
+
+msgid "Footer Bar Alignment"
+msgstr "Poravnava vrstice noge"
+
+msgid "Back to Top Button"
+msgstr "Gumb za vrnitev na vrh"
+
+msgid "Content Type"
+msgstr "Vrsta vsebine"
+
+msgid "Full Content"
+msgstr "Cela vsebina"
+
+msgid "Excerpt"
+msgstr "Izvleček"
 
 msgctxt "post author"
 msgid "By"
@@ -454,8 +773,11 @@ msgstr "Več o tem"
 msgid "Search results for: %s"
 msgstr "Rezultati iskanja za: %s"
 
-msgid "Sidebar"
-msgstr "Stranska vrstica"
+msgid "Left Sidebar"
+msgstr "Leva stranska vrstica"
+
+msgid "Right Sidebar"
+msgstr "Desna stranska vrstica"
 
 msgid "Nothing found"
 msgstr "Nič ni bilo najdeno"
@@ -479,11 +801,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Meni noge"
 
-msgid "Search"
-msgstr "Iskanje"
-
 msgid "Primary menu"
 msgstr "Glavni meni"
 
 msgid "Menu"
 msgstr "Meni"
+
+msgid "Search"
+msgstr "Iskanje"

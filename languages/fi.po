@@ -41,140 +41,35 @@ msgstr "Pehmeät kulmat"
 msgid "Underlined links"
 msgstr "Alleviivatut linkit"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logon leveys (px, 0 = automaattinen)"
+msgid "Hide site title"
+msgstr "Piilota sivuston nimi"
 
-msgid "Show the site title next to the logo"
-msgstr "Näytä sivuston nimi logon vieressä"
+msgid "Hide site tagline"
+msgstr "Piilota sivuston kuvaus"
 
-msgid "Show the tagline under the site title"
-msgstr "Näytä sivuston kuvaus nimen alla"
+msgid "Retina Logo"
+msgstr "Retina-logo"
+
+msgid "Logo Width"
+msgstr "Logon leveys"
+
+msgid "Place logo next to title"
+msgstr "Aseta logo otsikon viereen"
 
 msgid "Typography"
 msgstr "Typografia"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Fonttikoot pikseleinä. Jätä 0, jos haluat käyttää teeman kokoa."
+msgid "Font Manager"
+msgstr "Fonttien hallinta"
 
-msgid "Text"
-msgstr "Teksti"
+msgid "Choose Font"
+msgstr "Valitse fontti"
 
-msgid "Heading %d"
-msgstr "Otsikko %d"
+msgid "Typography Manager"
+msgstr "Typografian hallinta"
 
-msgid "Heading %d on mobile"
-msgstr "Otsikko %d mobiilissa"
-
-msgid "Menu weight"
-msgstr "Valikon fontin paksuus"
-
-msgid "Theme default"
-msgstr "Teeman oletus"
-
-msgid "Normal"
-msgstr "Normaali"
-
-msgid "Medium"
-msgstr "Keskipaksu"
-
-msgid "Semi-bold"
-msgstr "Puolilihava"
-
-msgid "Bold"
-msgstr "Lihavoitu"
-
-msgid "Layout"
-msgstr "Asettelu"
-
-msgid "Site layout"
-msgstr "Sivuston asettelu"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Leveä (ylä- ja alatunniste koko leveydeltä)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Kehystetty (koko sivusto keskitetyssä laatikossa)"
-
-msgid "Full width (no side margins)"
-msgstr "Koko leveys (ei sivumarginaaleja)"
-
-msgid "Container width (px)"
-msgstr "Säiliön leveys (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Sivupalkin leveys (px)"
-
-msgid "Content and right sidebar"
-msgstr "Sisältö ja oikea sivupalkki"
-
-msgid "Left sidebar and content"
-msgstr "Vasen sivupalkki ja sisältö"
-
-msgid "Content only"
-msgstr "Vain sisältö"
-
-msgid "Blog, archives and search"
-msgstr "Blogi, arkistot ja haku"
-
-msgid "Single posts"
-msgstr "Yksittäiset artikkelit"
-
-msgid "Pages"
-msgstr "Sivut"
-
-msgid "Header"
-msgstr "Ylätunniste"
-
-msgid "Header layout"
-msgstr "Ylätunnisteen asettelu"
-
-msgid "Logo left, menu right"
-msgstr "Logo vasemmalla, valikko oikealla"
-
-msgid "Logo centered, menu below"
-msgstr "Logo keskellä, valikko alla"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Pystysuuntainen ylätunniste vasemmalla (leveät näytöt)"
-
-msgid "Vertical header width (px)"
-msgstr "Pystysuuntaisen ylätunnisteen leveys (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Pidä ylätunniste näkyvissä vieritettäessä (kiinteä ylätunniste)"
-
-msgid "Space above the header content (px)"
-msgstr "Tila ylätunnisteen sisällön yläpuolella (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Tila ylätunnisteen sisällön alapuolella (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr ""
-"Tila ylätunnisteen sisällön vasemmalla puolella (px, 0 = automaattinen)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Tila ylätunnisteen sisällön oikealla puolella (px, 0 = automaattinen)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Tila kunkin valikkolinkin vasemmalla ja oikealla puolella (px, 0 = "
-"automaattinen)"
-
-msgid "Show a search icon in the header"
-msgstr "Näytä hakukuvake ylätunnisteessa"
-
-msgid "Show the social links in the header"
-msgstr "Näytä sosiaalisen median linkit ylätunnisteessa"
-
-msgid "Header button text (empty = no button)"
-msgstr "Ylätunnisteen painikkeen teksti (tyhjä = ei painiketta)"
-
-msgid "Header button link"
-msgstr "Ylätunnisteen painikkeen linkki"
-
-msgid "Open the header button in a new tab"
-msgstr "Avaa ylätunnisteen painike uudessa välilehdessä"
+msgid "Configure"
+msgstr "Määritä"
 
 msgid "Customizer layout (fastest)"
 msgstr "Mukautuksen asettelu (nopein)"
@@ -188,68 +83,14 @@ msgstr "Rakenna ylätunniste käyttäen"
 msgid "Build the footer with"
 msgstr "Rakenna alatunniste käyttäen"
 
-msgid "Blog"
-msgstr "Blogi"
-
-msgid "Columns in post lists"
-msgstr "Sarakkeet artikkelilistoissa"
-
-msgid "1 column"
-msgstr "1 sarake"
-
-msgid "2 columns"
-msgstr "2 saraketta"
-
-msgid "3 columns"
-msgstr "3 saraketta"
-
-msgid "Excerpt length (words)"
-msgstr "Katkelman pituus (sanaa)"
-
-msgid "Show the date"
-msgstr "Näytä päivämäärä"
-
-msgid "Show the author"
-msgstr "Näytä kirjoittaja"
-
-msgid "Show the categories"
-msgstr "Näytä kategoriat"
-
-msgid "Show an author box under single posts"
-msgstr "Näytä kirjoittajalaatikko yksittäisten artikkelien alla"
-
-msgid "Show previous and next post links"
-msgstr "Näytä linkit edelliseen ja seuraavaan artikkeliin"
-
-msgid "Footer"
-msgstr "Alatunniste"
-
-msgid "Footer widget columns"
-msgstr "Alatunnisteen vimpainsarakkeet"
-
-msgid "No widget columns"
-msgstr "Ei vimpainsarakkeita"
-
 msgid "Show the social links in the footer"
 msgstr "Näytä sosiaalisen median linkit alatunnisteessa"
-
-msgid "Show a back-to-top button"
-msgstr "Näytä Takaisin ylös -painike"
-
-msgid "Back-to-top button position"
-msgstr "Takaisin ylös -painikkeen sijainti"
-
-msgid "Bottom right"
-msgstr "Oikea alakulma"
-
-msgid "Bottom left"
-msgstr "Vasen alakulma"
 
 msgid "Copyright text"
 msgstr "Tekijänoikeusteksti"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Käytä paikkamerkkeinä {year} ja {site_title}."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Käytä paikkamerkkeinä %1$s, %2$s ja %3$s."
 
 msgid "Social links"
 msgstr "Sosiaalisen median linkit"
@@ -294,59 +135,37 @@ msgstr "Tekstin väri"
 msgid "Background image"
 msgstr "Taustakuva"
 
-msgid "Background"
-msgstr "Tausta"
+msgid "General"
+msgstr "Yleiset"
 
-msgid "Alternative background"
-msgstr "Vaihtoehtoinen tausta"
+msgid "Container Width (px)"
+msgstr "Säiliön leveys (px)"
 
-msgid "Muted text"
-msgstr "Himmeä teksti"
+msgid "Underline Links"
+msgstr "Alleviivaa linkit"
 
-msgid "Links and buttons"
-msgstr "Linkit ja painikkeet"
+msgid "Always"
+msgstr "Aina"
 
-msgid "Links and buttons on hover"
-msgstr "Linkit ja painikkeet osoitettaessa"
+msgid "On hover"
+msgstr "Osoitettaessa"
 
-msgid "Borders"
-msgstr "Reunat"
+msgid "Not on hover"
+msgstr "Ei osoitettaessa"
 
-msgid "Underline links in text"
-msgstr "Alleviivaa linkit tekstissä"
+msgid "Never"
+msgstr "Ei koskaan"
 
-msgid "Header background"
-msgstr "Ylätunnisteen tausta"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Alleviivaa linkit pääsisältöalueilla."
 
-msgid "Header text and site title"
-msgstr "Ylätunnisteen teksti ja sivuston nimi"
+msgid "Cache dynamic CSS"
+msgstr "Tallenna dynaaminen CSS välimuistiin"
 
-msgid "Menu links"
-msgstr "Valikon linkit"
-
-msgid "Menu links on hover"
-msgstr "Valikon linkit osoitettaessa"
-
-msgid "Menu link of the current page"
-msgstr "Nykyisen sivun valikkolinkki"
-
-msgid "Submenu background"
-msgstr "Alavalikon tausta"
-
-msgid "Button background"
-msgstr "Painikkeen tausta"
-
-msgid "Button text"
-msgstr "Painikkeen teksti"
-
-msgid "Button background on hover"
-msgstr "Painikkeen tausta osoitettaessa"
-
-msgid "Button text on hover"
-msgstr "Painikkeen teksti osoitettaessa"
-
-msgid "Empty uses the colors above."
-msgstr "Tyhjä käyttää yllä olevia värejä."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Tallentaa asetuksistasi luodun CSS:n välimuistiin suorituskyvyn "
+"parantamiseksi."
 
 msgid "Email"
 msgstr "Sähköposti"
@@ -366,23 +185,522 @@ msgstr "SmokyFramen asetukset"
 msgid "Default"
 msgstr "Oletus"
 
+msgid "Layout"
+msgstr "Asettelu"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Piilota otsikko (ruudunlukijat lukevat sen silti)"
 
 msgid "Transparent header over the content"
 msgstr "Läpinäkyvä ylätunniste sisällön päällä"
 
-msgid "Widgets shown next to your content."
-msgstr "Sisällön viereen näytettävät vimpaimet."
+msgid "Widgets shown on the right of your content."
+msgstr "Widgetit, jotka näytetään sisällön oikealla puolella."
 
-msgid "Footer column %d"
-msgstr "Alatunnisteen sarake %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Widgetit, jotka näytetään sisällön vasemmalla puolella."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Näytetään alatunnisteessa. Sarakkeiden määrä asetetaan Mukauttimessa."
+msgid "Top Bar"
+msgstr "Yläpalkki"
+
+msgid "Widgets shown in a bar above the header."
+msgstr ""
+"Widgetit, jotka näytetään ylätunnisteen yläpuolella olevassa palkissa."
+
+msgid "Header"
+msgstr "Ylätunniste"
+
+msgid "Widgets shown in the header."
+msgstr "Widgetit, jotka näytetään ylätunnisteessa."
+
+msgid "Footer Bar"
+msgstr "Alatunnistepalkki"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Widgetit, jotka näytetään alatunnisteen alimmassa palkissa."
+
+msgid "Footer Widget %d"
+msgstr "Alatunnisteen widget %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"Näytetään alatunnisteessa. Widget-alueiden määrä asetetaan Mukauttajassa."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Perus"
+
+msgid "Primary Navigation"
+msgstr "Päävalikko"
+
+msgid "Content"
+msgstr "Sisältö"
+
+msgid "Widgets"
+msgstr "Vimpaimet"
+
+msgid "Footer"
+msgstr "Alatunniste"
+
+msgid "Other"
+msgstr "Muu"
+
+msgid "Body"
+msgstr "Runko"
+
+msgid "Site Title"
+msgstr "Sivuston otsikko"
+
+msgid "Site Description"
+msgstr "Sivuston kuvaus"
+
+msgid "Primary Menu Items"
+msgstr "Päävalikon kohdat"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Päävalikon alakohdat"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Päävalikon mobiilipainike"
+
+msgid "Buttons"
+msgstr "Painikkeet"
+
+msgid "All Headings"
+msgstr "Kaikki otsikot"
+
+msgid "Heading 1 (H1)"
+msgstr "Otsikko 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Yksittäisen sisällön otsikko (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Otsikko 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Arkiston sisältöotsikko (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Otsikko 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Otsikko 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Otsikko 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Otsikko 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Vimpainten otsikot"
+
+msgid "Custom"
+msgstr "Mukautettu"
+
+msgid "Reset"
+msgstr "Palauta"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Slug"
+msgstr "Tunniste"
+
+msgid "Add Color"
+msgstr "Lisää väri"
+
+msgid "Remove"
+msgstr "Poista"
+
+msgid "Desktop"
+msgstr "Tietokone"
+
+msgid "Tablet"
+msgstr "Tabletti"
+
+msgid "Mobile"
+msgstr "Puhelin"
+
+msgid "Add Font"
+msgstr "Lisää fontti"
+
+msgid "Add Typography"
+msgstr "Lisää typografia"
+
+msgid "Search fonts…"
+msgstr "Hae fontteja…"
+
+msgid "Search elements…"
+msgstr "Hae elementtejä…"
+
+msgid "System fonts"
+msgstr "Järjestelmäfontit"
+
+msgid "Font Library"
+msgstr "Fonttikirjasto"
+
+msgid "Font family name"
+msgstr "Fonttiperheen nimi"
+
+msgid "Delete Font Family"
+msgstr "Poista fonttiperhe"
+
+msgid "Delete Typography Element"
+msgstr "Poista typografiaelementti"
+
+msgid "Enter custom CSS selector."
+msgstr "Anna oma CSS-valitsin."
+
+msgid "Font Family"
+msgstr "Fonttiperhe"
+
+msgid "Font Weight"
+msgstr "Fontin paksuus"
+
+msgid "Text Transform"
+msgstr "Tekstin muunnos"
+
+msgid "Text Decoration"
+msgstr "Tekstin koriste"
+
+msgid "Font Style"
+msgstr "Fontin tyyli"
+
+msgid "Font size"
+msgstr "Fonttikoko"
+
+msgid "Line Height"
+msgstr "Riviväli"
+
+msgid "Letter Spacing"
+msgstr "Kirjainväli"
+
+msgid "Bottom Margin"
+msgstr "Alamarginaali"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Kappaleen alamarginaali"
+
+msgid "Normal"
+msgstr "Normaali"
+
+msgid "Bold"
+msgstr "Lihavoitu"
+
+msgid "None"
+msgstr "Ei mitään"
+
+msgid "Uppercase"
+msgstr "Isot kirjaimet"
+
+msgid "Lowercase"
+msgstr "Pienet kirjaimet"
+
+msgid "Capitalize"
+msgstr "Isot alkukirjaimet"
+
+msgid "Underline"
+msgstr "Alleviivattu"
+
+msgid "Italic"
+msgstr "Kursivoitu"
+
+msgid "Oblique"
+msgstr "Vino"
+
+msgid "Inherit"
+msgstr "Peri"
+
+msgid "Select Units"
+msgstr "Valitse yksiköt"
+
+msgid "Open Typography Settings"
+msgstr "Avaa typografia-asetukset"
+
+msgid "Open Font Family Settings"
+msgstr "Avaa fonttiperheen asetukset"
+
+msgid "No results found."
+msgstr "Tuloksia ei löytynyt."
+
+msgid "Background"
+msgstr "Tausta"
+
+msgid "Text"
+msgstr "Teksti"
+
+msgid "Link"
+msgstr "Linkki"
+
+msgid "Link Hover"
+msgstr "Linkki osoitettaessa"
+
+msgid "Link Visited"
+msgstr "Vierailtu linkki"
+
+msgid "Tagline"
+msgstr "Tunnuslause"
+
+msgid "Background Hover"
+msgstr "Tausta osoitettaessa"
+
+msgid "Text Hover"
+msgstr "Teksti osoitettaessa"
+
+msgid "Background Current"
+msgstr "Nykyisen sivun tausta"
+
+msgid "Text Current"
+msgstr "Nykyisen sivun teksti"
+
+msgid "Primary Sub-Navigation"
+msgstr "Päävalikon alavalikko"
+
+msgid "Navigation Search"
+msgstr "Valikon haku"
+
+msgid "Search Modal"
+msgstr "Hakuikkuna"
+
+msgid "Overlay Background"
+msgstr "Peittokuvan tausta"
+
+msgid "Content Title"
+msgstr "Sisällön otsikko"
+
+msgid "Blog Post Title"
+msgstr "Artikkelin otsikko"
+
+msgid "Blog Post Title Hover"
+msgstr "Artikkelin otsikko osoitettaessa"
+
+msgid "Entry Meta Text"
+msgstr "Artikkelin metateksti"
+
+msgid "Entry Meta Links"
+msgstr "Artikkelin metalinkit"
+
+msgid "Entry Meta Links Hover"
+msgstr "Artikkelin metalinkit osoitettaessa"
+
+msgid "Forms"
+msgstr "Lomakkeet"
+
+msgid "Background Focus"
+msgstr "Tausta kohdistettaessa"
+
+msgid "Text Focus"
+msgstr "Teksti kohdistettaessa"
+
+msgid "Border"
+msgstr "Reunus"
+
+msgid "Border Focus"
+msgstr "Reunus kohdistettaessa"
+
+msgid "Sidebar Widgets"
+msgstr "Sivupalkin vimpaimet"
+
+msgid "Widget Title"
+msgstr "Vimpaimen otsikko"
+
+msgid "Footer Widgets"
+msgstr "Alatunnisteen widgetit"
+
+msgid "Back to Top"
+msgstr "Takaisin ylös"
+
+msgid "Colors"
+msgstr "Värit"
+
+msgid "Global Colors"
+msgstr "Yleiset värit"
+
+msgid "Sidebar / Content"
+msgstr "Sivupalkki / Sisältö"
+
+msgid "Content / Sidebar"
+msgstr "Sisältö / Sivupalkki"
+
+msgid "Content (no sidebars)"
+msgstr "Sisältö (ei sivupalkkeja)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Sivupalkki / Sisältö / Sivupalkki"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Sivupalkki / Sivupalkki / Sisältö"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Sisältö / Sivupalkki / Sivupalkki"
+
+msgid "Container"
+msgstr "Säiliö"
+
+msgid "Sidebars"
+msgstr "Sivupalkit"
+
+msgid "Blog"
+msgstr "Blogi"
+
+msgid "Full"
+msgstr "Koko leveys"
+
+msgid "Contained"
+msgstr "Rajattu"
+
+msgid "Container Width"
+msgstr "Säiliön leveys"
+
+msgid "Content Layout"
+msgstr "Sisällön asettelu"
+
+msgid "Separate Containers"
+msgstr "Erilliset säiliöt"
+
+msgid "One Container"
+msgstr "Yksi säiliö"
+
+msgid "Container Alignment"
+msgstr "Säiliön tasaus"
+
+msgid "Boxes"
+msgstr "Laatikot"
+
+msgid "Top Bar Width"
+msgstr "Yläpalkin leveys"
+
+msgid "Top Bar Inner Width"
+msgstr "Yläpalkin sisäleveys"
+
+msgid "Top Bar Alignment"
+msgstr "Yläpalkin tasaus"
+
+msgid "Header Presets"
+msgstr "Ylätunnisteen esiasetukset"
+
+msgid "Current"
+msgstr "Nykyinen"
+
+msgid "Classic"
+msgstr "Klassinen"
+
+msgid "Navigation Before"
+msgstr "Valikko ennen"
+
+msgid "Navigation After"
+msgstr "Valikko jälkeen"
+
+msgid "Navigation Before - Centered"
+msgstr "Valikko ennen - keskitetty"
+
+msgid "Navigation After - Centered"
+msgstr "Valikko jälkeen - keskitetty"
+
+msgid "Navigation Left"
+msgstr "Valikko vasemmalla"
+
+msgid "Header Width"
+msgstr "Ylätunnisteen leveys"
+
+msgid "Inner Header Width"
+msgstr "Ylätunnisteen sisäleveys"
+
+msgid "Header Alignment"
+msgstr "Ylätunnisteen tasaus"
+
+msgid "Navigation Width"
+msgstr "Valikon leveys"
+
+msgid "Inner Navigation Width"
+msgstr "Valikon sisäleveys"
+
+msgid "Navigation Alignment"
+msgstr "Valikon tasaus"
+
+msgid "Navigation Location"
+msgstr "Valikon sijainti"
+
+msgid "Below Header"
+msgstr "Ylätunnisteen alla"
+
+msgid "Above Header"
+msgstr "Ylätunnisteen yläpuolella"
+
+msgid "Float Right"
+msgstr "Kelluva oikealla"
+
+msgid "Float Left"
+msgstr "Kelluva vasemmalla"
+
+msgid "No Navigation"
+msgstr "Ei valikkoa"
+
+msgid "Navigation Drop Point"
+msgstr "Valikon katkaisukohta"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Leveys, jolla valikko lakkaa kelluvasta ja putoaa logon alle."
+
+msgid "Navigation Dropdown"
+msgstr "Valikon alasvetovalikko"
+
+msgid "Hover"
+msgstr "Osoitus"
+
+msgid "Click - Menu Item"
+msgstr "Napsautus - valikkokohta"
+
+msgid "Click - Arrow"
+msgstr "Napsautus - nuoli"
+
+msgid "Dropdown Direction"
+msgstr "Alasvetovalikon suunta"
+
+msgid "Enable"
+msgstr "Ota käyttöön"
+
+msgid "Disable"
+msgstr "Poista käytöstä"
+
+msgid "Enable navigation search modal"
+msgstr "Ota käyttöön valikon hakuikkuna"
+
+msgid "Sidebar Layout"
+msgstr "Sivupalkin asettelu"
+
+msgid "Blog Sidebar Layout"
+msgstr "Blogin sivupalkin asettelu"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Yksittäisen artikkelin sivupalkin asettelu"
+
+msgid "Footer Width"
+msgstr "Alatunnisteen leveys"
+
+msgid "Inner Footer Width"
+msgstr "Alatunnisteen sisäleveys"
+
+msgid "Footer Bar Alignment"
+msgstr "Alatunnistepalkin tasaus"
+
+msgid "Back to Top Button"
+msgstr "Takaisin ylös -painike"
+
+msgid "Content Type"
+msgstr "Sisältötyyppi"
+
+msgid "Full Content"
+msgstr "Koko sisältö"
+
+msgid "Excerpt"
+msgstr "Katkelma"
 
 msgctxt "post author"
 msgid "By"
@@ -457,8 +775,11 @@ msgstr "Lue lisää"
 msgid "Search results for: %s"
 msgstr "Hakutulokset haulle: %s"
 
-msgid "Sidebar"
-msgstr "Sivupalkki"
+msgid "Left Sidebar"
+msgstr "Vasen sivupalkki"
+
+msgid "Right Sidebar"
+msgstr "Oikea sivupalkki"
 
 msgid "Nothing found"
 msgstr "Ei löytynyt mitään"
@@ -480,11 +801,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Alatunnisteen valikko"
 
-msgid "Search"
-msgstr "Haku"
-
 msgid "Primary menu"
 msgstr "Päävalikko"
 
 msgid "Menu"
 msgstr "Valikko"
+
+msgid "Search"
+msgstr "Haku"

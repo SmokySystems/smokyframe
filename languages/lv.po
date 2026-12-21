@@ -42,139 +42,35 @@ msgstr "Noapaļoti stūri"
 msgid "Underlined links"
 msgstr "Pasvītrotas saites"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logotipa platums (px, 0 = automātiski)"
+msgid "Hide site title"
+msgstr "Paslēpt vietnes nosaukumu"
 
-msgid "Show the site title next to the logo"
-msgstr "Rādīt vietnes nosaukumu blakus logotipam"
+msgid "Hide site tagline"
+msgstr "Paslēpt vietnes sauklīti"
 
-msgid "Show the tagline under the site title"
-msgstr "Rādīt apakšvirsrakstu zem vietnes nosaukuma"
+msgid "Retina Logo"
+msgstr "Retina logotips"
+
+msgid "Logo Width"
+msgstr "Logotipa platums"
+
+msgid "Place logo next to title"
+msgstr "Novietot logotipu blakus nosaukumam"
 
 msgid "Typography"
 msgstr "Tipogrāfija"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Fontu izmēri pikseļos. Atstājiet 0, lai saglabātu motīva izmēru."
+msgid "Font Manager"
+msgstr "Fontu pārvaldnieks"
 
-msgid "Text"
-msgstr "Teksts"
+msgid "Choose Font"
+msgstr "Izvēlēties fontu"
 
-msgid "Heading %d"
-msgstr "%d. virsraksts"
+msgid "Typography Manager"
+msgstr "Tipogrāfijas pārvaldnieks"
 
-msgid "Heading %d on mobile"
-msgstr "%d. virsraksts mobilajās ierīcēs"
-
-msgid "Menu weight"
-msgstr "Izvēlnes fonta biezums"
-
-msgid "Theme default"
-msgstr "Motīva noklusējums"
-
-msgid "Normal"
-msgstr "Parasts"
-
-msgid "Medium"
-msgstr "Vidējs"
-
-msgid "Semi-bold"
-msgstr "Pustrekns"
-
-msgid "Bold"
-msgstr "Trekns"
-
-msgid "Layout"
-msgstr "Izkārtojums"
-
-msgid "Site layout"
-msgstr "Vietnes izkārtojums"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Plats (galvene un kājene pilnā platumā)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Ar rāmi (visa vietne centrētā rāmī)"
-
-msgid "Full width (no side margins)"
-msgstr "Pilns platums (bez sānu malām)"
-
-msgid "Container width (px)"
-msgstr "Konteinera platums (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Sānjoslas platums (px)"
-
-msgid "Content and right sidebar"
-msgstr "Saturs un sānjosla labajā pusē"
-
-msgid "Left sidebar and content"
-msgstr "Sānjosla kreisajā pusē un saturs"
-
-msgid "Content only"
-msgstr "Tikai saturs"
-
-msgid "Blog, archives and search"
-msgstr "Emuārs, arhīvi un meklēšana"
-
-msgid "Single posts"
-msgstr "Atsevišķi ieraksti"
-
-msgid "Pages"
-msgstr "Lapas"
-
-msgid "Header"
-msgstr "Galvene"
-
-msgid "Header layout"
-msgstr "Galvenes izkārtojums"
-
-msgid "Logo left, menu right"
-msgstr "Logotips pa kreisi, izvēlne pa labi"
-
-msgid "Logo centered, menu below"
-msgstr "Logotips centrā, izvēlne zem tā"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Vertikāla galvene pa kreisi (platiem ekrāniem)"
-
-msgid "Vertical header width (px)"
-msgstr "Vertikālās galvenes platums (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Saglabāt galveni redzamu ritināšanas laikā (piesprausta galvene)"
-
-msgid "Space above the header content (px)"
-msgstr "Atstarpe virs galvenes satura (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Atstarpe zem galvenes satura (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Atstarpe pa kreisi no galvenes satura (px, 0 = automātiski)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Atstarpe pa labi no galvenes satura (px, 0 = automātiski)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Atstarpe pa kreisi un pa labi no katras izvēlnes saites (px, 0 = "
-"automātiski)"
-
-msgid "Show a search icon in the header"
-msgstr "Rādīt meklēšanas ikonu galvenē"
-
-msgid "Show the social links in the header"
-msgstr "Rādīt sociālo tīklu saites galvenē"
-
-msgid "Header button text (empty = no button)"
-msgstr "Galvenes pogas teksts (tukšs = bez pogas)"
-
-msgid "Header button link"
-msgstr "Galvenes pogas saite"
-
-msgid "Open the header button in a new tab"
-msgstr "Atvērt galvenes pogu jaunā cilnē"
+msgid "Configure"
+msgstr "Konfigurēt"
 
 msgid "Customizer layout (fastest)"
 msgstr "Pielāgotāja izkārtojums (ātrākais)"
@@ -188,68 +84,14 @@ msgstr "Veidot galveni, izmantojot"
 msgid "Build the footer with"
 msgstr "Veidot kājeni, izmantojot"
 
-msgid "Blog"
-msgstr "Emuārs"
-
-msgid "Columns in post lists"
-msgstr "Kolonnas ierakstu sarakstos"
-
-msgid "1 column"
-msgstr "1 kolonna"
-
-msgid "2 columns"
-msgstr "2 kolonnas"
-
-msgid "3 columns"
-msgstr "3 kolonnas"
-
-msgid "Excerpt length (words)"
-msgstr "Izvilkuma garums (vārdi)"
-
-msgid "Show the date"
-msgstr "Rādīt datumu"
-
-msgid "Show the author"
-msgstr "Rādīt autoru"
-
-msgid "Show the categories"
-msgstr "Rādīt kategorijas"
-
-msgid "Show an author box under single posts"
-msgstr "Rādīt autora lodziņu zem atsevišķiem ierakstiem"
-
-msgid "Show previous and next post links"
-msgstr "Rādīt saites uz iepriekšējo un nākamo ierakstu"
-
-msgid "Footer"
-msgstr "Kājene"
-
-msgid "Footer widget columns"
-msgstr "Logrīku kolonnas kājenē"
-
-msgid "No widget columns"
-msgstr "Bez logrīku kolonnām"
-
 msgid "Show the social links in the footer"
 msgstr "Rādīt sociālo tīklu saites kājenē"
-
-msgid "Show a back-to-top button"
-msgstr "Rādīt pogu “Uz augšu”"
-
-msgid "Back-to-top button position"
-msgstr "Pogas “Uz augšu” novietojums"
-
-msgid "Bottom right"
-msgstr "Apakšā pa labi"
-
-msgid "Bottom left"
-msgstr "Apakšā pa kreisi"
 
 msgid "Copyright text"
 msgstr "Autortiesību teksts"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Kā vietturus izmantojiet {year} un {site_title}."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Kā vietturus izmantojiet %1$s, %2$s un %3$s."
 
 msgid "Social links"
 msgstr "Sociālo tīklu saites"
@@ -294,59 +136,36 @@ msgstr "Teksta krāsa"
 msgid "Background image"
 msgstr "Fona attēls"
 
-msgid "Background"
-msgstr "Fons"
+msgid "General"
+msgstr "Vispārīgi"
 
-msgid "Alternative background"
-msgstr "Alternatīvs fons"
+msgid "Container Width (px)"
+msgstr "Konteinera platums (px)"
 
-msgid "Muted text"
-msgstr "Pelēcināts teksts"
+msgid "Underline Links"
+msgstr "Pasvītrot saites"
 
-msgid "Links and buttons"
-msgstr "Saites un pogas"
+msgid "Always"
+msgstr "Vienmēr"
 
-msgid "Links and buttons on hover"
-msgstr "Saites un pogas, virzot peli virsū"
+msgid "On hover"
+msgstr "Kad kursors virs"
 
-msgid "Borders"
-msgstr "Apmales"
+msgid "Not on hover"
+msgstr "Ne, kad kursors virs"
 
-msgid "Underline links in text"
-msgstr "Pasvītrot saites tekstā"
+msgid "Never"
+msgstr "Nekad"
 
-msgid "Header background"
-msgstr "Galvenes fons"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Pasvītro saites galvenajās satura zonās."
 
-msgid "Header text and site title"
-msgstr "Galvenes teksts un vietnes nosaukums"
+msgid "Cache dynamic CSS"
+msgstr "Kešatmiņā saglabāt dinamisko CSS"
 
-msgid "Menu links"
-msgstr "Izvēlnes saites"
-
-msgid "Menu links on hover"
-msgstr "Izvēlnes saites, virzot peli virsū"
-
-msgid "Menu link of the current page"
-msgstr "Pašreizējās lapas izvēlnes saite"
-
-msgid "Submenu background"
-msgstr "Apakšizvēlnes fons"
-
-msgid "Button background"
-msgstr "Pogas fons"
-
-msgid "Button text"
-msgstr "Pogas teksts"
-
-msgid "Button background on hover"
-msgstr "Pogas fons, virzot peli virsū"
-
-msgid "Button text on hover"
-msgstr "Pogas teksts, virzot peli virsū"
-
-msgid "Empty uses the colors above."
-msgstr "Ja tukšs, tiek izmantotas iepriekš norādītās krāsas."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Saglabā kešatmiņā jūsu iestatījumu radīto CSS, lai uzlabotu veiktspēju."
 
 msgid "Email"
 msgstr "E-pasts"
@@ -366,23 +185,520 @@ msgstr "SmokyFrame iestatījumi"
 msgid "Default"
 msgstr "Noklusējums"
 
+msgid "Layout"
+msgstr "Izkārtojums"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Paslēpt virsrakstu (ekrāna lasītāji to joprojām nolasa)"
 
 msgid "Transparent header over the content"
 msgstr "Caurspīdīga galvene virs satura"
 
-msgid "Widgets shown next to your content."
-msgstr "Logrīki, kas tiek rādīti blakus jūsu saturam."
+msgid "Widgets shown on the right of your content."
+msgstr "Logrīki, kas tiek rādīti pa labi no satura."
 
-msgid "Footer column %d"
-msgstr "Kājenes kolonna %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Logrīki, kas tiek rādīti pa kreisi no satura."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Tiek rādīts kājenē. Kolonnu skaitu iestata Pielāgotājā."
+msgid "Top Bar"
+msgstr "Augšējā josla"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Logrīki, kas tiek rādīti joslā virs galvenes."
+
+msgid "Header"
+msgstr "Galvene"
+
+msgid "Widgets shown in the header."
+msgstr "Logrīki, kas tiek rādīti galvenē."
+
+msgid "Footer Bar"
+msgstr "Kājenes josla"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Logrīki, kas tiek rādīti joslā kājenes apakšā."
+
+msgid "Footer Widget %d"
+msgstr "Kājenes logrīks %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr "Tiek rādīts kājenē. Logrīku zonu skaitu iestata pielāgotājā."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Pamats"
+
+msgid "Primary Navigation"
+msgstr "Galvenā navigācija"
+
+msgid "Content"
+msgstr "Saturs"
+
+msgid "Widgets"
+msgstr "Logrīki"
+
+msgid "Footer"
+msgstr "Kājene"
+
+msgid "Other"
+msgstr "Cits"
+
+msgid "Body"
+msgstr "Pamatteksts"
+
+msgid "Site Title"
+msgstr "Vietnes nosaukums"
+
+msgid "Site Description"
+msgstr "Vietnes apraksts"
+
+msgid "Primary Menu Items"
+msgstr "Galvenās izvēlnes vienumi"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Galvenās izvēlnes apakšvienumi"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Galvenās mobilās izvēlnes poga"
+
+msgid "Buttons"
+msgstr "Pogas"
+
+msgid "All Headings"
+msgstr "Visi virsraksti"
+
+msgid "Heading 1 (H1)"
+msgstr "Virsraksts 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Atsevišķa satura virsraksts (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Virsraksts 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Satura virsraksts arhīvos (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Virsraksts 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Virsraksts 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Virsraksts 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Virsraksts 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Logrīku virsraksti"
+
+msgid "Custom"
+msgstr "Pielāgots"
+
+msgid "Reset"
+msgstr "Atiestatīt"
+
+msgid "Name"
+msgstr "Nosaukums"
+
+msgid "Slug"
+msgstr "Identifikators"
+
+msgid "Add Color"
+msgstr "Pievienot krāsu"
+
+msgid "Remove"
+msgstr "Noņemt"
+
+msgid "Desktop"
+msgstr "Dators"
+
+msgid "Tablet"
+msgstr "Planšete"
+
+msgid "Mobile"
+msgstr "Mobilais"
+
+msgid "Add Font"
+msgstr "Pievienot fontu"
+
+msgid "Add Typography"
+msgstr "Pievienot tipogrāfiju"
+
+msgid "Search fonts…"
+msgstr "Meklēt fontus…"
+
+msgid "Search elements…"
+msgstr "Meklēt elementus…"
+
+msgid "System fonts"
+msgstr "Sistēmas fonti"
+
+msgid "Font Library"
+msgstr "Fontu bibliotēka"
+
+msgid "Font family name"
+msgstr "Fontu saimes nosaukums"
+
+msgid "Delete Font Family"
+msgstr "Dzēst fontu saimi"
+
+msgid "Delete Typography Element"
+msgstr "Dzēst tipogrāfijas elementu"
+
+msgid "Enter custom CSS selector."
+msgstr "Ievadiet pielāgotu CSS atlasītāju."
+
+msgid "Font Family"
+msgstr "Fontu saime"
+
+msgid "Font Weight"
+msgstr "Fonta biezums"
+
+msgid "Text Transform"
+msgstr "Teksta pārveidošana"
+
+msgid "Text Decoration"
+msgstr "Teksta rotājums"
+
+msgid "Font Style"
+msgstr "Fonta stils"
+
+msgid "Font size"
+msgstr "Fonta lielums"
+
+msgid "Line Height"
+msgstr "Rindas augstums"
+
+msgid "Letter Spacing"
+msgstr "Burtu atstarpe"
+
+msgid "Bottom Margin"
+msgstr "Apakšējā mala"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Rindkopas apakšējā mala"
+
+msgid "Normal"
+msgstr "Parasts"
+
+msgid "Bold"
+msgstr "Trekns"
+
+msgid "None"
+msgstr "Nav"
+
+msgid "Uppercase"
+msgstr "Lielie burti"
+
+msgid "Lowercase"
+msgstr "Mazie burti"
+
+msgid "Capitalize"
+msgstr "Lielie sākumburti"
+
+msgid "Underline"
+msgstr "Pasvītrots"
+
+msgid "Italic"
+msgstr "Slīpraksts"
+
+msgid "Oblique"
+msgstr "Sasvērts"
+
+msgid "Inherit"
+msgstr "Mantot"
+
+msgid "Select Units"
+msgstr "Izvēlēties vienības"
+
+msgid "Open Typography Settings"
+msgstr "Atvērt tipogrāfijas iestatījumus"
+
+msgid "Open Font Family Settings"
+msgstr "Atvērt fontu saimes iestatījumus"
+
+msgid "No results found."
+msgstr "Rezultāti nav atrasti."
+
+msgid "Background"
+msgstr "Fons"
+
+msgid "Text"
+msgstr "Teksts"
+
+msgid "Link"
+msgstr "Saite"
+
+msgid "Link Hover"
+msgstr "Saite, kad kursors virs tās"
+
+msgid "Link Visited"
+msgstr "Apmeklēta saite"
+
+msgid "Tagline"
+msgstr "Sauklis"
+
+msgid "Background Hover"
+msgstr "Fons, kad kursors virs"
+
+msgid "Text Hover"
+msgstr "Teksts, kad kursors virs"
+
+msgid "Background Current"
+msgstr "Pašreizējā fons"
+
+msgid "Text Current"
+msgstr "Pašreizējā teksts"
+
+msgid "Primary Sub-Navigation"
+msgstr "Galvenās navigācijas apakšizvēlne"
+
+msgid "Navigation Search"
+msgstr "Meklēšana navigācijā"
+
+msgid "Search Modal"
+msgstr "Meklēšanas logs"
+
+msgid "Overlay Background"
+msgstr "Pārklājuma fons"
+
+msgid "Content Title"
+msgstr "Satura virsraksts"
+
+msgid "Blog Post Title"
+msgstr "Ieraksta virsraksts"
+
+msgid "Blog Post Title Hover"
+msgstr "Ieraksta virsraksts, kad kursors virs"
+
+msgid "Entry Meta Text"
+msgstr "Ieraksta metateksts"
+
+msgid "Entry Meta Links"
+msgstr "Ieraksta metasaites"
+
+msgid "Entry Meta Links Hover"
+msgstr "Ieraksta metasaites, kad kursors virs"
+
+msgid "Forms"
+msgstr "Veidlapas"
+
+msgid "Background Focus"
+msgstr "Fons fokusā"
+
+msgid "Text Focus"
+msgstr "Teksts fokusā"
+
+msgid "Border"
+msgstr "Apmale"
+
+msgid "Border Focus"
+msgstr "Apmale fokusā"
+
+msgid "Sidebar Widgets"
+msgstr "Sānjoslas logrīki"
+
+msgid "Widget Title"
+msgstr "Logrīka virsraksts"
+
+msgid "Footer Widgets"
+msgstr "Kājenes logrīki"
+
+msgid "Back to Top"
+msgstr "Uz augšu"
+
+msgid "Colors"
+msgstr "Krāsas"
+
+msgid "Global Colors"
+msgstr "Globālās krāsas"
+
+msgid "Sidebar / Content"
+msgstr "Sānjosla / Saturs"
+
+msgid "Content / Sidebar"
+msgstr "Saturs / Sānjosla"
+
+msgid "Content (no sidebars)"
+msgstr "Saturs (bez sānjoslām)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Sānjosla / Saturs / Sānjosla"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Sānjosla / Sānjosla / Saturs"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Saturs / Sānjosla / Sānjosla"
+
+msgid "Container"
+msgstr "Konteiners"
+
+msgid "Sidebars"
+msgstr "Sānjoslas"
+
+msgid "Blog"
+msgstr "Emuārs"
+
+msgid "Full"
+msgstr "Pilns"
+
+msgid "Contained"
+msgstr "Ierobežots"
+
+msgid "Container Width"
+msgstr "Konteinera platums"
+
+msgid "Content Layout"
+msgstr "Satura izkārtojums"
+
+msgid "Separate Containers"
+msgstr "Atsevišķi konteineri"
+
+msgid "One Container"
+msgstr "Viens konteiners"
+
+msgid "Container Alignment"
+msgstr "Konteinera līdzinājums"
+
+msgid "Boxes"
+msgstr "Lodziņi"
+
+msgid "Top Bar Width"
+msgstr "Augšējās joslas platums"
+
+msgid "Top Bar Inner Width"
+msgstr "Augšējās joslas iekšējais platums"
+
+msgid "Top Bar Alignment"
+msgstr "Augšējās joslas līdzinājums"
+
+msgid "Header Presets"
+msgstr "Galvenes sagataves"
+
+msgid "Current"
+msgstr "Pašreizējā"
+
+msgid "Classic"
+msgstr "Klasiskā"
+
+msgid "Navigation Before"
+msgstr "Navigācija pirms"
+
+msgid "Navigation After"
+msgstr "Navigācija pēc"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigācija pirms - centrēta"
+
+msgid "Navigation After - Centered"
+msgstr "Navigācija pēc - centrēta"
+
+msgid "Navigation Left"
+msgstr "Navigācija pa kreisi"
+
+msgid "Header Width"
+msgstr "Galvenes platums"
+
+msgid "Inner Header Width"
+msgstr "Galvenes iekšējais platums"
+
+msgid "Header Alignment"
+msgstr "Galvenes līdzinājums"
+
+msgid "Navigation Width"
+msgstr "Navigācijas platums"
+
+msgid "Inner Navigation Width"
+msgstr "Navigācijas iekšējais platums"
+
+msgid "Navigation Alignment"
+msgstr "Navigācijas līdzinājums"
+
+msgid "Navigation Location"
+msgstr "Navigācijas atrašanās vieta"
+
+msgid "Below Header"
+msgstr "Zem galvenes"
+
+msgid "Above Header"
+msgstr "Virs galvenes"
+
+msgid "Float Right"
+msgstr "Peldoša pa labi"
+
+msgid "Float Left"
+msgstr "Peldoša pa kreisi"
+
+msgid "No Navigation"
+msgstr "Bez navigācijas"
+
+msgid "Navigation Drop Point"
+msgstr "Navigācijas pārkrišanas punkts"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Platums, pie kura navigācija pārstāj peldēt un nokrīt zem logotipa."
+
+msgid "Navigation Dropdown"
+msgstr "Navigācijas nolaižamā izvēlne"
+
+msgid "Hover"
+msgstr "Pārvietošana virs"
+
+msgid "Click - Menu Item"
+msgstr "Klikšķis - izvēlnes vienums"
+
+msgid "Click - Arrow"
+msgstr "Klikšķis - bultiņa"
+
+msgid "Dropdown Direction"
+msgstr "Nolaižamās izvēlnes virziens"
+
+msgid "Enable"
+msgstr "Iespējot"
+
+msgid "Disable"
+msgstr "Atspējot"
+
+msgid "Enable navigation search modal"
+msgstr "Iespējot navigācijas meklēšanas logu"
+
+msgid "Sidebar Layout"
+msgstr "Sānjoslas izkārtojums"
+
+msgid "Blog Sidebar Layout"
+msgstr "Bloga sānjoslas izkārtojums"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Atsevišķa ieraksta sānjoslas izkārtojums"
+
+msgid "Footer Width"
+msgstr "Kājenes platums"
+
+msgid "Inner Footer Width"
+msgstr "Kājenes iekšējais platums"
+
+msgid "Footer Bar Alignment"
+msgstr "Kājenes joslas līdzinājums"
+
+msgid "Back to Top Button"
+msgstr "Poga „Uz augšu“"
+
+msgid "Content Type"
+msgstr "Satura veids"
+
+msgid "Full Content"
+msgstr "Pilns saturs"
+
+msgid "Excerpt"
+msgstr "Izvilkums"
 
 msgctxt "post author"
 msgid "By"
@@ -457,8 +773,11 @@ msgstr "Uzzināt vairāk"
 msgid "Search results for: %s"
 msgstr "Meklēšanas rezultāti: %s"
 
-msgid "Sidebar"
-msgstr "Sānjosla"
+msgid "Left Sidebar"
+msgstr "Kreisā sānjosla"
+
+msgid "Right Sidebar"
+msgstr "Labā sānjosla"
 
 msgid "Nothing found"
 msgstr "Nekas nav atrasts"
@@ -479,11 +798,11 @@ msgstr "Turpināt lasīt<span class=\"screen-reader-text\"> &#8220;%s&#8221;</sp
 msgid "Footer menu"
 msgstr "Kājenes izvēlne"
 
-msgid "Search"
-msgstr "Meklēt"
-
 msgid "Primary menu"
 msgstr "Galvenā izvēlne"
 
 msgid "Menu"
 msgstr "Izvēlne"
+
+msgid "Search"
+msgstr "Meklēt"

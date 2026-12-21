@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.4
+Stable tag: 0.5.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -30,6 +30,22 @@ SmokyFrame is built for speed, especially on mobile. Its styles are printed inli
 3. Open Appearance > Customize. Layout, Header, Typography, Blog and Footer are listed there.
 
 == Changelog ==
+
+= 0.5.5 =
+* New: Customize > General > Container Width (px), a number field.
+* The footer link colors from the Customizer also apply to a custom footer.
+* Fixed: the Customizer did not open with the default copyright text.
+* Fixed: full-width blocks reach the edges of the screen on every page, not only with the Full Width template.
+* Fixed: a gap and a line were shown between the menu and a full-width first block.
+
+= 0.5.0 =
+* The Customizer is rebuilt: Site Identity, Layout (Container, Top Bar, Header, Primary Navigation, Sidebars, Footer, Blog), Colors, Typography and General.
+* Layout: six sidebar layouts, separate or one container, header presets, Top Bar, Header and Footer Bar widget areas, navigation search, click or hover sub-menus.
+* Colors: a manager for global colors and a color setting for every part of the theme.
+* Typography: a Font Manager and a Typography Manager with settings for each element and each screen size. Fonts from the block editor's Font Library work too.
+* General: choose when links are underlined, and cache the CSS made from your options.
+* Spacing fields in the block editor take pixel values instead of sliders.
+* Settings made in earlier versions are carried over.
 
 = 0.4.4 =
 * Customize > Colors has one Background color only: the core Background Color control is removed (the background image stays in Customize > Background Image).

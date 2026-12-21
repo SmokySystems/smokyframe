@@ -1,0 +1,16 @@
+.smokyframe-range__head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;margin-bottom:6px}
+.smokyframe-range__info .customize-control-title{margin-bottom:0}
+.smokyframe-range__tools{display:flex;align-items:center;gap:4px;flex-shrink:0}
+.smokyframe-range__devices{display:inline-flex;gap:2px}
+.smokyframe-range__device,.smokyframe-range__reset{border:0;background:transparent;cursor:pointer;padding:2px;width:22px;height:22px;font-size:16px;line-height:22px;color:#757575}
+.smokyframe-range__device.is-active,.smokyframe-range__device:hover,.smokyframe-range__reset:hover{color:#007cba}
+.smokyframe-range__area{display:flex;align-items:center;gap:12px}
+.smokyframe-range__slider{flex:1}
+.smokyframe-range__value{display:flex;align-items:center;gap:3px;min-width:70px}
+.smokyframe-range__input[type=number]{width:60px}
+.smokyframe-range__unit{color:#757575;font-size:12px}
+.smokyframe-range__sub{margin-top:6px}
+.smokyframe-range__slider{position:relative;height:4px;margin:0 8px;border-radius:2px;background:#c3c4c7}
+.smokyframe-range__slider .ui-slider-range{position:absolute;height:100%;border-radius:2px;background:#2271b1}
+.smokyframe-range__slider .ui-slider-handle{position:absolute;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border:2px solid #2271b1;border-radius:50%;background:#fff;cursor:pointer;outline:0}
+.smokyframe-range__slider .ui-slider-handle:focus{box-shadow:0 0 0 2px rgba(34,113,177,.4)}

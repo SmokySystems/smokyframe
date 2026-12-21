@@ -1,5 +1,17 @@
+/* Spacing steps used by content made with earlier versions. They are plain variables, so the editor shows pixel inputs and no sliders. */
+:root {
+	--wp--preset--spacing--20: 0.5rem;
+	--wp--preset--spacing--30: 1rem;
+	--wp--preset--spacing--40: 1.5rem;
+	--wp--preset--spacing--50: 2rem;
+	--wp--preset--spacing--60: clamp(2rem, 4vw, 3rem);
+	--wp--preset--spacing--70: clamp(3rem, 6vw, 5rem);
+	--wp--preset--spacing--80: clamp(4rem, 8vw, 7rem);
+}
+
 :root {
 	--st-gutter: 1.25rem;
+	--st-box-pad: 1.25rem;
 }
 
 *,

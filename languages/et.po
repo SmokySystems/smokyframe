@@ -41,137 +41,35 @@ msgstr "Pehmed nurgad"
 msgid "Underlined links"
 msgstr "Allajoonitud lingid"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logo laius (px, 0 = automaatne)"
+msgid "Hide site title"
+msgstr "Peida saidi pealkiri"
 
-msgid "Show the site title next to the logo"
-msgstr "Näita saidi pealkirja logo kõrval"
+msgid "Hide site tagline"
+msgstr "Peida saidi alapealkiri"
 
-msgid "Show the tagline under the site title"
-msgstr "Näita alapealkirja saidi pealkirja all"
+msgid "Retina Logo"
+msgstr "Retina logo"
+
+msgid "Logo Width"
+msgstr "Logo laius"
+
+msgid "Place logo next to title"
+msgstr "Pane logo pealkirja kõrvale"
 
 msgid "Typography"
 msgstr "Tüpograafia"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Fondi suurused pikslites. Jätke 0, et säilitada teema suurus."
+msgid "Font Manager"
+msgstr "Fondihaldur"
 
-msgid "Text"
-msgstr "Tekst"
+msgid "Choose Font"
+msgstr "Vali font"
 
-msgid "Heading %d"
-msgstr "Pealkiri %d"
+msgid "Typography Manager"
+msgstr "Tüpograafiahaldur"
 
-msgid "Heading %d on mobile"
-msgstr "Pealkiri %d mobiilis"
-
-msgid "Menu weight"
-msgstr "Menüü fondi paksus"
-
-msgid "Theme default"
-msgstr "Teema vaikeväärtus"
-
-msgid "Normal"
-msgstr "Tavaline"
-
-msgid "Medium"
-msgstr "Keskmine"
-
-msgid "Semi-bold"
-msgstr "Poolpaks"
-
-msgid "Bold"
-msgstr "Paks"
-
-msgid "Layout"
-msgstr "Paigutus"
-
-msgid "Site layout"
-msgstr "Saidi paigutus"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Lai (päis ja jalus täislaiuses)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Raamiga (kogu sait tsentreeritud kastis)"
-
-msgid "Full width (no side margins)"
-msgstr "Täislaius (ilma külgmiste veeristeta)"
-
-msgid "Container width (px)"
-msgstr "Konteineri laius (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Külgriba laius (px)"
-
-msgid "Content and right sidebar"
-msgstr "Sisu ja parempoolne külgriba"
-
-msgid "Left sidebar and content"
-msgstr "Vasakpoolne külgriba ja sisu"
-
-msgid "Content only"
-msgstr "Ainult sisu"
-
-msgid "Blog, archives and search"
-msgstr "Ajaveeb, arhiivid ja otsing"
-
-msgid "Single posts"
-msgstr "Üksikud postitused"
-
-msgid "Pages"
-msgstr "Lehed"
-
-msgid "Header"
-msgstr "Päis"
-
-msgid "Header layout"
-msgstr "Päise paigutus"
-
-msgid "Logo left, menu right"
-msgstr "Logo vasakul, menüü paremal"
-
-msgid "Logo centered, menu below"
-msgstr "Logo keskel, menüü all"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Vertikaalne päis vasakul (laiad ekraanid)"
-
-msgid "Vertical header width (px)"
-msgstr "Vertikaalse päise laius (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Hoia päis kerimisel nähtav (kinnitatud päis)"
-
-msgid "Space above the header content (px)"
-msgstr "Vahe päise sisu kohal (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Vahe päise sisu all (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Vahe päise sisust vasakul (px, 0 = automaatne)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Vahe päise sisust paremal (px, 0 = automaatne)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Vahe iga menüülingi vasakul ja paremal (px, 0 = automaatne)"
-
-msgid "Show a search icon in the header"
-msgstr "Näita päises otsinguikooni"
-
-msgid "Show the social links in the header"
-msgstr "Näita päises sotsiaalmeedia linke"
-
-msgid "Header button text (empty = no button)"
-msgstr "Päise nupu tekst (tühi = nuppu pole)"
-
-msgid "Header button link"
-msgstr "Päise nupu link"
-
-msgid "Open the header button in a new tab"
-msgstr "Ava päise nupp uues vahekaardis"
+msgid "Configure"
+msgstr "Seadista"
 
 msgid "Customizer layout (fastest)"
 msgstr "Kohandaja paigutus (kiireim)"
@@ -185,68 +83,14 @@ msgstr "Päise koostamise viis"
 msgid "Build the footer with"
 msgstr "Jaluse koostamise viis"
 
-msgid "Blog"
-msgstr "Ajaveeb"
-
-msgid "Columns in post lists"
-msgstr "Veerud postituste loendites"
-
-msgid "1 column"
-msgstr "1 veerg"
-
-msgid "2 columns"
-msgstr "2 veergu"
-
-msgid "3 columns"
-msgstr "3 veergu"
-
-msgid "Excerpt length (words)"
-msgstr "Katkendi pikkus (sõnu)"
-
-msgid "Show the date"
-msgstr "Näita kuupäeva"
-
-msgid "Show the author"
-msgstr "Näita autorit"
-
-msgid "Show the categories"
-msgstr "Näita kategooriaid"
-
-msgid "Show an author box under single posts"
-msgstr "Näita autorikasti üksikute postituste all"
-
-msgid "Show previous and next post links"
-msgstr "Näita linke eelmisele ja järgmisele postitusele"
-
-msgid "Footer"
-msgstr "Jalus"
-
-msgid "Footer widget columns"
-msgstr "Jaluse vidinaveerud"
-
-msgid "No widget columns"
-msgstr "Vidinaveerge pole"
-
 msgid "Show the social links in the footer"
 msgstr "Näita jaluses sotsiaalmeedia linke"
-
-msgid "Show a back-to-top button"
-msgstr "Näita nuppu „Tagasi üles“"
-
-msgid "Back-to-top button position"
-msgstr "Nupu „Tagasi üles“ asukoht"
-
-msgid "Bottom right"
-msgstr "All paremal"
-
-msgid "Bottom left"
-msgstr "All vasakul"
 
 msgid "Copyright text"
 msgstr "Autoriõiguse tekst"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Kasutage kohatäidetena {year} ja {site_title}."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Kasutage kohatäidetena %1$s, %2$s ja %3$s."
 
 msgid "Social links"
 msgstr "Sotsiaalmeedia lingid"
@@ -291,59 +135,35 @@ msgstr "Tekstivärv"
 msgid "Background image"
 msgstr "Taustapilt"
 
-msgid "Background"
-msgstr "Taust"
+msgid "General"
+msgstr "Üldine"
 
-msgid "Alternative background"
-msgstr "Alternatiivne taust"
+msgid "Container Width (px)"
+msgstr "Konteineri laius (px)"
 
-msgid "Muted text"
-msgstr "Tuhm tekst"
+msgid "Underline Links"
+msgstr "Joonda lingid alla"
 
-msgid "Links and buttons"
-msgstr "Lingid ja nupud"
+msgid "Always"
+msgstr "Alati"
 
-msgid "Links and buttons on hover"
-msgstr "Lingid ja nupud kursori all"
+msgid "On hover"
+msgstr "Hiirega kohal"
 
-msgid "Borders"
-msgstr "Ääred"
+msgid "Not on hover"
+msgstr "Mitte hiirega kohal"
 
-msgid "Underline links in text"
-msgstr "Joonista tekstis lingid alla"
+msgid "Never"
+msgstr "Mitte kunagi"
 
-msgid "Header background"
-msgstr "Päise taust"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Joonib lingid põhisisu aladel alla."
 
-msgid "Header text and site title"
-msgstr "Päise tekst ja saidi pealkiri"
+msgid "Cache dynamic CSS"
+msgstr "Vahemälusta dünaamiline CSS"
 
-msgid "Menu links"
-msgstr "Menüülingid"
-
-msgid "Menu links on hover"
-msgstr "Menüülingid kursori all"
-
-msgid "Menu link of the current page"
-msgstr "Praeguse lehe menüülink"
-
-msgid "Submenu background"
-msgstr "Alammenüü taust"
-
-msgid "Button background"
-msgstr "Nupu taust"
-
-msgid "Button text"
-msgstr "Nupu tekst"
-
-msgid "Button background on hover"
-msgstr "Nupu taust kursori all"
-
-msgid "Button text on hover"
-msgstr "Nupu tekst kursori all"
-
-msgid "Empty uses the colors above."
-msgstr "Tühja välja korral kasutatakse ülaltoodud värve."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "Vahemäluseab sinu valikutest loodud CSS-i jõudluse parandamiseks."
 
 msgid "Email"
 msgstr "E-post"
@@ -363,23 +183,521 @@ msgstr "SmokyFrame’i seaded"
 msgid "Default"
 msgstr "Vaikimisi"
 
+msgid "Layout"
+msgstr "Paigutus"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Peida pealkiri (ekraanilugejad loevad seda siiski)"
 
 msgid "Transparent header over the content"
 msgstr "Läbipaistev päis sisu kohal"
 
-msgid "Widgets shown next to your content."
-msgstr "Vidinad, mida näidatakse teie sisu kõrval."
+msgid "Widgets shown on the right of your content."
+msgstr "Vidinad, mis kuvatakse sisu paremal."
 
-msgid "Footer column %d"
-msgstr "Jaluse veerg %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Vidinad, mis kuvatakse sisu vasakul."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Kuvatakse jaluses. Veergude arv määratakse Kohandajas."
+msgid "Top Bar"
+msgstr "Ülariba"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Vidinad, mis kuvatakse päise kohal olevas ribas."
+
+msgid "Header"
+msgstr "Päis"
+
+msgid "Widgets shown in the header."
+msgstr "Vidinad, mis kuvatakse päises."
+
+msgid "Footer Bar"
+msgstr "Jaluseriba"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Vidinad, mis kuvatakse jaluse kõige alumises ribas."
+
+msgid "Footer Widget %d"
+msgstr "Jaluse vidin %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr "Kuvatakse jaluses. Vidinapiirkondade arv määratakse kohandajas."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Alus"
+
+msgid "Primary Navigation"
+msgstr "Peamine navigeerimine"
+
+msgid "Content"
+msgstr "Sisu"
+
+msgid "Widgets"
+msgstr "Vidinad"
+
+msgid "Footer"
+msgstr "Jalus"
+
+msgid "Other"
+msgstr "Muu"
+
+msgid "Body"
+msgstr "Põhitekst"
+
+msgid "Site Title"
+msgstr "Saidi pealkiri"
+
+msgid "Site Description"
+msgstr "Saidi kirjeldus"
+
+msgid "Primary Menu Items"
+msgstr "Peamenüü kirjed"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Peamenüü alamkirjed"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Peamenüü mobiilinupp"
+
+msgid "Buttons"
+msgstr "Nupud"
+
+msgid "All Headings"
+msgstr "Kõik pealkirjad"
+
+msgid "Heading 1 (H1)"
+msgstr "Pealkiri 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Üksiku sisu pealkiri (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Pealkiri 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Arhiivi sisu pealkiri (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Pealkiri 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Pealkiri 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Pealkiri 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Pealkiri 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Vidinate pealkirjad"
+
+msgid "Custom"
+msgstr "Kohandatud"
+
+msgid "Reset"
+msgstr "Lähtesta"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Slug"
+msgstr "Tunnus"
+
+msgid "Add Color"
+msgstr "Lisa värv"
+
+msgid "Remove"
+msgstr "Eemalda"
+
+msgid "Desktop"
+msgstr "Arvuti"
+
+msgid "Tablet"
+msgstr "Tahvelarvuti"
+
+msgid "Mobile"
+msgstr "Mobiil"
+
+msgid "Add Font"
+msgstr "Lisa font"
+
+msgid "Add Typography"
+msgstr "Lisa tüpograafia"
+
+msgid "Search fonts…"
+msgstr "Otsi fonte…"
+
+msgid "Search elements…"
+msgstr "Otsi elemente…"
+
+msgid "System fonts"
+msgstr "Süsteemifondid"
+
+msgid "Font Library"
+msgstr "Fondiraamatukogu"
+
+msgid "Font family name"
+msgstr "Fondiperekonna nimi"
+
+msgid "Delete Font Family"
+msgstr "Kustuta fondiperekond"
+
+msgid "Delete Typography Element"
+msgstr "Kustuta tüpograafiaelement"
+
+msgid "Enter custom CSS selector."
+msgstr "Sisesta kohandatud CSS-valija."
+
+msgid "Font Family"
+msgstr "Fondiperekond"
+
+msgid "Font Weight"
+msgstr "Fondi paksus"
+
+msgid "Text Transform"
+msgstr "Teksti teisendus"
+
+msgid "Text Decoration"
+msgstr "Teksti kaunistus"
+
+msgid "Font Style"
+msgstr "Fondi stiil"
+
+msgid "Font size"
+msgstr "Fondi suurus"
+
+msgid "Line Height"
+msgstr "Reakõrgus"
+
+msgid "Letter Spacing"
+msgstr "Tähevahe"
+
+msgid "Bottom Margin"
+msgstr "Alumine veeris"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Lõigu alumine veeris"
+
+msgid "Normal"
+msgstr "Tavaline"
+
+msgid "Bold"
+msgstr "Paks"
+
+msgid "None"
+msgstr "Puudub"
+
+msgid "Uppercase"
+msgstr "Suurtähed"
+
+msgid "Lowercase"
+msgstr "Väiketähed"
+
+msgid "Capitalize"
+msgstr "Suured algustähed"
+
+msgid "Underline"
+msgstr "Allajoonitud"
+
+msgid "Italic"
+msgstr "Kursiiv"
+
+msgid "Oblique"
+msgstr "Kaldu"
+
+msgid "Inherit"
+msgstr "Päri"
+
+msgid "Select Units"
+msgstr "Vali ühikud"
+
+msgid "Open Typography Settings"
+msgstr "Ava tüpograafia seaded"
+
+msgid "Open Font Family Settings"
+msgstr "Ava fondiperekonna seaded"
+
+msgid "No results found."
+msgstr "Tulemusi ei leitud."
+
+msgid "Background"
+msgstr "Taust"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Link Hover"
+msgstr "Link hiirega kohal"
+
+msgid "Link Visited"
+msgstr "Külastatud link"
+
+msgid "Tagline"
+msgstr "Moto"
+
+msgid "Background Hover"
+msgstr "Taust hiirega kohal"
+
+msgid "Text Hover"
+msgstr "Tekst hiirega kohal"
+
+msgid "Background Current"
+msgstr "Praeguse taust"
+
+msgid "Text Current"
+msgstr "Praeguse tekst"
+
+msgid "Primary Sub-Navigation"
+msgstr "Peamenüü alammenüü"
+
+msgid "Navigation Search"
+msgstr "Navigeerimise otsing"
+
+msgid "Search Modal"
+msgstr "Otsinguaken"
+
+msgid "Overlay Background"
+msgstr "Katte taust"
+
+msgid "Content Title"
+msgstr "Sisu pealkiri"
+
+msgid "Blog Post Title"
+msgstr "Postituse pealkiri"
+
+msgid "Blog Post Title Hover"
+msgstr "Postituse pealkiri hiirega kohal"
+
+msgid "Entry Meta Text"
+msgstr "Postituse metatekst"
+
+msgid "Entry Meta Links"
+msgstr "Postituse metalingid"
+
+msgid "Entry Meta Links Hover"
+msgstr "Postituse metalingid hiirega kohal"
+
+msgid "Forms"
+msgstr "Vormid"
+
+msgid "Background Focus"
+msgstr "Taust fookuses"
+
+msgid "Text Focus"
+msgstr "Tekst fookuses"
+
+msgid "Border"
+msgstr "Ääris"
+
+msgid "Border Focus"
+msgstr "Ääris fookuses"
+
+msgid "Sidebar Widgets"
+msgstr "Külgriba vidinad"
+
+msgid "Widget Title"
+msgstr "Vidina pealkiri"
+
+msgid "Footer Widgets"
+msgstr "Jaluse vidinad"
+
+msgid "Back to Top"
+msgstr "Üles"
+
+msgid "Colors"
+msgstr "Värvid"
+
+msgid "Global Colors"
+msgstr "Globaalsed värvid"
+
+msgid "Sidebar / Content"
+msgstr "Külgriba / Sisu"
+
+msgid "Content / Sidebar"
+msgstr "Sisu / Külgriba"
+
+msgid "Content (no sidebars)"
+msgstr "Sisu (külgribadeta)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Külgriba / Sisu / Külgriba"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Külgriba / Külgriba / Sisu"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Sisu / Külgriba / Külgriba"
+
+msgid "Container"
+msgstr "Konteiner"
+
+msgid "Sidebars"
+msgstr "Külgribad"
+
+msgid "Blog"
+msgstr "Ajaveeb"
+
+msgid "Full"
+msgstr "Täislaius"
+
+msgid "Contained"
+msgstr "Piiratud"
+
+msgid "Container Width"
+msgstr "Konteineri laius"
+
+msgid "Content Layout"
+msgstr "Sisu paigutus"
+
+msgid "Separate Containers"
+msgstr "Eraldi konteinerid"
+
+msgid "One Container"
+msgstr "Üks konteiner"
+
+msgid "Container Alignment"
+msgstr "Konteineri joondus"
+
+msgid "Boxes"
+msgstr "Kastid"
+
+msgid "Top Bar Width"
+msgstr "Ülariba laius"
+
+msgid "Top Bar Inner Width"
+msgstr "Ülariba sisemine laius"
+
+msgid "Top Bar Alignment"
+msgstr "Ülariba joondus"
+
+msgid "Header Presets"
+msgstr "Päise eelseaded"
+
+msgid "Current"
+msgstr "Praegune"
+
+msgid "Classic"
+msgstr "Klassikaline"
+
+msgid "Navigation Before"
+msgstr "Navigeerimine ees"
+
+msgid "Navigation After"
+msgstr "Navigeerimine taga"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigeerimine ees - keskel"
+
+msgid "Navigation After - Centered"
+msgstr "Navigeerimine taga - keskel"
+
+msgid "Navigation Left"
+msgstr "Navigeerimine vasakul"
+
+msgid "Header Width"
+msgstr "Päise laius"
+
+msgid "Inner Header Width"
+msgstr "Päise sisemine laius"
+
+msgid "Header Alignment"
+msgstr "Päise joondus"
+
+msgid "Navigation Width"
+msgstr "Navigeerimise laius"
+
+msgid "Inner Navigation Width"
+msgstr "Navigeerimise sisemine laius"
+
+msgid "Navigation Alignment"
+msgstr "Navigeerimise joondus"
+
+msgid "Navigation Location"
+msgstr "Navigeerimise asukoht"
+
+msgid "Below Header"
+msgstr "Päise all"
+
+msgid "Above Header"
+msgstr "Päise kohal"
+
+msgid "Float Right"
+msgstr "Ujuv paremal"
+
+msgid "Float Left"
+msgstr "Ujuv vasakul"
+
+msgid "No Navigation"
+msgstr "Navigeerimist pole"
+
+msgid "Navigation Drop Point"
+msgstr "Navigeerimise murdepunkt"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"Laius, mille juures navigeerimine lõpetab ujumise ja langeb logo alla."
+
+msgid "Navigation Dropdown"
+msgstr "Navigeerimise rippmenüü"
+
+msgid "Hover"
+msgstr "Hõljutamine"
+
+msgid "Click - Menu Item"
+msgstr "Klõps - menüükirje"
+
+msgid "Click - Arrow"
+msgstr "Klõps - nool"
+
+msgid "Dropdown Direction"
+msgstr "Rippmenüü suund"
+
+msgid "Enable"
+msgstr "Luba"
+
+msgid "Disable"
+msgstr "Keela"
+
+msgid "Enable navigation search modal"
+msgstr "Luba navigeerimise otsinguaken"
+
+msgid "Sidebar Layout"
+msgstr "Külgriba paigutus"
+
+msgid "Blog Sidebar Layout"
+msgstr "Ajaveebi külgriba paigutus"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Üksiku postituse külgriba paigutus"
+
+msgid "Footer Width"
+msgstr "Jaluse laius"
+
+msgid "Inner Footer Width"
+msgstr "Jaluse sisemine laius"
+
+msgid "Footer Bar Alignment"
+msgstr "Jaluseriba joondus"
+
+msgid "Back to Top Button"
+msgstr "Nupp „Üles“"
+
+msgid "Content Type"
+msgstr "Sisu tüüp"
+
+msgid "Full Content"
+msgstr "Täielik sisu"
+
+msgid "Excerpt"
+msgstr "Väljavõte"
 
 msgctxt "post author"
 msgid "By"
@@ -454,8 +772,11 @@ msgstr "Loe lähemalt"
 msgid "Search results for: %s"
 msgstr "Otsingutulemused päringule: %s"
 
-msgid "Sidebar"
-msgstr "Külgriba"
+msgid "Left Sidebar"
+msgstr "Vasak külgriba"
+
+msgid "Right Sidebar"
+msgstr "Parem külgriba"
 
 msgid "Nothing found"
 msgstr "Midagi ei leitud"
@@ -476,11 +797,11 @@ msgstr "Jätka lugemist<span class=\"screen-reader-text\"> &#8220;%s&#8221;</spa
 msgid "Footer menu"
 msgstr "Jaluse menüü"
 
-msgid "Search"
-msgstr "Otsing"
-
 msgid "Primary menu"
 msgstr "Peamenüü"
 
 msgid "Menu"
 msgstr "Menüü"
+
+msgid "Search"
+msgstr "Otsing"

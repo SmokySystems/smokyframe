@@ -29,35 +29,137 @@ class SmokyFrame_Layout {
 	}
 
 	/**
-	 * Sidebar layout for the current request: right, left or none.
+	 * Page-level and legacy values mapped to the sidebar layout names.
+	 *
+	 * @param string $value Stored value.
+	 * @return string Layout name, or an empty string when unknown.
+	 */
+	public static function normalize( $value ) {
+		$legacy = array(
+			'right' => 'right-sidebar',
+			'left'  => 'left-sidebar',
+			'none'  => 'no-sidebar',
+		);
+
+		if ( isset( $legacy[ $value ] ) ) {
+			return $legacy[ $value ];
+		}
+
+		return array_key_exists( $value, SmokyFrame_Layout_Fields::sidebar_choices() ) ? $value : '';
+	}
+
+	/**
+	 * The layout chosen for the current request, before empty sidebars are dropped.
 	 *
 	 * @return string
 	 */
-	public static function get_layout() {
-		if ( is_page_template( array( 'page-templates/full-width.php', 'page-templates/blank-canvas.php' ) ) || is_404() ) {
-			return 'none';
+	public static function chosen_layout() {
+		/**
+		 * Filters the sidebar layout of this request. An empty value keeps the theme's choice.
+		 *
+		 * @param string $layout Layout name or empty.
+		 */
+		$forced = self::normalize( (string) apply_filters( 'smokyframe_forced_layout', '' ) );
+
+		if ( '' !== $forced ) {
+			return $forced;
 		}
 
-		$choices = array( 'right', 'left', 'none' );
-		$layout  = '';
+		if ( is_page_template( array( 'page-templates/full-width.php', 'page-templates/blank-canvas.php' ) ) || is_404() ) {
+			return 'no-sidebar';
+		}
 
 		if ( is_singular() ) {
-			$override = get_post_meta( get_queried_object_id(), self::META_LAYOUT, true );
+			$override = self::normalize( (string) get_post_meta( get_queried_object_id(), self::META_LAYOUT, true ) );
 
-			if ( in_array( $override, $choices, true ) ) {
-				$layout = $override;
-			} else {
-				$layout = SmokyFrame_Options::get( is_page() ? 'layout_page' : 'layout_post' );
+			if ( '' !== $override ) {
+				return $override;
 			}
+		}
+
+		if ( is_singular( 'post' ) ) {
+			$key = 'single_layout_setting';
+		} elseif ( is_singular() ) {
+			$key = 'layout_setting';
+		} elseif ( is_home() || is_archive() || is_search() ) {
+			$key = 'blog_layout_setting';
 		} else {
-			$layout = SmokyFrame_Options::get( 'layout_blog' );
+			$key = 'layout_setting';
 		}
 
-		if ( ! in_array( $layout, $choices, true ) || ! is_active_sidebar( 'sidebar-1' ) ) {
-			return 'none';
+		$layout = self::normalize( (string) SmokyFrame_Options::get( $key ) );
+
+		return '' === $layout ? 'right-sidebar' : $layout;
+	}
+
+	/**
+	 * Sidebar layout for the current request, after sidebars without widgets are dropped.
+	 *
+	 * @return string One of the six layout names.
+	 */
+	public static function get_layout() {
+		static $cache = array();
+
+		$layout = self::chosen_layout();
+		$nav    = (string) SmokyFrame_Options::get( 'nav_position_setting' );
+		$right  = is_active_sidebar( 'sidebar-1' ) || 'nav-right-sidebar' === $nav;
+		$left   = is_active_sidebar( 'sidebar-2' ) || 'nav-left-sidebar' === $nav;
+
+		$key = $layout . (int) $right . (int) $left;
+
+		if ( isset( $cache[ $key ] ) ) {
+			return $cache[ $key ];
 		}
 
-		return $layout;
+		// A layout that needs a sidebar falls back to what is available.
+		$wants_left  = in_array( $layout, array( 'left-sidebar', 'both-sidebars', 'both-left', 'both-right' ), true );
+		$wants_right = in_array( $layout, array( 'right-sidebar', 'both-sidebars', 'both-left', 'both-right' ), true );
+		$has_left    = $wants_left && $left;
+		$has_right   = $wants_right && $right;
+
+		// A navigation placed in a sidebar needs that sidebar.
+		if ( 'nav-left-sidebar' === $nav && 'no-sidebar' === $layout ) {
+			$has_left = true;
+		}
+
+		if ( 'nav-right-sidebar' === $nav && 'no-sidebar' === $layout ) {
+			$has_right = true;
+		}
+
+		if ( $has_left && $has_right ) {
+			$result = $layout;
+		} elseif ( $has_left ) {
+			$result = 'left-sidebar';
+		} elseif ( $has_right ) {
+			$result = 'right-sidebar';
+		} else {
+			$result = 'no-sidebar';
+		}
+
+		$cache[ $key ] = $result;
+
+		return $result;
+	}
+
+	/**
+	 * Sidebars to print for the current layout, as widget area ID => side.
+	 *
+	 * @return array<string, string>
+	 */
+	public static function sidebars() {
+		switch ( self::get_layout() ) {
+			case 'left-sidebar':
+				return array( 'sidebar-2' => 'left' );
+			case 'right-sidebar':
+				return array( 'sidebar-1' => 'right' );
+			case 'no-sidebar':
+				return array();
+			default:
+				return array(
+					'sidebar-2' => 'left',
+					'sidebar-1' => 'right',
+				);
+		}
 	}
 
 	/**
@@ -89,14 +191,17 @@ class SmokyFrame_Layout {
 	 * @return string[]
 	 */
 	public function body_class( $classes ) {
-		$classes[] = 'st-layout-' . self::get_layout();
+		$layout    = self::get_layout();
+		$classes[] = 'st-layout-' . $layout;
+		$classes[] = $layout;
+		$classes[] = SmokyFrame_Options::get( 'content_layout_setting' );
+		$classes[] = 'st-align-' . ( 'boxes' === SmokyFrame_Options::get( 'container_alignment' ) ? 'boxes' : 'text' );
+		$classes[] = SmokyFrame_Options::get( 'nav_position_setting' );
+		$classes[] = 'header-align-' . SmokyFrame_Options::get( 'header_alignment_setting' );
+		$classes[] = 'nav-align-' . SmokyFrame_Options::get( 'nav_alignment_setting' );
 		$classes[] = 'st-cols-' . min( 3, max( 1, (int) SmokyFrame_Options::get( 'blog_columns' ) ) );
 
-		if ( 'stacked' === SmokyFrame_Options::get( 'header_layout' ) ) {
-			$classes[] = 'st-header-stacked';
-		}
-
-		if ( 'side' === SmokyFrame_Options::get( 'header_layout' ) ) {
+		if ( SmokyFrame_Options::get( 'header_vertical' ) ) {
 			$classes[] = 'st-header-side';
 		}
 
@@ -137,7 +242,7 @@ class SmokyFrame_Layout {
 					array(
 						'type'              => 'string',
 						'sanitize_callback' => static function ( $value ) {
-							return in_array( $value, array( 'right', 'left', 'none' ), true ) ? $value : '';
+							return self::normalize( (string) $value );
 						},
 					)
 				)
@@ -170,15 +275,12 @@ class SmokyFrame_Layout {
 	 * @param WP_Post $post Current post.
 	 */
 	public function render_meta_box( $post ) {
-		$layout      = get_post_meta( $post->ID, self::META_LAYOUT, true );
+		$layout      = self::normalize( (string) get_post_meta( $post->ID, self::META_LAYOUT, true ) );
 		$hide_title  = (bool) get_post_meta( $post->ID, self::META_HIDE_TITLE, true );
 		$transparent = (bool) get_post_meta( $post->ID, self::META_TRANSPARENT, true );
 		$choices     = array(
-			''      => esc_html__( 'Default', 'smokyframe' ),
-			'right' => esc_html__( 'Content and right sidebar', 'smokyframe' ),
-			'left'  => esc_html__( 'Left sidebar and content', 'smokyframe' ),
-			'none'  => esc_html__( 'Content only', 'smokyframe' ),
-		);
+			'' => esc_html__( 'Default', 'smokyframe' ),
+		) + SmokyFrame_Layout_Fields::sidebar_choices();
 
 		wp_nonce_field( 'smokyframe_save_settings', 'smokyframe_settings_nonce' );
 		?>
@@ -225,8 +327,8 @@ class SmokyFrame_Layout {
 
 		$layout = isset( $_POST['smokyframe_layout'] ) ? sanitize_key( wp_unslash( $_POST['smokyframe_layout'] ) ) : '';
 
-		if ( in_array( $layout, array( 'right', 'left', 'none' ), true ) ) {
-			update_post_meta( $post_id, self::META_LAYOUT, $layout );
+		if ( '' !== self::normalize( $layout ) ) {
+			update_post_meta( $post_id, self::META_LAYOUT, self::normalize( $layout ) );
 		} else {
 			delete_post_meta( $post_id, self::META_LAYOUT );
 		}

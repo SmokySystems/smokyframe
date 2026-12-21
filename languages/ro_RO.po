@@ -42,138 +42,35 @@ msgstr "Colțuri rotunjite"
 msgid "Underlined links"
 msgstr "Linkuri subliniate"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Lățimea logoului (px, 0 = automat)"
+msgid "Hide site title"
+msgstr "Ascunde titlul site-ului"
 
-msgid "Show the site title next to the logo"
-msgstr "Afișează titlul site-ului lângă logo"
+msgid "Hide site tagline"
+msgstr "Ascunde sloganul site-ului"
 
-msgid "Show the tagline under the site title"
-msgstr "Afișează sloganul sub titlul site-ului"
+msgid "Retina Logo"
+msgstr "Logo Retina"
+
+msgid "Logo Width"
+msgstr "Lățimea logoului"
+
+msgid "Place logo next to title"
+msgstr "Plasează logoul lângă titlu"
 
 msgid "Typography"
 msgstr "Tipografie"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Dimensiuni de font în pixeli. Lăsați 0 pentru dimensiunea temei."
+msgid "Font Manager"
+msgstr "Manager de fonturi"
 
-msgid "Text"
-msgstr "Text"
+msgid "Choose Font"
+msgstr "Alege fontul"
 
-msgid "Heading %d"
-msgstr "Titlu %d"
+msgid "Typography Manager"
+msgstr "Manager de tipografie"
 
-msgid "Heading %d on mobile"
-msgstr "Titlu %d pe mobil"
-
-msgid "Menu weight"
-msgstr "Grosimea fontului din meniu"
-
-msgid "Theme default"
-msgstr "Implicit din temă"
-
-msgid "Normal"
-msgstr "Normal"
-
-msgid "Medium"
-msgstr "Mediu"
-
-msgid "Semi-bold"
-msgstr "Seminegru"
-
-msgid "Bold"
-msgstr "Aldin"
-
-msgid "Layout"
-msgstr "Aspect"
-
-msgid "Site layout"
-msgstr "Aspectul site-ului"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Lat (antet și subsol pe toată lățimea)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Încadrat (tot site-ul într-un chenar centrat)"
-
-msgid "Full width (no side margins)"
-msgstr "Lățime completă (fără margini laterale)"
-
-msgid "Container width (px)"
-msgstr "Lățimea containerului (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Lățimea barei laterale (px)"
-
-msgid "Content and right sidebar"
-msgstr "Conținut și bară laterală în dreapta"
-
-msgid "Left sidebar and content"
-msgstr "Bară laterală în stânga și conținut"
-
-msgid "Content only"
-msgstr "Doar conținut"
-
-msgid "Blog, archives and search"
-msgstr "Blog, arhive și căutare"
-
-msgid "Single posts"
-msgstr "Articole individuale"
-
-msgid "Pages"
-msgstr "Pagini"
-
-msgid "Header"
-msgstr "Antet"
-
-msgid "Header layout"
-msgstr "Aspectul antetului"
-
-msgid "Logo left, menu right"
-msgstr "Logo în stânga, meniu în dreapta"
-
-msgid "Logo centered, menu below"
-msgstr "Logo centrat, meniu dedesubt"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Antet vertical în stânga (ecrane late)"
-
-msgid "Vertical header width (px)"
-msgstr "Lățimea antetului vertical (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Menține antetul vizibil la derulare (antet fix)"
-
-msgid "Space above the header content (px)"
-msgstr "Spațiu deasupra conținutului antetului (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Spațiu sub conținutul antetului (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Spațiu în stânga conținutului antetului (px, 0 = automat)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Spațiu în dreapta conținutului antetului (px, 0 = automat)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Spațiu în stânga și în dreapta fiecărui link din meniu (px, 0 = automat)"
-
-msgid "Show a search icon in the header"
-msgstr "Afișează o pictogramă de căutare în antet"
-
-msgid "Show the social links in the header"
-msgstr "Afișează linkurile sociale în antet"
-
-msgid "Header button text (empty = no button)"
-msgstr "Textul butonului din antet (gol = fără buton)"
-
-msgid "Header button link"
-msgstr "Linkul butonului din antet"
-
-msgid "Open the header button in a new tab"
-msgstr "Deschide butonul din antet într-o filă nouă"
+msgid "Configure"
+msgstr "Configurează"
 
 msgid "Customizer layout (fastest)"
 msgstr "Aspect din Personalizator (cel mai rapid)"
@@ -187,68 +84,14 @@ msgstr "Construiește antetul cu"
 msgid "Build the footer with"
 msgstr "Construiește subsolul cu"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Coloane în listele de articole"
-
-msgid "1 column"
-msgstr "1 coloană"
-
-msgid "2 columns"
-msgstr "2 coloane"
-
-msgid "3 columns"
-msgstr "3 coloane"
-
-msgid "Excerpt length (words)"
-msgstr "Lungimea rezumatului (cuvinte)"
-
-msgid "Show the date"
-msgstr "Afișează data"
-
-msgid "Show the author"
-msgstr "Afișează autorul"
-
-msgid "Show the categories"
-msgstr "Afișează categoriile"
-
-msgid "Show an author box under single posts"
-msgstr "Afișează o casetă despre autor sub articolele individuale"
-
-msgid "Show previous and next post links"
-msgstr "Afișează linkuri către articolul anterior și următor"
-
-msgid "Footer"
-msgstr "Subsol"
-
-msgid "Footer widget columns"
-msgstr "Coloane de widgeturi în subsol"
-
-msgid "No widget columns"
-msgstr "Fără coloane de widgeturi"
-
 msgid "Show the social links in the footer"
 msgstr "Afișează linkurile sociale în subsol"
-
-msgid "Show a back-to-top button"
-msgstr "Afișează un buton de revenire sus"
-
-msgid "Back-to-top button position"
-msgstr "Poziția butonului de revenire sus"
-
-msgid "Bottom right"
-msgstr "Jos în dreapta"
-
-msgid "Bottom left"
-msgstr "Jos în stânga"
 
 msgid "Copyright text"
 msgstr "Text de copyright"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Folosiți {year} și {site_title} ca substituenți."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Folosiți %1$s, %2$s și %3$s ca substituenți."
 
 msgid "Social links"
 msgstr "Linkuri sociale"
@@ -293,59 +136,37 @@ msgstr "Culoarea textului"
 msgid "Background image"
 msgstr "Imagine de fundal"
 
-msgid "Background"
-msgstr "Fundal"
+msgid "General"
+msgstr "General"
 
-msgid "Alternative background"
-msgstr "Fundal alternativ"
+msgid "Container Width (px)"
+msgstr "Lățimea containerului (px)"
 
-msgid "Muted text"
-msgstr "Text estompat"
+msgid "Underline Links"
+msgstr "Subliniază linkurile"
 
-msgid "Links and buttons"
-msgstr "Linkuri și butoane"
+msgid "Always"
+msgstr "Întotdeauna"
 
-msgid "Links and buttons on hover"
-msgstr "Linkuri și butoane la trecerea mouse-ului"
+msgid "On hover"
+msgstr "La trecerea cursorului"
 
-msgid "Borders"
-msgstr "Borduri"
+msgid "Not on hover"
+msgstr "Nu la trecerea cursorului"
 
-msgid "Underline links in text"
-msgstr "Subliniază linkurile din text"
+msgid "Never"
+msgstr "Niciodată"
 
-msgid "Header background"
-msgstr "Fundalul antetului"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Subliniază linkurile din zonele principale de conținut."
 
-msgid "Header text and site title"
-msgstr "Textul antetului și titlul site-ului"
+msgid "Cache dynamic CSS"
+msgstr "Memorează în cache CSS-ul dinamic"
 
-msgid "Menu links"
-msgstr "Linkurile din meniu"
-
-msgid "Menu links on hover"
-msgstr "Linkurile din meniu la trecerea mouse-ului"
-
-msgid "Menu link of the current page"
-msgstr "Linkul din meniu al paginii curente"
-
-msgid "Submenu background"
-msgstr "Fundalul submeniului"
-
-msgid "Button background"
-msgstr "Fundalul butonului"
-
-msgid "Button text"
-msgstr "Textul butonului"
-
-msgid "Button background on hover"
-msgstr "Fundalul butonului la trecerea mouse-ului"
-
-msgid "Button text on hover"
-msgstr "Textul butonului la trecerea mouse-ului"
-
-msgid "Empty uses the colors above."
-msgstr "Dacă este gol, se folosesc culorile de mai sus."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Memorează în cache CSS-ul generat de opțiunile tale pentru performanță mai "
+"bună."
 
 msgid "Email"
 msgstr "E-mail"
@@ -365,24 +186,521 @@ msgstr "Setările SmokyFrame"
 msgid "Default"
 msgstr "Implicit"
 
+msgid "Layout"
+msgstr "Aspect"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Ascunde titlul (cititoarele de ecran îl citesc în continuare)"
 
 msgid "Transparent header over the content"
 msgstr "Antet transparent peste conținut"
 
-msgid "Widgets shown next to your content."
-msgstr "Widgeturi afișate lângă conținutul dvs."
+msgid "Widgets shown on the right of your content."
+msgstr "Widgeturi afișate în dreapta conținutului."
 
-msgid "Footer column %d"
-msgstr "Coloana de subsol %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Widgeturi afișate în stânga conținutului."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgid "Top Bar"
+msgstr "Bara de sus"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Widgeturi afișate într-o bară deasupra antetului."
+
+msgid "Header"
+msgstr "Antet"
+
+msgid "Widgets shown in the header."
+msgstr "Widgeturi afișate în antet."
+
+msgid "Footer Bar"
+msgstr "Bara subsolului"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Widgeturi afișate în bara de la baza subsolului."
+
+msgid "Footer Widget %d"
+msgstr "Widget subsol %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
 msgstr ""
-"Se afișează în subsol. Numărul de coloane se setează în Personalizator."
+"Afișat în subsol. Numărul zonelor de widgeturi se setează în Personalizator."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Bază"
+
+msgid "Primary Navigation"
+msgstr "Navigare principală"
+
+msgid "Content"
+msgstr "Conținut"
+
+msgid "Widgets"
+msgstr "Widgeturi"
+
+msgid "Footer"
+msgstr "Subsol"
+
+msgid "Other"
+msgstr "Altele"
+
+msgid "Body"
+msgstr "Corp"
+
+msgid "Site Title"
+msgstr "Titlul site-ului"
+
+msgid "Site Description"
+msgstr "Descrierea site-ului"
+
+msgid "Primary Menu Items"
+msgstr "Elementele meniului principal"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Subelementele meniului principal"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Butonul meniului mobil principal"
+
+msgid "Buttons"
+msgstr "Butoane"
+
+msgid "All Headings"
+msgstr "Toate titlurile"
+
+msgid "Heading 1 (H1)"
+msgstr "Titlu 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Titlul conținutului singular (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Titlu 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Titlul conținutului din arhive (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Titlu 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Titlu 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Titlu 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Titlu 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Titlurile widgeturilor"
+
+msgid "Custom"
+msgstr "Personalizat"
+
+msgid "Reset"
+msgstr "Resetează"
+
+msgid "Name"
+msgstr "Nume"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Add Color"
+msgstr "Adaugă culoare"
+
+msgid "Remove"
+msgstr "Elimină"
+
+msgid "Desktop"
+msgstr "Desktop"
+
+msgid "Tablet"
+msgstr "Tabletă"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Add Font"
+msgstr "Adaugă font"
+
+msgid "Add Typography"
+msgstr "Adaugă tipografie"
+
+msgid "Search fonts…"
+msgstr "Caută fonturi…"
+
+msgid "Search elements…"
+msgstr "Caută elemente…"
+
+msgid "System fonts"
+msgstr "Fonturi de sistem"
+
+msgid "Font Library"
+msgstr "Bibliotecă de fonturi"
+
+msgid "Font family name"
+msgstr "Numele familiei de fonturi"
+
+msgid "Delete Font Family"
+msgstr "Șterge familia de fonturi"
+
+msgid "Delete Typography Element"
+msgstr "Șterge elementul de tipografie"
+
+msgid "Enter custom CSS selector."
+msgstr "Introdu un selector CSS personalizat."
+
+msgid "Font Family"
+msgstr "Familia de fonturi"
+
+msgid "Font Weight"
+msgstr "Grosimea fontului"
+
+msgid "Text Transform"
+msgstr "Transformarea textului"
+
+msgid "Text Decoration"
+msgstr "Decorarea textului"
+
+msgid "Font Style"
+msgstr "Stilul fontului"
+
+msgid "Font size"
+msgstr "Dimensiunea fontului"
+
+msgid "Line Height"
+msgstr "Înălțimea liniei"
+
+msgid "Letter Spacing"
+msgstr "Spațierea literelor"
+
+msgid "Bottom Margin"
+msgstr "Margine inferioară"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Marginea inferioară a paragrafului"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Bold"
+msgstr "Aldin"
+
+msgid "None"
+msgstr "Niciuna"
+
+msgid "Uppercase"
+msgstr "Majuscule"
+
+msgid "Lowercase"
+msgstr "Minuscule"
+
+msgid "Capitalize"
+msgstr "Prima literă mare"
+
+msgid "Underline"
+msgstr "Subliniat"
+
+msgid "Italic"
+msgstr "Cursiv"
+
+msgid "Oblique"
+msgstr "Oblic"
+
+msgid "Inherit"
+msgstr "Moștenește"
+
+msgid "Select Units"
+msgstr "Selectează unitățile"
+
+msgid "Open Typography Settings"
+msgstr "Deschide setările de tipografie"
+
+msgid "Open Font Family Settings"
+msgstr "Deschide setările familiei de fonturi"
+
+msgid "No results found."
+msgstr "Nu s-au găsit rezultate."
+
+msgid "Background"
+msgstr "Fundal"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Link Hover"
+msgstr "Link la trecerea cursorului"
+
+msgid "Link Visited"
+msgstr "Link vizitat"
+
+msgid "Tagline"
+msgstr "Slogan"
+
+msgid "Background Hover"
+msgstr "Fundal la trecerea cursorului"
+
+msgid "Text Hover"
+msgstr "Text la trecerea cursorului"
+
+msgid "Background Current"
+msgstr "Fundal curent"
+
+msgid "Text Current"
+msgstr "Text curent"
+
+msgid "Primary Sub-Navigation"
+msgstr "Submeniul navigației principale"
+
+msgid "Navigation Search"
+msgstr "Căutare în navigare"
+
+msgid "Search Modal"
+msgstr "Fereastră de căutare"
+
+msgid "Overlay Background"
+msgstr "Fundalul suprapunerii"
+
+msgid "Content Title"
+msgstr "Titlul conținutului"
+
+msgid "Blog Post Title"
+msgstr "Titlul articolului"
+
+msgid "Blog Post Title Hover"
+msgstr "Titlul articolului la trecerea cursorului"
+
+msgid "Entry Meta Text"
+msgstr "Text metadate articol"
+
+msgid "Entry Meta Links"
+msgstr "Linkuri metadate articol"
+
+msgid "Entry Meta Links Hover"
+msgstr "Linkuri metadate articol la trecerea cursorului"
+
+msgid "Forms"
+msgstr "Formulare"
+
+msgid "Background Focus"
+msgstr "Fundal la focus"
+
+msgid "Text Focus"
+msgstr "Text la focus"
+
+msgid "Border"
+msgstr "Bordură"
+
+msgid "Border Focus"
+msgstr "Bordură la focus"
+
+msgid "Sidebar Widgets"
+msgstr "Widgeturi bară laterală"
+
+msgid "Widget Title"
+msgstr "Titlul widgetului"
+
+msgid "Footer Widgets"
+msgstr "Widgeturi pentru subsol"
+
+msgid "Back to Top"
+msgstr "Înapoi sus"
+
+msgid "Colors"
+msgstr "Culori"
+
+msgid "Global Colors"
+msgstr "Culori globale"
+
+msgid "Sidebar / Content"
+msgstr "Bară laterală / Conținut"
+
+msgid "Content / Sidebar"
+msgstr "Conținut / Bară laterală"
+
+msgid "Content (no sidebars)"
+msgstr "Conținut (fără bare laterale)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Bară laterală / Conținut / Bară laterală"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Bară laterală / Bară laterală / Conținut"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Conținut / Bară laterală / Bară laterală"
+
+msgid "Container"
+msgstr "Container"
+
+msgid "Sidebars"
+msgstr "Bare laterale"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Complet"
+
+msgid "Contained"
+msgstr "Limitat"
+
+msgid "Container Width"
+msgstr "Lățimea containerului"
+
+msgid "Content Layout"
+msgstr "Aspectul conținutului"
+
+msgid "Separate Containers"
+msgstr "Containere separate"
+
+msgid "One Container"
+msgstr "Un singur container"
+
+msgid "Container Alignment"
+msgstr "Alinierea containerului"
+
+msgid "Boxes"
+msgstr "Casete"
+
+msgid "Top Bar Width"
+msgstr "Lățimea barei de sus"
+
+msgid "Top Bar Inner Width"
+msgstr "Lățimea interioară a barei de sus"
+
+msgid "Top Bar Alignment"
+msgstr "Alinierea barei de sus"
+
+msgid "Header Presets"
+msgstr "Presetări pentru antet"
+
+msgid "Current"
+msgstr "Curent"
+
+msgid "Classic"
+msgstr "Clasic"
+
+msgid "Navigation Before"
+msgstr "Navigare înainte"
+
+msgid "Navigation After"
+msgstr "Navigare după"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigare înainte - centrată"
+
+msgid "Navigation After - Centered"
+msgstr "Navigare după - centrată"
+
+msgid "Navigation Left"
+msgstr "Navigare la stânga"
+
+msgid "Header Width"
+msgstr "Lățimea antetului"
+
+msgid "Inner Header Width"
+msgstr "Lățimea interioară a antetului"
+
+msgid "Header Alignment"
+msgstr "Alinierea antetului"
+
+msgid "Navigation Width"
+msgstr "Lățimea navigării"
+
+msgid "Inner Navigation Width"
+msgstr "Lățimea interioară a navigării"
+
+msgid "Navigation Alignment"
+msgstr "Alinierea navigării"
+
+msgid "Navigation Location"
+msgstr "Poziția navigării"
+
+msgid "Below Header"
+msgstr "Sub antet"
+
+msgid "Above Header"
+msgstr "Deasupra antetului"
+
+msgid "Float Right"
+msgstr "Plutitoare la dreapta"
+
+msgid "Float Left"
+msgstr "Plutitoare la stânga"
+
+msgid "No Navigation"
+msgstr "Fără navigare"
+
+msgid "Navigation Drop Point"
+msgstr "Punctul de rupere al navigării"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Lățimea la care navigarea nu mai plutește și coboară sub logo."
+
+msgid "Navigation Dropdown"
+msgstr "Meniu derulant al navigării"
+
+msgid "Hover"
+msgstr "Trecere cu mouse-ul"
+
+msgid "Click - Menu Item"
+msgstr "Clic - element de meniu"
+
+msgid "Click - Arrow"
+msgstr "Clic - săgeată"
+
+msgid "Dropdown Direction"
+msgstr "Direcția meniului derulant"
+
+msgid "Enable"
+msgstr "Activează"
+
+msgid "Disable"
+msgstr "Dezactivează"
+
+msgid "Enable navigation search modal"
+msgstr "Activează fereastra modală de căutare din navigare"
+
+msgid "Sidebar Layout"
+msgstr "Aspectul barei laterale"
+
+msgid "Blog Sidebar Layout"
+msgstr "Aspectul barei laterale a blogului"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Aspectul barei laterale a articolului"
+
+msgid "Footer Width"
+msgstr "Lățimea subsolului"
+
+msgid "Inner Footer Width"
+msgstr "Lățimea interioară a subsolului"
+
+msgid "Footer Bar Alignment"
+msgstr "Alinierea barei subsolului"
+
+msgid "Back to Top Button"
+msgstr "Butonul Înapoi sus"
+
+msgid "Content Type"
+msgstr "Tipul conținutului"
+
+msgid "Full Content"
+msgstr "Conținut complet"
+
+msgid "Excerpt"
+msgstr "Rezumat"
 
 msgctxt "post author"
 msgid "By"
@@ -457,8 +775,11 @@ msgstr "Aflați mai multe"
 msgid "Search results for: %s"
 msgstr "Rezultatele căutării pentru: %s"
 
-msgid "Sidebar"
-msgstr "Bară laterală"
+msgid "Left Sidebar"
+msgstr "Bară laterală stânga"
+
+msgid "Right Sidebar"
+msgstr "Bară laterală dreapta"
 
 msgid "Nothing found"
 msgstr "Nu s-a găsit nimic"
@@ -481,11 +802,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Meniul subsolului"
 
-msgid "Search"
-msgstr "Căutare"
-
 msgid "Primary menu"
 msgstr "Meniul principal"
 
 msgid "Menu"
 msgstr "Meniu"
+
+msgid "Search"
+msgstr "Căutare"

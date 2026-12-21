@@ -99,3 +99,121 @@
 		padding-inline-start: 1rem;
 	}
 }
+
+.main-navigation__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.main-navigation .header-search {
+	margin-inline-start: 0.25rem;
+}
+
+@media (min-width: 768px) {
+	.main-navigation__inner {
+		justify-content: flex-start;
+	}
+
+	.nav-align-center .main-navigation__inner {
+		justify-content: center;
+	}
+
+	.nav-align-right .main-navigation__inner {
+		justify-content: flex-end;
+	}
+
+	/* Menus that sit next to the logo: they go to the end of the row. */
+	.site-header__inner .main-navigation {
+		margin-inline-start: auto;
+	}
+
+	.nav-float-left .site-header__inner .main-navigation {
+		margin-inline: 0 auto;
+	}
+
+	.header-align-center .site-header__inner .main-navigation {
+		margin-inline: 0;
+	}
+
+	.st-dropdown-left .sub-menu {
+		inset-inline: auto 0;
+	}
+
+	.st-dropdown-left .sub-menu .sub-menu {
+		inset-inline: auto 100%;
+	}
+
+	/* Click dropdowns open on a click only. */
+	.st-dropdown-click li:hover > .sub-menu,
+	.st-dropdown-click li:focus-within > .sub-menu,
+	.st-dropdown-click-arrow li:hover > .sub-menu,
+	.st-dropdown-click-arrow li:focus-within > .sub-menu {
+		display: none;
+	}
+
+	.st-dropdown-click li.is-open > .sub-menu,
+	.st-dropdown-click-arrow li.is-open > .sub-menu {
+		display: block;
+	}
+
+	.dropdown-toggle {
+		display: inline-flex;
+		align-items: center;
+		padding: 0.35em;
+		background: none;
+		color: inherit;
+		line-height: 1;
+	}
+
+	.dropdown-toggle::before {
+		width: 0.45em;
+		height: 0.45em;
+		border: solid currentcolor;
+		border-width: 0 2px 2px 0;
+		content: "";
+		transform: rotate(45deg);
+	}
+
+	.main-navigation li.menu-item-has-children {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+	}
+
+	.main-navigation li.menu-item-has-children > .sub-menu {
+		flex-basis: 100%;
+	}
+}
+
+@media (max-width: 767.98px) {
+	.dropdown-toggle {
+		display: none;
+	}
+}
+
+/* A menu inside a sidebar is a vertical list. */
+.main-navigation--sidebar .menu {
+	display: block;
+}
+
+.main-navigation--sidebar .sub-menu {
+	position: static;
+	display: block;
+	border: 0;
+	box-shadow: none;
+	padding-inline-start: 1rem;
+}
+
+.main-navigation--sidebar .menu-toggle {
+	display: none;
+}
+
+.main-navigation--sidebar a {
+	padding-inline: 0;
+}
+
+.separate-containers .main-navigation--sidebar,
+.one-container .main-navigation--sidebar {
+	margin-block-end: 1.25rem;
+}

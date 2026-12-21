@@ -8,75 +8,23 @@ b58273|Chuyển đến nội dung
 6d1ca8|Có khung
 787905|Góc bo mềm
 b82bd6|Liên kết có gạch chân
-280022|Chiều rộng logo (px, 0 = tự động)
-53b919|Hiển thị tiêu đề trang bên cạnh logo
-c22227|Hiển thị khẩu hiệu dưới tiêu đề trang
+4b836b|Ẩn tiêu đề trang web
+425f98|Ẩn khẩu hiệu trang web
+d3973e|Logo Retina
+c52975|Chiều rộng logo
+43d7d6|Đặt logo bên cạnh tiêu đề
 603850|Kiểu chữ
-ab2c0c|Cỡ chữ tính bằng pixel. Để 0 để giữ cỡ của giao diện.
-9dffbf|Văn bản
-ac67fc|Tiêu đề %d
-89082e|Tiêu đề %d trên di động
-40e8d8|Độ đậm chữ của menu
-618ace|Mặc định của giao diện
-960b44|Thường
-87f8a6|Vừa
-ae4cf6|Bán đậm
-114c30|Đậm
-ebd9be|Bố cục
-266d22|Bố cục trang
-899930|Rộng (đầu trang và chân trang full-width)
-a016fc|Có khung (toàn bộ trang trong một hộp căn giữa)
-bf3201|Toàn chiều rộng (không có lề hai bên)
-984cc2|Chiều rộng vùng chứa (px)
-bf8ab4|Chiều rộng thanh bên (px)
-c2e6cf|Nội dung và thanh bên phải
-2ae9d7|Thanh bên trái và nội dung
-5b89bf|Chỉ nội dung
-37af42|Blog, lưu trữ và tìm kiếm
-c29dd5|Bài viết đơn
-453ace|Trang
-bf50d5|Đầu trang
-95d057|Bố cục đầu trang
-b05ecf|Logo bên trái, menu bên phải
-f5fd86|Logo ở giữa, menu bên dưới
-81c33d|Đầu trang dọc bên trái (màn hình rộng)
-ef6936|Chiều rộng đầu trang dọc (px)
-0e0cf6|Giữ đầu trang luôn hiển thị khi cuộn (đầu trang cố định)
-1b98ea|Khoảng cách phía trên nội dung đầu trang (px)
-85bccf|Khoảng cách phía dưới nội dung đầu trang (px)
-cc580f|Khoảng cách bên trái nội dung đầu trang (px, 0 = tự động)
-ee3bd7|Khoảng cách bên phải nội dung đầu trang (px, 0 = tự động)
-6a4b49|Khoảng cách bên trái và bên phải mỗi liên kết menu (px, 0 = tự động)
-30459d|Hiển thị biểu tượng tìm kiếm trên đầu trang
-cd8398|Hiển thị các liên kết mạng xã hội trên đầu trang
-e78674|Văn bản nút trên đầu trang (để trống = không có nút)
-b52965|Liên kết của nút trên đầu trang
-6a6868|Mở nút trên đầu trang trong tab mới
+b72a79|Trình quản lý phông chữ
+d4067f|Chọn phông chữ
+f6a802|Trình quản lý kiểu chữ
+f1206f|Cấu hình
 25365d|Bố cục Trình tùy biến (nhanh nhất)
 345238|Phần mẫu khối (chỉnh sửa bằng khối)
 724d29|Tạo đầu trang bằng
 cf6dbc|Tạo chân trang bằng
-be8df1|Blog
-98bfb2|Số cột trong danh sách bài viết
-9d2923|1 cột
-fc3e36|2 cột
-7f6ed1|3 cột
-f7be75|Độ dài đoạn trích (từ)
-92d824|Hiển thị ngày
-a352d8|Hiển thị tác giả
-8e5679|Hiển thị chuyên mục
-18e47b|Hiển thị hộp tác giả bên dưới bài viết đơn
-475d58|Hiển thị liên kết bài viết trước và sau
-ded40f|Chân trang
-08bd36|Cột tiện ích ở chân trang
-2a8997|Không có cột tiện ích
 08c1b3|Hiển thị các liên kết mạng xã hội ở chân trang
-7f9a2f|Hiển thị nút lên đầu trang
-936ca8|Vị trí nút lên đầu trang
-5968e3|Phía dưới bên phải
-b67554|Phía dưới bên trái
 705215|Văn bản bản quyền
-c2b5d5|Dùng {year} và {site_title} làm phần giữ chỗ.
+e9e94f|Dùng %1$s, %2$s và %3$s làm phần giữ chỗ.
 07c279|Liên kết mạng xã hội
 f3c0f1|Điền các hồ sơ bạn sử dụng. Bật chúng trong các mục Đầu trang và Chân trang.
 a3b8bc|Thanh tiêu đề trang
@@ -90,33 +38,192 @@ bf6bee|Căn lề văn bản
 368d9a|Màu nền
 5f111a|Màu chữ
 69ee1a|Ảnh nền
-a9ded1|Nền
-9aa482|Nền thay thế
-19dc8d|Chữ mờ
-02acbf|Liên kết và nút
-2b32ef|Liên kết và nút khi di chuột
-e31350|Đường viền
-846cfb|Gạch chân liên kết trong văn bản
-607010|Nền đầu trang
-c47d98|Chữ đầu trang và tiêu đề trang
-f16e55|Liên kết menu
-88ff8e|Liên kết menu khi di chuột
-62f8b3|Liên kết menu của trang hiện tại
-c33d77|Nền menu con
-626ded|Nền nút
-111082|Chữ nút
-5a14be|Nền nút khi di chuột
-00cf17|Để trống sẽ dùng các màu ở trên.
+0db377|Chung
+84a5b6|Gạch chân liên kết
+68eec4|Luôn luôn
+31bfb5|Khi di chuột
+f28785|Không khi di chuột
+6e7b34|Không bao giờ
+015266|Gạch chân các liên kết trong khu vực nội dung chính.
+a10237|Lưu đệm CSS động
+2f2383|Lưu đệm CSS do các tùy chọn của bạn tạo ra để tăng hiệu suất.
 ce8ae9|Email
 7c491b|Lên đầu trang
+dd1f77|Trước
+10ac3d|Tiếp
 686db5|Cài đặt SmokyFrame
 7a1920|Mặc định
+ebd9be|Bố cục
 c6574f|Ẩn tiêu đề (trình đọc màn hình vẫn đọc)
 525a68|Đầu trang trong suốt phủ lên nội dung
-135754|Các tiện ích hiển thị bên cạnh nội dung của bạn.
-3efa3f|Cột chân trang %d
-6eb4fb|Hiển thị ở chân trang. Số cột được đặt trong Trình tùy biến.
+42759b|Các tiện ích hiển thị ở bên phải nội dung.
+afddfd|Các tiện ích hiển thị ở bên trái nội dung.
+81d28a|Thanh trên cùng
+4cddb8|Các tiện ích hiển thị trong thanh phía trên phần đầu trang.
+bf50d5|Đầu trang
+855c62|Các tiện ích hiển thị trong phần đầu trang.
+c0f1ab|Thanh chân trang
+3eb2a9|Các tiện ích hiển thị trong thanh ở cuối cùng của chân trang.
+bfb1ca|Tiện ích chân trang %d
+5a5499|Hiển thị ở chân trang. Số vùng tiện ích được đặt trong Trình tùy biến.
 7eddfc|SmokyFrame
+095a1b|Cơ sở
+062e23|Điều hướng chính
+f15c1c|Nội dung
+fa0765|Widget
+ded40f|Chân trang
+6311ae|Khác
+ac101b|Nội dung trang
+1c30ff|Tiêu đề trang
+22d6a3|Mô tả trang
+29fcbf|Mục menu chính
+62df69|Mục con menu chính
+5f5f8e|Nút menu di động chính
+5b3ec1|Nút
+45f2be|Tất cả tiêu đề
+57ba2a|Tiêu đề 1 (H1)
+cd91e3|Tiêu đề nội dung đơn (H1)
+c3b08e|Tiêu đề 2 (H2)
+925c43|Tiêu đề nội dung lưu trữ (H2)
+32363b|Tiêu đề 3 (H3)
+9c09b2|Tiêu đề 4 (H4)
+f96e30|Tiêu đề 5 (H5)
+303d98|Tiêu đề 6 (H6)
+af955a|Tiêu đề widget
+90589c|Tùy chỉnh
+526d68|Đặt lại
+49ee30|Tên
+0c9085|Slug
+9dae6f|Thêm màu
+1063e3|Xóa
+231040|Máy tính
+36384a|Máy tính bảng
+87d17f|Di động
+ef9cc4|Thêm phông chữ
+dd4618|Thêm kiểu chữ
+f7c1da|Tìm phông chữ…
+3504ca|Tìm phần tử…
+d79181|Phông chữ hệ thống
+ae28df|Thư viện phông chữ
+a5c441|Tên họ phông chữ
+3714a2|Xóa họ phông chữ
+e428d8|Xóa phần tử kiểu chữ
+d0e767|Nhập bộ chọn CSS tùy chỉnh.
+db40a5|Họ phông chữ
+618414|Độ đậm phông chữ
+ea91ab|Chuyển đổi văn bản
+766a3c|Trang trí văn bản
+3f428d|Kiểu phông chữ
+c49430|Cỡ chữ
+1ef005|Chiều cao dòng
+81cb1a|Khoảng cách chữ
+3d9eb5|Lề dưới
+3ed254|Lề dưới đoạn văn
+960b44|Thường
+114c30|Đậm
+6adf97|Không
+621e7b|Chữ hoa
+dc1ff9|Chữ thường
+97a62b|Viết hoa chữ đầu
+852721|Gạch chân
+1d8747|Nghiêng
+12a8e4|Xiên
+c49484|Kế thừa
+d24938|Chọn đơn vị
+80f7e2|Mở cài đặt kiểu chữ
+c7bff5|Mở cài đặt họ phông chữ
+3f2453|Không tìm thấy kết quả.
+a9ded1|Nền
+9dffbf|Văn bản
+97e7c9|Liên kết
+4197f0|Liên kết khi di chuột
+5a6066|Liên kết đã truy cập
+122a05|Khẩu hiệu
+37a06f|Nền khi di chuột
+fa8f24|Văn bản khi di chuột
+1a2a72|Nền mục hiện tại
+fbeb35|Văn bản mục hiện tại
+74c0ed|Menu con điều hướng chính
+9ac51b|Tìm kiếm trong điều hướng
+1e85f5|Cửa sổ tìm kiếm
+76bd9b|Nền lớp phủ
+262eb3|Tiêu đề nội dung
+9b5b0a|Tiêu đề bài viết
+03d32d|Tiêu đề bài viết khi di chuột
+8f75f0|Văn bản meta bài viết
+bbb35d|Liên kết meta bài viết
+4254a2|Liên kết meta bài viết khi di chuột
+645024|Biểu mẫu
+ab3990|Nền khi tiêu điểm
+469c4f|Văn bản khi tiêu điểm
+070554|Viền
+10d365|Viền khi tiêu điểm
+701b54|Widget thanh bên
+a76301|Tiêu đề widget
+144ce7|Tiện ích chân trang
+e58c27|Lên đầu trang
+5d5088|Màu sắc
+fa4b16|Màu toàn cục
+1d92fc|Thanh bên / Nội dung
+bd2118|Nội dung / Thanh bên
+512b8b|Nội dung (không có thanh bên)
+1f56df|Thanh bên / Nội dung / Thanh bên
+38c465|Thanh bên / Thanh bên / Nội dung
+ac3f43|Nội dung / Thanh bên / Thanh bên
+0e7278|Khung chứa
+62f5f4|Thanh bên
+be8df1|Blog
+bbd471|Toàn chiều rộng
+09b0f4|Giới hạn
+ff46a9|Chiều rộng khung chứa
+4cdb4e|Bố cục nội dung
+50692a|Khung chứa riêng biệt
+5105d6|Một khung chứa
+4084a1|Căn lề khung chứa
+185ec3|Hộp
+b5c816|Chiều rộng thanh trên cùng
+c3ff73|Chiều rộng bên trong thanh trên cùng
+406502|Căn lề thanh trên cùng
+65fd6c|Thiết lập sẵn cho đầu trang
+222a26|Hiện tại
+d35b51|Cổ điển
+bfbfcc|Điều hướng đứng trước
+448839|Điều hướng đứng sau
+f971b0|Điều hướng đứng trước - căn giữa
+af4d3a|Điều hướng đứng sau - căn giữa
+024a44|Điều hướng bên trái
+c9cf96|Chiều rộng đầu trang
+9278b8|Chiều rộng bên trong đầu trang
+c5f5ac|Căn lề đầu trang
+7d1108|Chiều rộng điều hướng
+b8e3d4|Chiều rộng bên trong điều hướng
+a612b5|Căn lề điều hướng
+f05305|Vị trí điều hướng
+38f181|Bên dưới đầu trang
+d7156a|Bên trên đầu trang
+8047de|Nổi bên phải
+a3703e|Nổi bên trái
+25d6ff|Không có điều hướng
+fc75e3|Điểm ngắt của điều hướng
+ac61e9|Chiều rộng mà tại đó điều hướng ngừng nổi và rơi xuống dưới logo của bạn.
+5ebe8f|Menu thả xuống của điều hướng
+eee016|Di chuột
+64a39a|Nhấp - Mục menu
+fbd09a|Nhấp - Mũi tên
+8be8d7|Hướng menu thả xuống
+2faec1|Bật
+bcfacc|Tắt
+3df799|Bật cửa sổ tìm kiếm của điều hướng
+3e45aa|Bố cục thanh bên
+3ce199|Bố cục thanh bên của blog
+9b0f2a|Bố cục thanh bên của bài viết đơn
+660693|Chiều rộng chân trang
+ece87c|Chiều rộng bên trong chân trang
+0efe7d|Căn lề thanh chân trang
+a14f20|Nút lên đầu trang
+2effa5|Loại nội dung
+6ba848|Toàn bộ nội dung
+6ca8bf|Đoạn trích
 5522b7|Bởi
 8cf04a|Trang chủ
 1cdb52|Đường dẫn breadcrumb
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Một tiêu đề lớn, đoạn văn ngắn và hai nút.
 d59048|Tìm hiểu thêm
 cfac2b|Kết quả tìm kiếm cho: %s
-219ff7|Thanh bên
-dd1f77|Trước
-10ac3d|Tiếp
+698471|Thanh bên trái
+e2888b|Thanh bên phải
 9076cb|Không tìm thấy gì
 8f409f|Không có kết quả khớp với tìm kiếm của bạn. Hãy thử từ khóa khác.
 52edbb|Chưa có gì ở đây.
 193cfc|Trang
 9997e1|Đọc tiếp<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu chân trang
-133484|Tìm kiếm
 b59d0d|Menu chính
 b61541|Menu
-d64bc0|Chữ nút khi di chuột
+133484|Tìm kiếm
+250720|Chiều rộng khung chứa (px)

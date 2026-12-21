@@ -9,18 +9,51 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+if ( ! function_exists( 'smokyframe_show_meta' ) ) {
+	/**
+	 * Whether a part of the post meta is shown, in a list or on a single post.
+	 *
+	 * @param string $item date, author, categories, tags or comments.
+	 * @return bool
+	 */
+	function smokyframe_show_meta( $item ) {
+		$context = is_singular() ? 'single' : 'archive';
+
+		if ( 'tags' === $item ) {
+			$show = 'single' === $context;
+		} elseif ( 'comments' === $item ) {
+			$show = false;
+		} else {
+			$show = (bool) SmokyFrame_Options::get( 'show_' . $item );
+		}
+
+		/**
+		 * Filters whether a part of the post meta is shown.
+		 *
+		 * @param bool   $show    Whether to show it.
+		 * @param string $item    date, author, categories, tags or comments.
+		 * @param string $context archive or single.
+		 */
+		return (bool) apply_filters( 'smokyframe_show_meta', $show, $item, $context );
+	}
+}
+
 if ( ! function_exists( 'smokyframe_entry_meta' ) ) {
 	/**
-	 * Prints the date, author and categories of the current post.
+	 * Prints the date, author, categories and comment count of the current post.
 	 */
 	function smokyframe_entry_meta() {
+		if ( smokyframe_template( 'post-meta' ) ) {
+			return;
+		}
+
 		if ( 'post' !== get_post_type() ) {
 			return;
 		}
 
 		$items = array();
 
-		if ( SmokyFrame_Options::get( 'show_date' ) ) {
+		if ( smokyframe_show_meta( 'date' ) ) {
 			$items[] = sprintf(
 				'<span class="posted-on"><time class="entry-date published" datetime="%1$s">%2$s</time></span>',
 				esc_attr( get_the_date( DATE_W3C ) ),
@@ -28,7 +61,7 @@ if ( ! function_exists( 'smokyframe_entry_meta' ) ) {
 			);
 		}
 
-		if ( SmokyFrame_Options::get( 'show_author' ) ) {
+		if ( smokyframe_show_meta( 'author' ) ) {
 			$items[] = sprintf(
 				'<span class="byline">%1$s <a class="url fn n" href="%2$s">%3$s</a></span>',
 				esc_html_x( 'By', 'post author', 'smokyframe' ),
@@ -37,8 +70,12 @@ if ( ! function_exists( 'smokyframe_entry_meta' ) ) {
 			);
 		}
 
-		if ( SmokyFrame_Options::get( 'show_categories' ) && has_category() ) {
+		if ( smokyframe_show_meta( 'categories' ) && has_category() ) {
 			$items[] = '<span class="cat-links">' . get_the_category_list( ', ' ) . '</span>';
+		}
+
+		if ( smokyframe_show_meta( 'comments' ) && ( comments_open() || get_comments_number() ) ) {
+			$items[] = '<span class="comments-link"><a href="' . esc_url( get_comments_link() ) . '">' . esc_html( get_comments_number_text() ) . '</a></span>';
 		}
 
 		/**
@@ -53,6 +90,61 @@ if ( ! function_exists( 'smokyframe_entry_meta' ) ) {
 		}
 
 		echo '<div class="entry-meta">' . wp_kses_post( implode( '', $items ) ) . '</div>';
+	}
+}
+
+if ( ! function_exists( 'smokyframe_entry_tags' ) ) {
+	/**
+	 * Prints the tags of the current post when they are shown.
+	 */
+	function smokyframe_entry_tags() {
+		if ( 'post' === get_post_type() && has_tag() && smokyframe_show_meta( 'tags' ) ) {
+			echo '<footer class="entry-footer">';
+			the_tags( '<div class="tags-links">', ', ', '</div>' );
+			echo '</footer>';
+		}
+	}
+}
+
+if ( ! function_exists( 'smokyframe_thumbnail' ) ) {
+	/**
+	 * Prints the featured image of the current post.
+	 *
+	 * @param string $context archive, single or page.
+	 */
+	function smokyframe_thumbnail( $context ) {
+		if ( ! has_post_thumbnail() ) {
+			return;
+		}
+
+		/**
+		 * Filters whether the featured image is printed here.
+		 *
+		 * @param bool   $show    Whether to print it. Pages show none by default.
+		 * @param string $context archive, single or page.
+		 */
+		if ( ! apply_filters( 'smokyframe_show_thumbnail', 'page' !== $context, $context ) ) {
+			return;
+		}
+
+		/**
+		 * Filters the size of the featured image.
+		 *
+		 * @param string|int[] $size    Image size name or width and height.
+		 * @param string       $context archive, single or page.
+		 */
+		$size = apply_filters( 'smokyframe_thumbnail_size', 'large', $context );
+
+		if ( 'archive' === $context ) {
+			echo '<a class="post-thumbnail" href="' . esc_url( get_permalink() ) . '" aria-hidden="true" tabindex="-1">';
+			the_post_thumbnail( $size );
+			echo '</a>';
+			return;
+		}
+
+		echo '<div class="post-thumbnail">';
+		the_post_thumbnail( $size );
+		echo '</div>';
 	}
 }
 
@@ -115,12 +207,12 @@ if ( ! function_exists( 'smokyframe_footer_copyright' ) ) {
 	function smokyframe_footer_copyright() {
 		$text = (string) SmokyFrame_Options::get( 'footer_copyright' );
 		$text = str_replace(
-			array( '{year}', '{site_title}' ),
-			array( gmdate( 'Y' ), esc_html( get_bloginfo( 'name' ) ) ),
+			array( '%current_year%', '%copy%', '%site_title%' ),
+			array( gmdate( 'Y' ), '&copy;', esc_html( get_bloginfo( 'name' ) ) ),
 			$text
 		);
 
-		return wp_kses_post( $text );
+		return do_shortcode( wp_kses_post( $text ) );
 	}
 }
 
@@ -131,7 +223,7 @@ if ( ! function_exists( 'smokyframe_footer_columns' ) ) {
 	 * @return string[] Sidebar IDs.
 	 */
 	function smokyframe_footer_columns() {
-		$count  = min( 5, max( 0, (int) SmokyFrame_Options::get( 'footer_columns' ) ) );
+		$count  = min( 5, max( 0, (int) SmokyFrame_Options::get( 'footer_widget_setting' ) ) );
 		$active = array();
 
 		for ( $i = 1; $i <= $count; $i++ ) {
@@ -226,3 +318,82 @@ if ( ! function_exists( 'smokyframe_breadcrumbs' ) ) {
 		return apply_filters( 'smokyframe_breadcrumbs_html', $html );
 	}
 }
+
+if ( ! function_exists( 'smokyframe_width_classes' ) ) {
+	/**
+	 * Classes for a bar (top bar, header, navigation or footer) and its inner box.
+	 *
+	 * @param string $outer Option holding the bar width: full or contained.
+	 * @param string $inner Option holding the inner width: contained or full-width.
+	 * @return array{0:string,1:string} Classes of the bar and of the inner box.
+	 */
+	function smokyframe_width_classes( $outer, $inner ) {
+		$bar = ( 'full' === SmokyFrame_Options::get( $outer ) || preg_match( '/^fluid-/', (string) SmokyFrame_Options::get( $outer ) ) ) ? '' : ' is-contained';
+		$box = 'full-width' === SmokyFrame_Options::get( $inner ) ? ' st-inner-full' : ' st-container';
+
+		return array( $bar, $box );
+	}
+}
+
+if ( ! function_exists( 'smokyframe_template' ) ) {
+	/**
+	 * Lets an add-on replace a part of a template with its own.
+	 * Prints the replacement and returns true when one is set for this request.
+	 *
+	 * @param string $type Part name: loop, content, post-meta, post-navigation, archive-navigation, no-results, left-sidebar, right-sidebar.
+	 * @param mixed  ...$args Extra values passed to the replacement.
+	 * @return bool
+	 */
+	function smokyframe_template( $type, ...$args ) {
+		/**
+		 * Filters whether an add-on replaces this part of the template.
+		 *
+		 * @param bool   $active Whether it is replaced.
+		 * @param string $type   Part name.
+		 * @param array  $args   Extra values.
+		 */
+		if ( ! apply_filters( 'smokyframe_template_active', false, $type, $args ) ) {
+			return false;
+		}
+
+		/**
+		 * Prints the replacement of a part of the template.
+		 *
+		 * @param array $args Extra values.
+		 */
+		do_action( 'smokyframe_template_' . $type, $args );
+
+		return true;
+	}
+}
+
+if ( ! function_exists( 'smokyframe_top_bar' ) ) {
+	/**
+	 * Prints the top bar above the header when it has widgets.
+	 */
+	function smokyframe_top_bar() {
+		/**
+		 * Filters whether the top bar is printed on this page.
+		 *
+		 * @param bool $show Whether to print it.
+		 */
+		if ( ! apply_filters( 'smokyframe_show_top_bar', true ) ) {
+			return;
+		}
+
+		if ( ! is_active_sidebar( 'top-bar' ) ) {
+			return;
+		}
+
+		list( $bar, $box ) = smokyframe_width_classes( 'top_bar_width', 'top_bar_inner_width' );
+		$top_bar_class     = 'top-bar top-bar-align-' . SmokyFrame_Options::get( 'top_bar_alignment' ) . $bar;
+		?>
+		<div class="<?php echo esc_attr( $top_bar_class ); ?>">
+			<div class="top-bar__inner<?php echo esc_attr( $box ); ?>">
+				<?php dynamic_sidebar( 'top-bar' ); ?>
+			</div>
+		</div>
+		<?php
+	}
+}
+add_action( 'smokyframe_before_header', 'smokyframe_top_bar', 5 );

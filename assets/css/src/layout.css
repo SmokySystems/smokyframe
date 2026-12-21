@@ -6,17 +6,81 @@
 
 .st-container {
 	width: 100%;
-	max-width: calc(var(--st-container, 1200px) + 2 * var(--st-gutter));
+	max-width: var(--st-bar-width, calc(var(--st-container, 1200px) + 2 * var(--st-gutter)));
 	margin-inline: auto;
 	padding-inline: var(--st-gutter);
+}
+
+.st-inner-full {
+	width: 100%;
+	padding-inline: var(--st-gutter);
+}
+
+.is-contained {
+	width: 100%;
+	max-width: var(--st-bar-width, calc(var(--st-container, 1200px) + 2 * var(--st-gutter)));
+	margin-inline: auto;
+}
+
+/* Text: the text of every section lines up. Boxes: the edges of the boxes line up. */
+.st-align-text {
+	--st-bar-width: var(--st-container, 1200px);
+}
+
+.st-align-boxes {
+	--st-bar-width: calc(var(--st-container, 1200px) + 2 * var(--st-gutter));
+}
+
+@media (min-width: 768px) {
+	:root {
+		--st-gutter: 2.5rem;
+		--st-box-pad: 2.5rem;
+	}
 }
 
 .site-content {
 	display: grid;
 	flex: 1 0 auto;
+	width: 100%;
+	max-width: var(--st-container, 1200px);
+	margin-inline: auto;
+	align-content: start;
 	grid-template-columns: minmax(0, 1fr);
-	gap: var(--wp--preset--spacing--60, 3rem);
-	padding-block: var(--wp--preset--spacing--60, 3rem);
+	gap: 1.25rem;
+	padding-block: 1.25rem;
+}
+
+.site-main > * {
+	min-width: 0;
+}
+
+/* One container: a single box around content and sidebars. */
+.one-container .site-content {
+	padding: var(--st-box-pad);
+	background: var(--st-content-bg, var(--wp--preset--color--base));
+}
+
+/* Separate containers: a box for each part. */
+.separate-containers .site-main > .entry,
+.separate-containers .site-main > .comments-area,
+.separate-containers .site-main > .page-header,
+.separate-containers .site-main > .navigation,
+.separate-containers .site-sidebar .widget {
+	padding: var(--st-box-pad);
+	background: var(--st-content-bg, var(--wp--preset--color--base));
+}
+
+.separate-containers .site-main > * {
+	margin-block: 0 1.25rem;
+}
+
+.separate-containers .site-sidebar .widget {
+	margin-block: 0 1.25rem;
+}
+
+.separate-containers .site-main > :last-child,
+.separate-containers .site-sidebar .widget:last-child {
+	margin-block-end: 0;
 }
 
 .site-main--full,
@@ -26,7 +90,7 @@
 }
 
 .site-main--full {
-	padding-block: var(--wp--preset--spacing--60, 3rem);
+	padding-block: 3rem;
 }
 
 .st-title-hidden .site-main--full {
@@ -44,21 +108,93 @@
 	max-width: var(--st-wide, 1400px);
 }
 
-.site-main--full .entry-content > .alignfull {
+/*
+ * Wide and full blocks break out of whatever is padding them (the site
+ * gutter, or the Separate Containers box around .entry) on every page,
+ * not only the Full Width template. The
+ * viewport-relative margin escapes any ancestor's padding or max-width,
+ * as long as nothing between here and <body> clips overflow.
+ */
+.entry-content > .alignwide {
+	max-width: var(--st-wide, 1400px);
+}
+
+.entry-content > .alignfull {
 	max-width: none;
+	width: 100vw;
+	margin-inline: calc(50% - 50vw);
+}
+
+.site-main--full .entry-content > .alignfull {
 	padding-inline: 0;
 }
 
+/*
+ * The breakout above only escapes left/right. Separate Containers pads
+ * .entry on every side (see the padding: var(--st-box-pad) rule above), so a
+ * full block that starts or ends the content was still boxed in top/bottom:
+ * a gap above/below it, and above it, the header's own border showing
+ * through as a stray line. Pull entry-content over that padding when a
+ * full-width block touches its start/end - only there, since other layouts
+ * don't pad .entry and would just get pulled into the header. Browsers
+ * without :has() keep the small gap; nothing else changes.
+ */
+.separate-containers .entry-content:has(> .alignfull:first-child) {
+	margin-top: calc(-1 * var(--st-box-pad, 2.5rem));
+}
+
+.separate-containers .entry-content:has(> .alignfull:last-child) {
+	margin-bottom: calc(-1 * var(--st-box-pad, 2.5rem));
+}
+
 @media (min-width: 900px) {
-	.st-layout-right .site-content {
-		grid-template-columns: minmax(0, 1fr) var(--st-sidebar, 300px);
+	.site-content {
+		grid-template-columns: var(--st-cols);
 	}
 
-	.st-layout-left .site-content {
-		grid-template-columns: var(--st-sidebar, 300px) minmax(0, 1fr);
+	.st-layout-right-sidebar {
+		--st-cols: minmax(0, 3fr) minmax(0, 1fr);
 	}
 
-	.st-layout-left .site-sidebar {
+	.st-layout-left-sidebar {
+		--st-cols: minmax(0, 1fr) minmax(0, 3fr);
+	}
+
+	.st-layout-both-sidebars {
+		--st-cols: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+	}
+
+	.st-layout-both-left {
+		--st-cols: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 2fr);
+	}
+
+	.st-layout-both-right {
+		--st-cols: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+	}
+
+	/* The content comes first in the markup; these orders place the sidebars around it. */
+	.st-layout-left-sidebar .site-sidebar--left,
+	.st-layout-both-sidebars .site-sidebar--left {
 		order: -1;
 	}
+
+	.st-layout-both-left .site-sidebar--left {
+		order: -2;
+	}
+
+	.st-layout-both-left .site-sidebar--right {
+		order: -1;
+	}
+
+	.st-layout-both-right .site-sidebar--left {
+		order: 1;
+	}
+
+	.st-layout-both-right .site-sidebar--right {
+		order: 2;
+	}
+}
+
+.separate-containers .site-content {
+	padding-inline: 0;
 }

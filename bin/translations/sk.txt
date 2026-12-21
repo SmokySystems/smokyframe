@@ -8,75 +8,23 @@ b58273|Prejsť na obsah
 6d1ca8|V rámčeku
 787905|Zaoblené rohy
 b82bd6|Podčiarknuté odkazy
-280022|Šírka loga (px, 0 = automaticky)
-53b919|Zobraziť názov webu vedľa loga
-c22227|Zobraziť popis webu pod názvom webu
+4b836b|Skryť názov webu
+425f98|Skryť slogan webu
+d3973e|Logo pre Retina
+c52975|Šírka loga
+43d7d6|Umiestniť logo vedľa názvu
 603850|Typografia
-ab2c0c|Veľkosti písma v pixeloch. Ponechajte 0 pre veľkosť z témy.
-9dffbf|Text
-ac67fc|Nadpis %d
-89082e|Nadpis %d na mobile
-40e8d8|Hrúbka písma menu
-618ace|Predvolené z témy
-960b44|Normálne
-87f8a6|Stredné
-ae4cf6|Polotučné
-114c30|Tučné
-ebd9be|Rozloženie
-266d22|Rozloženie webu
-899930|Široké (hlavička a pätička na celú šírku)
-a016fc|V rámčeku (celý web v zarovnanom rámčeku)
-bf3201|Celá šírka (bez bočných okrajov)
-984cc2|Šírka kontajnera (px)
-bf8ab4|Šírka bočného panela (px)
-c2e6cf|Obsah a pravý bočný panel
-2ae9d7|Ľavý bočný panel a obsah
-5b89bf|Iba obsah
-37af42|Blog, archívy a vyhľadávanie
-c29dd5|Jednotlivé príspevky
-453ace|Stránky
-bf50d5|Hlavička
-95d057|Rozloženie hlavičky
-b05ecf|Logo vľavo, menu vpravo
-f5fd86|Logo v strede, menu pod ním
-81c33d|Zvislá hlavička vľavo (široké obrazovky)
-ef6936|Šírka zvislej hlavičky (px)
-0e0cf6|Ponechať hlavičku viditeľnú pri posúvaní (prilepená hlavička)
-1b98ea|Medzera nad obsahom hlavičky (px)
-85bccf|Medzera pod obsahom hlavičky (px)
-cc580f|Medzera vľavo od obsahu hlavičky (px, 0 = automaticky)
-ee3bd7|Medzera vpravo od obsahu hlavičky (px, 0 = automaticky)
-6a4b49|Medzera vľavo a vpravo od každého odkazu menu (px, 0 = automaticky)
-30459d|Zobraziť ikonu vyhľadávania v hlavičke
-cd8398|Zobraziť odkazy na sociálne siete v hlavičke
-e78674|Text tlačidla v hlavičke (prázdne = bez tlačidla)
-b52965|Odkaz tlačidla v hlavičke
-6a6868|Otvoriť tlačidlo v hlavičke v novej karte
+b72a79|Správca písiem
+d4067f|Vybrať písmo
+f6a802|Správca typografie
+f1206f|Nastaviť
 25365d|Rozloženie v Prispôsobení (najrýchlejšie)
 345238|Časť blokovej šablóny (úpravy pomocou blokov)
 724d29|Vytvoriť hlavičku pomocou
 cf6dbc|Vytvoriť pätičku pomocou
-be8df1|Blog
-98bfb2|Stĺpce v zoznamoch príspevkov
-9d2923|1 stĺpec
-fc3e36|2 stĺpce
-7f6ed1|3 stĺpce
-f7be75|Dĺžka úryvku (slová)
-92d824|Zobraziť dátum
-a352d8|Zobraziť autora
-8e5679|Zobraziť kategórie
-18e47b|Zobraziť box autora pod jednotlivými príspevkami
-475d58|Zobraziť odkazy na predchádzajúci a ďalší príspevok
-ded40f|Pätička
-08bd36|Stĺpce widgetov v pätičke
-2a8997|Žiadne stĺpce widgetov
 08c1b3|Zobraziť odkazy na sociálne siete v pätičke
-7f9a2f|Zobraziť tlačidlo späť hore
-936ca8|Pozícia tlačidla späť hore
-5968e3|Vpravo dole
-b67554|Vľavo dole
 705215|Text autorských práv
-c2b5d5|Ako zástupné symboly použite {year} a {site_title}.
+e9e94f|Ako zástupné symboly použite %1$s, %2$s a %3$s.
 07c279|Odkazy na sociálne siete
 f3c0f1|Vyplňte profily, ktoré používate. Zapnite ich v sekciách Hlavička a Pätička.
 a3b8bc|Lišta s názvom stránky
@@ -90,33 +38,192 @@ bf6bee|Zarovnanie textu
 368d9a|Farba pozadia
 5f111a|Farba textu
 69ee1a|Obrázok na pozadí
-a9ded1|Pozadie
-9aa482|Alternatívne pozadie
-19dc8d|Tlmený text
-02acbf|Odkazy a tlačidlá
-2b32ef|Odkazy a tlačidlá pri prejdení myšou
-e31350|Orámovania
-846cfb|Podčiarkovať odkazy v texte
-607010|Pozadie hlavičky
-c47d98|Text hlavičky a názov webu
-f16e55|Odkazy menu
-88ff8e|Odkazy menu pri prejdení myšou
-62f8b3|Odkaz menu aktuálnej stránky
-c33d77|Pozadie podmenu
-626ded|Pozadie tlačidla
-111082|Text tlačidla
-5a14be|Pozadie tlačidla pri prejdení myšou
-00cf17|Prázdne pole použije vyššie uvedené farby.
+0db377|Všeobecné
+84a5b6|Podčiarkovať odkazy
+68eec4|Vždy
+31bfb5|Pri prejdení myšou
+f28785|Nie pri prejdení myšou
+6e7b34|Nikdy
+015266|Podčiarkne odkazy v hlavných oblastiach obsahu.
+a10237|Ukladať dynamické CSS do vyrovnávacej pamäte
+2f2383|Ukladá CSS vytvorené z vašich volieb do vyrovnávacej pamäte pre vyšší výkon.
 ce8ae9|E-mail
 7c491b|Hore
+dd1f77|Predchádzajúce
+10ac3d|Ďalšie
 686db5|Nastavenia SmokyFrame
 7a1920|Predvolené
+ebd9be|Rozloženie
 c6574f|Skryť nadpis (čítačky obrazovky ho stále prečítajú)
 525a68|Priehľadná hlavička nad obsahom
-135754|Widgety zobrazené vedľa vášho obsahu.
-3efa3f|Stĺpec pätičky %d
-6eb4fb|Zobrazuje sa v pätičke. Počet stĺpcov sa nastavuje v Prispôsobení.
+42759b|Widgety zobrazené vpravo od obsahu.
+afddfd|Widgety zobrazené vľavo od obsahu.
+81d28a|Horná lišta
+4cddb8|Widgety zobrazené v lište nad hlavičkou.
+bf50d5|Hlavička
+855c62|Widgety zobrazené v hlavičke.
+c0f1ab|Lišta päty
+3eb2a9|Widgety zobrazené v lište úplne dole v päte.
+bfb1ca|Widget päty %d
+5a5499|Zobrazuje sa v päte. Počet oblastí widgetov sa nastavuje v Prispôsobení.
 7eddfc|SmokyFrame
+095a1b|Základ
+062e23|Hlavná navigácia
+f15c1c|Obsah
+fa0765|Widgety
+ded40f|Pätička
+6311ae|Ostatné
+ac101b|Telo stránky
+1c30ff|Názov webu
+22d6a3|Popis webu
+29fcbf|Položky hlavnej ponuky
+62df69|Podpoložky hlavnej ponuky
+5f5f8e|Tlačidlo mobilnej hlavnej ponuky
+5b3ec1|Tlačidlá
+45f2be|Všetky nadpisy
+57ba2a|Nadpis 1 (H1)
+cd91e3|Nadpis jednotlivého obsahu (H1)
+c3b08e|Nadpis 2 (H2)
+925c43|Nadpis obsahu v archíve (H2)
+32363b|Nadpis 3 (H3)
+9c09b2|Nadpis 4 (H4)
+f96e30|Nadpis 5 (H5)
+303d98|Nadpis 6 (H6)
+af955a|Nadpisy widgetov
+90589c|Vlastné
+526d68|Obnoviť
+49ee30|Názov
+0c9085|Skrátený názov
+9dae6f|Pridať farbu
+1063e3|Odstrániť
+231040|Počítač
+36384a|Tablet
+87d17f|Mobil
+ef9cc4|Pridať písmo
+dd4618|Pridať typografiu
+f7c1da|Hľadať písma…
+3504ca|Hľadať prvky…
+d79181|Systémové písma
+ae28df|Knižnica písiem
+a5c441|Názov rodiny písma
+3714a2|Odstrániť rodinu písma
+e428d8|Odstrániť prvok typografie
+d0e767|Zadajte vlastný CSS selektor.
+db40a5|Rodina písma
+618414|Hrúbka písma
+ea91ab|Transformácia textu
+766a3c|Dekorácia textu
+3f428d|Štýl písma
+c49430|Veľkosť písma
+1ef005|Výška riadka
+81cb1a|Medzery medzi písmenami
+3d9eb5|Spodný okraj
+3ed254|Spodný okraj odseku
+960b44|Normálne
+114c30|Tučné
+6adf97|Žiadna
+621e7b|Veľké písmená
+dc1ff9|Malé písmená
+97a62b|Veľké začiatočné písmená
+852721|Podčiarknutie
+1d8747|Kurzíva
+12a8e4|Šikmé
+c49484|Zdediť
+d24938|Vybrať jednotky
+80f7e2|Otvoriť nastavenia typografie
+c7bff5|Otvoriť nastavenia rodiny písma
+3f2453|Nenašli sa žiadne výsledky.
+a9ded1|Pozadie
+9dffbf|Text
+97e7c9|Odkaz
+4197f0|Odkaz pri prejdení myšou
+5a6066|Navštívený odkaz
+122a05|Slogan
+37a06f|Pozadie pri prejdení myšou
+fa8f24|Text pri prejdení myšou
+1a2a72|Pozadie aktuálnej položky
+fbeb35|Text aktuálnej položky
+74c0ed|Podmenu hlavnej navigácie
+9ac51b|Vyhľadávanie v navigácii
+1e85f5|Okno vyhľadávania
+76bd9b|Pozadie prekrytia
+262eb3|Nadpis obsahu
+9b5b0a|Nadpis príspevku
+03d32d|Nadpis príspevku pri prejdení myšou
+8f75f0|Text metadát príspevku
+bbb35d|Odkazy metadát príspevku
+4254a2|Odkazy metadát príspevku pri prejdení myšou
+645024|Formuláre
+ab3990|Pozadie pri zameraní
+469c4f|Text pri zameraní
+070554|Ohraničenie
+10d365|Ohraničenie pri zameraní
+701b54|Widgety bočného panela
+a76301|Nadpis widgetu
+144ce7|Widgety päty
+e58c27|Späť hore
+5d5088|Farby
+fa4b16|Globálne farby
+1d92fc|Bočný panel / Obsah
+bd2118|Obsah / Bočný panel
+512b8b|Obsah (bez bočných panelov)
+1f56df|Bočný panel / Obsah / Bočný panel
+38c465|Bočný panel / Bočný panel / Obsah
+ac3f43|Obsah / Bočný panel / Bočný panel
+0e7278|Kontajner
+62f5f4|Bočné panely
+be8df1|Blog
+bbd471|Plná šírka
+09b0f4|Obmedzená
+ff46a9|Šírka kontajnera
+4cdb4e|Rozloženie obsahu
+50692a|Oddelené kontajnery
+5105d6|Jeden kontajner
+4084a1|Zarovnanie kontajnera
+185ec3|Boxy
+b5c816|Šírka hornej lišty
+c3ff73|Vnútorná šírka hornej lišty
+406502|Zarovnanie hornej lišty
+65fd6c|Predvoľby hlavičky
+222a26|Aktuálna
+d35b51|Klasická
+bfbfcc|Navigácia pred
+448839|Navigácia za
+f971b0|Navigácia pred - na stred
+af4d3a|Navigácia za - na stred
+024a44|Navigácia vľavo
+c9cf96|Šírka hlavičky
+9278b8|Vnútorná šírka hlavičky
+c5f5ac|Zarovnanie hlavičky
+7d1108|Šírka navigácie
+b8e3d4|Vnútorná šírka navigácie
+a612b5|Zarovnanie navigácie
+f05305|Umiestnenie navigácie
+38f181|Pod hlavičkou
+d7156a|Nad hlavičkou
+8047de|Plávajúca vpravo
+a3703e|Plávajúca vľavo
+25d6ff|Bez navigácie
+fc75e3|Bod zalomenia navigácie
+ac61e9|Šírka, pri ktorej navigácia prestane plávať a presunie sa pod logo.
+5ebe8f|Rozbaľovacia ponuka navigácie
+eee016|Prejdenie myšou
+64a39a|Kliknutie - položka ponuky
+fbd09a|Kliknutie - šípka
+8be8d7|Smer rozbaľovacej ponuky
+2faec1|Povoliť
+bcfacc|Zakázať
+3df799|Povoliť modálne okno vyhľadávania v navigácii
+3e45aa|Rozloženie bočného panela
+3ce199|Rozloženie bočného panela blogu
+9b0f2a|Rozloženie bočného panela jednotlivého príspevku
+660693|Šírka päty
+ece87c|Vnútorná šírka päty
+0efe7d|Zarovnanie lišty päty
+a14f20|Tlačidlo Späť hore
+2effa5|Typ obsahu
+6ba848|Celý obsah
+6ca8bf|Výpis
 5522b7|Autor:
 8cf04a|Domov
 1cdb52|Omrvinková navigácia
@@ -139,16 +246,15 @@ e0a67c|Úvodná sekcia
 33fbf1|Veľký nadpis, krátky text a dve tlačidlá.
 d59048|Zistiť viac
 cfac2b|Výsledky hľadania pre: %s
-219ff7|Bočný panel
-dd1f77|Predchádzajúce
-10ac3d|Ďalšie
+698471|Ľavý bočný panel
+e2888b|Pravý bočný panel
 9076cb|Nič sa nenašlo
 8f409f|Vášmu hľadaniu nič nezodpovedá. Skúste iné kľúčové slová.
 52edbb|Zatiaľ tu nič nie je.
 193cfc|Stránka
 9997e1|Pokračovať v čítaní<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu v pätičke
-133484|Hľadať
 b59d0d|Hlavné menu
 b61541|Menu
-d64bc0|Text tlačidla pri prejdení myšou
+133484|Hľadať
+250720|Šírka kontajnera (px)

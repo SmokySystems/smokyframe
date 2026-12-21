@@ -40,137 +40,35 @@ msgstr "圆角"
 msgid "Underlined links"
 msgstr "链接加下划线"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logo 宽度（px，0 = 自动）"
+msgid "Hide site title"
+msgstr "隐藏站点标题"
 
-msgid "Show the site title next to the logo"
-msgstr "在 Logo 旁显示站点标题"
+msgid "Hide site tagline"
+msgstr "隐藏站点副标题"
 
-msgid "Show the tagline under the site title"
-msgstr "在站点标题下显示站点副标题"
+msgid "Retina Logo"
+msgstr "Retina 标志"
+
+msgid "Logo Width"
+msgstr "标志宽度"
+
+msgid "Place logo next to title"
+msgstr "将标志放在标题旁边"
 
 msgid "Typography"
 msgstr "字体排版"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "字号以像素为单位。保持为 0 将沿用主题的字号。"
+msgid "Font Manager"
+msgstr "字体管理器"
 
-msgid "Text"
-msgstr "文本"
+msgid "Choose Font"
+msgstr "选择字体"
 
-msgid "Heading %d"
-msgstr "标题 %d"
+msgid "Typography Manager"
+msgstr "排版管理器"
 
-msgid "Heading %d on mobile"
-msgstr "移动端标题 %d"
-
-msgid "Menu weight"
-msgstr "菜单字重"
-
-msgid "Theme default"
-msgstr "主题默认"
-
-msgid "Normal"
-msgstr "常规"
-
-msgid "Medium"
-msgstr "中等"
-
-msgid "Semi-bold"
-msgstr "半粗"
-
-msgid "Bold"
-msgstr "粗体"
-
-msgid "Layout"
-msgstr "布局"
-
-msgid "Site layout"
-msgstr "站点布局"
-
-msgid "Wide (full-width header and footer)"
-msgstr "宽屏（页眉和页脚全宽）"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "带边框（整个站点位于居中的方框内）"
-
-msgid "Full width (no side margins)"
-msgstr "全宽（无左右边距）"
-
-msgid "Container width (px)"
-msgstr "容器宽度（px）"
-
-msgid "Sidebar width (px)"
-msgstr "侧边栏宽度（px）"
-
-msgid "Content and right sidebar"
-msgstr "内容和右侧边栏"
-
-msgid "Left sidebar and content"
-msgstr "左侧边栏和内容"
-
-msgid "Content only"
-msgstr "仅内容"
-
-msgid "Blog, archives and search"
-msgstr "博客、归档和搜索"
-
-msgid "Single posts"
-msgstr "单篇文章"
-
-msgid "Pages"
-msgstr "页面"
-
-msgid "Header"
-msgstr "页眉"
-
-msgid "Header layout"
-msgstr "页眉布局"
-
-msgid "Logo left, menu right"
-msgstr "Logo 在左，菜单在右"
-
-msgid "Logo centered, menu below"
-msgstr "Logo 居中，菜单在下"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "左侧垂直页眉（宽屏）"
-
-msgid "Vertical header width (px)"
-msgstr "垂直页眉宽度（px）"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "滚动时保持页眉可见（固定页眉）"
-
-msgid "Space above the header content (px)"
-msgstr "页眉内容上方间距（px）"
-
-msgid "Space below the header content (px)"
-msgstr "页眉内容下方间距（px）"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "页眉内容左侧间距（px，0 = 自动）"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "页眉内容右侧间距（px，0 = 自动）"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "每个菜单链接左右间距（px，0 = 自动）"
-
-msgid "Show a search icon in the header"
-msgstr "在页眉显示搜索图标"
-
-msgid "Show the social links in the header"
-msgstr "在页眉显示社交链接"
-
-msgid "Header button text (empty = no button)"
-msgstr "页眉按钮文字（留空 = 不显示按钮）"
-
-msgid "Header button link"
-msgstr "页眉按钮链接"
-
-msgid "Open the header button in a new tab"
-msgstr "在新标签页中打开页眉按钮"
+msgid "Configure"
+msgstr "配置"
 
 msgid "Customizer layout (fastest)"
 msgstr "自定义器布局（最快）"
@@ -184,68 +82,14 @@ msgstr "页眉构建方式"
 msgid "Build the footer with"
 msgstr "页脚构建方式"
 
-msgid "Blog"
-msgstr "博客"
-
-msgid "Columns in post lists"
-msgstr "文章列表的列数"
-
-msgid "1 column"
-msgstr "1 列"
-
-msgid "2 columns"
-msgstr "2 列"
-
-msgid "3 columns"
-msgstr "3 列"
-
-msgid "Excerpt length (words)"
-msgstr "摘要长度（词数）"
-
-msgid "Show the date"
-msgstr "显示日期"
-
-msgid "Show the author"
-msgstr "显示作者"
-
-msgid "Show the categories"
-msgstr "显示分类"
-
-msgid "Show an author box under single posts"
-msgstr "在单篇文章下方显示作者信息框"
-
-msgid "Show previous and next post links"
-msgstr "显示上一篇和下一篇文章链接"
-
-msgid "Footer"
-msgstr "页脚"
-
-msgid "Footer widget columns"
-msgstr "页脚小工具列数"
-
-msgid "No widget columns"
-msgstr "无小工具列"
-
 msgid "Show the social links in the footer"
 msgstr "在页脚显示社交链接"
-
-msgid "Show a back-to-top button"
-msgstr "显示返回顶部按钮"
-
-msgid "Back-to-top button position"
-msgstr "返回顶部按钮位置"
-
-msgid "Bottom right"
-msgstr "右下角"
-
-msgid "Bottom left"
-msgstr "左下角"
 
 msgid "Copyright text"
 msgstr "版权文字"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "可使用 {year} 和 {site_title} 作为占位符。"
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "可使用 %1$s, %2$s 和 %3$s 作为占位符。"
 
 msgid "Social links"
 msgstr "社交链接"
@@ -288,59 +132,35 @@ msgstr "文字颜色"
 msgid "Background image"
 msgstr "背景图片"
 
-msgid "Background"
-msgstr "背景"
+msgid "General"
+msgstr "常规"
 
-msgid "Alternative background"
-msgstr "备用背景"
+msgid "Container Width (px)"
+msgstr "容器宽度 (px)"
 
-msgid "Muted text"
-msgstr "淡化文字"
+msgid "Underline Links"
+msgstr "链接下划线"
 
-msgid "Links and buttons"
-msgstr "链接和按钮"
+msgid "Always"
+msgstr "始终"
 
-msgid "Links and buttons on hover"
-msgstr "悬停时的链接和按钮"
+msgid "On hover"
+msgstr "悬停时"
 
-msgid "Borders"
-msgstr "边框"
+msgid "Not on hover"
+msgstr "悬停时除外"
 
-msgid "Underline links in text"
-msgstr "为正文中的链接添加下划线"
+msgid "Never"
+msgstr "从不"
 
-msgid "Header background"
-msgstr "页眉背景"
+msgid "Add underlines to your links in your main content areas."
+msgstr "为主要内容区域中的链接添加下划线。"
 
-msgid "Header text and site title"
-msgstr "页眉文字和站点标题"
+msgid "Cache dynamic CSS"
+msgstr "缓存动态 CSS"
 
-msgid "Menu links"
-msgstr "菜单链接"
-
-msgid "Menu links on hover"
-msgstr "悬停时的菜单链接"
-
-msgid "Menu link of the current page"
-msgstr "当前页面的菜单链接"
-
-msgid "Submenu background"
-msgstr "子菜单背景"
-
-msgid "Button background"
-msgstr "按钮背景"
-
-msgid "Button text"
-msgstr "按钮文字"
-
-msgid "Button background on hover"
-msgstr "悬停时的按钮背景"
-
-msgid "Button text on hover"
-msgstr "悬停时的按钮文字"
-
-msgid "Empty uses the colors above."
-msgstr "留空则使用上面的颜色。"
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "缓存由您的选项生成的 CSS，以提升性能。"
 
 msgid "Email"
 msgstr "电子邮件"
@@ -360,23 +180,520 @@ msgstr "SmokyFrame 设置"
 msgid "Default"
 msgstr "默认"
 
+msgid "Layout"
+msgstr "布局"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "隐藏标题（屏幕阅读器仍会朗读）"
 
 msgid "Transparent header over the content"
 msgstr "覆盖在内容上的透明页眉"
 
-msgid "Widgets shown next to your content."
-msgstr "显示在内容旁边的小工具。"
+msgid "Widgets shown on the right of your content."
+msgstr "显示在内容右侧的小工具。"
 
-msgid "Footer column %d"
-msgstr "页脚第 %d 列"
+msgid "Widgets shown on the left of your content."
+msgstr "显示在内容左侧的小工具。"
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "显示在页脚。列数在自定义器中设置。"
+msgid "Top Bar"
+msgstr "顶部栏"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "显示在页眉上方栏中的小工具。"
+
+msgid "Header"
+msgstr "页眉"
+
+msgid "Widgets shown in the header."
+msgstr "显示在页眉中的小工具。"
+
+msgid "Footer Bar"
+msgstr "页脚栏"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "显示在页脚最底部栏中的小工具。"
+
+msgid "Footer Widget %d"
+msgstr "页脚小工具 %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr "显示在页脚中。小工具区域的数量在自定义器中设置。"
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "基础"
+
+msgid "Primary Navigation"
+msgstr "主导航"
+
+msgid "Content"
+msgstr "内容"
+
+msgid "Widgets"
+msgstr "小工具"
+
+msgid "Footer"
+msgstr "页脚"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Body"
+msgstr "页面主体"
+
+msgid "Site Title"
+msgstr "站点标题"
+
+msgid "Site Description"
+msgstr "站点描述"
+
+msgid "Primary Menu Items"
+msgstr "主菜单项"
+
+msgid "Primary Sub-Menu Items"
+msgstr "主菜单子项"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "主移动菜单开关"
+
+msgid "Buttons"
+msgstr "按钮"
+
+msgid "All Headings"
+msgstr "所有标题"
+
+msgid "Heading 1 (H1)"
+msgstr "标题 1（H1）"
+
+msgid "Single Content Title (H1)"
+msgstr "单篇内容标题（H1）"
+
+msgid "Heading 2 (H2)"
+msgstr "标题 2（H2）"
+
+msgid "Archive Content Title (H2)"
+msgstr "归档内容标题（H2）"
+
+msgid "Heading 3 (H3)"
+msgstr "标题 3（H3）"
+
+msgid "Heading 4 (H4)"
+msgstr "标题 4（H4）"
+
+msgid "Heading 5 (H5)"
+msgstr "标题 5（H5）"
+
+msgid "Heading 6 (H6)"
+msgstr "标题 6（H6）"
+
+msgid "Widget Titles"
+msgstr "小工具标题"
+
+msgid "Custom"
+msgstr "自定义"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Name"
+msgstr "名称"
+
+msgid "Slug"
+msgstr "别名"
+
+msgid "Add Color"
+msgstr "添加颜色"
+
+msgid "Remove"
+msgstr "移除"
+
+msgid "Desktop"
+msgstr "桌面"
+
+msgid "Tablet"
+msgstr "平板"
+
+msgid "Mobile"
+msgstr "手机"
+
+msgid "Add Font"
+msgstr "添加字体"
+
+msgid "Add Typography"
+msgstr "添加排版"
+
+msgid "Search fonts…"
+msgstr "搜索字体…"
+
+msgid "Search elements…"
+msgstr "搜索元素…"
+
+msgid "System fonts"
+msgstr "系统字体"
+
+msgid "Font Library"
+msgstr "字体库"
+
+msgid "Font family name"
+msgstr "字体系列名称"
+
+msgid "Delete Font Family"
+msgstr "删除字体系列"
+
+msgid "Delete Typography Element"
+msgstr "删除排版元素"
+
+msgid "Enter custom CSS selector."
+msgstr "输入自定义 CSS 选择器。"
+
+msgid "Font Family"
+msgstr "字体系列"
+
+msgid "Font Weight"
+msgstr "字重"
+
+msgid "Text Transform"
+msgstr "文本转换"
+
+msgid "Text Decoration"
+msgstr "文本装饰"
+
+msgid "Font Style"
+msgstr "字体样式"
+
+msgid "Font size"
+msgstr "字号"
+
+msgid "Line Height"
+msgstr "行高"
+
+msgid "Letter Spacing"
+msgstr "字间距"
+
+msgid "Bottom Margin"
+msgstr "下边距"
+
+msgid "Paragraph Bottom Margin"
+msgstr "段落下边距"
+
+msgid "Normal"
+msgstr "常规"
+
+msgid "Bold"
+msgstr "粗体"
+
+msgid "None"
+msgstr "无"
+
+msgid "Uppercase"
+msgstr "大写"
+
+msgid "Lowercase"
+msgstr "小写"
+
+msgid "Capitalize"
+msgstr "首字母大写"
+
+msgid "Underline"
+msgstr "下划线"
+
+msgid "Italic"
+msgstr "斜体"
+
+msgid "Oblique"
+msgstr "倾斜"
+
+msgid "Inherit"
+msgstr "继承"
+
+msgid "Select Units"
+msgstr "选择单位"
+
+msgid "Open Typography Settings"
+msgstr "打开排版设置"
+
+msgid "Open Font Family Settings"
+msgstr "打开字体系列设置"
+
+msgid "No results found."
+msgstr "未找到结果。"
+
+msgid "Background"
+msgstr "背景"
+
+msgid "Text"
+msgstr "文本"
+
+msgid "Link"
+msgstr "链接"
+
+msgid "Link Hover"
+msgstr "链接悬停"
+
+msgid "Link Visited"
+msgstr "已访问链接"
+
+msgid "Tagline"
+msgstr "副标题"
+
+msgid "Background Hover"
+msgstr "悬停背景"
+
+msgid "Text Hover"
+msgstr "悬停文字"
+
+msgid "Background Current"
+msgstr "当前项背景"
+
+msgid "Text Current"
+msgstr "当前项文字"
+
+msgid "Primary Sub-Navigation"
+msgstr "主导航子菜单"
+
+msgid "Navigation Search"
+msgstr "导航搜索"
+
+msgid "Search Modal"
+msgstr "搜索弹窗"
+
+msgid "Overlay Background"
+msgstr "遮罩背景"
+
+msgid "Content Title"
+msgstr "内容标题"
+
+msgid "Blog Post Title"
+msgstr "文章标题"
+
+msgid "Blog Post Title Hover"
+msgstr "文章标题悬停"
+
+msgid "Entry Meta Text"
+msgstr "文章元信息文字"
+
+msgid "Entry Meta Links"
+msgstr "文章元信息链接"
+
+msgid "Entry Meta Links Hover"
+msgstr "文章元信息链接悬停"
+
+msgid "Forms"
+msgstr "表单"
+
+msgid "Background Focus"
+msgstr "聚焦背景"
+
+msgid "Text Focus"
+msgstr "聚焦文字"
+
+msgid "Border"
+msgstr "边框"
+
+msgid "Border Focus"
+msgstr "聚焦边框"
+
+msgid "Sidebar Widgets"
+msgstr "侧边栏小工具"
+
+msgid "Widget Title"
+msgstr "小工具标题"
+
+msgid "Footer Widgets"
+msgstr "页脚小工具"
+
+msgid "Back to Top"
+msgstr "返回顶部"
+
+msgid "Colors"
+msgstr "颜色"
+
+msgid "Global Colors"
+msgstr "全局颜色"
+
+msgid "Sidebar / Content"
+msgstr "侧边栏 / 内容"
+
+msgid "Content / Sidebar"
+msgstr "内容 / 侧边栏"
+
+msgid "Content (no sidebars)"
+msgstr "内容(无侧边栏)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "侧边栏 / 内容 / 侧边栏"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "侧边栏 / 侧边栏 / 内容"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "内容 / 侧边栏 / 侧边栏"
+
+msgid "Container"
+msgstr "容器"
+
+msgid "Sidebars"
+msgstr "侧边栏"
+
+msgid "Blog"
+msgstr "博客"
+
+msgid "Full"
+msgstr "全宽"
+
+msgid "Contained"
+msgstr "限宽"
+
+msgid "Container Width"
+msgstr "容器宽度"
+
+msgid "Content Layout"
+msgstr "内容布局"
+
+msgid "Separate Containers"
+msgstr "分开的容器"
+
+msgid "One Container"
+msgstr "单个容器"
+
+msgid "Container Alignment"
+msgstr "容器对齐"
+
+msgid "Boxes"
+msgstr "方框"
+
+msgid "Top Bar Width"
+msgstr "顶部栏宽度"
+
+msgid "Top Bar Inner Width"
+msgstr "顶部栏内部宽度"
+
+msgid "Top Bar Alignment"
+msgstr "顶部栏对齐"
+
+msgid "Header Presets"
+msgstr "页眉预设"
+
+msgid "Current"
+msgstr "当前"
+
+msgid "Classic"
+msgstr "经典"
+
+msgid "Navigation Before"
+msgstr "导航在前"
+
+msgid "Navigation After"
+msgstr "导航在后"
+
+msgid "Navigation Before - Centered"
+msgstr "导航在前 - 居中"
+
+msgid "Navigation After - Centered"
+msgstr "导航在后 - 居中"
+
+msgid "Navigation Left"
+msgstr "导航靠左"
+
+msgid "Header Width"
+msgstr "页眉宽度"
+
+msgid "Inner Header Width"
+msgstr "页眉内部宽度"
+
+msgid "Header Alignment"
+msgstr "页眉对齐"
+
+msgid "Navigation Width"
+msgstr "导航宽度"
+
+msgid "Inner Navigation Width"
+msgstr "导航内部宽度"
+
+msgid "Navigation Alignment"
+msgstr "导航对齐"
+
+msgid "Navigation Location"
+msgstr "导航位置"
+
+msgid "Below Header"
+msgstr "页眉下方"
+
+msgid "Above Header"
+msgstr "页眉上方"
+
+msgid "Float Right"
+msgstr "右浮动"
+
+msgid "Float Left"
+msgstr "左浮动"
+
+msgid "No Navigation"
+msgstr "无导航"
+
+msgid "Navigation Drop Point"
+msgstr "导航折叠点"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "导航停止浮动并落到徽标下方的宽度。"
+
+msgid "Navigation Dropdown"
+msgstr "导航下拉菜单"
+
+msgid "Hover"
+msgstr "悬停"
+
+msgid "Click - Menu Item"
+msgstr "点击 - 菜单项"
+
+msgid "Click - Arrow"
+msgstr "点击 - 箭头"
+
+msgid "Dropdown Direction"
+msgstr "下拉菜单方向"
+
+msgid "Enable"
+msgstr "启用"
+
+msgid "Disable"
+msgstr "禁用"
+
+msgid "Enable navigation search modal"
+msgstr "启用导航搜索弹窗"
+
+msgid "Sidebar Layout"
+msgstr "侧边栏布局"
+
+msgid "Blog Sidebar Layout"
+msgstr "博客侧边栏布局"
+
+msgid "Single Post Sidebar Layout"
+msgstr "单篇文章侧边栏布局"
+
+msgid "Footer Width"
+msgstr "页脚宽度"
+
+msgid "Inner Footer Width"
+msgstr "页脚内部宽度"
+
+msgid "Footer Bar Alignment"
+msgstr "页脚栏对齐"
+
+msgid "Back to Top Button"
+msgstr "返回顶部按钮"
+
+msgid "Content Type"
+msgstr "内容类型"
+
+msgid "Full Content"
+msgstr "完整内容"
+
+msgid "Excerpt"
+msgstr "摘要"
 
 msgctxt "post author"
 msgid "By"
@@ -447,8 +764,11 @@ msgstr "了解更多"
 msgid "Search results for: %s"
 msgstr "“%s”的搜索结果"
 
-msgid "Sidebar"
-msgstr "侧边栏"
+msgid "Left Sidebar"
+msgstr "左侧边栏"
+
+msgid "Right Sidebar"
+msgstr "右侧边栏"
 
 msgid "Nothing found"
 msgstr "未找到内容"
@@ -469,11 +789,11 @@ msgstr "继续阅读<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
 msgid "Footer menu"
 msgstr "页脚菜单"
 
-msgid "Search"
-msgstr "搜索"
-
 msgid "Primary menu"
 msgstr "主菜单"
 
 msgid "Menu"
 msgstr "菜单"
+
+msgid "Search"
+msgstr "搜索"

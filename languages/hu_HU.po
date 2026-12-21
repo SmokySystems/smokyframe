@@ -41,138 +41,35 @@ msgstr "Lágy sarkok"
 msgid "Underlined links"
 msgstr "Aláhúzott hivatkozások"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logó szélessége (px, 0 = automatikus)"
+msgid "Hide site title"
+msgstr "Webhely címének elrejtése"
 
-msgid "Show the site title next to the logo"
-msgstr "A webhely címének megjelenítése a logó mellett"
+msgid "Hide site tagline"
+msgstr "Webhely szlogenjének elrejtése"
 
-msgid "Show the tagline under the site title"
-msgstr "Az alcím megjelenítése a webhely címe alatt"
+msgid "Retina Logo"
+msgstr "Retina logó"
+
+msgid "Logo Width"
+msgstr "Logó szélessége"
+
+msgid "Place logo next to title"
+msgstr "Logó a cím mellett"
 
 msgid "Typography"
 msgstr "Tipográfia"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr ""
-"Betűméretek képpontban. Hagyja 0-n, ha a téma méretét szeretné megtartani."
+msgid "Font Manager"
+msgstr "Betűtípus-kezelő"
 
-msgid "Text"
-msgstr "Szöveg"
+msgid "Choose Font"
+msgstr "Betűtípus kiválasztása"
 
-msgid "Heading %d"
-msgstr "%d. címsor"
+msgid "Typography Manager"
+msgstr "Tipográfia-kezelő"
 
-msgid "Heading %d on mobile"
-msgstr "%d. címsor mobilon"
-
-msgid "Menu weight"
-msgstr "Menü betűvastagsága"
-
-msgid "Theme default"
-msgstr "A téma alapértelmezése"
-
-msgid "Normal"
-msgstr "Normál"
-
-msgid "Medium"
-msgstr "Közepes"
-
-msgid "Semi-bold"
-msgstr "Félkövér"
-
-msgid "Bold"
-msgstr "Kövér"
-
-msgid "Layout"
-msgstr "Elrendezés"
-
-msgid "Site layout"
-msgstr "A webhely elrendezése"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Széles (teljes szélességű fejléc és lábléc)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Keretes (az egész webhely középre igazított dobozban)"
-
-msgid "Full width (no side margins)"
-msgstr "Teljes szélesség (oldalsó margók nélkül)"
-
-msgid "Container width (px)"
-msgstr "Tároló szélessége (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Oldalsáv szélessége (px)"
-
-msgid "Content and right sidebar"
-msgstr "Tartalom és jobb oldali oldalsáv"
-
-msgid "Left sidebar and content"
-msgstr "Bal oldali oldalsáv és tartalom"
-
-msgid "Content only"
-msgstr "Csak tartalom"
-
-msgid "Blog, archives and search"
-msgstr "Blog, archívumok és keresés"
-
-msgid "Single posts"
-msgstr "Önálló bejegyzések"
-
-msgid "Pages"
-msgstr "Oldalak"
-
-msgid "Header"
-msgstr "Fejléc"
-
-msgid "Header layout"
-msgstr "Fejléc elrendezése"
-
-msgid "Logo left, menu right"
-msgstr "Logó balra, menü jobbra"
-
-msgid "Logo centered, menu below"
-msgstr "Logó középen, menü alatta"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Függőleges fejléc balra (széles képernyőkön)"
-
-msgid "Vertical header width (px)"
-msgstr "Függőleges fejléc szélessége (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "A fejléc látható marad görgetéskor (rögzített fejléc)"
-
-msgid "Space above the header content (px)"
-msgstr "Térköz a fejléc tartalma felett (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Térköz a fejléc tartalma alatt (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Térköz a fejléc tartalmától balra (px, 0 = automatikus)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Térköz a fejléc tartalmától jobbra (px, 0 = automatikus)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Térköz minden menüpont bal és jobb oldalán (px, 0 = automatikus)"
-
-msgid "Show a search icon in the header"
-msgstr "Keresés ikon megjelenítése a fejlécben"
-
-msgid "Show the social links in the header"
-msgstr "Közösségi hivatkozások megjelenítése a fejlécben"
-
-msgid "Header button text (empty = no button)"
-msgstr "A fejléc gombjának szövege (üres = nincs gomb)"
-
-msgid "Header button link"
-msgstr "A fejléc gombjának hivatkozása"
-
-msgid "Open the header button in a new tab"
-msgstr "A fejléc gombjának megnyitása új lapon"
+msgid "Configure"
+msgstr "Beállítás"
 
 msgid "Customizer layout (fastest)"
 msgstr "Testreszabó elrendezés (leggyorsabb)"
@@ -186,68 +83,14 @@ msgstr "A fejléc létrehozása ezzel:"
 msgid "Build the footer with"
 msgstr "A lábléc létrehozása ezzel:"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Oszlopok a bejegyzéslistákban"
-
-msgid "1 column"
-msgstr "1 oszlop"
-
-msgid "2 columns"
-msgstr "2 oszlop"
-
-msgid "3 columns"
-msgstr "3 oszlop"
-
-msgid "Excerpt length (words)"
-msgstr "Kivonat hossza (szó)"
-
-msgid "Show the date"
-msgstr "Dátum megjelenítése"
-
-msgid "Show the author"
-msgstr "Szerző megjelenítése"
-
-msgid "Show the categories"
-msgstr "Kategóriák megjelenítése"
-
-msgid "Show an author box under single posts"
-msgstr "Szerzői doboz megjelenítése az önálló bejegyzések alatt"
-
-msgid "Show previous and next post links"
-msgstr "Hivatkozások az előző és a következő bejegyzésre"
-
-msgid "Footer"
-msgstr "Lábléc"
-
-msgid "Footer widget columns"
-msgstr "Widgetoszlopok a láblécben"
-
-msgid "No widget columns"
-msgstr "Nincsenek widgetoszlopok"
-
 msgid "Show the social links in the footer"
 msgstr "Közösségi hivatkozások megjelenítése a láblécben"
-
-msgid "Show a back-to-top button"
-msgstr "Vissza a tetejére gomb megjelenítése"
-
-msgid "Back-to-top button position"
-msgstr "A Vissza a tetejére gomb helye"
-
-msgid "Bottom right"
-msgstr "Jobbra lent"
-
-msgid "Bottom left"
-msgstr "Balra lent"
 
 msgid "Copyright text"
 msgstr "Szerzői jogi szöveg"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Helyőrzőként használja a {year} és a {site_title} kifejezést."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Helyőrzőként használja a %1$s, %2$s és a %3$s kifejezést."
 
 msgid "Social links"
 msgstr "Közösségi hivatkozások"
@@ -292,59 +135,37 @@ msgstr "Szövegszín"
 msgid "Background image"
 msgstr "Háttérkép"
 
-msgid "Background"
-msgstr "Háttér"
+msgid "General"
+msgstr "Általános"
 
-msgid "Alternative background"
-msgstr "Alternatív háttér"
+msgid "Container Width (px)"
+msgstr "Tároló szélessége (px)"
 
-msgid "Muted text"
-msgstr "Halvány szöveg"
+msgid "Underline Links"
+msgstr "Hivatkozások aláhúzása"
 
-msgid "Links and buttons"
-msgstr "Hivatkozások és gombok"
+msgid "Always"
+msgstr "Mindig"
 
-msgid "Links and buttons on hover"
-msgstr "Hivatkozások és gombok rámutatáskor"
+msgid "On hover"
+msgstr "Egérrel fölé víve"
 
-msgid "Borders"
-msgstr "Szegélyek"
+msgid "Not on hover"
+msgstr "Nem egérrel fölé víve"
 
-msgid "Underline links in text"
-msgstr "Hivatkozások aláhúzása a szövegben"
+msgid "Never"
+msgstr "Soha"
 
-msgid "Header background"
-msgstr "Fejléc háttere"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Aláhúzza a hivatkozásokat a fő tartalmi területeken."
 
-msgid "Header text and site title"
-msgstr "Fejléc szövege és webhelycím"
+msgid "Cache dynamic CSS"
+msgstr "Dinamikus CSS gyorsítótárazása"
 
-msgid "Menu links"
-msgstr "Menühivatkozások"
-
-msgid "Menu links on hover"
-msgstr "Menühivatkozások rámutatáskor"
-
-msgid "Menu link of the current page"
-msgstr "Az aktuális oldal menühivatkozása"
-
-msgid "Submenu background"
-msgstr "Almenü háttere"
-
-msgid "Button background"
-msgstr "Gomb háttere"
-
-msgid "Button text"
-msgstr "Gomb szövege"
-
-msgid "Button background on hover"
-msgstr "Gomb háttere rámutatáskor"
-
-msgid "Button text on hover"
-msgstr "Gomb szövege rámutatáskor"
-
-msgid "Empty uses the colors above."
-msgstr "Üresen hagyva a fenti színeket használja."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Gyorsítótárazza a beállításaid alapján generált CSS-t a teljesítmény "
+"javításához."
 
 msgid "Email"
 msgstr "E-mail"
@@ -364,24 +185,523 @@ msgstr "SmokyFrame beállítások"
 msgid "Default"
 msgstr "Alapértelmezett"
 
+msgid "Layout"
+msgstr "Elrendezés"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Cím elrejtése (a képernyőolvasók továbbra is felolvassák)"
 
 msgid "Transparent header over the content"
 msgstr "Átlátszó fejléc a tartalom felett"
 
-msgid "Widgets shown next to your content."
-msgstr "A tartalom mellett megjelenő widgetek."
+msgid "Widgets shown on the right of your content."
+msgstr "A tartalomtól jobbra megjelenő widgetek."
 
-msgid "Footer column %d"
-msgstr "%d. láblécoszlop"
+msgid "Widgets shown on the left of your content."
+msgstr "A tartalomtól balra megjelenő widgetek."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
+msgid "Top Bar"
+msgstr "Felső sáv"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "A fejléc feletti sávban megjelenő widgetek."
+
+msgid "Header"
+msgstr "Fejléc"
+
+msgid "Widgets shown in the header."
+msgstr "A fejlécben megjelenő widgetek."
+
+msgid "Footer Bar"
+msgstr "Lábléc sáv"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "A lábléc legalján lévő sávban megjelenő widgetek."
+
+msgid "Footer Widget %d"
+msgstr "Lábléc widget %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
 msgstr ""
-"A láblécben jelenik meg. Az oszlopok számát a Testreszabóban állíthatja be."
+"A láblécben jelenik meg. A widgetterületek számát a Testreszabóban lehet "
+"beállítani."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Alap"
+
+msgid "Primary Navigation"
+msgstr "Elsődleges navigáció"
+
+msgid "Content"
+msgstr "Tartalom"
+
+msgid "Widgets"
+msgstr "Widgetek"
+
+msgid "Footer"
+msgstr "Lábléc"
+
+msgid "Other"
+msgstr "Egyéb"
+
+msgid "Body"
+msgstr "Törzs"
+
+msgid "Site Title"
+msgstr "Webhely címe"
+
+msgid "Site Description"
+msgstr "Webhely leírása"
+
+msgid "Primary Menu Items"
+msgstr "Főmenü elemei"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Főmenü almenüelemei"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Főmenü mobil gombja"
+
+msgid "Buttons"
+msgstr "Gombok"
+
+msgid "All Headings"
+msgstr "Minden címsor"
+
+msgid "Heading 1 (H1)"
+msgstr "1. címsor (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Önálló tartalom címe (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "2. címsor (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Archívumbeli tartalom címe (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "3. címsor (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "4. címsor (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "5. címsor (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "6. címsor (H6)"
+
+msgid "Widget Titles"
+msgstr "Widgetcímek"
+
+msgid "Custom"
+msgstr "Egyéni"
+
+msgid "Reset"
+msgstr "Visszaállítás"
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Slug"
+msgstr "Azonosító"
+
+msgid "Add Color"
+msgstr "Szín hozzáadása"
+
+msgid "Remove"
+msgstr "Eltávolítás"
+
+msgid "Desktop"
+msgstr "Asztali gép"
+
+msgid "Tablet"
+msgstr "Táblagép"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Add Font"
+msgstr "Betűtípus hozzáadása"
+
+msgid "Add Typography"
+msgstr "Tipográfia hozzáadása"
+
+msgid "Search fonts…"
+msgstr "Betűtípusok keresése…"
+
+msgid "Search elements…"
+msgstr "Elemek keresése…"
+
+msgid "System fonts"
+msgstr "Rendszer-betűtípusok"
+
+msgid "Font Library"
+msgstr "Betűtípus-könyvtár"
+
+msgid "Font family name"
+msgstr "Betűcsalád neve"
+
+msgid "Delete Font Family"
+msgstr "Betűcsalád törlése"
+
+msgid "Delete Typography Element"
+msgstr "Tipográfiai elem törlése"
+
+msgid "Enter custom CSS selector."
+msgstr "Adj meg egyéni CSS-választót."
+
+msgid "Font Family"
+msgstr "Betűcsalád"
+
+msgid "Font Weight"
+msgstr "Betűvastagság"
+
+msgid "Text Transform"
+msgstr "Szövegátalakítás"
+
+msgid "Text Decoration"
+msgstr "Szövegdekoráció"
+
+msgid "Font Style"
+msgstr "Betűstílus"
+
+msgid "Font size"
+msgstr "Betűméret"
+
+msgid "Line Height"
+msgstr "Sormagasság"
+
+msgid "Letter Spacing"
+msgstr "Betűköz"
+
+msgid "Bottom Margin"
+msgstr "Alsó margó"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Bekezdés alsó margója"
+
+msgid "Normal"
+msgstr "Normál"
+
+msgid "Bold"
+msgstr "Kövér"
+
+msgid "None"
+msgstr "Nincs"
+
+msgid "Uppercase"
+msgstr "Nagybetűs"
+
+msgid "Lowercase"
+msgstr "Kisbetűs"
+
+msgid "Capitalize"
+msgstr "Szavak kezdőbetűi nagyok"
+
+msgid "Underline"
+msgstr "Aláhúzott"
+
+msgid "Italic"
+msgstr "Dőlt"
+
+msgid "Oblique"
+msgstr "Ferde"
+
+msgid "Inherit"
+msgstr "Öröklés"
+
+msgid "Select Units"
+msgstr "Mértékegység kiválasztása"
+
+msgid "Open Typography Settings"
+msgstr "Tipográfiai beállítások megnyitása"
+
+msgid "Open Font Family Settings"
+msgstr "Betűcsalád beállításainak megnyitása"
+
+msgid "No results found."
+msgstr "Nincs találat."
+
+msgid "Background"
+msgstr "Háttér"
+
+msgid "Text"
+msgstr "Szöveg"
+
+msgid "Link"
+msgstr "Hivatkozás"
+
+msgid "Link Hover"
+msgstr "Hivatkozás egérrel fölé"
+
+msgid "Link Visited"
+msgstr "Meglátogatott hivatkozás"
+
+msgid "Tagline"
+msgstr "Szlogen"
+
+msgid "Background Hover"
+msgstr "Háttér egérrel fölé"
+
+msgid "Text Hover"
+msgstr "Szöveg egérrel fölé"
+
+msgid "Background Current"
+msgstr "Aktuális elem háttere"
+
+msgid "Text Current"
+msgstr "Aktuális elem szövege"
+
+msgid "Primary Sub-Navigation"
+msgstr "Főmenü almenüje"
+
+msgid "Navigation Search"
+msgstr "Keresés a navigációban"
+
+msgid "Search Modal"
+msgstr "Keresőablak"
+
+msgid "Overlay Background"
+msgstr "Átfedés háttere"
+
+msgid "Content Title"
+msgstr "Tartalom címe"
+
+msgid "Blog Post Title"
+msgstr "Bejegyzés címe"
+
+msgid "Blog Post Title Hover"
+msgstr "Bejegyzés címe egérrel fölé"
+
+msgid "Entry Meta Text"
+msgstr "Bejegyzés metaszövege"
+
+msgid "Entry Meta Links"
+msgstr "Bejegyzés metahivatkozásai"
+
+msgid "Entry Meta Links Hover"
+msgstr "Bejegyzés metahivatkozásai egérrel fölé"
+
+msgid "Forms"
+msgstr "Űrlapok"
+
+msgid "Background Focus"
+msgstr "Háttér fókuszban"
+
+msgid "Text Focus"
+msgstr "Szöveg fókuszban"
+
+msgid "Border"
+msgstr "Szegély"
+
+msgid "Border Focus"
+msgstr "Szegély fókuszban"
+
+msgid "Sidebar Widgets"
+msgstr "Oldalsáv widgetjei"
+
+msgid "Widget Title"
+msgstr "Widget címe"
+
+msgid "Footer Widgets"
+msgstr "Lábléc widgetek"
+
+msgid "Back to Top"
+msgstr "Vissza a tetejére"
+
+msgid "Colors"
+msgstr "Színek"
+
+msgid "Global Colors"
+msgstr "Globális színek"
+
+msgid "Sidebar / Content"
+msgstr "Oldalsáv / Tartalom"
+
+msgid "Content / Sidebar"
+msgstr "Tartalom / Oldalsáv"
+
+msgid "Content (no sidebars)"
+msgstr "Tartalom (oldalsávok nélkül)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Oldalsáv / Tartalom / Oldalsáv"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Oldalsáv / Oldalsáv / Tartalom"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Tartalom / Oldalsáv / Oldalsáv"
+
+msgid "Container"
+msgstr "Tároló"
+
+msgid "Sidebars"
+msgstr "Oldalsávok"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Teljes"
+
+msgid "Contained"
+msgstr "Korlátozott"
+
+msgid "Container Width"
+msgstr "Tároló szélessége"
+
+msgid "Content Layout"
+msgstr "Tartalom elrendezése"
+
+msgid "Separate Containers"
+msgstr "Különálló tárolók"
+
+msgid "One Container"
+msgstr "Egy tároló"
+
+msgid "Container Alignment"
+msgstr "Tároló igazítása"
+
+msgid "Boxes"
+msgstr "Dobozok"
+
+msgid "Top Bar Width"
+msgstr "Felső sáv szélessége"
+
+msgid "Top Bar Inner Width"
+msgstr "Felső sáv belső szélessége"
+
+msgid "Top Bar Alignment"
+msgstr "Felső sáv igazítása"
+
+msgid "Header Presets"
+msgstr "Fejléc előbeállítások"
+
+msgid "Current"
+msgstr "Jelenlegi"
+
+msgid "Classic"
+msgstr "Klasszikus"
+
+msgid "Navigation Before"
+msgstr "Navigáció előtte"
+
+msgid "Navigation After"
+msgstr "Navigáció utána"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigáció előtte - középre"
+
+msgid "Navigation After - Centered"
+msgstr "Navigáció utána - középre"
+
+msgid "Navigation Left"
+msgstr "Navigáció balra"
+
+msgid "Header Width"
+msgstr "Fejléc szélessége"
+
+msgid "Inner Header Width"
+msgstr "Fejléc belső szélessége"
+
+msgid "Header Alignment"
+msgstr "Fejléc igazítása"
+
+msgid "Navigation Width"
+msgstr "Navigáció szélessége"
+
+msgid "Inner Navigation Width"
+msgstr "Navigáció belső szélessége"
+
+msgid "Navigation Alignment"
+msgstr "Navigáció igazítása"
+
+msgid "Navigation Location"
+msgstr "Navigáció helye"
+
+msgid "Below Header"
+msgstr "A fejléc alatt"
+
+msgid "Above Header"
+msgstr "A fejléc felett"
+
+msgid "Float Right"
+msgstr "Jobbra lebegő"
+
+msgid "Float Left"
+msgstr "Balra lebegő"
+
+msgid "No Navigation"
+msgstr "Nincs navigáció"
+
+msgid "Navigation Drop Point"
+msgstr "Navigáció töréspontja"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"A szélesség, amelynél a navigáció nem lebeg tovább, hanem a logó alá kerül."
+
+msgid "Navigation Dropdown"
+msgstr "Navigációs legördülő menü"
+
+msgid "Hover"
+msgstr "Fölé mutatás"
+
+msgid "Click - Menu Item"
+msgstr "Kattintás - menüelem"
+
+msgid "Click - Arrow"
+msgstr "Kattintás - nyíl"
+
+msgid "Dropdown Direction"
+msgstr "Legördülő menü iránya"
+
+msgid "Enable"
+msgstr "Engedélyezés"
+
+msgid "Disable"
+msgstr "Letiltás"
+
+msgid "Enable navigation search modal"
+msgstr "Navigációs keresőablak engedélyezése"
+
+msgid "Sidebar Layout"
+msgstr "Oldalsáv elrendezése"
+
+msgid "Blog Sidebar Layout"
+msgstr "Blog oldalsávjának elrendezése"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Egyedi bejegyzés oldalsávjának elrendezése"
+
+msgid "Footer Width"
+msgstr "Lábléc szélessége"
+
+msgid "Inner Footer Width"
+msgstr "Lábléc belső szélessége"
+
+msgid "Footer Bar Alignment"
+msgstr "Lábléc sáv igazítása"
+
+msgid "Back to Top Button"
+msgstr "Vissza a tetejére gomb"
+
+msgid "Content Type"
+msgstr "Tartalom típusa"
+
+msgid "Full Content"
+msgstr "Teljes tartalom"
+
+msgid "Excerpt"
+msgstr "Kivonat"
 
 msgctxt "post author"
 msgid "By"
@@ -455,8 +775,11 @@ msgstr "Tudjon meg többet"
 msgid "Search results for: %s"
 msgstr "Keresési találatok: %s"
 
-msgid "Sidebar"
-msgstr "Oldalsáv"
+msgid "Left Sidebar"
+msgstr "Bal oldalsáv"
+
+msgid "Right Sidebar"
+msgstr "Jobb oldalsáv"
 
 msgid "Nothing found"
 msgstr "Nincs találat"
@@ -478,11 +801,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Lábléc menü"
 
-msgid "Search"
-msgstr "Keresés"
-
 msgid "Primary menu"
 msgstr "Főmenü"
 
 msgid "Menu"
 msgstr "Menü"
+
+msgid "Search"
+msgstr "Keresés"

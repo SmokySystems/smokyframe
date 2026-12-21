@@ -8,75 +8,23 @@ b58273|Hoppa till innehåll
 6d1ca8|Inramad
 787905|Mjuka hörn
 b82bd6|Understrukna länkar
-280022|Logotypens bredd (px, 0 = automatisk)
-53b919|Visa webbplatsens titel bredvid logotypen
-c22227|Visa undertiteln under webbplatsens titel
+4b836b|Dölj webbplatsens titel
+425f98|Dölj webbplatsens undertitel
+d3973e|Retina-logotyp
+c52975|Logotypbredd
+43d7d6|Placera logotypen bredvid titeln
 603850|Typografi
-ab2c0c|Teckenstorlekar i pixlar. Lämna 0 för att behålla temats storlek.
-9dffbf|Text
-ac67fc|Rubrik %d
-89082e|Rubrik %d på mobil
-40e8d8|Menyns teckentjocklek
-618ace|Temats standard
-960b44|Normal
-87f8a6|Medium
-ae4cf6|Halvfet
-114c30|Fet
-ebd9be|Layout
-266d22|Webbplatsens layout
-899930|Bred (sidhuvud och sidfot i full bredd)
-a016fc|Inramad (hela webbplatsen i en centrerad ruta)
-bf3201|Full bredd (inga sidmarginaler)
-984cc2|Behållarens bredd (px)
-bf8ab4|Sidofältets bredd (px)
-c2e6cf|Innehåll och sidofält till höger
-2ae9d7|Sidofält till vänster och innehåll
-5b89bf|Endast innehåll
-37af42|Blogg, arkiv och sök
-c29dd5|Enskilda inlägg
-453ace|Sidor
-bf50d5|Sidhuvud
-95d057|Sidhuvudets layout
-b05ecf|Logotyp till vänster, meny till höger
-f5fd86|Logotyp centrerad, meny under
-81c33d|Vertikalt sidhuvud till vänster (breda skärmar)
-ef6936|Det vertikala sidhuvudets bredd (px)
-0e0cf6|Behåll sidhuvudet synligt vid scrollning (fast sidhuvud)
-1b98ea|Utrymme ovanför sidhuvudets innehåll (px)
-85bccf|Utrymme under sidhuvudets innehåll (px)
-cc580f|Utrymme till vänster om sidhuvudets innehåll (px, 0 = automatisk)
-ee3bd7|Utrymme till höger om sidhuvudets innehåll (px, 0 = automatisk)
-6a4b49|Utrymme till vänster och höger om varje menylänk (px, 0 = automatisk)
-30459d|Visa en sökikon i sidhuvudet
-cd8398|Visa sociala länkar i sidhuvudet
-e78674|Text på knappen i sidhuvudet (tom = ingen knapp)
-b52965|Länk för knappen i sidhuvudet
-6a6868|Öppna knappen i sidhuvudet i en ny flik
+b72a79|Typsnittshanterare
+d4067f|Välj typsnitt
+f6a802|Typografihanterare
+f1206f|Konfigurera
 25365d|Anpassarens layout (snabbast)
 345238|Blockmallsdel (redigeras med block)
 724d29|Bygg sidhuvudet med
 cf6dbc|Bygg sidfoten med
-be8df1|Blogg
-98bfb2|Kolumner i inläggslistor
-9d2923|1 kolumn
-fc3e36|2 kolumner
-7f6ed1|3 kolumner
-f7be75|Utdragets längd (ord)
-92d824|Visa datum
-a352d8|Visa författare
-8e5679|Visa kategorier
-18e47b|Visa en författarruta under enskilda inlägg
-475d58|Visa länkar till föregående och nästa inlägg
-ded40f|Sidfot
-08bd36|Widgetkolumner i sidfoten
-2a8997|Inga widgetkolumner
 08c1b3|Visa sociala länkar i sidfoten
-7f9a2f|Visa en knapp för att gå till toppen
-936ca8|Placering av knappen för att gå till toppen
-5968e3|Nere till höger
-b67554|Nere till vänster
 705215|Upphovsrättstext
-c2b5d5|Använd {year} och {site_title} som platshållare.
+e9e94f|Använd %1$s, %2$s och %3$s som platshållare.
 07c279|Sociala länkar
 f3c0f1|Fyll i de profiler du använder. Slå på dem i avsnitten Sidhuvud och Sidfot.
 a3b8bc|Sidans titelfält
@@ -90,33 +38,192 @@ bf6bee|Textjustering
 368d9a|Bakgrundsfärg
 5f111a|Textfärg
 69ee1a|Bakgrundsbild
-a9ded1|Bakgrund
-9aa482|Alternativ bakgrund
-19dc8d|Dämpad text
-02acbf|Länkar och knappar
-2b32ef|Länkar och knappar vid hovring
-e31350|Kantlinjer
-846cfb|Understryk länkar i text
-607010|Sidhuvudets bakgrund
-c47d98|Sidhuvudets text och webbplatsens titel
-f16e55|Menylänkar
-88ff8e|Menylänkar vid hovring
-62f8b3|Menylänk för den aktuella sidan
-c33d77|Undermenyns bakgrund
-626ded|Knappens bakgrund
-111082|Knappens text
-5a14be|Knappens bakgrund vid hovring
-00cf17|Tomt fält använder färgerna ovan.
+0db377|Allmänt
+84a5b6|Understryk länkar
+68eec4|Alltid
+31bfb5|Vid hover
+f28785|Inte vid hover
+6e7b34|Aldrig
+015266|Understryker länkar i huvudinnehållsytorna.
+a10237|Cacha dynamisk CSS
+2f2383|Cachar CSS som genereras av dina alternativ för bättre prestanda.
 ce8ae9|E-post
 7c491b|Till toppen
+dd1f77|Föregående
+10ac3d|Nästa
 686db5|SmokyFrame-inställningar
 7a1920|Standard
+ebd9be|Layout
 c6574f|Dölj rubriken (skärmläsare läser den fortfarande)
 525a68|Genomskinligt sidhuvud över innehållet
-135754|Widgetar som visas bredvid ditt innehåll.
-3efa3f|Sidfotskolumn %d
-6eb4fb|Visas i sidfoten. Antalet kolumner ställs in i Anpassaren.
+42759b|Widgetar som visas till höger om innehållet.
+afddfd|Widgetar som visas till vänster om innehållet.
+81d28a|Toppfält
+4cddb8|Widgetar som visas i ett fält ovanför sidhuvudet.
+bf50d5|Sidhuvud
+855c62|Widgetar som visas i sidhuvudet.
+c0f1ab|Sidfotsfält
+3eb2a9|Widgetar som visas i fältet längst ned i sidfoten.
+bfb1ca|Sidfots-widget %d
+5a5499|Visas i sidfoten. Antalet widgetytor ställs in i Anpassaren.
 7eddfc|SmokyFrame
+095a1b|Bas
+062e23|Primär navigering
+f15c1c|Innehåll
+fa0765|Widgetar
+ded40f|Sidfot
+6311ae|Övrigt
+ac101b|Brödtext
+1c30ff|Webbplatsens titel
+22d6a3|Webbplatsbeskrivning
+29fcbf|Huvudmenyns poster
+62df69|Huvudmenyns underposter
+5f5f8e|Huvudmenyns mobilknapp
+5b3ec1|Knappar
+45f2be|Alla rubriker
+57ba2a|Rubrik 1 (H1)
+cd91e3|Titel på enskilt innehåll (H1)
+c3b08e|Rubrik 2 (H2)
+925c43|Innehållstitel i arkiv (H2)
+32363b|Rubrik 3 (H3)
+9c09b2|Rubrik 4 (H4)
+f96e30|Rubrik 5 (H5)
+303d98|Rubrik 6 (H6)
+af955a|Widgetrubriker
+90589c|Anpassad
+526d68|Återställ
+49ee30|Namn
+0c9085|Permalänk
+9dae6f|Lägg till färg
+1063e3|Ta bort
+231040|Dator
+36384a|Surfplatta
+87d17f|Mobil
+ef9cc4|Lägg till typsnitt
+dd4618|Lägg till typografi
+f7c1da|Sök typsnitt…
+3504ca|Sök element…
+d79181|Systemtypsnitt
+ae28df|Typsnittsbibliotek
+a5c441|Typsnittsfamiljens namn
+3714a2|Ta bort typsnittsfamilj
+e428d8|Ta bort typografielement
+d0e767|Ange en egen CSS-väljare.
+db40a5|Typsnittsfamilj
+618414|Teckentjocklek
+ea91ab|Textomvandling
+766a3c|Textdekoration
+3f428d|Teckenstil
+c49430|Teckenstorlek
+1ef005|Radhöjd
+81cb1a|Teckenavstånd
+3d9eb5|Nedre marginal
+3ed254|Nedre marginal för stycken
+960b44|Normal
+114c30|Fet
+6adf97|Ingen
+621e7b|Versaler
+dc1ff9|Gemener
+97a62b|Inledande versaler
+852721|Understruken
+1d8747|Kursiv
+12a8e4|Sned
+c49484|Ärv
+d24938|Välj enheter
+80f7e2|Öppna typografiinställningar
+c7bff5|Öppna typsnittsfamiljens inställningar
+3f2453|Inga resultat hittades.
+a9ded1|Bakgrund
+9dffbf|Text
+97e7c9|Länk
+4197f0|Länk vid hover
+5a6066|Besökt länk
+122a05|Tagline
+37a06f|Bakgrund vid hover
+fa8f24|Text vid hover
+1a2a72|Aktuell bakgrund
+fbeb35|Aktuell text
+74c0ed|Undermeny i huvudnavigering
+9ac51b|Sök i navigeringen
+1e85f5|Sökfönster
+76bd9b|Överläggsbakgrund
+262eb3|Innehållsrubrik
+9b5b0a|Inläggsrubrik
+03d32d|Inläggsrubrik vid hover
+8f75f0|Metatext för inlägg
+bbb35d|Metalänkar för inlägg
+4254a2|Metalänkar för inlägg vid hover
+645024|Formulär
+ab3990|Bakgrund vid fokus
+469c4f|Text vid fokus
+070554|Ram
+10d365|Ram vid fokus
+701b54|Sidofältswidgetar
+a76301|Widgetrubrik
+144ce7|Sidfots-widgetar
+e58c27|Tillbaka till toppen
+5d5088|Färger
+fa4b16|Globala färger
+1d92fc|Sidofält / Innehåll
+bd2118|Innehåll / Sidofält
+512b8b|Innehåll (inga sidofält)
+1f56df|Sidofält / Innehåll / Sidofält
+38c465|Sidofält / Sidofält / Innehåll
+ac3f43|Innehåll / Sidofält / Sidofält
+0e7278|Behållare
+62f5f4|Sidofält
+be8df1|Blogg
+bbd471|Full
+09b0f4|Avgränsad
+ff46a9|Behållarens bredd
+4cdb4e|Innehållslayout
+50692a|Separata behållare
+5105d6|En behållare
+4084a1|Behållarens justering
+185ec3|Rutor
+b5c816|Toppfältets bredd
+c3ff73|Toppfältets innerbredd
+406502|Toppfältets justering
+65fd6c|Förinställningar för sidhuvud
+222a26|Nuvarande
+d35b51|Klassisk
+bfbfcc|Navigering före
+448839|Navigering efter
+f971b0|Navigering före - centrerad
+af4d3a|Navigering efter - centrerad
+024a44|Navigering till vänster
+c9cf96|Sidhuvudets bredd
+9278b8|Sidhuvudets innerbredd
+c5f5ac|Sidhuvudets justering
+7d1108|Navigeringens bredd
+b8e3d4|Navigeringens innerbredd
+a612b5|Navigeringens justering
+f05305|Navigeringens placering
+38f181|Under sidhuvudet
+d7156a|Ovanför sidhuvudet
+8047de|Flytande till höger
+a3703e|Flytande till vänster
+25d6ff|Ingen navigering
+fc75e3|Navigeringens brytpunkt
+ac61e9|Bredden där navigeringen slutar flyta och faller ned under din logotyp.
+5ebe8f|Navigeringens rullgardin
+eee016|Hovra
+64a39a|Klick - Menyobjekt
+fbd09a|Klick - Pil
+8be8d7|Rullgardinens riktning
+2faec1|Aktivera
+bcfacc|Inaktivera
+3df799|Aktivera modalt sökfönster i navigeringen
+3e45aa|Sidofältslayout
+3ce199|Sidofältslayout för bloggen
+9b0f2a|Sidofältslayout för enskilda inlägg
+660693|Sidfotens bredd
+ece87c|Sidfotens innerbredd
+0efe7d|Sidfotsfältets justering
+a14f20|Knapp för att gå till toppen
+2effa5|Innehållstyp
+6ba848|Fullt innehåll
+6ca8bf|Utdrag
 5522b7|Av
 8cf04a|Startsida
 1cdb52|Sökvägsnavigering
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|En stor rubrik, en kort text och två knappar.
 d59048|Läs mer
 cfac2b|Sökresultat för: %s
-219ff7|Sidofält
-dd1f77|Föregående
-10ac3d|Nästa
+698471|Vänster sidofält
+e2888b|Höger sidofält
 9076cb|Inget hittades
 8f409f|Inget matchade din sökning. Försök med andra sökord.
 52edbb|Det finns inget här ännu.
 193cfc|Sida
 9997e1|Fortsätt läsa<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Sidfotsmeny
-133484|Sök
 b59d0d|Huvudmeny
 b61541|Meny
-d64bc0|Knappens text vid hovring
+133484|Sök
+250720|Behållarens bredd (px)

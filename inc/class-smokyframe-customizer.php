@@ -18,6 +18,7 @@ class SmokyFrame_Customizer {
 	 * Hooks into WordPress.
 	 */
 	public function __construct() {
+		add_action( 'customize_controls_enqueue_scripts', array( $this, 'enqueue_controls' ) );
 		add_action( 'customize_register', array( $this, 'register' ) );
 		add_action( 'customize_register', array( $this, 'order_header_image' ), 20 );
 		add_action( 'customize_register', array( $this, 'remove_core_background_color' ), 20 );
@@ -34,17 +35,27 @@ class SmokyFrame_Customizer {
 	}
 
 	/**
+	 * Script of the Customizer controls (header presets).
+	 */
+	public function enqueue_controls() {
+		wp_enqueue_script( 'smokyframe-customizer-controls', get_template_directory_uri() . '/assets/js/customizer-controls.js', array( 'customize-controls' ), SMOKYFRAME_VERSION, true );
+		wp_localize_script( 'smokyframe-customizer-controls', 'smokyframeCustomizeControls', SmokyFrame_Options::defaults() );
+	}
+
+	/**
 	 * Registers everything.
 	 *
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	public function register( $wp_customize ) {
-		$this->register_layout( $wp_customize );
-		$this->register_header( $wp_customize );
+		require_once get_template_directory() . '/inc/customizer/controls/class-smokyframe-range-control.php';
+		$wp_customize->register_control_type( 'SmokyFrame_Range_Control' );
+
+		SmokyFrame_Layout_Fields::register( $wp_customize );
+		$this->register_layout_extras( $wp_customize );
+		$wp_customize->remove_control( 'display_header_text' );
 		$this->register_social( $wp_customize );
 		$this->register_title_bar( $wp_customize );
-		$this->register_blog( $wp_customize );
-		$this->register_footer( $wp_customize );
 		$this->register_colors( $wp_customize );
 		$this->register_typography( $wp_customize );
 		$this->register_branding( $wp_customize );
@@ -72,224 +83,143 @@ class SmokyFrame_Customizer {
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	private function register_branding( $wp_customize ) {
-		$this->add_number( $wp_customize, 'logo_width', 'title_tagline', __( 'Logo width (px, 0 = automatic)', 'smokyframe' ), 0, 600, 1 );
-		$this->add_checkbox( $wp_customize, 'show_site_title', 'title_tagline', __( 'Show the site title next to the logo', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'show_tagline', 'title_tagline', __( 'Show the tagline under the site title', 'smokyframe' ) );
+		require_once get_template_directory() . '/inc/customizer/controls/class-smokyframe-range-control.php';
+
+		$this->add_checkbox( $wp_customize, 'hide_title', 'title_tagline', __( 'Hide site title', 'smokyframe' ), 2 );
+		$this->add_checkbox( $wp_customize, 'hide_tagline', 'title_tagline', __( 'Hide site tagline', 'smokyframe' ), 4 );
+
+		$wp_customize->add_setting(
+			'smokyframe_retina_logo',
+			array(
+				'default'           => '',
+				'sanitize_callback' => 'esc_url_raw',
+			)
+		);
+		$wp_customize->add_control(
+			new WP_Customize_Image_Control(
+				$wp_customize,
+				'smokyframe_retina_logo',
+				array(
+					'label'           => esc_html__( 'Retina Logo', 'smokyframe' ),
+					'section'         => 'title_tagline',
+					'priority'        => 9,
+					'active_callback' => 'has_custom_logo',
+				)
+			)
+		);
+
+		$this->add_range( $wp_customize, 'logo_width', 'title_tagline', __( 'Logo Width', 'smokyframe' ), 20, 1200, 10, 9, 'has_custom_logo' );
+
+		$this->add_checkbox(
+			$wp_customize,
+			'inline_logo_site_branding',
+			'title_tagline',
+			__( 'Place logo next to title', 'smokyframe' ),
+			9,
+			static function () {
+				return has_custom_logo() && ! SmokyFrame_Options::get( 'hide_title' );
+			}
+		);
 	}
 
 	/**
-	 * Typography section: font sizes in pixels. 0 keeps the theme's size.
+	 * Typography section: the Font Manager and the Typography Manager.
 	 *
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	private function register_typography( $wp_customize ) {
+		require_once get_template_directory() . '/inc/customizer/controls/class-smokyframe-title-control.php';
+		require_once get_template_directory() . '/inc/customizer/controls/class-smokyframe-typography-control.php';
+
 		$wp_customize->add_section(
 			'smokyframe_typography',
 			array(
-				'priority'    => 42,
-				'title'       => esc_html__( 'Typography', 'smokyframe' ),
-				'description' => esc_html__( 'Font sizes in pixels. Leave 0 to keep the theme size.', 'smokyframe' ),
+				'priority' => 35,
+				'title'    => esc_html__( 'Typography', 'smokyframe' ),
 			)
 		);
 
-		$this->add_number( $wp_customize, 'font_size_body', 'smokyframe_typography', __( 'Text', 'smokyframe' ), 0, 40, 1 );
-
-		foreach ( array( 1, 2, 3, 4, 5, 6 ) as $level ) {
-			/* translators: %d: heading level, 1 to 6. */
-			$this->add_number( $wp_customize, 'font_size_h' . $level, 'smokyframe_typography', sprintf( __( 'Heading %d', 'smokyframe' ), $level ), 0, 120, 1 );
-		}
-
-		foreach ( array( 1, 2, 3, 4, 5, 6 ) as $level ) {
-			/* translators: %d: heading level, 1 to 6. */
-			$this->add_number( $wp_customize, 'font_size_h' . $level . '_m', 'smokyframe_typography', sprintf( __( 'Heading %d on mobile', 'smokyframe' ), $level ), 0, 120, 1 );
-		}
-
-		$this->add_number( $wp_customize, 'font_size_menu', 'smokyframe_typography', __( 'Menu', 'smokyframe' ), 0, 40, 1 );
-		$this->add_select(
-			$wp_customize,
-			'font_weight_menu',
-			'smokyframe_typography',
-			__( 'Menu weight', 'smokyframe' ),
-			array(
-				''    => esc_html__( 'Theme default', 'smokyframe' ),
-				'400' => esc_html__( 'Normal', 'smokyframe' ),
-				'500' => esc_html__( 'Medium', 'smokyframe' ),
-				'600' => esc_html__( 'Semi-bold', 'smokyframe' ),
-				'700' => esc_html__( 'Bold', 'smokyframe' ),
-			)
+		$managers = array(
+			'font_manager' => array( __( 'Font Manager', 'smokyframe' ), __( 'Choose Font', 'smokyframe' ), 'fonts' ),
+			'typography'   => array( __( 'Typography Manager', 'smokyframe' ), __( 'Configure', 'smokyframe' ), 'typography' ),
 		);
+		$priority = 1;
+
+		foreach ( $managers as $key => $manager ) {
+			$wp_customize->add_setting(
+				'smokyframe_title_' . $key,
+				array(
+					'sanitize_callback' => '__return_empty_string',
+				)
+			);
+			$wp_customize->add_control(
+				new SmokyFrame_Title_Control(
+					$wp_customize,
+					'smokyframe_title_' . $key,
+					array(
+						'label'    => esc_html( $manager[0] ),
+						'section'  => 'smokyframe_typography',
+						'priority' => $priority++,
+					)
+				)
+			);
+
+			$wp_customize->add_setting(
+				'smokyframe_' . $key,
+				array(
+					'default'           => '[]',
+					'sanitize_callback' => static function ( $value ) use ( $manager ) {
+						$list = json_decode( (string) $value, true );
+						$list = is_array( $list ) ? $list : array();
+
+						return wp_json_encode( 'fonts' === $manager[2] ? SmokyFrame_Typography::clean_fonts( $list ) : SmokyFrame_Typography::clean_rows( $list ) );
+					},
+				)
+			);
+			$wp_customize->add_control(
+				new SmokyFrame_Typography_Control(
+					$wp_customize,
+					'smokyframe_' . $key,
+					array(
+						'label'    => esc_html( $manager[1] ),
+						'section'  => 'smokyframe_typography',
+						'mode'     => $manager[2],
+						'priority' => $priority++,
+					)
+				)
+			);
+		}
 	}
 
 	/**
-	 * Layout section.
+	 * Further theme options, kept inside the Layout sections.
 	 *
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
-	private function register_layout( $wp_customize ) {
-		$wp_customize->add_section(
-			'smokyframe_layout',
-			array(
-				'priority' => 22,
-				'title'    => esc_html__( 'Layout', 'smokyframe' ),
-			)
-		);
-
-		$this->add_select(
-			$wp_customize,
-			'site_layout',
-			'smokyframe_layout',
-			__( 'Site layout', 'smokyframe' ),
-			array(
-				'wide'  => esc_html__( 'Wide (full-width header and footer)', 'smokyframe' ),
-				'boxed' => esc_html__( 'Boxed (the whole site in a centered box)', 'smokyframe' ),
-				'full'  => esc_html__( 'Full width (no side margins)', 'smokyframe' ),
-			)
-		);
-		$this->add_number( $wp_customize, 'container_width', 'smokyframe_layout', __( 'Container width (px)', 'smokyframe' ), 600, 1920, 10 );
-		$this->add_number( $wp_customize, 'sidebar_width', 'smokyframe_layout', __( 'Sidebar width (px)', 'smokyframe' ), 200, 500, 10 );
-
-		$sidebar_choices = array(
-			'right' => esc_html__( 'Content and right sidebar', 'smokyframe' ),
-			'left'  => esc_html__( 'Left sidebar and content', 'smokyframe' ),
-			'none'  => esc_html__( 'Content only', 'smokyframe' ),
-		);
-
-		$this->add_select( $wp_customize, 'layout_blog', 'smokyframe_layout', __( 'Blog, archives and search', 'smokyframe' ), $sidebar_choices );
-		$this->add_select( $wp_customize, 'layout_post', 'smokyframe_layout', __( 'Single posts', 'smokyframe' ), $sidebar_choices );
-		$this->add_select( $wp_customize, 'layout_page', 'smokyframe_layout', __( 'Pages', 'smokyframe' ), $sidebar_choices );
-	}
-
-	/**
-	 * Header section.
-	 *
-	 * @param WP_Customize_Manager $wp_customize Customizer manager.
-	 */
-	private function register_header( $wp_customize ) {
-		$wp_customize->add_section(
-			'smokyframe_header',
-			array(
-				'priority' => 24,
-				'title'    => esc_html__( 'Header', 'smokyframe' ),
-			)
-		);
-
-		$this->add_select(
-			$wp_customize,
-			'header_layout',
-			'smokyframe_header',
-			__( 'Header layout', 'smokyframe' ),
-			array(
-				'inline'  => esc_html__( 'Logo left, menu right', 'smokyframe' ),
-				'stacked' => esc_html__( 'Logo centered, menu below', 'smokyframe' ),
-				'side'    => esc_html__( 'Vertical header on the left (wide screens)', 'smokyframe' ),
-			)
-		);
-		$this->add_number( $wp_customize, 'side_header_width', 'smokyframe_header', __( 'Vertical header width (px)', 'smokyframe' ), 180, 420, 10 );
-
-		$this->add_checkbox( $wp_customize, 'header_sticky', 'smokyframe_header', __( 'Keep the header visible while scrolling (sticky header)', 'smokyframe' ) );
-		$this->add_number( $wp_customize, 'header_padding_top', 'smokyframe_header', __( 'Space above the header content (px)', 'smokyframe' ), 0, 120, 1 );
-		$this->add_number( $wp_customize, 'header_padding_bottom', 'smokyframe_header', __( 'Space below the header content (px)', 'smokyframe' ), 0, 120, 1 );
-		$this->add_number( $wp_customize, 'header_padding_left', 'smokyframe_header', __( 'Space left of the header content (px, 0 = automatic)', 'smokyframe' ), 0, 120, 1 );
-		$this->add_number( $wp_customize, 'header_padding_right', 'smokyframe_header', __( 'Space right of the header content (px, 0 = automatic)', 'smokyframe' ), 0, 120, 1 );
-		$this->add_number( $wp_customize, 'menu_padding', 'smokyframe_header', __( 'Space left and right of each menu link (px, 0 = automatic)', 'smokyframe' ), 0, 60, 1 );
-
-		$this->add_checkbox( $wp_customize, 'header_search', 'smokyframe_header', __( 'Show a search icon in the header', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'header_social', 'smokyframe_header', __( 'Show the social links in the header', 'smokyframe' ) );
-		$this->add_text( $wp_customize, 'header_button_text', 'smokyframe_header', __( 'Header button text (empty = no button)', 'smokyframe' ), 'sanitize_text_field' );
-		$this->add_text( $wp_customize, 'header_button_url', 'smokyframe_header', __( 'Header button link', 'smokyframe' ), 'esc_url_raw', 'url' );
-		$this->add_checkbox( $wp_customize, 'header_button_new_tab', 'smokyframe_header', __( 'Open the header button in a new tab', 'smokyframe' ) );
+	private function register_layout_extras( $wp_customize ) {
+		$h = 'smokyframe_layout_header';
+		$f = 'smokyframe_layout_footer';
 
 		$source_choices = array(
 			'classic' => esc_html__( 'Customizer layout (fastest)', 'smokyframe' ),
 			'block'   => esc_html__( 'Block template part (edit with blocks)', 'smokyframe' ),
 		);
 
-		$this->add_select( $wp_customize, 'header_source', 'smokyframe_header', __( 'Build the header with', 'smokyframe' ), $source_choices );
-		$this->add_select( $wp_customize, 'footer_source', 'smokyframe_header', __( 'Build the footer with', 'smokyframe' ), $source_choices );
-	}
-
-	/**
-	 * Blog section.
-	 *
-	 * @param WP_Customize_Manager $wp_customize Customizer manager.
-	 */
-	private function register_blog( $wp_customize ) {
-		$wp_customize->add_section(
-			'smokyframe_blog',
-			array(
-				'priority' => 44,
-				'title'    => esc_html__( 'Blog', 'smokyframe' ),
-			)
-		);
-
-		$this->add_select(
-			$wp_customize,
-			'blog_columns',
-			'smokyframe_blog',
-			__( 'Columns in post lists', 'smokyframe' ),
-			array(
-				'1' => esc_html__( '1 column', 'smokyframe' ),
-				'2' => esc_html__( '2 columns', 'smokyframe' ),
-				'3' => esc_html__( '3 columns', 'smokyframe' ),
-			)
-		);
-
-		$this->add_number( $wp_customize, 'excerpt_length', 'smokyframe_blog', __( 'Excerpt length (words)', 'smokyframe' ), 10, 100, 1 );
-		$this->add_checkbox( $wp_customize, 'show_date', 'smokyframe_blog', __( 'Show the date', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'show_author', 'smokyframe_blog', __( 'Show the author', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'show_categories', 'smokyframe_blog', __( 'Show the categories', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'author_box', 'smokyframe_blog', __( 'Show an author box under single posts', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'post_navigation', 'smokyframe_blog', __( 'Show previous and next post links', 'smokyframe' ) );
-	}
-
-	/**
-	 * Footer section.
-	 *
-	 * @param WP_Customize_Manager $wp_customize Customizer manager.
-	 */
-	private function register_footer( $wp_customize ) {
-		$wp_customize->add_section(
-			'smokyframe_footer',
-			array(
-				'priority' => 46,
-				'title'    => esc_html__( 'Footer', 'smokyframe' ),
-			)
-		);
-
-		$this->add_select(
-			$wp_customize,
-			'footer_columns',
-			'smokyframe_footer',
-			__( 'Footer widget columns', 'smokyframe' ),
-			array(
-				'0' => esc_html__( 'No widget columns', 'smokyframe' ),
-				'1' => '1',
-				'2' => '2',
-				'3' => '3',
-				'4' => '4',
-				'5' => '5',
-			)
-		);
-
-		$this->add_checkbox( $wp_customize, 'footer_social', 'smokyframe_footer', __( 'Show the social links in the footer', 'smokyframe' ) );
-		$this->add_checkbox( $wp_customize, 'scroll_top', 'smokyframe_footer', __( 'Show a back-to-top button', 'smokyframe' ) );
-		$this->add_select(
-			$wp_customize,
-			'scroll_top_side',
-			'smokyframe_footer',
-			__( 'Back-to-top button position', 'smokyframe' ),
-			array(
-				'right' => esc_html__( 'Bottom right', 'smokyframe' ),
-				'left'  => esc_html__( 'Bottom left', 'smokyframe' ),
-			)
-		);
+		$this->add_select( $wp_customize, 'header_source', $h, __( 'Build the header with', 'smokyframe' ), $source_choices );
+		$this->add_select( $wp_customize, 'footer_source', $f, __( 'Build the footer with', 'smokyframe' ), $source_choices );
+		$this->add_checkbox( $wp_customize, 'footer_social', $f, __( 'Show the social links in the footer', 'smokyframe' ) );
 
 		$defaults = SmokyFrame_Options::defaults();
 
 		$wp_customize->add_setting(
 			'smokyframe_footer_copyright',
 			array(
-				'default'           => $defaults['footer_copyright'],
+				// No 'default' string here: one of our placeholders (%site_title%) starts with
+				// "%s", which core's get_theme_mod() mistakes for an sprintf() template and
+				// crashes on (it always calls sprintf() with exactly 2 values). The real
+				// default is shown as a placeholder below and applied by
+				// smokyframe_footer_copyright() when nothing has been saved yet.
+				'default'           => '',
 				'sanitize_callback' => 'wp_kses_post',
 			)
 		);
@@ -297,11 +227,24 @@ class SmokyFrame_Customizer {
 			'smokyframe_footer_copyright',
 			array(
 				'label'       => esc_html__( 'Copyright text', 'smokyframe' ),
-				'description' => esc_html__( 'Use {year} and {site_title} as placeholders.', 'smokyframe' ),
-				'section'     => 'smokyframe_footer',
+				/* translators: 1: year placeholder, 2: copyright symbol placeholder, 3: site title placeholder. */
+				'description' => esc_html( sprintf( __( 'Use %1$s, %2$s and %3$s as placeholders.', 'smokyframe' ), '%current_year%', '%copy%', '%site_title%' ) ),
+				'section'     => $f,
 				'type'        => 'textarea',
+				'input_attrs' => array( 'placeholder' => $defaults['footer_copyright'] ),
 			)
 		);
+
+		// Our own options go after the ones every layout section has.
+		$priority = 60;
+
+		foreach ( array( 'header_source', 'footer_source', 'footer_social', 'footer_copyright' ) as $key ) {
+			$control = $wp_customize->get_control( 'smokyframe_' . $key );
+
+			if ( $control ) {
+				$control->priority = $priority++;
+			}
+		}
 	}
 
 	/**
@@ -409,78 +352,54 @@ class SmokyFrame_Customizer {
 	}
 
 	/**
-	 * Colours, added to the core Colors section.
+	 * Colors section.
 	 *
 	 * @param WP_Customize_Manager $wp_customize Customizer manager.
 	 */
 	private function register_colors( $wp_customize ) {
-		$labels = array(
-			'base'           => esc_html__( 'Background', 'smokyframe' ),
-			'base-alt'       => esc_html__( 'Alternative background', 'smokyframe' ),
-			'contrast'       => esc_html__( 'Text', 'smokyframe' ),
-			'contrast-muted' => esc_html__( 'Muted text', 'smokyframe' ),
-			'accent'         => esc_html__( 'Links and buttons', 'smokyframe' ),
-			'accent-hover'   => esc_html__( 'Links and buttons on hover', 'smokyframe' ),
-			'border'         => esc_html__( 'Borders', 'smokyframe' ),
+		SmokyFrame_Color_Fields::register( $wp_customize );
+		$this->register_general( $wp_customize );
+	}
+
+	/**
+	 * General section.
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 */
+	private function register_general( $wp_customize ) {
+		$wp_customize->add_section(
+			'smokyframe_general_section',
+			array(
+				'title'    => esc_html__( 'General', 'smokyframe' ),
+				'priority' => 99,
+			)
 		);
 
-		foreach ( SmokyFrame_Options::palette() as $slug => $default ) {
-			$id = 'smokyframe_color_' . $slug;
-
-			$wp_customize->add_setting(
-				$id,
-				array(
-					'default'           => $default,
-					'sanitize_callback' => 'sanitize_hex_color',
-				)
-			);
-			$wp_customize->add_control(
-				new WP_Customize_Color_Control(
-					$wp_customize,
-					$id,
-					array(
-						'label'   => isset( $labels[ $slug ] ) ? $labels[ $slug ] : $slug,
-						'section' => 'colors',
-					)
-				)
-			);
-		}
-
-		$this->add_checkbox( $wp_customize, 'link_underline', 'colors', __( 'Underline links in text', 'smokyframe' ) );
-
-		$extra = array(
-			'color_header_bg'         => __( 'Header background', 'smokyframe' ),
-			'color_header_text'       => __( 'Header text and site title', 'smokyframe' ),
-			'color_menu'              => __( 'Menu links', 'smokyframe' ),
-			'color_menu_hover'        => __( 'Menu links on hover', 'smokyframe' ),
-			'color_menu_current'      => __( 'Menu link of the current page', 'smokyframe' ),
-			'color_submenu_bg'        => __( 'Submenu background', 'smokyframe' ),
-			'color_button_bg'         => __( 'Button background', 'smokyframe' ),
-			'color_button_text'       => __( 'Button text', 'smokyframe' ),
-			'color_button_hover'      => __( 'Button background on hover', 'smokyframe' ),
-			'color_button_text_hover' => __( 'Button text on hover', 'smokyframe' ),
+		$this->add_number(
+			$wp_customize,
+			'container_width',
+			'smokyframe_general_section',
+			__( 'Container Width (px)', 'smokyframe' ),
+			700,
+			1920,
+			10
 		);
 
-		foreach ( $extra as $key => $label ) {
-			$wp_customize->add_setting(
-				'smokyframe_' . $key,
-				array(
-					'default'           => '',
-					'sanitize_callback' => 'sanitize_hex_color',
-				)
-			);
-			$wp_customize->add_control(
-				new WP_Customize_Color_Control(
-					$wp_customize,
-					'smokyframe_' . $key,
-					array(
-						'label'       => esc_html( $label ),
-						'description' => esc_html__( 'Empty uses the colors above.', 'smokyframe' ),
-						'section'     => 'colors',
-					)
-				)
-			);
-		}
+		$this->add_select(
+			$wp_customize,
+			'underline_links',
+			'smokyframe_general_section',
+			__( 'Underline Links', 'smokyframe' ),
+			array(
+				'always'    => __( 'Always', 'smokyframe' ),
+				'hover'     => __( 'On hover', 'smokyframe' ),
+				'not-hover' => __( 'Not on hover', 'smokyframe' ),
+				'never'     => __( 'Never', 'smokyframe' ),
+			),
+			__( 'Add underlines to your links in your main content areas.', 'smokyframe' )
+		);
+
+		$this->add_checkbox( $wp_customize, 'dynamic_css_cache', 'smokyframe_general_section', __( 'Cache dynamic CSS', 'smokyframe' ), 20, null, __( 'Cache CSS generated by your options to boost performance.', 'smokyframe' ) );
 	}
 
 	/**
@@ -491,8 +410,9 @@ class SmokyFrame_Customizer {
 	 * @param string                $section      Section ID.
 	 * @param string                $label        Control label.
 	 * @param array<string, string> $choices      Choices keyed by value.
+	 * @param string                $description  Text under the control.
 	 */
-	private function add_select( $wp_customize, $key, $section, $label, array $choices ) {
+	private function add_select( $wp_customize, $key, $section, $label, array $choices, $description = '' ) {
 		$defaults = SmokyFrame_Options::defaults();
 
 		$wp_customize->add_setting(
@@ -507,10 +427,11 @@ class SmokyFrame_Customizer {
 		$wp_customize->add_control(
 			'smokyframe_' . $key,
 			array(
-				'label'   => esc_html( $label ),
-				'section' => $section,
-				'type'    => 'select',
-				'choices' => $choices,
+				'label'       => esc_html( $label ),
+				'description' => esc_html( $description ),
+				'section'     => $section,
+				'type'        => 'select',
+				'choices'     => $choices,
 			)
 		);
 	}
@@ -560,9 +481,23 @@ class SmokyFrame_Customizer {
 	 * @param string               $key          Option name.
 	 * @param string               $section      Section ID.
 	 * @param string               $label        Control label.
+	 * @param int                  $priority     Order in the section.
+	 * @param callable|null        $active       Active callback.
+	 * @param string               $description Text under the control.
 	 */
-	private function add_checkbox( $wp_customize, $key, $section, $label ) {
+	private function add_checkbox( $wp_customize, $key, $section, $label, $priority = 10, $active = null, $description = '' ) {
 		$defaults = SmokyFrame_Options::defaults();
+		$args     = array(
+			'label'       => esc_html( $label ),
+			'description' => esc_html( $description ),
+			'section'     => $section,
+			'type'        => 'checkbox',
+			'priority'    => $priority,
+		);
+
+		if ( $active ) {
+			$args['active_callback'] = $active;
+		}
 
 		$wp_customize->add_setting(
 			'smokyframe_' . $key,
@@ -571,14 +506,55 @@ class SmokyFrame_Customizer {
 				'sanitize_callback' => 'rest_sanitize_boolean',
 			)
 		);
-		$wp_customize->add_control(
+		$wp_customize->add_control( 'smokyframe_' . $key, $args );
+	}
+
+	/**
+	 * Adds a slider with a number box (desktop value only).
+	 *
+	 * @param WP_Customize_Manager $wp_customize Customizer manager.
+	 * @param string               $key          Option name.
+	 * @param string               $section      Section id.
+	 * @param string               $label        Label.
+	 * @param int                  $min          Lowest value.
+	 * @param int                  $max          Highest value.
+	 * @param int                  $step         Step.
+	 * @param int                  $priority     Order in the section.
+	 * @param callable|null        $active       Active callback.
+	 * @param string               $unit         Unit shown after the value.
+	 */
+	private function add_range( $wp_customize, $key, $section, $label, $min, $max, $step, $priority = 10, $active = null, $unit = 'px' ) {
+		$defaults = SmokyFrame_Options::defaults();
+
+		$wp_customize->add_setting(
 			'smokyframe_' . $key,
 			array(
-				'label'   => esc_html( $label ),
-				'section' => $section,
-				'type'    => 'checkbox',
+				'default'           => $defaults[ $key ],
+				'sanitize_callback' => 'absint',
 			)
 		);
+
+		$args = array(
+			'label'    => esc_html( $label ),
+			'section'  => $section,
+			'priority' => $priority,
+			'settings' => array( 'desktop' => 'smokyframe_' . $key ),
+			'choices'  => array(
+				'desktop' => array(
+					'min'  => $min,
+					'max'  => $max,
+					'step' => $step,
+					'edit' => true,
+					'unit' => $unit,
+				),
+			),
+		);
+
+		if ( $active ) {
+			$args['active_callback'] = $active;
+		}
+
+		$wp_customize->add_control( new SmokyFrame_Range_Control( $wp_customize, 'smokyframe_' . $key, $args ) );
 	}
 
 	/**

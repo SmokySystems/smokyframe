@@ -8,75 +8,23 @@ b58273|Vai al contenuto
 6d1ca8|Con riquadro
 787905|Angoli arrotondati
 b82bd6|Link sottolineati
-280022|Larghezza del logo (px, 0 = automatica)
-53b919|Mostra il titolo del sito accanto al logo
-c22227|Mostra il sottotitolo sotto il titolo del sito
+4b836b|Nascondi il titolo del sito
+425f98|Nascondi il sottotitolo del sito
+d3973e|Logo Retina
+c52975|Larghezza del logo
+43d7d6|Metti il logo accanto al titolo
 603850|Tipografia
-ab2c0c|Dimensioni dei caratteri in pixel. Lascia 0 per mantenere la dimensione del tema.
-9dffbf|Testo
-ac67fc|Titolo %d
-89082e|Titolo %d su mobile
-40e8d8|Spessore del menu
-618ace|Predefinito del tema
-960b44|Normale
-87f8a6|Medio
-ae4cf6|Semigrassetto
-114c30|Grassetto
-ebd9be|Layout
-266d22|Layout del sito
-899930|Largo (header e footer a tutta larghezza)
-a016fc|Con riquadro (l’intero sito in un riquadro centrato)
-bf3201|Larghezza piena (senza margini laterali)
-984cc2|Larghezza del contenitore (px)
-bf8ab4|Larghezza della barra laterale (px)
-c2e6cf|Contenuto e barra laterale a destra
-2ae9d7|Barra laterale a sinistra e contenuto
-5b89bf|Solo contenuto
-37af42|Blog, archivi e ricerca
-c29dd5|Articoli singoli
-453ace|Pagine
-bf50d5|Header
-95d057|Layout dell’header
-b05ecf|Logo a sinistra, menu a destra
-f5fd86|Logo centrato, menu sotto
-81c33d|Header verticale a sinistra (schermi larghi)
-ef6936|Larghezza dell’header verticale (px)
-0e0cf6|Mantieni l’header visibile durante lo scorrimento (header fisso)
-1b98ea|Spazio sopra il contenuto dell’header (px)
-85bccf|Spazio sotto il contenuto dell’header (px)
-cc580f|Spazio a sinistra del contenuto dell’header (px, 0 = automatico)
-ee3bd7|Spazio a destra del contenuto dell’header (px, 0 = automatico)
-6a4b49|Spazio a sinistra e a destra di ogni link del menu (px, 0 = automatico)
-30459d|Mostra un’icona di ricerca nell’header
-cd8398|Mostra i link social nell’header
-e78674|Testo del pulsante dell’header (vuoto = nessun pulsante)
-b52965|Link del pulsante dell’header
-6a6868|Apri il pulsante dell’header in una nuova scheda
+b72a79|Gestione font
+d4067f|Scegli font
+f6a802|Gestione tipografia
+f1206f|Configura
 25365d|Layout del Personalizza (il più veloce)
 345238|Parte di template a blocchi (modificabile con i blocchi)
 724d29|Crea l’header con
 cf6dbc|Crea il footer con
-be8df1|Blog
-98bfb2|Colonne negli elenchi di articoli
-9d2923|1 colonna
-fc3e36|2 colonne
-7f6ed1|3 colonne
-f7be75|Lunghezza dell’estratto (parole)
-92d824|Mostra la data
-a352d8|Mostra l’autore
-8e5679|Mostra le categorie
-18e47b|Mostra un riquadro autore sotto gli articoli singoli
-475d58|Mostra i link all’articolo precedente e successivo
-ded40f|Footer
-08bd36|Colonne di widget del footer
-2a8997|Nessuna colonna di widget
 08c1b3|Mostra i link social nel footer
-7f9a2f|Mostra un pulsante per tornare su
-936ca8|Posizione del pulsante per tornare su
-5968e3|In basso a destra
-b67554|In basso a sinistra
 705215|Testo del copyright
-c2b5d5|Usa {year} e {site_title} come segnaposto.
+e9e94f|Usa %1$s, %2$s e %3$s come segnaposto.
 07c279|Link social
 f3c0f1|Compila i profili che usi. Attivali nelle sezioni Header e Footer.
 a3b8bc|Barra del titolo della pagina
@@ -90,33 +38,192 @@ bf6bee|Allineamento del testo
 368d9a|Colore di sfondo
 5f111a|Colore del testo
 69ee1a|Immagine di sfondo
-a9ded1|Sfondo
-9aa482|Sfondo alternativo
-19dc8d|Testo attenuato
-02acbf|Link e pulsanti
-2b32ef|Link e pulsanti al passaggio del mouse
-e31350|Bordi
-846cfb|Sottolinea i link nel testo
-607010|Sfondo dell’header
-c47d98|Testo dell’header e titolo del sito
-f16e55|Link del menu
-88ff8e|Link del menu al passaggio del mouse
-62f8b3|Link del menu della pagina corrente
-c33d77|Sfondo del sottomenu
-626ded|Sfondo del pulsante
-111082|Testo del pulsante
-5a14be|Sfondo del pulsante al passaggio del mouse
-00cf17|Se vuoto, vengono usati i colori sopra.
+0db377|Generale
+84a5b6|Sottolinea i link
+68eec4|Sempre
+31bfb5|Al passaggio del mouse
+f28785|Non al passaggio del mouse
+6e7b34|Mai
+015266|Sottolinea i link nelle aree di contenuto principali.
+a10237|Memorizza in cache il CSS dinamico
+2f2383|Memorizza in cache il CSS generato dalle tue opzioni per migliorare le prestazioni.
 ce8ae9|E-mail
 7c491b|Torna su
+dd1f77|Precedente
+10ac3d|Successivo
 686db5|Impostazioni di SmokyFrame
 7a1920|Predefinito
+ebd9be|Layout
 c6574f|Nascondi il titolo (gli screen reader lo leggono comunque)
 525a68|Header trasparente sopra il contenuto
-135754|Widget mostrati accanto al tuo contenuto.
-3efa3f|Colonna del footer %d
-6eb4fb|Mostrato nel footer. Il numero di colonne si imposta nel Personalizza.
+42759b|Widget mostrati a destra del contenuto.
+afddfd|Widget mostrati a sinistra del contenuto.
+81d28a|Barra superiore
+4cddb8|Widget mostrati in una barra sopra l'intestazione.
+bf50d5|Header
+855c62|Widget mostrati nell'intestazione.
+c0f1ab|Barra del piè di pagina
+3eb2a9|Widget mostrati nella barra in fondo al piè di pagina.
+bfb1ca|Widget del piè di pagina %d
+5a5499|Mostrato nel piè di pagina. Il numero di aree widget si imposta nel Personalizza.
 7eddfc|SmokyFrame
+095a1b|Base
+062e23|Navigazione principale
+f15c1c|Contenuto
+fa0765|Widget
+ded40f|Footer
+6311ae|Altro
+ac101b|Body
+1c30ff|Titolo del sito
+22d6a3|Descrizione del sito
+29fcbf|Voci del menu principale
+62df69|Sottovoci del menu principale
+5f5f8e|Pulsante del menu mobile principale
+5b3ec1|Pulsanti
+45f2be|Tutti i titoli
+57ba2a|Titolo 1 (H1)
+cd91e3|Titolo del contenuto singolo (H1)
+c3b08e|Titolo 2 (H2)
+925c43|Titolo del contenuto negli archivi (H2)
+32363b|Titolo 3 (H3)
+9c09b2|Titolo 4 (H4)
+f96e30|Titolo 5 (H5)
+303d98|Titolo 6 (H6)
+af955a|Titoli dei widget
+90589c|Personalizzato
+526d68|Ripristina
+49ee30|Nome
+0c9085|Slug
+9dae6f|Aggiungi colore
+1063e3|Rimuovi
+231040|Desktop
+36384a|Tablet
+87d17f|Cellulare
+ef9cc4|Aggiungi font
+dd4618|Aggiungi tipografia
+f7c1da|Cerca font…
+3504ca|Cerca elementi…
+d79181|Font di sistema
+ae28df|Libreria font
+a5c441|Nome della famiglia di font
+3714a2|Elimina famiglia di font
+e428d8|Elimina elemento tipografico
+d0e767|Inserisci un selettore CSS personalizzato.
+db40a5|Famiglia di font
+618414|Spessore del font
+ea91ab|Trasformazione del testo
+766a3c|Decorazione del testo
+3f428d|Stile del font
+c49430|Dimensione del font
+1ef005|Altezza della riga
+81cb1a|Spaziatura tra le lettere
+3d9eb5|Margine inferiore
+3ed254|Margine inferiore dei paragrafi
+960b44|Normale
+114c30|Grassetto
+6adf97|Nessuna
+621e7b|Maiuscolo
+dc1ff9|Minuscolo
+97a62b|Iniziali maiuscole
+852721|Sottolineato
+1d8747|Corsivo
+12a8e4|Obliquo
+c49484|Eredita
+d24938|Seleziona unità
+80f7e2|Apri impostazioni tipografia
+c7bff5|Apri impostazioni famiglia di font
+3f2453|Nessun risultato trovato.
+a9ded1|Sfondo
+9dffbf|Testo
+97e7c9|Link
+4197f0|Link al passaggio del mouse
+5a6066|Link visitato
+122a05|Slogan
+37a06f|Sfondo al passaggio
+fa8f24|Testo al passaggio
+1a2a72|Sfondo corrente
+fbeb35|Testo corrente
+74c0ed|Sottomenu di navigazione principale
+9ac51b|Ricerca nella navigazione
+1e85f5|Finestra di ricerca
+76bd9b|Sfondo della sovrapposizione
+262eb3|Titolo del contenuto
+9b5b0a|Titolo dell’articolo
+03d32d|Titolo dell’articolo al passaggio
+8f75f0|Testo dei metadati
+bbb35d|Link dei metadati
+4254a2|Link dei metadati al passaggio
+645024|Moduli
+ab3990|Sfondo con focus
+469c4f|Testo con focus
+070554|Bordo
+10d365|Bordo con focus
+701b54|Widget della barra laterale
+a76301|Titolo del widget
+144ce7|Widget del piè di pagina
+e58c27|Torna su
+5d5088|Colori
+fa4b16|Colori globali
+1d92fc|Barra laterale / Contenuto
+bd2118|Contenuto / Barra laterale
+512b8b|Contenuto (senza barre laterali)
+1f56df|Barra laterale / Contenuto / Barra laterale
+38c465|Barra laterale / Barra laterale / Contenuto
+ac3f43|Contenuto / Barra laterale / Barra laterale
+0e7278|Contenitore
+62f5f4|Barre laterali
+be8df1|Blog
+bbd471|Intera
+09b0f4|Contenuta
+ff46a9|Larghezza del contenitore
+4cdb4e|Layout del contenuto
+50692a|Contenitori separati
+5105d6|Un solo contenitore
+4084a1|Allineamento del contenitore
+185ec3|Box
+b5c816|Larghezza della barra superiore
+c3ff73|Larghezza interna della barra superiore
+406502|Allineamento della barra superiore
+65fd6c|Preimpostazioni dell'intestazione
+222a26|Attuale
+d35b51|Classica
+bfbfcc|Navigazione prima
+448839|Navigazione dopo
+f971b0|Navigazione prima - centrata
+af4d3a|Navigazione dopo - centrata
+024a44|Navigazione a sinistra
+c9cf96|Larghezza dell'intestazione
+9278b8|Larghezza interna dell'intestazione
+c5f5ac|Allineamento dell'intestazione
+7d1108|Larghezza della navigazione
+b8e3d4|Larghezza interna della navigazione
+a612b5|Allineamento della navigazione
+f05305|Posizione della navigazione
+38f181|Sotto l'intestazione
+d7156a|Sopra l'intestazione
+8047de|Flottante a destra
+a3703e|Flottante a sinistra
+25d6ff|Nessuna navigazione
+fc75e3|Punto di rottura della navigazione
+ac61e9|La larghezza oltre la quale la navigazione smette di flottare e scende sotto il logo.
+5ebe8f|Menu a discesa della navigazione
+eee016|Al passaggio del mouse
+64a39a|Clic - Voce di menu
+fbd09a|Clic - Freccia
+8be8d7|Direzione del menu a discesa
+2faec1|Attiva
+bcfacc|Disattiva
+3df799|Attiva la finestra modale di ricerca della navigazione
+3e45aa|Layout della barra laterale
+3ce199|Layout della barra laterale del blog
+9b0f2a|Layout della barra laterale dell'articolo singolo
+660693|Larghezza del piè di pagina
+ece87c|Larghezza interna del piè di pagina
+0efe7d|Allineamento della barra del piè di pagina
+a14f20|Pulsante Torna su
+2effa5|Tipo di contenuto
+6ba848|Contenuto completo
+6ca8bf|Riassunto
 5522b7|Di
 8cf04a|Home
 1cdb52|Briciole di pane
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Un titolo grande, un breve testo e due pulsanti.
 d59048|Scopri di più
 cfac2b|Risultati della ricerca per: %s
-219ff7|Barra laterale
-dd1f77|Precedente
-10ac3d|Successivo
+698471|Barra laterale sinistra
+e2888b|Barra laterale destra
 9076cb|Nessun risultato
 8f409f|Nessun risultato corrisponde alla tua ricerca. Prova con altre parole chiave.
 52edbb|Non c’è ancora nulla qui.
 193cfc|Pagina
 9997e1|Continua a leggere<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu del footer
-133484|Cerca
 b59d0d|Menu principale
 b61541|Menu
-d64bc0|Testo del pulsante al passaggio del mouse
+133484|Cerca
+250720|Larghezza del contenitore (px)

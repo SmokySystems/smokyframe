@@ -158,28 +158,6 @@
 	opacity: 0.6;
 }
 
-.st-author-box {
-	display: flex;
-	gap: 1rem;
-	margin-block: 2rem;
-	padding: 1.25rem;
-	border: 1px solid var(--wp--preset--color--border);
-}
-
-.st-author-box__avatar {
-	flex: none;
-	border-radius: 50%;
-}
-
-.st-author-box__name {
-	margin: 0 0 0.25rem;
-	font-weight: 700;
-}
-
-.st-author-box__bio {
-	margin: 0;
-}
-
 .st-site-boxed {
 	background: var(--wp--preset--color--base-alt);
 }
@@ -196,7 +174,7 @@
 }
 
 @media (min-width: 768px) {
-	.st-header-side {
+	body.st-header-side {
 		padding-inline-start: var(--st-side-w, 260px);
 	}
 
@@ -246,4 +224,21 @@
 		position: static;
 		box-shadow: none;
 	}
+}
+
+.header-search--modal[open] .header-search__form {
+	position: fixed;
+	z-index: 200;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 1.5rem;
+	border: 0;
+	background: rgb(0 0 0 / 80%);
+	box-shadow: none;
+	inset: 0;
+}
+
+.header-search--modal .header-search__form .search-form {
+	width: min(40rem, 100%);
 }

@@ -1,5 +1,5 @@
 .entry {
-	margin-block-end: var(--wp--preset--spacing--60, 3rem);
+	margin-block-end: clamp(2rem,4vw,3rem);
 }
 
 .entry-title {

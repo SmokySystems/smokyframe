@@ -42,3 +42,36 @@
 		grid-template-columns: repeat(var(--st-footer-cols, 1), minmax(0, 1fr));
 	}
 }
+
+.site-footer.is-contained {
+	border-inline: 0;
+}
+
+.footer-bar {
+	padding-block: 1rem;
+}
+
+.footer-bar__inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 1rem;
+}
+
+.footer-bar-align-left .footer-bar__inner {
+	justify-content: flex-start;
+}
+
+.footer-bar-align-center .footer-bar__inner {
+	justify-content: center;
+	text-align: center;
+}
+
+.footer-bar-align-right .footer-bar__inner {
+	justify-content: flex-end;
+	text-align: end;
+}
+
+.footer-bar .widget {
+	margin: 0;
+}

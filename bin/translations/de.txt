@@ -8,75 +8,23 @@ b58273|Zum Inhalt springen
 6d1ca8|Umrahmt
 787905|Abgerundete Ecken
 b82bd6|Unterstrichene Links
-280022|Logobreite (px, 0 = automatisch)
-53b919|Websitetitel neben dem Logo anzeigen
-c22227|Untertitel unter dem Websitetitel anzeigen
+4b836b|Website-Titel ausblenden
+425f98|Website-Untertitel ausblenden
+d3973e|Retina-Logo
+c52975|Logobreite
+43d7d6|Logo neben dem Titel platzieren
 603850|Typografie
-ab2c0c|Schriftgrößen in Pixel. Bei 0 bleibt die Größe des Themes erhalten.
-9dffbf|Text
-ac67fc|Überschrift %d
-89082e|Überschrift %d auf Mobilgeräten
-40e8d8|Schriftstärke des Menüs
-618ace|Theme-Standard
-960b44|Normal
-87f8a6|Mittel
-ae4cf6|Halbfett
-114c30|Fett
-ebd9be|Layout
-266d22|Website-Layout
-899930|Breit (Header und Footer in voller Breite)
-a016fc|Umrahmt (die ganze Website in einem zentrierten Kasten)
-bf3201|Volle Breite (ohne seitliche Ränder)
-984cc2|Containerbreite (px)
-bf8ab4|Breite der Seitenleiste (px)
-c2e6cf|Inhalt und rechte Seitenleiste
-2ae9d7|Linke Seitenleiste und Inhalt
-5b89bf|Nur Inhalt
-37af42|Blog, Archive und Suche
-c29dd5|Einzelne Beiträge
-453ace|Seiten
-bf50d5|Header
-95d057|Header-Layout
-b05ecf|Logo links, Menü rechts
-f5fd86|Logo zentriert, Menü darunter
-81c33d|Vertikaler Header links (auf breiten Bildschirmen)
-ef6936|Breite des vertikalen Headers (px)
-0e0cf6|Header beim Scrollen sichtbar halten (Sticky-Header)
-1b98ea|Abstand über dem Header-Inhalt (px)
-85bccf|Abstand unter dem Header-Inhalt (px)
-cc580f|Abstand links vom Header-Inhalt (px, 0 = automatisch)
-ee3bd7|Abstand rechts vom Header-Inhalt (px, 0 = automatisch)
-6a4b49|Abstand links und rechts von jedem Menülink (px, 0 = automatisch)
-30459d|Suchsymbol im Header anzeigen
-cd8398|Social-Media-Links im Header anzeigen
-e78674|Text der Header-Schaltfläche (leer = keine Schaltfläche)
-b52965|Link der Header-Schaltfläche
-6a6868|Header-Schaltfläche in einem neuen Tab öffnen
+b72a79|Schriftverwaltung
+d4067f|Schrift wählen
+f6a802|Typografie-Verwaltung
+f1206f|Konfigurieren
 25365d|Customizer-Layout (am schnellsten)
 345238|Block-Template-Teil (mit Blöcken bearbeiten)
 724d29|Header erstellen mit
 cf6dbc|Footer erstellen mit
-be8df1|Blog
-98bfb2|Spalten in Beitragslisten
-9d2923|1 Spalte
-fc3e36|2 Spalten
-7f6ed1|3 Spalten
-f7be75|Länge des Auszugs (Wörter)
-92d824|Datum anzeigen
-a352d8|Autor anzeigen
-8e5679|Kategorien anzeigen
-18e47b|Autorenbox unter einzelnen Beiträgen anzeigen
-475d58|Links zum vorherigen und nächsten Beitrag anzeigen
-ded40f|Footer
-08bd36|Widget-Spalten im Footer
-2a8997|Keine Widget-Spalten
 08c1b3|Social-Media-Links im Footer anzeigen
-7f9a2f|Schaltfläche „Nach oben“ anzeigen
-936ca8|Position der Schaltfläche „Nach oben“
-5968e3|Unten rechts
-b67554|Unten links
 705215|Copyright-Text
-c2b5d5|Verwenden Sie {year} und {site_title} als Platzhalter.
+e9e94f|Verwenden Sie %1$s, %2$s und %3$s als Platzhalter.
 07c279|Social-Media-Links
 f3c0f1|Tragen Sie die Profile ein, die Sie nutzen. Aktivieren Sie sie in den Bereichen Header und Footer.
 a3b8bc|Titelleiste der Seite
@@ -90,33 +38,192 @@ bf6bee|Textausrichtung
 368d9a|Hintergrundfarbe
 5f111a|Textfarbe
 69ee1a|Hintergrundbild
-a9ded1|Hintergrund
-9aa482|Alternativer Hintergrund
-19dc8d|Gedämpfter Text
-02acbf|Links und Schaltflächen
-2b32ef|Links und Schaltflächen beim Darüberfahren
-e31350|Rahmen
-846cfb|Links im Text unterstreichen
-607010|Header-Hintergrund
-c47d98|Header-Text und Websitetitel
-f16e55|Menülinks
-88ff8e|Menülinks beim Darüberfahren
-62f8b3|Menülink der aktuellen Seite
-c33d77|Hintergrund des Untermenüs
-626ded|Hintergrund der Schaltfläche
-111082|Text der Schaltfläche
-5a14be|Hintergrund der Schaltfläche beim Darüberfahren
-00cf17|Wenn leer, werden die obigen Farben verwendet.
+0db377|Allgemein
+84a5b6|Links unterstreichen
+68eec4|Immer
+31bfb5|Bei Hover
+f28785|Nicht bei Hover
+6e7b34|Nie
+015266|Unterstreicht Links in den Hauptinhaltsbereichen.
+a10237|Dynamisches CSS zwischenspeichern
+2f2383|Speichert das aus deinen Optionen erzeugte CSS zwischen, um die Leistung zu verbessern.
 ce8ae9|E-Mail
 7c491b|Nach oben
+dd1f77|Zurück
+10ac3d|Weiter
 686db5|SmokyFrame-Einstellungen
 7a1920|Standard
+ebd9be|Layout
 c6574f|Titel ausblenden (Screenreader lesen ihn weiterhin vor)
 525a68|Transparenter Header über dem Inhalt
-135754|Widgets, die neben Ihrem Inhalt angezeigt werden.
-3efa3f|Footer-Spalte %d
-6eb4fb|Wird im Footer angezeigt. Die Anzahl der Spalten wird im Customizer festgelegt.
+42759b|Widgets rechts neben Ihrem Inhalt.
+afddfd|Widgets links neben Ihrem Inhalt.
+81d28a|Top-Leiste
+4cddb8|Widgets in einer Leiste über der Kopfzeile.
+bf50d5|Header
+855c62|Widgets in der Kopfzeile.
+c0f1ab|Fußleiste
+3eb2a9|Widgets in der Leiste ganz unten im Footer.
+bfb1ca|Footer-Widget %d
+5a5499|Wird im Footer angezeigt. Die Anzahl der Widget-Bereiche wird im Customizer festgelegt.
 7eddfc|SmokyFrame
+095a1b|Basis
+062e23|Hauptnavigation
+f15c1c|Inhalt
+fa0765|Widgets
+ded40f|Footer
+6311ae|Sonstiges
+ac101b|Body
+1c30ff|Website-Titel
+22d6a3|Website-Beschreibung
+29fcbf|Hauptmenü-Einträge
+62df69|Hauptmenü-Untereinträge
+5f5f8e|Mobiler Menüschalter des Hauptmenüs
+5b3ec1|Buttons
+45f2be|Alle Überschriften
+57ba2a|Überschrift 1 (H1)
+cd91e3|Titel einzelner Inhalte (H1)
+c3b08e|Überschrift 2 (H2)
+925c43|Titel in Archiven (H2)
+32363b|Überschrift 3 (H3)
+9c09b2|Überschrift 4 (H4)
+f96e30|Überschrift 5 (H5)
+303d98|Überschrift 6 (H6)
+af955a|Widget-Titel
+90589c|Benutzerdefiniert
+526d68|Zurücksetzen
+49ee30|Name
+0c9085|Kürzel
+9dae6f|Farbe hinzufügen
+1063e3|Entfernen
+231040|Desktop
+36384a|Tablet
+87d17f|Mobil
+ef9cc4|Schrift hinzufügen
+dd4618|Typografie hinzufügen
+f7c1da|Schriften suchen …
+3504ca|Elemente suchen …
+d79181|Systemschriften
+ae28df|Schriftenbibliothek
+a5c441|Name der Schriftfamilie
+3714a2|Schriftfamilie löschen
+e428d8|Typografie-Element löschen
+d0e767|Eigenen CSS-Selektor eingeben.
+db40a5|Schriftfamilie
+618414|Schriftstärke
+ea91ab|Textumwandlung
+766a3c|Textdekoration
+3f428d|Schriftstil
+c49430|Schriftgröße
+1ef005|Zeilenhöhe
+81cb1a|Buchstabenabstand
+3d9eb5|Abstand unten
+3ed254|Absatzabstand unten
+960b44|Normal
+114c30|Fett
+6adf97|Keine
+621e7b|Großbuchstaben
+dc1ff9|Kleinbuchstaben
+97a62b|Wortanfänge groß
+852721|Unterstrichen
+1d8747|Kursiv
+12a8e4|Schräg
+c49484|Erben
+d24938|Einheit wählen
+80f7e2|Typografie-Einstellungen öffnen
+c7bff5|Schriftfamilien-Einstellungen öffnen
+3f2453|Keine Ergebnisse gefunden.
+a9ded1|Hintergrund
+9dffbf|Text
+97e7c9|Link
+4197f0|Link-Hover
+5a6066|Besuchter Link
+122a05|Untertitel
+37a06f|Hintergrund Hover
+fa8f24|Text Hover
+1a2a72|Hintergrund aktuell
+fbeb35|Text aktuell
+74c0ed|Untermenü der Hauptnavigation
+9ac51b|Navigationssuche
+1e85f5|Suchfenster
+76bd9b|Overlay-Hintergrund
+262eb3|Inhaltstitel
+9b5b0a|Beitragstitel
+03d32d|Beitragstitel Hover
+8f75f0|Beitragsmeta-Text
+bbb35d|Beitragsmeta-Links
+4254a2|Beitragsmeta-Links Hover
+645024|Formulare
+ab3990|Hintergrund Fokus
+469c4f|Text Fokus
+070554|Rahmen
+10d365|Rahmen Fokus
+701b54|Sidebar-Widgets
+a76301|Widget-Titel
+144ce7|Footer-Widgets
+e58c27|Nach oben
+5d5088|Farben
+fa4b16|Globale Farben
+1d92fc|Seitenleiste / Inhalt
+bd2118|Inhalt / Seitenleiste
+512b8b|Inhalt (keine Seitenleisten)
+1f56df|Seitenleiste / Inhalt / Seitenleiste
+38c465|Seitenleiste / Seitenleiste / Inhalt
+ac3f43|Inhalt / Seitenleiste / Seitenleiste
+0e7278|Container
+62f5f4|Seitenleisten
+be8df1|Blog
+bbd471|Volle Breite
+09b0f4|Eingegrenzt
+ff46a9|Container-Breite
+4cdb4e|Inhaltslayout
+50692a|Getrennte Container
+5105d6|Ein Container
+4084a1|Container-Ausrichtung
+185ec3|Boxen
+b5c816|Breite der Top-Leiste
+c3ff73|Innere Breite der Top-Leiste
+406502|Ausrichtung der Top-Leiste
+65fd6c|Header-Voreinstellungen
+222a26|Aktuell
+d35b51|Klassisch
+bfbfcc|Navigation davor
+448839|Navigation danach
+f971b0|Navigation davor – zentriert
+af4d3a|Navigation danach – zentriert
+024a44|Navigation links
+c9cf96|Header-Breite
+9278b8|Innere Header-Breite
+c5f5ac|Header-Ausrichtung
+7d1108|Navigationsbreite
+b8e3d4|Innere Navigationsbreite
+a612b5|Navigationsausrichtung
+f05305|Position der Navigation
+38f181|Unter der Kopfzeile
+d7156a|Über der Kopfzeile
+8047de|Rechts schwebend
+a3703e|Links schwebend
+25d6ff|Keine Navigation
+fc75e3|Umbruchpunkt der Navigation
+ac61e9|Die Breite, ab der die Navigation nicht mehr schwebt und unter Ihr Logo rutscht.
+5ebe8f|Navigations-Dropdown
+eee016|Hover
+64a39a|Klick – Menüpunkt
+fbd09a|Klick – Pfeil
+8be8d7|Dropdown-Richtung
+2faec1|Aktivieren
+bcfacc|Deaktivieren
+3df799|Modales Suchfenster der Navigation aktivieren
+3e45aa|Layout der Seitenleiste
+3ce199|Seitenleisten-Layout des Blogs
+9b0f2a|Seitenleisten-Layout einzelner Beiträge
+660693|Footer-Breite
+ece87c|Innere Footer-Breite
+0efe7d|Ausrichtung der Fußleiste
+a14f20|Schaltfläche „Nach oben“
+2effa5|Inhaltstyp
+6ba848|Vollständiger Inhalt
+6ca8bf|Auszug
 5522b7|Von
 8cf04a|Startseite
 1cdb52|Brotkrümelnavigation
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Eine große Überschrift, ein kurzer Text und zwei Schaltflächen.
 d59048|Mehr erfahren
 cfac2b|Suchergebnisse für: %s
-219ff7|Seitenleiste
-dd1f77|Zurück
-10ac3d|Weiter
+698471|Linke Seitenleiste
+e2888b|Rechte Seitenleiste
 9076cb|Nichts gefunden
 8f409f|Ihre Suche ergab keine Treffer. Versuchen Sie es mit anderen Suchbegriffen.
 52edbb|Hier gibt es noch nichts.
 193cfc|Seite
 9997e1|Weiterlesen<span class="screen-reader-text"> &#8222;%s&#8220;</span>
 ecf283|Footer-Menü
-133484|Suche
 b59d0d|Hauptmenü
 b61541|Menü
-d64bc0|Text der Schaltfläche beim Darüberfahren
+133484|Suche
+250720|Container-Breite (px)

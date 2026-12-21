@@ -20,6 +20,7 @@ class SmokyFrame_Features {
 	 */
 	public function __construct() {
 		add_filter( 'body_class', array( $this, 'body_class' ) );
+		add_filter( 'get_custom_logo_image_attributes', array( $this, 'retina_logo' ), 10, 2 );
 		add_filter( 'smokyframe_css_components', array( $this, 'css_components' ) );
 		add_action( 'smokyframe_after_header', array( $this, 'title_bar' ) );
 		add_action( 'smokyframe_after_entry', array( $this, 'after_entry' ), 20 );
@@ -139,14 +140,13 @@ class SmokyFrame_Features {
 	 * @return bool
 	 */
 	private function needs_css() {
-		return SmokyFrame_Options::get( 'scroll_top' )
-			|| SmokyFrame_Options::get( 'header_search' )
+		return 'enable' === SmokyFrame_Options::get( 'back_to_top' )
+			|| 'enable' === SmokyFrame_Options::get( 'nav_search' )
 			|| '' !== (string) SmokyFrame_Options::get( 'header_button_text' )
 			|| ( ( SmokyFrame_Options::get( 'header_social' ) || SmokyFrame_Options::get( 'footer_social' ) ) && self::has_social() )
 			|| $this->title_bar_active()
-			|| SmokyFrame_Options::get( 'author_box' )
 			|| 'wide' !== SmokyFrame_Options::get( 'site_layout' )
-			|| 'side' === SmokyFrame_Options::get( 'header_layout' );
+			|| SmokyFrame_Options::get( 'header_vertical' );
 	}
 
 	/**
@@ -187,7 +187,7 @@ class SmokyFrame_Features {
 	 * The back-to-top button and the few lines that show it.
 	 */
 	public function scroll_top() {
-		if ( ! SmokyFrame_Options::get( 'scroll_top' ) ) {
+		if ( 'enable' !== SmokyFrame_Options::get( 'back_to_top' ) ) {
 			return;
 		}
 
@@ -281,30 +281,14 @@ class SmokyFrame_Features {
 	}
 
 	/**
-	 * Author box and previous/next links under a single post.
+	 * Previous and next links under a single post.
 	 */
 	public function after_entry() {
 		if ( ! is_singular( 'post' ) || ! in_the_loop() ) {
 			return;
 		}
 
-		if ( SmokyFrame_Options::get( 'author_box' ) ) {
-			$author_id = (int) get_the_author_meta( 'ID' );
-			$bio       = get_the_author_meta( 'description', $author_id );
-			?>
-			<aside class="st-author-box">
-				<?php echo get_avatar( $author_id, 72, '', '', array( 'class' => 'st-author-box__avatar' ) ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Core function output. ?>
-				<div class="st-author-box__text">
-					<p class="st-author-box__name"><a href="<?php echo esc_url( get_author_posts_url( $author_id ) ); ?>"><?php echo esc_html( get_the_author_meta( 'display_name', $author_id ) ); ?></a></p>
-					<?php if ( $bio ) : ?>
-						<p class="st-author-box__bio"><?php echo esc_html( $bio ); ?></p>
-					<?php endif; ?>
-				</div>
-			</aside>
-			<?php
-		}
-
-		if ( SmokyFrame_Options::get( 'post_navigation' ) ) {
+		if ( SmokyFrame_Options::get( 'post_navigation' ) && ! smokyframe_template( 'post-navigation' ) ) {
 			the_post_navigation(
 				array(
 					'prev_text' => '<span class="nav-subtitle">' . esc_html__( 'Previous', 'smokyframe' ) . '</span> <span class="nav-title">%title</span>',
@@ -312,5 +296,27 @@ class SmokyFrame_Features {
 				)
 			);
 		}
+	}
+
+	/**
+	 * Adds the retina logo as a 2x source of the custom logo.
+	 *
+	 * @param array $attr          Image attributes.
+	 * @param int   $custom_logo_id Logo attachment ID.
+	 * @return array
+	 */
+	public function retina_logo( $attr, $custom_logo_id ) {
+		$retina = SmokyFrame_Options::get( 'retina_logo' );
+
+		if ( $retina ) {
+			$url = wp_get_attachment_image_url( $custom_logo_id, 'full' );
+
+			if ( $url ) {
+				$attr['srcset'] = esc_url( $url ) . ' 1x, ' . esc_url( $retina ) . ' 2x';
+				unset( $attr['sizes'] );
+			}
+		}
+
+		return $attr;
 	}
 }

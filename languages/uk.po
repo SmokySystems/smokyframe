@@ -42,138 +42,35 @@ msgstr "Заокруглені кути"
 msgid "Underlined links"
 msgstr "Підкреслені посилання"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Ширина логотипа (px, 0 = автоматично)"
+msgid "Hide site title"
+msgstr "Приховати назву сайту"
 
-msgid "Show the site title next to the logo"
-msgstr "Показувати назву сайту поруч із логотипом"
+msgid "Hide site tagline"
+msgstr "Приховати підзаголовок сайту"
 
-msgid "Show the tagline under the site title"
-msgstr "Показувати підзаголовок під назвою сайту"
+msgid "Retina Logo"
+msgstr "Логотип для Retina"
+
+msgid "Logo Width"
+msgstr "Ширина логотипу"
+
+msgid "Place logo next to title"
+msgstr "Розмістити логотип поруч із назвою"
 
 msgid "Typography"
 msgstr "Типографіка"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Розміри шрифту в пікселях. Залиште 0, щоб зберегти розмір теми."
+msgid "Font Manager"
+msgstr "Менеджер шрифтів"
 
-msgid "Text"
-msgstr "Текст"
+msgid "Choose Font"
+msgstr "Вибрати шрифт"
 
-msgid "Heading %d"
-msgstr "Заголовок %d"
+msgid "Typography Manager"
+msgstr "Менеджер типографіки"
 
-msgid "Heading %d on mobile"
-msgstr "Заголовок %d на мобільних"
-
-msgid "Menu weight"
-msgstr "Насиченість шрифту меню"
-
-msgid "Theme default"
-msgstr "Типове для теми"
-
-msgid "Normal"
-msgstr "Звичайна"
-
-msgid "Medium"
-msgstr "Середня"
-
-msgid "Semi-bold"
-msgstr "Напівжирна"
-
-msgid "Bold"
-msgstr "Жирна"
-
-msgid "Layout"
-msgstr "Макет"
-
-msgid "Site layout"
-msgstr "Макет сайту"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Широкий (шапка й підвал на всю ширину)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "У рамці (весь сайт у рамці по центру)"
-
-msgid "Full width (no side margins)"
-msgstr "На всю ширину (без бічних полів)"
-
-msgid "Container width (px)"
-msgstr "Ширина контейнера (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Ширина бічної колонки (px)"
-
-msgid "Content and right sidebar"
-msgstr "Вміст і права бічна колонка"
-
-msgid "Left sidebar and content"
-msgstr "Ліва бічна колонка й вміст"
-
-msgid "Content only"
-msgstr "Лише вміст"
-
-msgid "Blog, archives and search"
-msgstr "Блог, архіви та пошук"
-
-msgid "Single posts"
-msgstr "Окремі записи"
-
-msgid "Pages"
-msgstr "Сторінки"
-
-msgid "Header"
-msgstr "Шапка"
-
-msgid "Header layout"
-msgstr "Макет шапки"
-
-msgid "Logo left, menu right"
-msgstr "Логотип ліворуч, меню праворуч"
-
-msgid "Logo centered, menu below"
-msgstr "Логотип по центру, меню нижче"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Вертикальна шапка ліворуч (широкі екрани)"
-
-msgid "Vertical header width (px)"
-msgstr "Ширина вертикальної шапки (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Залишати шапку видимою під час прокручування (закріплена шапка)"
-
-msgid "Space above the header content (px)"
-msgstr "Відступ над вмістом шапки (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Відступ під вмістом шапки (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Відступ ліворуч від вмісту шапки (px, 0 = автоматично)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Відступ праворуч від вмісту шапки (px, 0 = автоматично)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-"Відступ ліворуч і праворуч від кожного посилання меню (px, 0 = автоматично)"
-
-msgid "Show a search icon in the header"
-msgstr "Показувати значок пошуку в шапці"
-
-msgid "Show the social links in the header"
-msgstr "Показувати посилання на соцмережі в шапці"
-
-msgid "Header button text (empty = no button)"
-msgstr "Текст кнопки в шапці (порожньо = без кнопки)"
-
-msgid "Header button link"
-msgstr "Посилання кнопки в шапці"
-
-msgid "Open the header button in a new tab"
-msgstr "Відкривати кнопку в шапці в новій вкладці"
+msgid "Configure"
+msgstr "Налаштувати"
 
 msgid "Customizer layout (fastest)"
 msgstr "Макет Налаштовувача (найшвидший)"
@@ -187,68 +84,14 @@ msgstr "Створювати шапку за допомогою"
 msgid "Build the footer with"
 msgstr "Створювати підвал за допомогою"
 
-msgid "Blog"
-msgstr "Блог"
-
-msgid "Columns in post lists"
-msgstr "Колонки в списках записів"
-
-msgid "1 column"
-msgstr "1 колонка"
-
-msgid "2 columns"
-msgstr "2 колонки"
-
-msgid "3 columns"
-msgstr "3 колонки"
-
-msgid "Excerpt length (words)"
-msgstr "Довжина анонса (слів)"
-
-msgid "Show the date"
-msgstr "Показувати дату"
-
-msgid "Show the author"
-msgstr "Показувати автора"
-
-msgid "Show the categories"
-msgstr "Показувати рубрики"
-
-msgid "Show an author box under single posts"
-msgstr "Показувати блок про автора під окремими записами"
-
-msgid "Show previous and next post links"
-msgstr "Показувати посилання на попередній і наступний записи"
-
-msgid "Footer"
-msgstr "Підвал"
-
-msgid "Footer widget columns"
-msgstr "Колонки віджетів у підвалі"
-
-msgid "No widget columns"
-msgstr "Без колонок віджетів"
-
 msgid "Show the social links in the footer"
 msgstr "Показувати посилання на соцмережі в підвалі"
-
-msgid "Show a back-to-top button"
-msgstr "Показувати кнопку «Нагору»"
-
-msgid "Back-to-top button position"
-msgstr "Розташування кнопки «Нагору»"
-
-msgid "Bottom right"
-msgstr "Праворуч унизу"
-
-msgid "Bottom left"
-msgstr "Ліворуч унизу"
 
 msgid "Copyright text"
 msgstr "Текст про авторські права"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Використовуйте {year} і {site_title} як заповнювачі."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Використовуйте %1$s, %2$s і %3$s як заповнювачі."
 
 msgid "Social links"
 msgstr "Посилання на соцмережі"
@@ -293,59 +136,36 @@ msgstr "Колір тексту"
 msgid "Background image"
 msgstr "Зображення тла"
 
-msgid "Background"
-msgstr "Тло"
+msgid "General"
+msgstr "Загальні"
 
-msgid "Alternative background"
-msgstr "Альтернативне тло"
+msgid "Container Width (px)"
+msgstr "Ширина контейнера (px)"
 
-msgid "Muted text"
-msgstr "Приглушений текст"
+msgid "Underline Links"
+msgstr "Підкреслювати посилання"
 
-msgid "Links and buttons"
-msgstr "Посилання та кнопки"
+msgid "Always"
+msgstr "Завжди"
 
-msgid "Links and buttons on hover"
-msgstr "Посилання та кнопки під час наведення"
+msgid "On hover"
+msgstr "При наведенні"
 
-msgid "Borders"
-msgstr "Межі"
+msgid "Not on hover"
+msgstr "Не при наведенні"
 
-msgid "Underline links in text"
-msgstr "Підкреслювати посилання в тексті"
+msgid "Never"
+msgstr "Ніколи"
 
-msgid "Header background"
-msgstr "Тло шапки"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Підкреслює посилання в основних областях вмісту."
 
-msgid "Header text and site title"
-msgstr "Текст шапки та назва сайту"
+msgid "Cache dynamic CSS"
+msgstr "Кешувати динамічний CSS"
 
-msgid "Menu links"
-msgstr "Посилання меню"
-
-msgid "Menu links on hover"
-msgstr "Посилання меню під час наведення"
-
-msgid "Menu link of the current page"
-msgstr "Посилання меню поточної сторінки"
-
-msgid "Submenu background"
-msgstr "Тло підменю"
-
-msgid "Button background"
-msgstr "Тло кнопки"
-
-msgid "Button text"
-msgstr "Текст кнопки"
-
-msgid "Button background on hover"
-msgstr "Тло кнопки під час наведення"
-
-msgid "Button text on hover"
-msgstr "Текст кнопки під час наведення"
-
-msgid "Empty uses the colors above."
-msgstr "Якщо порожньо, використовуються кольори вище."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Кешує CSS, створений вашими налаштуваннями, для підвищення продуктивності."
 
 msgid "Email"
 msgstr "Ел. пошта"
@@ -365,6 +185,9 @@ msgstr "Налаштування SmokyFrame"
 msgid "Default"
 msgstr "Типово"
 
+msgid "Layout"
+msgstr "Макет"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr ""
 "Приховати заголовок (програми екранного читання його все одно прочитають)"
@@ -372,17 +195,515 @@ msgstr ""
 msgid "Transparent header over the content"
 msgstr "Прозора шапка поверх вмісту"
 
-msgid "Widgets shown next to your content."
-msgstr "Віджети, що показуються поруч із вашим вмістом."
+msgid "Widgets shown on the right of your content."
+msgstr "Віджети праворуч від вмісту."
 
-msgid "Footer column %d"
-msgstr "Колонка підвалу %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Віджети ліворуч від вмісту."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Показується в підвалі. Кількість колонок задається в Налаштовувачі."
+msgid "Top Bar"
+msgstr "Верхня панель"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Віджети на панелі над шапкою."
+
+msgid "Header"
+msgstr "Шапка"
+
+msgid "Widgets shown in the header."
+msgstr "Віджети в шапці."
+
+msgid "Footer Bar"
+msgstr "Панель підвалу"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Віджети на панелі в самому низу підвалу."
+
+msgid "Footer Widget %d"
+msgstr "Віджет підвалу %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"Показується в підвалі. Кількість областей віджетів задається в "
+"налаштовувачі."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Основа"
+
+msgid "Primary Navigation"
+msgstr "Основна навігація"
+
+msgid "Content"
+msgstr "Вміст"
+
+msgid "Widgets"
+msgstr "Віджети"
+
+msgid "Footer"
+msgstr "Підвал"
+
+msgid "Other"
+msgstr "Інше"
+
+msgid "Body"
+msgstr "Основний текст"
+
+msgid "Site Title"
+msgstr "Назва сайту"
+
+msgid "Site Description"
+msgstr "Опис сайту"
+
+msgid "Primary Menu Items"
+msgstr "Пункти основного меню"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Підпункти основного меню"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Кнопка мобільного основного меню"
+
+msgid "Buttons"
+msgstr "Кнопки"
+
+msgid "All Headings"
+msgstr "Усі заголовки"
+
+msgid "Heading 1 (H1)"
+msgstr "Заголовок 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Заголовок окремого запису (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Заголовок 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Заголовок запису в архіві (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Заголовок 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Заголовок 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Заголовок 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Заголовок 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Заголовки віджетів"
+
+msgid "Custom"
+msgstr "Власний"
+
+msgid "Reset"
+msgstr "Скинути"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Slug"
+msgstr "Слаг"
+
+msgid "Add Color"
+msgstr "Додати колір"
+
+msgid "Remove"
+msgstr "Видалити"
+
+msgid "Desktop"
+msgstr "Комп’ютер"
+
+msgid "Tablet"
+msgstr "Планшет"
+
+msgid "Mobile"
+msgstr "Телефон"
+
+msgid "Add Font"
+msgstr "Додати шрифт"
+
+msgid "Add Typography"
+msgstr "Додати типографіку"
+
+msgid "Search fonts…"
+msgstr "Пошук шрифтів…"
+
+msgid "Search elements…"
+msgstr "Пошук елементів…"
+
+msgid "System fonts"
+msgstr "Системні шрифти"
+
+msgid "Font Library"
+msgstr "Бібліотека шрифтів"
+
+msgid "Font family name"
+msgstr "Назва родини шрифтів"
+
+msgid "Delete Font Family"
+msgstr "Видалити родину шрифтів"
+
+msgid "Delete Typography Element"
+msgstr "Видалити елемент типографіки"
+
+msgid "Enter custom CSS selector."
+msgstr "Введіть власний CSS-селектор."
+
+msgid "Font Family"
+msgstr "Родина шрифтів"
+
+msgid "Font Weight"
+msgstr "Насиченість шрифту"
+
+msgid "Text Transform"
+msgstr "Перетворення тексту"
+
+msgid "Text Decoration"
+msgstr "Оформлення тексту"
+
+msgid "Font Style"
+msgstr "Накреслення шрифту"
+
+msgid "Font size"
+msgstr "Розмір шрифту"
+
+msgid "Line Height"
+msgstr "Висота рядка"
+
+msgid "Letter Spacing"
+msgstr "Міжлітерний інтервал"
+
+msgid "Bottom Margin"
+msgstr "Нижній відступ"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Нижній відступ абзацу"
+
+msgid "Normal"
+msgstr "Звичайна"
+
+msgid "Bold"
+msgstr "Жирна"
+
+msgid "None"
+msgstr "Немає"
+
+msgid "Uppercase"
+msgstr "Великі літери"
+
+msgid "Lowercase"
+msgstr "Малі літери"
+
+msgid "Capitalize"
+msgstr "З великої літери"
+
+msgid "Underline"
+msgstr "Підкреслений"
+
+msgid "Italic"
+msgstr "Курсив"
+
+msgid "Oblique"
+msgstr "Нахилений"
+
+msgid "Inherit"
+msgstr "Успадкувати"
+
+msgid "Select Units"
+msgstr "Вибрати одиниці"
+
+msgid "Open Typography Settings"
+msgstr "Відкрити налаштування типографіки"
+
+msgid "Open Font Family Settings"
+msgstr "Відкрити налаштування родини шрифтів"
+
+msgid "No results found."
+msgstr "Нічого не знайдено."
+
+msgid "Background"
+msgstr "Тло"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Link"
+msgstr "Посилання"
+
+msgid "Link Hover"
+msgstr "Посилання при наведенні"
+
+msgid "Link Visited"
+msgstr "Відвідане посилання"
+
+msgid "Tagline"
+msgstr "Підзаголовок"
+
+msgid "Background Hover"
+msgstr "Тло при наведенні"
+
+msgid "Text Hover"
+msgstr "Текст при наведенні"
+
+msgid "Background Current"
+msgstr "Тло поточного пункту"
+
+msgid "Text Current"
+msgstr "Текст поточного пункту"
+
+msgid "Primary Sub-Navigation"
+msgstr "Підменю основної навігації"
+
+msgid "Navigation Search"
+msgstr "Пошук у навігації"
+
+msgid "Search Modal"
+msgstr "Вікно пошуку"
+
+msgid "Overlay Background"
+msgstr "Тло накладення"
+
+msgid "Content Title"
+msgstr "Заголовок вмісту"
+
+msgid "Blog Post Title"
+msgstr "Заголовок запису"
+
+msgid "Blog Post Title Hover"
+msgstr "Заголовок запису при наведенні"
+
+msgid "Entry Meta Text"
+msgstr "Текст метаданих запису"
+
+msgid "Entry Meta Links"
+msgstr "Посилання метаданих запису"
+
+msgid "Entry Meta Links Hover"
+msgstr "Посилання метаданих запису при наведенні"
+
+msgid "Forms"
+msgstr "Форми"
+
+msgid "Background Focus"
+msgstr "Тло при фокусі"
+
+msgid "Text Focus"
+msgstr "Текст при фокусі"
+
+msgid "Border"
+msgstr "Межа"
+
+msgid "Border Focus"
+msgstr "Межа при фокусі"
+
+msgid "Sidebar Widgets"
+msgstr "Віджети бічної панелі"
+
+msgid "Widget Title"
+msgstr "Заголовок віджета"
+
+msgid "Footer Widgets"
+msgstr "Віджети підвалу"
+
+msgid "Back to Top"
+msgstr "Нагору"
+
+msgid "Colors"
+msgstr "Кольори"
+
+msgid "Global Colors"
+msgstr "Глобальні кольори"
+
+msgid "Sidebar / Content"
+msgstr "Бічна колонка / Вміст"
+
+msgid "Content / Sidebar"
+msgstr "Вміст / Бічна колонка"
+
+msgid "Content (no sidebars)"
+msgstr "Вміст (без бічних колонок)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Бічна колонка / Вміст / Бічна колонка"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Бічна колонка / Бічна колонка / Вміст"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Вміст / Бічна колонка / Бічна колонка"
+
+msgid "Container"
+msgstr "Контейнер"
+
+msgid "Sidebars"
+msgstr "Бічні колонки"
+
+msgid "Blog"
+msgstr "Блог"
+
+msgid "Full"
+msgstr "На всю ширину"
+
+msgid "Contained"
+msgstr "Обмежена"
+
+msgid "Container Width"
+msgstr "Ширина контейнера"
+
+msgid "Content Layout"
+msgstr "Макет вмісту"
+
+msgid "Separate Containers"
+msgstr "Окремі контейнери"
+
+msgid "One Container"
+msgstr "Один контейнер"
+
+msgid "Container Alignment"
+msgstr "Вирівнювання контейнера"
+
+msgid "Boxes"
+msgstr "Блоки"
+
+msgid "Top Bar Width"
+msgstr "Ширина верхньої панелі"
+
+msgid "Top Bar Inner Width"
+msgstr "Внутрішня ширина верхньої панелі"
+
+msgid "Top Bar Alignment"
+msgstr "Вирівнювання верхньої панелі"
+
+msgid "Header Presets"
+msgstr "Шаблони шапки"
+
+msgid "Current"
+msgstr "Поточний"
+
+msgid "Classic"
+msgstr "Класичний"
+
+msgid "Navigation Before"
+msgstr "Навігація перед"
+
+msgid "Navigation After"
+msgstr "Навігація після"
+
+msgid "Navigation Before - Centered"
+msgstr "Навігація перед — по центру"
+
+msgid "Navigation After - Centered"
+msgstr "Навігація після — по центру"
+
+msgid "Navigation Left"
+msgstr "Навігація ліворуч"
+
+msgid "Header Width"
+msgstr "Ширина шапки"
+
+msgid "Inner Header Width"
+msgstr "Внутрішня ширина шапки"
+
+msgid "Header Alignment"
+msgstr "Вирівнювання шапки"
+
+msgid "Navigation Width"
+msgstr "Ширина навігації"
+
+msgid "Inner Navigation Width"
+msgstr "Внутрішня ширина навігації"
+
+msgid "Navigation Alignment"
+msgstr "Вирівнювання навігації"
+
+msgid "Navigation Location"
+msgstr "Розташування навігації"
+
+msgid "Below Header"
+msgstr "Під шапкою"
+
+msgid "Above Header"
+msgstr "Над шапкою"
+
+msgid "Float Right"
+msgstr "Праворуч у рядку"
+
+msgid "Float Left"
+msgstr "Ліворуч у рядку"
+
+msgid "No Navigation"
+msgstr "Без навігації"
+
+msgid "Navigation Drop Point"
+msgstr "Точка переходу навігації"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"Ширина, за якої навігація перестає розташовуватися в рядку та переходить під"
+" логотип."
+
+msgid "Navigation Dropdown"
+msgstr "Випадне меню навігації"
+
+msgid "Hover"
+msgstr "При наведенні"
+
+msgid "Click - Menu Item"
+msgstr "Клацання — пункт меню"
+
+msgid "Click - Arrow"
+msgstr "Клацання — стрілка"
+
+msgid "Dropdown Direction"
+msgstr "Напрямок випадного меню"
+
+msgid "Enable"
+msgstr "Увімкнути"
+
+msgid "Disable"
+msgstr "Вимкнути"
+
+msgid "Enable navigation search modal"
+msgstr "Увімкнути модальне вікно пошуку в навігації"
+
+msgid "Sidebar Layout"
+msgstr "Макет бічної колонки"
+
+msgid "Blog Sidebar Layout"
+msgstr "Макет бічної колонки блогу"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Макет бічної колонки допису"
+
+msgid "Footer Width"
+msgstr "Ширина підвалу"
+
+msgid "Inner Footer Width"
+msgstr "Внутрішня ширина підвалу"
+
+msgid "Footer Bar Alignment"
+msgstr "Вирівнювання панелі підвалу"
+
+msgid "Back to Top Button"
+msgstr "Кнопка «Нагору»"
+
+msgid "Content Type"
+msgstr "Тип вмісту"
+
+msgid "Full Content"
+msgstr "Повний вміст"
+
+msgid "Excerpt"
+msgstr "Уривок"
 
 msgctxt "post author"
 msgid "By"
@@ -455,8 +776,11 @@ msgstr "Докладніше"
 msgid "Search results for: %s"
 msgstr "Результати пошуку: %s"
 
-msgid "Sidebar"
-msgstr "Бічна колонка"
+msgid "Left Sidebar"
+msgstr "Ліва бічна колонка"
+
+msgid "Right Sidebar"
+msgstr "Права бічна колонка"
 
 msgid "Nothing found"
 msgstr "Нічого не знайдено"
@@ -477,11 +801,11 @@ msgstr "Читати далі<span class=\"screen-reader-text\"> &#8220;%s&#8221
 msgid "Footer menu"
 msgstr "Меню підвалу"
 
-msgid "Search"
-msgstr "Пошук"
-
 msgid "Primary menu"
 msgstr "Головне меню"
 
 msgid "Menu"
 msgstr "Меню"
+
+msgid "Search"
+msgstr "Пошук"

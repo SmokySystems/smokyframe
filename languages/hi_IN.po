@@ -41,137 +41,35 @@ msgstr "कोमल कोने"
 msgid "Underlined links"
 msgstr "रेखांकित लिंक"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "लोगो की चौड़ाई (px, 0 = स्वचालित)"
+msgid "Hide site title"
+msgstr "साइट शीर्षक छिपाएँ"
 
-msgid "Show the site title next to the logo"
-msgstr "लोगो के बगल में साइट का शीर्षक दिखाएँ"
+msgid "Hide site tagline"
+msgstr "साइट टैगलाइन छिपाएँ"
 
-msgid "Show the tagline under the site title"
-msgstr "साइट के शीर्षक के नीचे टैगलाइन दिखाएँ"
+msgid "Retina Logo"
+msgstr "रेटिना लोगो"
+
+msgid "Logo Width"
+msgstr "लोगो की चौड़ाई"
+
+msgid "Place logo next to title"
+msgstr "लोगो को शीर्षक के बगल में रखें"
 
 msgid "Typography"
 msgstr "टाइपोग्राफ़ी"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "फ़ॉन्ट का आकार पिक्सेल में। थीम का आकार रखने के लिए 0 रहने दें।"
+msgid "Font Manager"
+msgstr "फ़ॉन्ट मैनेजर"
 
-msgid "Text"
-msgstr "पाठ"
+msgid "Choose Font"
+msgstr "फ़ॉन्ट चुनें"
 
-msgid "Heading %d"
-msgstr "शीर्षक %d"
+msgid "Typography Manager"
+msgstr "टाइपोग्राफ़ी मैनेजर"
 
-msgid "Heading %d on mobile"
-msgstr "मोबाइल पर शीर्षक %d"
-
-msgid "Menu weight"
-msgstr "मेनू फ़ॉन्ट की मोटाई"
-
-msgid "Theme default"
-msgstr "थीम की डिफ़ॉल्ट"
-
-msgid "Normal"
-msgstr "सामान्य"
-
-msgid "Medium"
-msgstr "मध्यम"
-
-msgid "Semi-bold"
-msgstr "अर्ध-बोल्ड"
-
-msgid "Bold"
-msgstr "बोल्ड"
-
-msgid "Layout"
-msgstr "लेआउट"
-
-msgid "Site layout"
-msgstr "साइट लेआउट"
-
-msgid "Wide (full-width header and footer)"
-msgstr "चौड़ा (हेडर और फ़ुटर पूरी चौड़ाई में)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "फ़्रेम वाला (पूरी साइट बीच में एक बॉक्स में)"
-
-msgid "Full width (no side margins)"
-msgstr "पूरी चौड़ाई (किनारों पर हाशिया नहीं)"
-
-msgid "Container width (px)"
-msgstr "कंटेनर की चौड़ाई (px)"
-
-msgid "Sidebar width (px)"
-msgstr "साइडबार की चौड़ाई (px)"
-
-msgid "Content and right sidebar"
-msgstr "सामग्री और दाईं ओर साइडबार"
-
-msgid "Left sidebar and content"
-msgstr "बाईं ओर साइडबार और सामग्री"
-
-msgid "Content only"
-msgstr "केवल सामग्री"
-
-msgid "Blog, archives and search"
-msgstr "ब्लॉग, संग्रह और खोज"
-
-msgid "Single posts"
-msgstr "एकल पोस्ट"
-
-msgid "Pages"
-msgstr "पृष्ठ"
-
-msgid "Header"
-msgstr "हेडर"
-
-msgid "Header layout"
-msgstr "हेडर लेआउट"
-
-msgid "Logo left, menu right"
-msgstr "लोगो बाएँ, मेनू दाएँ"
-
-msgid "Logo centered, menu below"
-msgstr "लोगो बीच में, मेनू नीचे"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "बाईं ओर वर्टिकल हेडर (चौड़ी स्क्रीन पर)"
-
-msgid "Vertical header width (px)"
-msgstr "वर्टिकल हेडर की चौड़ाई (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "स्क्रोल करते समय हेडर दिखता रहे (स्टिकी हेडर)"
-
-msgid "Space above the header content (px)"
-msgstr "हेडर की सामग्री के ऊपर जगह (px)"
-
-msgid "Space below the header content (px)"
-msgstr "हेडर की सामग्री के नीचे जगह (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "हेडर की सामग्री के बाईं ओर जगह (px, 0 = स्वचालित)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "हेडर की सामग्री के दाईं ओर जगह (px, 0 = स्वचालित)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "हर मेनू लिंक के बाईं और दाईं ओर जगह (px, 0 = स्वचालित)"
-
-msgid "Show a search icon in the header"
-msgstr "हेडर में खोज आइकन दिखाएँ"
-
-msgid "Show the social links in the header"
-msgstr "हेडर में सोशल लिंक दिखाएँ"
-
-msgid "Header button text (empty = no button)"
-msgstr "हेडर बटन का पाठ (खाली = कोई बटन नहीं)"
-
-msgid "Header button link"
-msgstr "हेडर बटन का लिंक"
-
-msgid "Open the header button in a new tab"
-msgstr "हेडर बटन को नए टैब में खोलें"
+msgid "Configure"
+msgstr "कॉन्फ़िगर करें"
 
 msgid "Customizer layout (fastest)"
 msgstr "कस्टमाइज़र लेआउट (सबसे तेज़)"
@@ -185,68 +83,14 @@ msgstr "हेडर बनाने का तरीका"
 msgid "Build the footer with"
 msgstr "फ़ुटर बनाने का तरीका"
 
-msgid "Blog"
-msgstr "ब्लॉग"
-
-msgid "Columns in post lists"
-msgstr "पोस्ट सूचियों में कॉलम"
-
-msgid "1 column"
-msgstr "1 कॉलम"
-
-msgid "2 columns"
-msgstr "2 कॉलम"
-
-msgid "3 columns"
-msgstr "3 कॉलम"
-
-msgid "Excerpt length (words)"
-msgstr "अंश की लंबाई (शब्द)"
-
-msgid "Show the date"
-msgstr "तारीख दिखाएँ"
-
-msgid "Show the author"
-msgstr "लेखक दिखाएँ"
-
-msgid "Show the categories"
-msgstr "श्रेणियाँ दिखाएँ"
-
-msgid "Show an author box under single posts"
-msgstr "एकल पोस्ट के नीचे लेखक बॉक्स दिखाएँ"
-
-msgid "Show previous and next post links"
-msgstr "पिछली और अगली पोस्ट के लिंक दिखाएँ"
-
-msgid "Footer"
-msgstr "फ़ुटर"
-
-msgid "Footer widget columns"
-msgstr "फ़ुटर विजेट कॉलम"
-
-msgid "No widget columns"
-msgstr "कोई विजेट कॉलम नहीं"
-
 msgid "Show the social links in the footer"
 msgstr "फ़ुटर में सोशल लिंक दिखाएँ"
-
-msgid "Show a back-to-top button"
-msgstr "ऊपर जाने का बटन दिखाएँ"
-
-msgid "Back-to-top button position"
-msgstr "ऊपर जाने वाले बटन की स्थिति"
-
-msgid "Bottom right"
-msgstr "नीचे दाईं ओर"
-
-msgid "Bottom left"
-msgstr "नीचे बाईं ओर"
 
 msgid "Copyright text"
 msgstr "कॉपीराइट पाठ"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "प्लेसहोल्डर के रूप में {year} और {site_title} का उपयोग करें।"
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "प्लेसहोल्डर के रूप में %1$s, %2$s और %3$s का उपयोग करें।"
 
 msgid "Social links"
 msgstr "सोशल लिंक"
@@ -291,59 +135,35 @@ msgstr "पाठ का रंग"
 msgid "Background image"
 msgstr "पृष्ठभूमि चित्र"
 
-msgid "Background"
-msgstr "पृष्ठभूमि"
+msgid "General"
+msgstr "सामान्य"
 
-msgid "Alternative background"
-msgstr "वैकल्पिक पृष्ठभूमि"
+msgid "Container Width (px)"
+msgstr "कंटेनर की चौड़ाई (px)"
 
-msgid "Muted text"
-msgstr "धीमा पाठ"
+msgid "Underline Links"
+msgstr "लिंक को रेखांकित करें"
 
-msgid "Links and buttons"
-msgstr "लिंक और बटन"
+msgid "Always"
+msgstr "हमेशा"
 
-msgid "Links and buttons on hover"
-msgstr "होवर करने पर लिंक और बटन"
+msgid "On hover"
+msgstr "होवर पर"
 
-msgid "Borders"
-msgstr "किनारे"
+msgid "Not on hover"
+msgstr "होवर पर नहीं"
 
-msgid "Underline links in text"
-msgstr "पाठ में लिंक को रेखांकित करें"
+msgid "Never"
+msgstr "कभी नहीं"
 
-msgid "Header background"
-msgstr "हेडर की पृष्ठभूमि"
+msgid "Add underlines to your links in your main content areas."
+msgstr "मुख्य सामग्री क्षेत्रों में लिंक को रेखांकित करता है।"
 
-msgid "Header text and site title"
-msgstr "हेडर का पाठ और साइट का शीर्षक"
+msgid "Cache dynamic CSS"
+msgstr "डायनामिक CSS कैश करें"
 
-msgid "Menu links"
-msgstr "मेनू लिंक"
-
-msgid "Menu links on hover"
-msgstr "होवर करने पर मेनू लिंक"
-
-msgid "Menu link of the current page"
-msgstr "वर्तमान पृष्ठ का मेनू लिंक"
-
-msgid "Submenu background"
-msgstr "सबमेनू की पृष्ठभूमि"
-
-msgid "Button background"
-msgstr "बटन की पृष्ठभूमि"
-
-msgid "Button text"
-msgstr "बटन का पाठ"
-
-msgid "Button background on hover"
-msgstr "होवर करने पर बटन की पृष्ठभूमि"
-
-msgid "Button text on hover"
-msgstr "होवर करने पर बटन का पाठ"
-
-msgid "Empty uses the colors above."
-msgstr "खाली होने पर ऊपर के रंग उपयोग होते हैं।"
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "प्रदर्शन बेहतर करने के लिए आपके विकल्पों से बनी CSS को कैश करता है।"
 
 msgid "Email"
 msgstr "ईमेल"
@@ -363,23 +183,521 @@ msgstr "SmokyFrame सेटिंग्स"
 msgid "Default"
 msgstr "डिफ़ॉल्ट"
 
+msgid "Layout"
+msgstr "लेआउट"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "शीर्षक छिपाएँ (स्क्रीन रीडर फिर भी इसे पढ़ते हैं)"
 
 msgid "Transparent header over the content"
 msgstr "सामग्री के ऊपर पारदर्शी हेडर"
 
-msgid "Widgets shown next to your content."
-msgstr "आपकी सामग्री के बगल में दिखने वाले विजेट।"
+msgid "Widgets shown on the right of your content."
+msgstr "विजेट जो सामग्री के दाईं ओर दिखते हैं।"
 
-msgid "Footer column %d"
-msgstr "फ़ुटर कॉलम %d"
+msgid "Widgets shown on the left of your content."
+msgstr "विजेट जो सामग्री के बाईं ओर दिखते हैं।"
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "फ़ुटर में दिखाया जाता है। कॉलमों की संख्या कस्टमाइज़र में तय होती है।"
+msgid "Top Bar"
+msgstr "टॉप बार"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "विजेट जो हेडर के ऊपर एक बार में दिखते हैं।"
+
+msgid "Header"
+msgstr "हेडर"
+
+msgid "Widgets shown in the header."
+msgstr "विजेट जो हेडर में दिखते हैं।"
+
+msgid "Footer Bar"
+msgstr "फ़ुटर बार"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "विजेट जो फ़ुटर के सबसे नीचे वाले बार में दिखते हैं।"
+
+msgid "Footer Widget %d"
+msgstr "फ़ुटर विजेट %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"फ़ुटर में दिखता है। विजेट क्षेत्रों की संख्या कस्टमाइज़र में तय होती है।"
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "आधार"
+
+msgid "Primary Navigation"
+msgstr "प्राथमिक नेविगेशन"
+
+msgid "Content"
+msgstr "सामग्री"
+
+msgid "Widgets"
+msgstr "विजेट"
+
+msgid "Footer"
+msgstr "फ़ुटर"
+
+msgid "Other"
+msgstr "अन्य"
+
+msgid "Body"
+msgstr "बॉडी"
+
+msgid "Site Title"
+msgstr "साइट शीर्षक"
+
+msgid "Site Description"
+msgstr "साइट विवरण"
+
+msgid "Primary Menu Items"
+msgstr "मुख्य मेन्यू आइटम"
+
+msgid "Primary Sub-Menu Items"
+msgstr "मुख्य मेन्यू उप-आइटम"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "मुख्य मोबाइल मेन्यू बटन"
+
+msgid "Buttons"
+msgstr "बटन"
+
+msgid "All Headings"
+msgstr "सभी शीर्षक"
+
+msgid "Heading 1 (H1)"
+msgstr "शीर्षक 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "एकल सामग्री शीर्षक (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "शीर्षक 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "संग्रह सामग्री शीर्षक (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "शीर्षक 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "शीर्षक 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "शीर्षक 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "शीर्षक 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "विजेट शीर्षक"
+
+msgid "Custom"
+msgstr "कस्टम"
+
+msgid "Reset"
+msgstr "रीसेट करें"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Slug"
+msgstr "स्लग"
+
+msgid "Add Color"
+msgstr "रंग जोड़ें"
+
+msgid "Remove"
+msgstr "हटाएँ"
+
+msgid "Desktop"
+msgstr "डेस्कटॉप"
+
+msgid "Tablet"
+msgstr "टैबलेट"
+
+msgid "Mobile"
+msgstr "मोबाइल"
+
+msgid "Add Font"
+msgstr "फ़ॉन्ट जोड़ें"
+
+msgid "Add Typography"
+msgstr "टाइपोग्राफ़ी जोड़ें"
+
+msgid "Search fonts…"
+msgstr "फ़ॉन्ट खोजें…"
+
+msgid "Search elements…"
+msgstr "तत्व खोजें…"
+
+msgid "System fonts"
+msgstr "सिस्टम फ़ॉन्ट"
+
+msgid "Font Library"
+msgstr "फ़ॉन्ट लाइब्रेरी"
+
+msgid "Font family name"
+msgstr "फ़ॉन्ट परिवार का नाम"
+
+msgid "Delete Font Family"
+msgstr "फ़ॉन्ट परिवार हटाएँ"
+
+msgid "Delete Typography Element"
+msgstr "टाइपोग्राफ़ी तत्व हटाएँ"
+
+msgid "Enter custom CSS selector."
+msgstr "कस्टम CSS सेलेक्टर दर्ज करें।"
+
+msgid "Font Family"
+msgstr "फ़ॉन्ट परिवार"
+
+msgid "Font Weight"
+msgstr "फ़ॉन्ट वज़न"
+
+msgid "Text Transform"
+msgstr "टेक्स्ट ट्रांसफ़ॉर्म"
+
+msgid "Text Decoration"
+msgstr "टेक्स्ट सजावट"
+
+msgid "Font Style"
+msgstr "फ़ॉन्ट शैली"
+
+msgid "Font size"
+msgstr "फ़ॉन्ट आकार"
+
+msgid "Line Height"
+msgstr "पंक्ति ऊँचाई"
+
+msgid "Letter Spacing"
+msgstr "अक्षर अंतराल"
+
+msgid "Bottom Margin"
+msgstr "निचला मार्जिन"
+
+msgid "Paragraph Bottom Margin"
+msgstr "अनुच्छेद का निचला मार्जिन"
+
+msgid "Normal"
+msgstr "सामान्य"
+
+msgid "Bold"
+msgstr "बोल्ड"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "Uppercase"
+msgstr "बड़े अक्षर"
+
+msgid "Lowercase"
+msgstr "छोटे अक्षर"
+
+msgid "Capitalize"
+msgstr "हर शब्द का पहला अक्षर बड़ा"
+
+msgid "Underline"
+msgstr "रेखांकित"
+
+msgid "Italic"
+msgstr "इटैलिक"
+
+msgid "Oblique"
+msgstr "तिरछा"
+
+msgid "Inherit"
+msgstr "विरासत में लें"
+
+msgid "Select Units"
+msgstr "इकाइयाँ चुनें"
+
+msgid "Open Typography Settings"
+msgstr "टाइपोग्राफ़ी सेटिंग खोलें"
+
+msgid "Open Font Family Settings"
+msgstr "फ़ॉन्ट परिवार सेटिंग खोलें"
+
+msgid "No results found."
+msgstr "कोई परिणाम नहीं मिला।"
+
+msgid "Background"
+msgstr "पृष्ठभूमि"
+
+msgid "Text"
+msgstr "पाठ"
+
+msgid "Link"
+msgstr "लिंक"
+
+msgid "Link Hover"
+msgstr "होवर पर लिंक"
+
+msgid "Link Visited"
+msgstr "देखा गया लिंक"
+
+msgid "Tagline"
+msgstr "टैगलाइन"
+
+msgid "Background Hover"
+msgstr "होवर पर पृष्ठभूमि"
+
+msgid "Text Hover"
+msgstr "होवर पर टेक्स्ट"
+
+msgid "Background Current"
+msgstr "वर्तमान पृष्ठभूमि"
+
+msgid "Text Current"
+msgstr "वर्तमान टेक्स्ट"
+
+msgid "Primary Sub-Navigation"
+msgstr "मुख्य नेविगेशन का सब-मेन्यू"
+
+msgid "Navigation Search"
+msgstr "नेविगेशन खोज"
+
+msgid "Search Modal"
+msgstr "खोज विंडो"
+
+msgid "Overlay Background"
+msgstr "ओवरले पृष्ठभूमि"
+
+msgid "Content Title"
+msgstr "सामग्री शीर्षक"
+
+msgid "Blog Post Title"
+msgstr "पोस्ट शीर्षक"
+
+msgid "Blog Post Title Hover"
+msgstr "होवर पर पोस्ट शीर्षक"
+
+msgid "Entry Meta Text"
+msgstr "पोस्ट मेटा टेक्स्ट"
+
+msgid "Entry Meta Links"
+msgstr "पोस्ट मेटा लिंक"
+
+msgid "Entry Meta Links Hover"
+msgstr "होवर पर पोस्ट मेटा लिंक"
+
+msgid "Forms"
+msgstr "फ़ॉर्म"
+
+msgid "Background Focus"
+msgstr "फ़ोकस पर पृष्ठभूमि"
+
+msgid "Text Focus"
+msgstr "फ़ोकस पर टेक्स्ट"
+
+msgid "Border"
+msgstr "बॉर्डर"
+
+msgid "Border Focus"
+msgstr "फ़ोकस पर बॉर्डर"
+
+msgid "Sidebar Widgets"
+msgstr "साइडबार विजेट"
+
+msgid "Widget Title"
+msgstr "विजेट शीर्षक"
+
+msgid "Footer Widgets"
+msgstr "फ़ुटर विजेट"
+
+msgid "Back to Top"
+msgstr "ऊपर जाएँ"
+
+msgid "Colors"
+msgstr "रंग"
+
+msgid "Global Colors"
+msgstr "वैश्विक रंग"
+
+msgid "Sidebar / Content"
+msgstr "साइडबार / सामग्री"
+
+msgid "Content / Sidebar"
+msgstr "सामग्री / साइडबार"
+
+msgid "Content (no sidebars)"
+msgstr "सामग्री (साइडबार नहीं)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "साइडबार / सामग्री / साइडबार"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "साइडबार / साइडबार / सामग्री"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "सामग्री / साइडबार / साइडबार"
+
+msgid "Container"
+msgstr "कंटेनर"
+
+msgid "Sidebars"
+msgstr "साइडबार"
+
+msgid "Blog"
+msgstr "ब्लॉग"
+
+msgid "Full"
+msgstr "पूर्ण"
+
+msgid "Contained"
+msgstr "सीमित"
+
+msgid "Container Width"
+msgstr "कंटेनर की चौड़ाई"
+
+msgid "Content Layout"
+msgstr "सामग्री लेआउट"
+
+msgid "Separate Containers"
+msgstr "अलग-अलग कंटेनर"
+
+msgid "One Container"
+msgstr "एक कंटेनर"
+
+msgid "Container Alignment"
+msgstr "कंटेनर संरेखण"
+
+msgid "Boxes"
+msgstr "बॉक्स"
+
+msgid "Top Bar Width"
+msgstr "टॉप बार की चौड़ाई"
+
+msgid "Top Bar Inner Width"
+msgstr "टॉप बार की आंतरिक चौड़ाई"
+
+msgid "Top Bar Alignment"
+msgstr "टॉप बार संरेखण"
+
+msgid "Header Presets"
+msgstr "हेडर प्रीसेट"
+
+msgid "Current"
+msgstr "वर्तमान"
+
+msgid "Classic"
+msgstr "क्लासिक"
+
+msgid "Navigation Before"
+msgstr "नेविगेशन पहले"
+
+msgid "Navigation After"
+msgstr "नेविगेशन बाद में"
+
+msgid "Navigation Before - Centered"
+msgstr "नेविगेशन पहले - केंद्रित"
+
+msgid "Navigation After - Centered"
+msgstr "नेविगेशन बाद में - केंद्रित"
+
+msgid "Navigation Left"
+msgstr "नेविगेशन बाईं ओर"
+
+msgid "Header Width"
+msgstr "हेडर की चौड़ाई"
+
+msgid "Inner Header Width"
+msgstr "हेडर की आंतरिक चौड़ाई"
+
+msgid "Header Alignment"
+msgstr "हेडर संरेखण"
+
+msgid "Navigation Width"
+msgstr "नेविगेशन की चौड़ाई"
+
+msgid "Inner Navigation Width"
+msgstr "नेविगेशन की आंतरिक चौड़ाई"
+
+msgid "Navigation Alignment"
+msgstr "नेविगेशन संरेखण"
+
+msgid "Navigation Location"
+msgstr "नेविगेशन का स्थान"
+
+msgid "Below Header"
+msgstr "हेडर के नीचे"
+
+msgid "Above Header"
+msgstr "हेडर के ऊपर"
+
+msgid "Float Right"
+msgstr "दाईं ओर तैरता"
+
+msgid "Float Left"
+msgstr "बाईं ओर तैरता"
+
+msgid "No Navigation"
+msgstr "कोई नेविगेशन नहीं"
+
+msgid "Navigation Drop Point"
+msgstr "नेविगेशन ड्रॉप पॉइंट"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "वह चौड़ाई जिस पर नेविगेशन तैरना बंद करके आपके लोगो के नीचे आ जाता है।"
+
+msgid "Navigation Dropdown"
+msgstr "नेविगेशन ड्रॉपडाउन"
+
+msgid "Hover"
+msgstr "होवर"
+
+msgid "Click - Menu Item"
+msgstr "क्लिक - मेनू आइटम"
+
+msgid "Click - Arrow"
+msgstr "क्लिक - तीर"
+
+msgid "Dropdown Direction"
+msgstr "ड्रॉपडाउन की दिशा"
+
+msgid "Enable"
+msgstr "सक्षम करें"
+
+msgid "Disable"
+msgstr "अक्षम करें"
+
+msgid "Enable navigation search modal"
+msgstr "नेविगेशन खोज मोडल सक्षम करें"
+
+msgid "Sidebar Layout"
+msgstr "साइडबार लेआउट"
+
+msgid "Blog Sidebar Layout"
+msgstr "ब्लॉग साइडबार लेआउट"
+
+msgid "Single Post Sidebar Layout"
+msgstr "एकल पोस्ट साइडबार लेआउट"
+
+msgid "Footer Width"
+msgstr "फ़ुटर की चौड़ाई"
+
+msgid "Inner Footer Width"
+msgstr "फ़ुटर की आंतरिक चौड़ाई"
+
+msgid "Footer Bar Alignment"
+msgstr "फ़ुटर बार संरेखण"
+
+msgid "Back to Top Button"
+msgstr "ऊपर जाएँ बटन"
+
+msgid "Content Type"
+msgstr "सामग्री प्रकार"
+
+msgid "Full Content"
+msgstr "पूरी सामग्री"
+
+msgid "Excerpt"
+msgstr "अंश"
 
 msgctxt "post author"
 msgid "By"
@@ -452,8 +770,11 @@ msgstr "और जानें"
 msgid "Search results for: %s"
 msgstr "इसके लिए खोज परिणाम: %s"
 
-msgid "Sidebar"
-msgstr "साइडबार"
+msgid "Left Sidebar"
+msgstr "बायाँ साइडबार"
+
+msgid "Right Sidebar"
+msgstr "दायाँ साइडबार"
 
 msgid "Nothing found"
 msgstr "कुछ नहीं मिला"
@@ -475,11 +796,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "फ़ुटर मेनू"
 
-msgid "Search"
-msgstr "खोज"
-
 msgid "Primary menu"
 msgstr "मुख्य मेनू"
 
 msgid "Menu"
 msgstr "मेनू"
+
+msgid "Search"
+msgstr "खोज"

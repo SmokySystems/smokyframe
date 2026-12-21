@@ -84,7 +84,7 @@ class SmokyFrame_Setup {
 	}
 
 	/**
-	 * Registers the sidebar and the five footer widget areas.
+	 * Registers the sidebars, top bar, header, footer bar and the five footer widget areas.
 	 */
 	public function register_sidebars() {
 		$args = array(
@@ -94,26 +94,27 @@ class SmokyFrame_Setup {
 			'after_title'   => '</h2>',
 		);
 
-		register_sidebar(
-			array_merge(
-				$args,
-				array(
-					'name'        => esc_html__( 'Sidebar', 'smokyframe' ),
-					'id'          => 'sidebar-1',
-					'description' => esc_html__( 'Widgets shown next to your content.', 'smokyframe' ),
-				)
-			)
+		$areas = array(
+			'sidebar-1'  => array( esc_html__( 'Right Sidebar', 'smokyframe' ), esc_html__( 'Widgets shown on the right of your content.', 'smokyframe' ) ),
+			'sidebar-2'  => array( esc_html__( 'Left Sidebar', 'smokyframe' ), esc_html__( 'Widgets shown on the left of your content.', 'smokyframe' ) ),
+			'top-bar'    => array( esc_html__( 'Top Bar', 'smokyframe' ), esc_html__( 'Widgets shown in a bar above the header.', 'smokyframe' ) ),
+			'header'     => array( esc_html__( 'Header', 'smokyframe' ), esc_html__( 'Widgets shown in the header.', 'smokyframe' ) ),
+			'footer-bar' => array( esc_html__( 'Footer Bar', 'smokyframe' ), esc_html__( 'Widgets shown in the bar at the very bottom of the footer.', 'smokyframe' ) ),
 		);
 
 		for ( $i = 1; $i <= 5; $i++ ) {
+			/* translators: %d: footer widget area number. */
+			$areas[ 'footer-' . $i ] = array( sprintf( esc_html__( 'Footer Widget %d', 'smokyframe' ), $i ), esc_html__( 'Shown in the footer. The number of widget areas is set in the Customizer.', 'smokyframe' ) );
+		}
+
+		foreach ( $areas as $id => $area ) {
 			register_sidebar(
 				array_merge(
 					$args,
 					array(
-						/* translators: %d: footer column number. */
-						'name'        => sprintf( esc_html__( 'Footer column %d', 'smokyframe' ), $i ),
-						'id'          => 'footer-' . $i,
-						'description' => esc_html__( 'Shown in the footer. The number of columns is set in the Customizer.', 'smokyframe' ),
+						'name'        => $area[0],
+						'id'          => $id,
+						'description' => $area[1],
 					)
 				)
 			);

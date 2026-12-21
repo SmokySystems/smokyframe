@@ -7,3 +7,14 @@
 	height: auto;
 	max-width: 100%;
 }
+
+/* Spacing steps used by content made with earlier versions. */
+:root {
+	--wp--preset--spacing--20: 0.5rem;
+	--wp--preset--spacing--30: 1rem;
+	--wp--preset--spacing--40: 1.5rem;
+	--wp--preset--spacing--50: 2rem;
+	--wp--preset--spacing--60: clamp(2rem, 4vw, 3rem);
+	--wp--preset--spacing--70: clamp(3rem, 6vw, 5rem);
+	--wp--preset--spacing--80: clamp(4rem, 8vw, 7rem);
+}

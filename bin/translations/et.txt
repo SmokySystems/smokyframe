@@ -8,75 +8,23 @@ b58273|Liigu sisu juurde
 6d1ca8|Raamiga
 787905|Pehmed nurgad
 b82bd6|Allajoonitud lingid
-280022|Logo laius (px, 0 = automaatne)
-53b919|Näita saidi pealkirja logo kõrval
-c22227|Näita alapealkirja saidi pealkirja all
+4b836b|Peida saidi pealkiri
+425f98|Peida saidi alapealkiri
+d3973e|Retina logo
+c52975|Logo laius
+43d7d6|Pane logo pealkirja kõrvale
 603850|Tüpograafia
-ab2c0c|Fondi suurused pikslites. Jätke 0, et säilitada teema suurus.
-9dffbf|Tekst
-ac67fc|Pealkiri %d
-89082e|Pealkiri %d mobiilis
-40e8d8|Menüü fondi paksus
-618ace|Teema vaikeväärtus
-960b44|Tavaline
-87f8a6|Keskmine
-ae4cf6|Poolpaks
-114c30|Paks
-ebd9be|Paigutus
-266d22|Saidi paigutus
-899930|Lai (päis ja jalus täislaiuses)
-a016fc|Raamiga (kogu sait tsentreeritud kastis)
-bf3201|Täislaius (ilma külgmiste veeristeta)
-984cc2|Konteineri laius (px)
-bf8ab4|Külgriba laius (px)
-c2e6cf|Sisu ja parempoolne külgriba
-2ae9d7|Vasakpoolne külgriba ja sisu
-5b89bf|Ainult sisu
-37af42|Ajaveeb, arhiivid ja otsing
-c29dd5|Üksikud postitused
-453ace|Lehed
-bf50d5|Päis
-95d057|Päise paigutus
-b05ecf|Logo vasakul, menüü paremal
-f5fd86|Logo keskel, menüü all
-81c33d|Vertikaalne päis vasakul (laiad ekraanid)
-ef6936|Vertikaalse päise laius (px)
-0e0cf6|Hoia päis kerimisel nähtav (kinnitatud päis)
-1b98ea|Vahe päise sisu kohal (px)
-85bccf|Vahe päise sisu all (px)
-cc580f|Vahe päise sisust vasakul (px, 0 = automaatne)
-ee3bd7|Vahe päise sisust paremal (px, 0 = automaatne)
-6a4b49|Vahe iga menüülingi vasakul ja paremal (px, 0 = automaatne)
-30459d|Näita päises otsinguikooni
-cd8398|Näita päises sotsiaalmeedia linke
-e78674|Päise nupu tekst (tühi = nuppu pole)
-b52965|Päise nupu link
-6a6868|Ava päise nupp uues vahekaardis
+b72a79|Fondihaldur
+d4067f|Vali font
+f6a802|Tüpograafiahaldur
+f1206f|Seadista
 25365d|Kohandaja paigutus (kiireim)
 345238|Plokimalli osa (muuda plokkidega)
 724d29|Päise koostamise viis
 cf6dbc|Jaluse koostamise viis
-be8df1|Ajaveeb
-98bfb2|Veerud postituste loendites
-9d2923|1 veerg
-fc3e36|2 veergu
-7f6ed1|3 veergu
-f7be75|Katkendi pikkus (sõnu)
-92d824|Näita kuupäeva
-a352d8|Näita autorit
-8e5679|Näita kategooriaid
-18e47b|Näita autorikasti üksikute postituste all
-475d58|Näita linke eelmisele ja järgmisele postitusele
-ded40f|Jalus
-08bd36|Jaluse vidinaveerud
-2a8997|Vidinaveerge pole
 08c1b3|Näita jaluses sotsiaalmeedia linke
-7f9a2f|Näita nuppu „Tagasi üles“
-936ca8|Nupu „Tagasi üles“ asukoht
-5968e3|All paremal
-b67554|All vasakul
 705215|Autoriõiguse tekst
-c2b5d5|Kasutage kohatäidetena {year} ja {site_title}.
+e9e94f|Kasutage kohatäidetena %1$s, %2$s ja %3$s.
 07c279|Sotsiaalmeedia lingid
 f3c0f1|Täitke profiilid, mida kasutate. Lülitage need sisse jaotistes Päis ja Jalus.
 a3b8bc|Lehe tiitliriba
@@ -90,33 +38,192 @@ bf6bee|Teksti joondus
 368d9a|Taustavärv
 5f111a|Tekstivärv
 69ee1a|Taustapilt
-a9ded1|Taust
-9aa482|Alternatiivne taust
-19dc8d|Tuhm tekst
-02acbf|Lingid ja nupud
-2b32ef|Lingid ja nupud kursori all
-e31350|Ääred
-846cfb|Joonista tekstis lingid alla
-607010|Päise taust
-c47d98|Päise tekst ja saidi pealkiri
-f16e55|Menüülingid
-88ff8e|Menüülingid kursori all
-62f8b3|Praeguse lehe menüülink
-c33d77|Alammenüü taust
-626ded|Nupu taust
-111082|Nupu tekst
-5a14be|Nupu taust kursori all
-00cf17|Tühja välja korral kasutatakse ülaltoodud värve.
+0db377|Üldine
+84a5b6|Joonda lingid alla
+68eec4|Alati
+31bfb5|Hiirega kohal
+f28785|Mitte hiirega kohal
+6e7b34|Mitte kunagi
+015266|Joonib lingid põhisisu aladel alla.
+a10237|Vahemälusta dünaamiline CSS
+2f2383|Vahemäluseab sinu valikutest loodud CSS-i jõudluse parandamiseks.
 ce8ae9|E-post
 7c491b|Tagasi üles
+dd1f77|Eelmine
+10ac3d|Järgmine
 686db5|SmokyFrame’i seaded
 7a1920|Vaikimisi
+ebd9be|Paigutus
 c6574f|Peida pealkiri (ekraanilugejad loevad seda siiski)
 525a68|Läbipaistev päis sisu kohal
-135754|Vidinad, mida näidatakse teie sisu kõrval.
-3efa3f|Jaluse veerg %d
-6eb4fb|Kuvatakse jaluses. Veergude arv määratakse Kohandajas.
+42759b|Vidinad, mis kuvatakse sisu paremal.
+afddfd|Vidinad, mis kuvatakse sisu vasakul.
+81d28a|Ülariba
+4cddb8|Vidinad, mis kuvatakse päise kohal olevas ribas.
+bf50d5|Päis
+855c62|Vidinad, mis kuvatakse päises.
+c0f1ab|Jaluseriba
+3eb2a9|Vidinad, mis kuvatakse jaluse kõige alumises ribas.
+bfb1ca|Jaluse vidin %d
+5a5499|Kuvatakse jaluses. Vidinapiirkondade arv määratakse kohandajas.
 7eddfc|SmokyFrame
+095a1b|Alus
+062e23|Peamine navigeerimine
+f15c1c|Sisu
+fa0765|Vidinad
+ded40f|Jalus
+6311ae|Muu
+ac101b|Põhitekst
+1c30ff|Saidi pealkiri
+22d6a3|Saidi kirjeldus
+29fcbf|Peamenüü kirjed
+62df69|Peamenüü alamkirjed
+5f5f8e|Peamenüü mobiilinupp
+5b3ec1|Nupud
+45f2be|Kõik pealkirjad
+57ba2a|Pealkiri 1 (H1)
+cd91e3|Üksiku sisu pealkiri (H1)
+c3b08e|Pealkiri 2 (H2)
+925c43|Arhiivi sisu pealkiri (H2)
+32363b|Pealkiri 3 (H3)
+9c09b2|Pealkiri 4 (H4)
+f96e30|Pealkiri 5 (H5)
+303d98|Pealkiri 6 (H6)
+af955a|Vidinate pealkirjad
+90589c|Kohandatud
+526d68|Lähtesta
+49ee30|Nimi
+0c9085|Tunnus
+9dae6f|Lisa värv
+1063e3|Eemalda
+231040|Arvuti
+36384a|Tahvelarvuti
+87d17f|Mobiil
+ef9cc4|Lisa font
+dd4618|Lisa tüpograafia
+f7c1da|Otsi fonte…
+3504ca|Otsi elemente…
+d79181|Süsteemifondid
+ae28df|Fondiraamatukogu
+a5c441|Fondiperekonna nimi
+3714a2|Kustuta fondiperekond
+e428d8|Kustuta tüpograafiaelement
+d0e767|Sisesta kohandatud CSS-valija.
+db40a5|Fondiperekond
+618414|Fondi paksus
+ea91ab|Teksti teisendus
+766a3c|Teksti kaunistus
+3f428d|Fondi stiil
+c49430|Fondi suurus
+1ef005|Reakõrgus
+81cb1a|Tähevahe
+3d9eb5|Alumine veeris
+3ed254|Lõigu alumine veeris
+960b44|Tavaline
+114c30|Paks
+6adf97|Puudub
+621e7b|Suurtähed
+dc1ff9|Väiketähed
+97a62b|Suured algustähed
+852721|Allajoonitud
+1d8747|Kursiiv
+12a8e4|Kaldu
+c49484|Päri
+d24938|Vali ühikud
+80f7e2|Ava tüpograafia seaded
+c7bff5|Ava fondiperekonna seaded
+3f2453|Tulemusi ei leitud.
+a9ded1|Taust
+9dffbf|Tekst
+97e7c9|Link
+4197f0|Link hiirega kohal
+5a6066|Külastatud link
+122a05|Moto
+37a06f|Taust hiirega kohal
+fa8f24|Tekst hiirega kohal
+1a2a72|Praeguse taust
+fbeb35|Praeguse tekst
+74c0ed|Peamenüü alammenüü
+9ac51b|Navigeerimise otsing
+1e85f5|Otsinguaken
+76bd9b|Katte taust
+262eb3|Sisu pealkiri
+9b5b0a|Postituse pealkiri
+03d32d|Postituse pealkiri hiirega kohal
+8f75f0|Postituse metatekst
+bbb35d|Postituse metalingid
+4254a2|Postituse metalingid hiirega kohal
+645024|Vormid
+ab3990|Taust fookuses
+469c4f|Tekst fookuses
+070554|Ääris
+10d365|Ääris fookuses
+701b54|Külgriba vidinad
+a76301|Vidina pealkiri
+144ce7|Jaluse vidinad
+e58c27|Üles
+5d5088|Värvid
+fa4b16|Globaalsed värvid
+1d92fc|Külgriba / Sisu
+bd2118|Sisu / Külgriba
+512b8b|Sisu (külgribadeta)
+1f56df|Külgriba / Sisu / Külgriba
+38c465|Külgriba / Külgriba / Sisu
+ac3f43|Sisu / Külgriba / Külgriba
+0e7278|Konteiner
+62f5f4|Külgribad
+be8df1|Ajaveeb
+bbd471|Täislaius
+09b0f4|Piiratud
+ff46a9|Konteineri laius
+4cdb4e|Sisu paigutus
+50692a|Eraldi konteinerid
+5105d6|Üks konteiner
+4084a1|Konteineri joondus
+185ec3|Kastid
+b5c816|Ülariba laius
+c3ff73|Ülariba sisemine laius
+406502|Ülariba joondus
+65fd6c|Päise eelseaded
+222a26|Praegune
+d35b51|Klassikaline
+bfbfcc|Navigeerimine ees
+448839|Navigeerimine taga
+f971b0|Navigeerimine ees - keskel
+af4d3a|Navigeerimine taga - keskel
+024a44|Navigeerimine vasakul
+c9cf96|Päise laius
+9278b8|Päise sisemine laius
+c5f5ac|Päise joondus
+7d1108|Navigeerimise laius
+b8e3d4|Navigeerimise sisemine laius
+a612b5|Navigeerimise joondus
+f05305|Navigeerimise asukoht
+38f181|Päise all
+d7156a|Päise kohal
+8047de|Ujuv paremal
+a3703e|Ujuv vasakul
+25d6ff|Navigeerimist pole
+fc75e3|Navigeerimise murdepunkt
+ac61e9|Laius, mille juures navigeerimine lõpetab ujumise ja langeb logo alla.
+5ebe8f|Navigeerimise rippmenüü
+eee016|Hõljutamine
+64a39a|Klõps - menüükirje
+fbd09a|Klõps - nool
+8be8d7|Rippmenüü suund
+2faec1|Luba
+bcfacc|Keela
+3df799|Luba navigeerimise otsinguaken
+3e45aa|Külgriba paigutus
+3ce199|Ajaveebi külgriba paigutus
+9b0f2a|Üksiku postituse külgriba paigutus
+660693|Jaluse laius
+ece87c|Jaluse sisemine laius
+0efe7d|Jaluseriba joondus
+a14f20|Nupp „Üles“
+2effa5|Sisu tüüp
+6ba848|Täielik sisu
+6ca8bf|Väljavõte
 5522b7|Autor:
 8cf04a|Avaleht
 1cdb52|Navigeerimisrada
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Suur pealkiri, lühike tekst ja kaks nuppu.
 d59048|Loe lähemalt
 cfac2b|Otsingutulemused päringule: %s
-219ff7|Külgriba
-dd1f77|Eelmine
-10ac3d|Järgmine
+698471|Vasak külgriba
+e2888b|Parem külgriba
 9076cb|Midagi ei leitud
 8f409f|Teie otsingule ei vastanud miski. Proovige teisi märksõnu.
 52edbb|Siin pole veel midagi.
 193cfc|Leht
 9997e1|Jätka lugemist<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Jaluse menüü
-133484|Otsing
 b59d0d|Peamenüü
 b61541|Menüü
-d64bc0|Nupu tekst kursori all
+133484|Otsing
+250720|Konteineri laius (px)

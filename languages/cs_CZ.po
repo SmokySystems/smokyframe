@@ -42,137 +42,35 @@ msgstr "Zaoblené rohy"
 msgid "Underlined links"
 msgstr "Podtržené odkazy"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Šířka loga (px, 0 = automaticky)"
+msgid "Hide site title"
+msgstr "Skrýt název webu"
 
-msgid "Show the site title next to the logo"
-msgstr "Zobrazit název webu vedle loga"
+msgid "Hide site tagline"
+msgstr "Skrýt slogan webu"
 
-msgid "Show the tagline under the site title"
-msgstr "Zobrazit popis webu pod názvem webu"
+msgid "Retina Logo"
+msgstr "Logo pro Retina"
+
+msgid "Logo Width"
+msgstr "Šířka loga"
+
+msgid "Place logo next to title"
+msgstr "Logo vedle názvu"
 
 msgid "Typography"
 msgstr "Typografie"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Velikosti písma v pixelech. Ponechte 0 pro velikost z motivu."
+msgid "Font Manager"
+msgstr "Správce písem"
 
-msgid "Text"
-msgstr "Text"
+msgid "Choose Font"
+msgstr "Vybrat písmo"
 
-msgid "Heading %d"
-msgstr "Nadpis %d"
+msgid "Typography Manager"
+msgstr "Správce typografie"
 
-msgid "Heading %d on mobile"
-msgstr "Nadpis %d na mobilu"
-
-msgid "Menu weight"
-msgstr "Tloušťka písma menu"
-
-msgid "Theme default"
-msgstr "Výchozí z motivu"
-
-msgid "Normal"
-msgstr "Normální"
-
-msgid "Medium"
-msgstr "Střední"
-
-msgid "Semi-bold"
-msgstr "Polotučné"
-
-msgid "Bold"
-msgstr "Tučné"
-
-msgid "Layout"
-msgstr "Rozvržení"
-
-msgid "Site layout"
-msgstr "Rozvržení webu"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Široké (záhlaví a zápatí na celou šířku)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "V rámečku (celý web ve vystředěném rámečku)"
-
-msgid "Full width (no side margins)"
-msgstr "Celá šířka (bez bočních okrajů)"
-
-msgid "Container width (px)"
-msgstr "Šířka kontejneru (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Šířka postranního panelu (px)"
-
-msgid "Content and right sidebar"
-msgstr "Obsah a pravý postranní panel"
-
-msgid "Left sidebar and content"
-msgstr "Levý postranní panel a obsah"
-
-msgid "Content only"
-msgstr "Pouze obsah"
-
-msgid "Blog, archives and search"
-msgstr "Blog, archivy a vyhledávání"
-
-msgid "Single posts"
-msgstr "Jednotlivé příspěvky"
-
-msgid "Pages"
-msgstr "Stránky"
-
-msgid "Header"
-msgstr "Záhlaví"
-
-msgid "Header layout"
-msgstr "Rozvržení záhlaví"
-
-msgid "Logo left, menu right"
-msgstr "Logo vlevo, menu vpravo"
-
-msgid "Logo centered, menu below"
-msgstr "Logo uprostřed, menu pod ním"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Svislé záhlaví vlevo (široké obrazovky)"
-
-msgid "Vertical header width (px)"
-msgstr "Šířka svislého záhlaví (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Ponechat záhlaví viditelné při posouvání (přilepené záhlaví)"
-
-msgid "Space above the header content (px)"
-msgstr "Mezera nad obsahem záhlaví (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Mezera pod obsahem záhlaví (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Mezera vlevo od obsahu záhlaví (px, 0 = automaticky)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Mezera vpravo od obsahu záhlaví (px, 0 = automaticky)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Mezera vlevo a vpravo od každého odkazu menu (px, 0 = automaticky)"
-
-msgid "Show a search icon in the header"
-msgstr "Zobrazit ikonu vyhledávání v záhlaví"
-
-msgid "Show the social links in the header"
-msgstr "Zobrazit odkazy na sociální sítě v záhlaví"
-
-msgid "Header button text (empty = no button)"
-msgstr "Text tlačítka v záhlaví (prázdné = bez tlačítka)"
-
-msgid "Header button link"
-msgstr "Odkaz tlačítka v záhlaví"
-
-msgid "Open the header button in a new tab"
-msgstr "Otevřít tlačítko v záhlaví v nové záložce"
+msgid "Configure"
+msgstr "Nastavit"
 
 msgid "Customizer layout (fastest)"
 msgstr "Rozvržení v Přizpůsobení (nejrychlejší)"
@@ -186,68 +84,14 @@ msgstr "Vytvořit záhlaví pomocí"
 msgid "Build the footer with"
 msgstr "Vytvořit zápatí pomocí"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Sloupce v seznamech příspěvků"
-
-msgid "1 column"
-msgstr "1 sloupec"
-
-msgid "2 columns"
-msgstr "2 sloupce"
-
-msgid "3 columns"
-msgstr "3 sloupce"
-
-msgid "Excerpt length (words)"
-msgstr "Délka úryvku (slova)"
-
-msgid "Show the date"
-msgstr "Zobrazit datum"
-
-msgid "Show the author"
-msgstr "Zobrazit autora"
-
-msgid "Show the categories"
-msgstr "Zobrazit kategorie"
-
-msgid "Show an author box under single posts"
-msgstr "Zobrazit box autora pod jednotlivými příspěvky"
-
-msgid "Show previous and next post links"
-msgstr "Zobrazit odkazy na předchozí a další příspěvek"
-
-msgid "Footer"
-msgstr "Zápatí"
-
-msgid "Footer widget columns"
-msgstr "Sloupce widgetů v zápatí"
-
-msgid "No widget columns"
-msgstr "Žádné sloupce widgetů"
-
 msgid "Show the social links in the footer"
 msgstr "Zobrazit odkazy na sociální sítě v zápatí"
-
-msgid "Show a back-to-top button"
-msgstr "Zobrazit tlačítko zpět nahoru"
-
-msgid "Back-to-top button position"
-msgstr "Pozice tlačítka zpět nahoru"
-
-msgid "Bottom right"
-msgstr "Vpravo dole"
-
-msgid "Bottom left"
-msgstr "Vlevo dole"
 
 msgid "Copyright text"
 msgstr "Text autorských práv"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Jako zástupné symboly použijte {year} a {site_title}."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Jako zástupné symboly použijte %1$s, %2$s a %3$s."
 
 msgid "Social links"
 msgstr "Odkazy na sociální sítě"
@@ -291,59 +135,35 @@ msgstr "Barva textu"
 msgid "Background image"
 msgstr "Obrázek na pozadí"
 
-msgid "Background"
-msgstr "Pozadí"
+msgid "General"
+msgstr "Obecné"
 
-msgid "Alternative background"
-msgstr "Alternativní pozadí"
+msgid "Container Width (px)"
+msgstr "Šířka kontejneru (px)"
 
-msgid "Muted text"
-msgstr "Tlumený text"
+msgid "Underline Links"
+msgstr "Podtrhávat odkazy"
 
-msgid "Links and buttons"
-msgstr "Odkazy a tlačítka"
+msgid "Always"
+msgstr "Vždy"
 
-msgid "Links and buttons on hover"
-msgstr "Odkazy a tlačítka při najetí myší"
+msgid "On hover"
+msgstr "Při najetí"
 
-msgid "Borders"
-msgstr "Ohraničení"
+msgid "Not on hover"
+msgstr "Ne při najetí"
 
-msgid "Underline links in text"
-msgstr "Podtrhávat odkazy v textu"
+msgid "Never"
+msgstr "Nikdy"
 
-msgid "Header background"
-msgstr "Pozadí záhlaví"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Podtrhne odkazy v hlavních oblastech obsahu."
 
-msgid "Header text and site title"
-msgstr "Text záhlaví a název webu"
+msgid "Cache dynamic CSS"
+msgstr "Ukládat dynamické CSS do mezipaměti"
 
-msgid "Menu links"
-msgstr "Odkazy menu"
-
-msgid "Menu links on hover"
-msgstr "Odkazy menu při najetí myší"
-
-msgid "Menu link of the current page"
-msgstr "Odkaz menu aktuální stránky"
-
-msgid "Submenu background"
-msgstr "Pozadí podmenu"
-
-msgid "Button background"
-msgstr "Pozadí tlačítka"
-
-msgid "Button text"
-msgstr "Text tlačítka"
-
-msgid "Button background on hover"
-msgstr "Pozadí tlačítka při najetí myší"
-
-msgid "Button text on hover"
-msgstr "Text tlačítka při najetí myší"
-
-msgid "Empty uses the colors above."
-msgstr "Prázdné pole použije výše uvedené barvy."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "Ukládá CSS vytvořené z vašich voleb do mezipaměti pro vyšší výkon."
 
 msgid "Email"
 msgstr "E-mail"
@@ -363,23 +183,521 @@ msgstr "Nastavení SmokyFrame"
 msgid "Default"
 msgstr "Výchozí"
 
+msgid "Layout"
+msgstr "Rozvržení"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Skrýt nadpis (čtečky obrazovky jej stále přečtou)"
 
 msgid "Transparent header over the content"
 msgstr "Průhledné záhlaví nad obsahem"
 
-msgid "Widgets shown next to your content."
-msgstr "Widgety zobrazené vedle vašeho obsahu."
+msgid "Widgets shown on the right of your content."
+msgstr "Widgety zobrazené vpravo od obsahu."
 
-msgid "Footer column %d"
-msgstr "Sloupec zápatí %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Widgety zobrazené vlevo od obsahu."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Zobrazuje se v zápatí. Počet sloupců se nastavuje v Přizpůsobení."
+msgid "Top Bar"
+msgstr "Horní lišta"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Widgety zobrazené v liště nad hlavičkou."
+
+msgid "Header"
+msgstr "Záhlaví"
+
+msgid "Widgets shown in the header."
+msgstr "Widgety zobrazené v hlavičce."
+
+msgid "Footer Bar"
+msgstr "Lišta patičky"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Widgety zobrazené v liště úplně dole v patičce."
+
+msgid "Footer Widget %d"
+msgstr "Widget patičky %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"Zobrazuje se v patičce. Počet oblastí widgetů se nastavuje v Přizpůsobení."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Základ"
+
+msgid "Primary Navigation"
+msgstr "Hlavní navigace"
+
+msgid "Content"
+msgstr "Obsah"
+
+msgid "Widgets"
+msgstr "Widgety"
+
+msgid "Footer"
+msgstr "Zápatí"
+
+msgid "Other"
+msgstr "Ostatní"
+
+msgid "Body"
+msgstr "Tělo stránky"
+
+msgid "Site Title"
+msgstr "Název webu"
+
+msgid "Site Description"
+msgstr "Popis webu"
+
+msgid "Primary Menu Items"
+msgstr "Položky hlavní nabídky"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Podpoložky hlavní nabídky"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Tlačítko mobilní hlavní nabídky"
+
+msgid "Buttons"
+msgstr "Tlačítka"
+
+msgid "All Headings"
+msgstr "Všechny nadpisy"
+
+msgid "Heading 1 (H1)"
+msgstr "Nadpis 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Nadpis jednotlivého obsahu (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Nadpis 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Nadpis obsahu v archivu (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Nadpis 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Nadpis 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Nadpis 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Nadpis 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Nadpisy widgetů"
+
+msgid "Custom"
+msgstr "Vlastní"
+
+msgid "Reset"
+msgstr "Obnovit"
+
+msgid "Name"
+msgstr "Název"
+
+msgid "Slug"
+msgstr "Zkrácený název"
+
+msgid "Add Color"
+msgstr "Přidat barvu"
+
+msgid "Remove"
+msgstr "Odstranit"
+
+msgid "Desktop"
+msgstr "Počítač"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Add Font"
+msgstr "Přidat písmo"
+
+msgid "Add Typography"
+msgstr "Přidat typografii"
+
+msgid "Search fonts…"
+msgstr "Hledat písma…"
+
+msgid "Search elements…"
+msgstr "Hledat prvky…"
+
+msgid "System fonts"
+msgstr "Systémová písma"
+
+msgid "Font Library"
+msgstr "Knihovna písem"
+
+msgid "Font family name"
+msgstr "Název rodiny písma"
+
+msgid "Delete Font Family"
+msgstr "Smazat rodinu písma"
+
+msgid "Delete Typography Element"
+msgstr "Smazat prvek typografie"
+
+msgid "Enter custom CSS selector."
+msgstr "Zadejte vlastní CSS selektor."
+
+msgid "Font Family"
+msgstr "Rodina písma"
+
+msgid "Font Weight"
+msgstr "Tloušťka písma"
+
+msgid "Text Transform"
+msgstr "Transformace textu"
+
+msgid "Text Decoration"
+msgstr "Dekorace textu"
+
+msgid "Font Style"
+msgstr "Styl písma"
+
+msgid "Font size"
+msgstr "Velikost písma"
+
+msgid "Line Height"
+msgstr "Výška řádku"
+
+msgid "Letter Spacing"
+msgstr "Mezery mezi písmeny"
+
+msgid "Bottom Margin"
+msgstr "Spodní okraj"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Spodní okraj odstavce"
+
+msgid "Normal"
+msgstr "Normální"
+
+msgid "Bold"
+msgstr "Tučné"
+
+msgid "None"
+msgstr "Žádná"
+
+msgid "Uppercase"
+msgstr "Velká písmena"
+
+msgid "Lowercase"
+msgstr "Malá písmena"
+
+msgid "Capitalize"
+msgstr "Velká počáteční písmena"
+
+msgid "Underline"
+msgstr "Podtržení"
+
+msgid "Italic"
+msgstr "Kurzíva"
+
+msgid "Oblique"
+msgstr "Šikmé"
+
+msgid "Inherit"
+msgstr "Zdědit"
+
+msgid "Select Units"
+msgstr "Vybrat jednotky"
+
+msgid "Open Typography Settings"
+msgstr "Otevřít nastavení typografie"
+
+msgid "Open Font Family Settings"
+msgstr "Otevřít nastavení rodiny písma"
+
+msgid "No results found."
+msgstr "Nebyly nalezeny žádné výsledky."
+
+msgid "Background"
+msgstr "Pozadí"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Link"
+msgstr "Odkaz"
+
+msgid "Link Hover"
+msgstr "Odkaz při najetí"
+
+msgid "Link Visited"
+msgstr "Navštívený odkaz"
+
+msgid "Tagline"
+msgstr "Slogan"
+
+msgid "Background Hover"
+msgstr "Pozadí při najetí"
+
+msgid "Text Hover"
+msgstr "Text při najetí"
+
+msgid "Background Current"
+msgstr "Pozadí aktuální položky"
+
+msgid "Text Current"
+msgstr "Text aktuální položky"
+
+msgid "Primary Sub-Navigation"
+msgstr "Podmenu hlavní navigace"
+
+msgid "Navigation Search"
+msgstr "Vyhledávání v navigaci"
+
+msgid "Search Modal"
+msgstr "Okno vyhledávání"
+
+msgid "Overlay Background"
+msgstr "Pozadí překryvu"
+
+msgid "Content Title"
+msgstr "Nadpis obsahu"
+
+msgid "Blog Post Title"
+msgstr "Nadpis příspěvku"
+
+msgid "Blog Post Title Hover"
+msgstr "Nadpis příspěvku při najetí"
+
+msgid "Entry Meta Text"
+msgstr "Text metadat příspěvku"
+
+msgid "Entry Meta Links"
+msgstr "Odkazy metadat příspěvku"
+
+msgid "Entry Meta Links Hover"
+msgstr "Odkazy metadat příspěvku při najetí"
+
+msgid "Forms"
+msgstr "Formuláře"
+
+msgid "Background Focus"
+msgstr "Pozadí při zaměření"
+
+msgid "Text Focus"
+msgstr "Text při zaměření"
+
+msgid "Border"
+msgstr "Ohraničení"
+
+msgid "Border Focus"
+msgstr "Ohraničení při zaměření"
+
+msgid "Sidebar Widgets"
+msgstr "Widgety postranního panelu"
+
+msgid "Widget Title"
+msgstr "Nadpis widgetu"
+
+msgid "Footer Widgets"
+msgstr "Widgety patičky"
+
+msgid "Back to Top"
+msgstr "Zpět nahoru"
+
+msgid "Colors"
+msgstr "Barvy"
+
+msgid "Global Colors"
+msgstr "Globální barvy"
+
+msgid "Sidebar / Content"
+msgstr "Postranní panel / Obsah"
+
+msgid "Content / Sidebar"
+msgstr "Obsah / Postranní panel"
+
+msgid "Content (no sidebars)"
+msgstr "Obsah (bez postranních panelů)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Postranní panel / Obsah / Postranní panel"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Postranní panel / Postranní panel / Obsah"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Obsah / Postranní panel / Postranní panel"
+
+msgid "Container"
+msgstr "Kontejner"
+
+msgid "Sidebars"
+msgstr "Postranní panely"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Plná šířka"
+
+msgid "Contained"
+msgstr "Omezená"
+
+msgid "Container Width"
+msgstr "Šířka kontejneru"
+
+msgid "Content Layout"
+msgstr "Rozvržení obsahu"
+
+msgid "Separate Containers"
+msgstr "Oddělené kontejnery"
+
+msgid "One Container"
+msgstr "Jeden kontejner"
+
+msgid "Container Alignment"
+msgstr "Zarovnání kontejneru"
+
+msgid "Boxes"
+msgstr "Boxy"
+
+msgid "Top Bar Width"
+msgstr "Šířka horní lišty"
+
+msgid "Top Bar Inner Width"
+msgstr "Vnitřní šířka horní lišty"
+
+msgid "Top Bar Alignment"
+msgstr "Zarovnání horní lišty"
+
+msgid "Header Presets"
+msgstr "Předvolby hlavičky"
+
+msgid "Current"
+msgstr "Aktuální"
+
+msgid "Classic"
+msgstr "Klasická"
+
+msgid "Navigation Before"
+msgstr "Navigace před"
+
+msgid "Navigation After"
+msgstr "Navigace za"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigace před - na střed"
+
+msgid "Navigation After - Centered"
+msgstr "Navigace za - na střed"
+
+msgid "Navigation Left"
+msgstr "Navigace vlevo"
+
+msgid "Header Width"
+msgstr "Šířka hlavičky"
+
+msgid "Inner Header Width"
+msgstr "Vnitřní šířka hlavičky"
+
+msgid "Header Alignment"
+msgstr "Zarovnání hlavičky"
+
+msgid "Navigation Width"
+msgstr "Šířka navigace"
+
+msgid "Inner Navigation Width"
+msgstr "Vnitřní šířka navigace"
+
+msgid "Navigation Alignment"
+msgstr "Zarovnání navigace"
+
+msgid "Navigation Location"
+msgstr "Umístění navigace"
+
+msgid "Below Header"
+msgstr "Pod hlavičkou"
+
+msgid "Above Header"
+msgstr "Nad hlavičkou"
+
+msgid "Float Right"
+msgstr "Plovoucí vpravo"
+
+msgid "Float Left"
+msgstr "Plovoucí vlevo"
+
+msgid "No Navigation"
+msgstr "Bez navigace"
+
+msgid "Navigation Drop Point"
+msgstr "Bod zalomení navigace"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Šířka, při které navigace přestane plovat a přesune se pod logo."
+
+msgid "Navigation Dropdown"
+msgstr "Rozbalovací nabídka navigace"
+
+msgid "Hover"
+msgstr "Najetí myší"
+
+msgid "Click - Menu Item"
+msgstr "Kliknutí - položka nabídky"
+
+msgid "Click - Arrow"
+msgstr "Kliknutí - šipka"
+
+msgid "Dropdown Direction"
+msgstr "Směr rozbalovací nabídky"
+
+msgid "Enable"
+msgstr "Povolit"
+
+msgid "Disable"
+msgstr "Zakázat"
+
+msgid "Enable navigation search modal"
+msgstr "Povolit modální okno vyhledávání v navigaci"
+
+msgid "Sidebar Layout"
+msgstr "Rozvržení postranního panelu"
+
+msgid "Blog Sidebar Layout"
+msgstr "Rozvržení postranního panelu blogu"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Rozvržení postranního panelu jednotlivého příspěvku"
+
+msgid "Footer Width"
+msgstr "Šířka patičky"
+
+msgid "Inner Footer Width"
+msgstr "Vnitřní šířka patičky"
+
+msgid "Footer Bar Alignment"
+msgstr "Zarovnání lišty patičky"
+
+msgid "Back to Top Button"
+msgstr "Tlačítko Zpět nahoru"
+
+msgid "Content Type"
+msgstr "Typ obsahu"
+
+msgid "Full Content"
+msgstr "Celý obsah"
+
+msgid "Excerpt"
+msgstr "Výpis"
 
 msgctxt "post author"
 msgid "By"
@@ -453,8 +771,11 @@ msgstr "Zjistit více"
 msgid "Search results for: %s"
 msgstr "Výsledky hledání pro: %s"
 
-msgid "Sidebar"
-msgstr "Postranní panel"
+msgid "Left Sidebar"
+msgstr "Levý postranní panel"
+
+msgid "Right Sidebar"
+msgstr "Pravý postranní panel"
 
 msgid "Nothing found"
 msgstr "Nic nenalezeno"
@@ -477,11 +798,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Menu v zápatí"
 
-msgid "Search"
-msgstr "Hledat"
-
 msgid "Primary menu"
 msgstr "Hlavní menu"
 
 msgid "Menu"
 msgstr "Menu"
+
+msgid "Search"
+msgstr "Hledat"

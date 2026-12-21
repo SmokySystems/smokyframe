@@ -1,0 +1,25 @@
+.smokyframe-typo { display: block; }
+.smokyframe-typo * { box-sizing: border-box; }
+.smokyframe-typo__item { margin-bottom: 8px; border: 1px solid #c3c4c7; border-radius: 2px; background: #fff; }
+.smokyframe-typo__head { display: flex; align-items: center; gap: 4px; padding: 0 4px 0 12px; min-height: 40px; }
+.smokyframe-typo__name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; }
+.smokyframe-typo__btn { padding: 4px; border: 0; background: none; color: #50575e; cursor: pointer; line-height: 1; }
+.smokyframe-typo__btn:hover { color: #2271b1; }
+.smokyframe-typo__btn.is-delete:hover { color: #b32d2e; }
+.smokyframe-typo__panel { padding: 12px; border-top: 1px solid #dcdcde; }
+.smokyframe-typo__field { margin-bottom: 14px; }
+.smokyframe-typo__field > label, .smokyframe-typo__field > .smokyframe-typo__label { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 500; }
+.smokyframe-typo__field select, .smokyframe-typo__field input[type=text] { width: 100%; min-height: 30px; }
+.smokyframe-typo__unit { display: flex; gap: 4px; }
+.smokyframe-typo__unit input { flex: 1; min-width: 0; }
+.smokyframe-typo__unit select { width: 72px !important; flex: none; }
+.smokyframe-typo__devices { display: flex; gap: 2px; margin-bottom: 8px; }
+.smokyframe-typo__devices button { padding: 2px 8px; border: 1px solid #c3c4c7; border-radius: 2px; background: #f6f7f7; font-size: 12px; cursor: pointer; }
+.smokyframe-typo__devices button.is-active { border-color: #2271b1; background: #fff; color: #2271b1; }
+.smokyframe-typo__search { margin: 8px 0; }
+.smokyframe-typo__search input { width: 100%; }
+.smokyframe-typo__list { max-height: 260px; overflow: auto; border: 1px solid #c3c4c7; background: #fff; }
+.smokyframe-typo__list h4 { margin: 0; padding: 6px 10px; background: #f6f7f7; font-size: 11px; text-transform: uppercase; color: #646970; }
+.smokyframe-typo__list button { display: block; width: 100%; padding: 6px 10px; border: 0; background: none; text-align: start; cursor: pointer; }
+.smokyframe-typo__list button:hover { background: #f0f6fc; color: #2271b1; }
+.smokyframe-typo__note { padding: 8px 10px; color: #646970; font-size: 12px; }

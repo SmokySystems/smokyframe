@@ -41,138 +41,35 @@ msgstr "Bløde hjørner"
 msgid "Underlined links"
 msgstr "Understregede links"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logoets bredde (px, 0 = automatisk)"
+msgid "Hide site title"
+msgstr "Skjul webstedets titel"
 
-msgid "Show the site title next to the logo"
-msgstr "Vis webstedets titel ved siden af logoet"
+msgid "Hide site tagline"
+msgstr "Skjul webstedets undertitel"
 
-msgid "Show the tagline under the site title"
-msgstr "Vis undertitlen under webstedets titel"
+msgid "Retina Logo"
+msgstr "Retina-logo"
+
+msgid "Logo Width"
+msgstr "Logobredde"
+
+msgid "Place logo next to title"
+msgstr "Placer logoet ved siden af titlen"
 
 msgid "Typography"
 msgstr "Typografi"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr ""
-"Skriftstørrelser i pixels. Lad 0 stå for at beholde temaets størrelse."
+msgid "Font Manager"
+msgstr "Skrifttypehåndtering"
 
-msgid "Text"
-msgstr "Tekst"
+msgid "Choose Font"
+msgstr "Vælg skrifttype"
 
-msgid "Heading %d"
-msgstr "Overskrift %d"
+msgid "Typography Manager"
+msgstr "Typografihåndtering"
 
-msgid "Heading %d on mobile"
-msgstr "Overskrift %d på mobil"
-
-msgid "Menu weight"
-msgstr "Menuens skrifttykkelse"
-
-msgid "Theme default"
-msgstr "Temaets standard"
-
-msgid "Normal"
-msgstr "Normal"
-
-msgid "Medium"
-msgstr "Medium"
-
-msgid "Semi-bold"
-msgstr "Halvfed"
-
-msgid "Bold"
-msgstr "Fed"
-
-msgid "Layout"
-msgstr "Layout"
-
-msgid "Site layout"
-msgstr "Webstedets layout"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Bred (sidehoved og sidefod i fuld bredde)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Indrammet (hele webstedet i en centreret boks)"
-
-msgid "Full width (no side margins)"
-msgstr "Fuld bredde (ingen sidemargener)"
-
-msgid "Container width (px)"
-msgstr "Containerens bredde (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Sidebjælkens bredde (px)"
-
-msgid "Content and right sidebar"
-msgstr "Indhold og sidebjælke til højre"
-
-msgid "Left sidebar and content"
-msgstr "Sidebjælke til venstre og indhold"
-
-msgid "Content only"
-msgstr "Kun indhold"
-
-msgid "Blog, archives and search"
-msgstr "Blog, arkiver og søgning"
-
-msgid "Single posts"
-msgstr "Enkelte indlæg"
-
-msgid "Pages"
-msgstr "Sider"
-
-msgid "Header"
-msgstr "Sidehoved"
-
-msgid "Header layout"
-msgstr "Sidehovedets layout"
-
-msgid "Logo left, menu right"
-msgstr "Logo til venstre, menu til højre"
-
-msgid "Logo centered, menu below"
-msgstr "Logo centreret, menu nedenunder"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Lodret sidehoved til venstre (brede skærme)"
-
-msgid "Vertical header width (px)"
-msgstr "Det lodrette sidehoveds bredde (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Hold sidehovedet synligt ved scrolling (fast sidehoved)"
-
-msgid "Space above the header content (px)"
-msgstr "Afstand over sidehovedets indhold (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Afstand under sidehovedets indhold (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Afstand til venstre for sidehovedets indhold (px, 0 = automatisk)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Afstand til højre for sidehovedets indhold (px, 0 = automatisk)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Afstand til venstre og højre for hvert menulink (px, 0 = automatisk)"
-
-msgid "Show a search icon in the header"
-msgstr "Vis et søgeikon i sidehovedet"
-
-msgid "Show the social links in the header"
-msgstr "Vis sociale links i sidehovedet"
-
-msgid "Header button text (empty = no button)"
-msgstr "Tekst på knappen i sidehovedet (tom = ingen knap)"
-
-msgid "Header button link"
-msgstr "Link til knappen i sidehovedet"
-
-msgid "Open the header button in a new tab"
-msgstr "Åbn knappen i sidehovedet i en ny fane"
+msgid "Configure"
+msgstr "Konfigurer"
 
 msgid "Customizer layout (fastest)"
 msgstr "Tilpasserens layout (hurtigst)"
@@ -186,68 +83,14 @@ msgstr "Byg sidehovedet med"
 msgid "Build the footer with"
 msgstr "Byg sidefoden med"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Kolonner i indlægslister"
-
-msgid "1 column"
-msgstr "1 kolonne"
-
-msgid "2 columns"
-msgstr "2 kolonner"
-
-msgid "3 columns"
-msgstr "3 kolonner"
-
-msgid "Excerpt length (words)"
-msgstr "Uddragets længde (ord)"
-
-msgid "Show the date"
-msgstr "Vis datoen"
-
-msgid "Show the author"
-msgstr "Vis forfatteren"
-
-msgid "Show the categories"
-msgstr "Vis kategorierne"
-
-msgid "Show an author box under single posts"
-msgstr "Vis en forfatterboks under enkelte indlæg"
-
-msgid "Show previous and next post links"
-msgstr "Vis links til forrige og næste indlæg"
-
-msgid "Footer"
-msgstr "Sidefod"
-
-msgid "Footer widget columns"
-msgstr "Widgetkolonner i sidefoden"
-
-msgid "No widget columns"
-msgstr "Ingen widgetkolonner"
-
 msgid "Show the social links in the footer"
 msgstr "Vis sociale links i sidefoden"
-
-msgid "Show a back-to-top button"
-msgstr "Vis en knap til at gå til toppen"
-
-msgid "Back-to-top button position"
-msgstr "Placering af knappen til at gå til toppen"
-
-msgid "Bottom right"
-msgstr "Nederst til højre"
-
-msgid "Bottom left"
-msgstr "Nederst til venstre"
 
 msgid "Copyright text"
 msgstr "Copyrighttekst"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Brug {year} og {site_title} som pladsholdere."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Brug %1$s, %2$s og %3$s som pladsholdere."
 
 msgid "Social links"
 msgstr "Sociale links"
@@ -292,59 +135,35 @@ msgstr "Tekstfarve"
 msgid "Background image"
 msgstr "Baggrundsbillede"
 
-msgid "Background"
-msgstr "Baggrund"
+msgid "General"
+msgstr "Generelt"
 
-msgid "Alternative background"
-msgstr "Alternativ baggrund"
+msgid "Container Width (px)"
+msgstr "Containerbredde (px)"
 
-msgid "Muted text"
-msgstr "Dæmpet tekst"
+msgid "Underline Links"
+msgstr "Understreg links"
 
-msgid "Links and buttons"
-msgstr "Links og knapper"
+msgid "Always"
+msgstr "Altid"
 
-msgid "Links and buttons on hover"
-msgstr "Links og knapper ved svævning"
+msgid "On hover"
+msgstr "Ved hover"
 
-msgid "Borders"
-msgstr "Kanter"
+msgid "Not on hover"
+msgstr "Ikke ved hover"
 
-msgid "Underline links in text"
-msgstr "Understreg links i tekst"
+msgid "Never"
+msgstr "Aldrig"
 
-msgid "Header background"
-msgstr "Sidehovedets baggrund"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Understreger links i hovedindholdsområderne."
 
-msgid "Header text and site title"
-msgstr "Sidehovedets tekst og webstedets titel"
+msgid "Cache dynamic CSS"
+msgstr "Cache dynamisk CSS"
 
-msgid "Menu links"
-msgstr "Menulinks"
-
-msgid "Menu links on hover"
-msgstr "Menulinks ved svævning"
-
-msgid "Menu link of the current page"
-msgstr "Menulink til den aktuelle side"
-
-msgid "Submenu background"
-msgstr "Undermenuens baggrund"
-
-msgid "Button background"
-msgstr "Knappens baggrund"
-
-msgid "Button text"
-msgstr "Knappens tekst"
-
-msgid "Button background on hover"
-msgstr "Knappens baggrund ved svævning"
-
-msgid "Button text on hover"
-msgstr "Knappens tekst ved svævning"
-
-msgid "Empty uses the colors above."
-msgstr "Tomt felt bruger farverne ovenfor."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "Cacher CSS genereret af dine indstillinger for at forbedre ydeevnen."
 
 msgid "Email"
 msgstr "E-mail"
@@ -364,23 +183,522 @@ msgstr "SmokyFrame-indstillinger"
 msgid "Default"
 msgstr "Standard"
 
+msgid "Layout"
+msgstr "Layout"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Skjul titlen (skærmlæsere læser den stadig)"
 
 msgid "Transparent header over the content"
 msgstr "Gennemsigtigt sidehoved over indholdet"
 
-msgid "Widgets shown next to your content."
-msgstr "Widgets, der vises ved siden af dit indhold."
+msgid "Widgets shown on the right of your content."
+msgstr "Widgets vist til højre for dit indhold."
 
-msgid "Footer column %d"
-msgstr "Sidefodskolonne %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Widgets vist til venstre for dit indhold."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Vises i sidefoden. Antallet af kolonner indstilles i Tilpasseren."
+msgid "Top Bar"
+msgstr "Topbjælke"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Widgets vist i en bjælke over sidehovedet."
+
+msgid "Header"
+msgstr "Sidehoved"
+
+msgid "Widgets shown in the header."
+msgstr "Widgets vist i sidehovedet."
+
+msgid "Footer Bar"
+msgstr "Sidefodsbjælke"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Widgets vist i bjælken nederst i sidefoden."
+
+msgid "Footer Widget %d"
+msgstr "Sidefods-widget %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr "Vises i sidefoden. Antallet af widgetområder indstilles i Tilpas."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Basis"
+
+msgid "Primary Navigation"
+msgstr "Primær navigation"
+
+msgid "Content"
+msgstr "Indhold"
+
+msgid "Widgets"
+msgstr "Widgets"
+
+msgid "Footer"
+msgstr "Sidefod"
+
+msgid "Other"
+msgstr "Andet"
+
+msgid "Body"
+msgstr "Body"
+
+msgid "Site Title"
+msgstr "Webstedets titel"
+
+msgid "Site Description"
+msgstr "Webstedsbeskrivelse"
+
+msgid "Primary Menu Items"
+msgstr "Hovedmenuens punkter"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Hovedmenuens underpunkter"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Hovedmenuens mobilknap"
+
+msgid "Buttons"
+msgstr "Knapper"
+
+msgid "All Headings"
+msgstr "Alle overskrifter"
+
+msgid "Heading 1 (H1)"
+msgstr "Overskrift 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Titel på enkelt indhold (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Overskrift 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Indholdstitel i arkiver (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Overskrift 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Overskrift 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Overskrift 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Overskrift 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Widgettitler"
+
+msgid "Custom"
+msgstr "Tilpasset"
+
+msgid "Reset"
+msgstr "Nulstil"
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "Slug"
+msgstr "Slug"
+
+msgid "Add Color"
+msgstr "Tilføj farve"
+
+msgid "Remove"
+msgstr "Fjern"
+
+msgid "Desktop"
+msgstr "Computer"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Add Font"
+msgstr "Tilføj skrifttype"
+
+msgid "Add Typography"
+msgstr "Tilføj typografi"
+
+msgid "Search fonts…"
+msgstr "Søg efter skrifttyper…"
+
+msgid "Search elements…"
+msgstr "Søg efter elementer…"
+
+msgid "System fonts"
+msgstr "Systemskrifttyper"
+
+msgid "Font Library"
+msgstr "Skrifttypebibliotek"
+
+msgid "Font family name"
+msgstr "Navn på skrifttypefamilie"
+
+msgid "Delete Font Family"
+msgstr "Slet skrifttypefamilie"
+
+msgid "Delete Typography Element"
+msgstr "Slet typografielement"
+
+msgid "Enter custom CSS selector."
+msgstr "Indtast en tilpasset CSS-vælger."
+
+msgid "Font Family"
+msgstr "Skrifttypefamilie"
+
+msgid "Font Weight"
+msgstr "Skrifttykkelse"
+
+msgid "Text Transform"
+msgstr "Teksttransformation"
+
+msgid "Text Decoration"
+msgstr "Tekstdekoration"
+
+msgid "Font Style"
+msgstr "Skrifttypestil"
+
+msgid "Font size"
+msgstr "Skriftstørrelse"
+
+msgid "Line Height"
+msgstr "Linjehøjde"
+
+msgid "Letter Spacing"
+msgstr "Bogstavafstand"
+
+msgid "Bottom Margin"
+msgstr "Nedre margen"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Nedre afsnitsmargen"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Bold"
+msgstr "Fed"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Uppercase"
+msgstr "Store bogstaver"
+
+msgid "Lowercase"
+msgstr "Små bogstaver"
+
+msgid "Capitalize"
+msgstr "Stort begyndelsesbogstav"
+
+msgid "Underline"
+msgstr "Understreget"
+
+msgid "Italic"
+msgstr "Kursiv"
+
+msgid "Oblique"
+msgstr "Skrå"
+
+msgid "Inherit"
+msgstr "Nedarv"
+
+msgid "Select Units"
+msgstr "Vælg enheder"
+
+msgid "Open Typography Settings"
+msgstr "Åbn typografiindstillinger"
+
+msgid "Open Font Family Settings"
+msgstr "Åbn indstillinger for skrifttypefamilie"
+
+msgid "No results found."
+msgstr "Ingen resultater fundet."
+
+msgid "Background"
+msgstr "Baggrund"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Link"
+msgstr "Link"
+
+msgid "Link Hover"
+msgstr "Link ved hover"
+
+msgid "Link Visited"
+msgstr "Besøgt link"
+
+msgid "Tagline"
+msgstr "Undertitel"
+
+msgid "Background Hover"
+msgstr "Baggrund ved hover"
+
+msgid "Text Hover"
+msgstr "Tekst ved hover"
+
+msgid "Background Current"
+msgstr "Aktuel baggrund"
+
+msgid "Text Current"
+msgstr "Aktuel tekst"
+
+msgid "Primary Sub-Navigation"
+msgstr "Undermenu i hovednavigation"
+
+msgid "Navigation Search"
+msgstr "Søgning i navigation"
+
+msgid "Search Modal"
+msgstr "Søgevindue"
+
+msgid "Overlay Background"
+msgstr "Overlejringsbaggrund"
+
+msgid "Content Title"
+msgstr "Indholdstitel"
+
+msgid "Blog Post Title"
+msgstr "Indlægstitel"
+
+msgid "Blog Post Title Hover"
+msgstr "Indlægstitel ved hover"
+
+msgid "Entry Meta Text"
+msgstr "Metatekst for indlæg"
+
+msgid "Entry Meta Links"
+msgstr "Metalinks for indlæg"
+
+msgid "Entry Meta Links Hover"
+msgstr "Metalinks for indlæg ved hover"
+
+msgid "Forms"
+msgstr "Formularer"
+
+msgid "Background Focus"
+msgstr "Baggrund ved fokus"
+
+msgid "Text Focus"
+msgstr "Tekst ved fokus"
+
+msgid "Border"
+msgstr "Kant"
+
+msgid "Border Focus"
+msgstr "Kant ved fokus"
+
+msgid "Sidebar Widgets"
+msgstr "Sidebjælkewidgets"
+
+msgid "Widget Title"
+msgstr "Widgettitel"
+
+msgid "Footer Widgets"
+msgstr "Sidefods-widgets"
+
+msgid "Back to Top"
+msgstr "Til toppen"
+
+msgid "Colors"
+msgstr "Farver"
+
+msgid "Global Colors"
+msgstr "Globale farver"
+
+msgid "Sidebar / Content"
+msgstr "Sidebjælke / Indhold"
+
+msgid "Content / Sidebar"
+msgstr "Indhold / Sidebjælke"
+
+msgid "Content (no sidebars)"
+msgstr "Indhold (ingen sidebjælker)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Sidebjælke / Indhold / Sidebjælke"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Sidebjælke / Sidebjælke / Indhold"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Indhold / Sidebjælke / Sidebjælke"
+
+msgid "Container"
+msgstr "Container"
+
+msgid "Sidebars"
+msgstr "Sidebjælker"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Fuld"
+
+msgid "Contained"
+msgstr "Afgrænset"
+
+msgid "Container Width"
+msgstr "Containerbredde"
+
+msgid "Content Layout"
+msgstr "Indholdslayout"
+
+msgid "Separate Containers"
+msgstr "Separate containere"
+
+msgid "One Container"
+msgstr "Én container"
+
+msgid "Container Alignment"
+msgstr "Containerjustering"
+
+msgid "Boxes"
+msgstr "Bokse"
+
+msgid "Top Bar Width"
+msgstr "Topbjælkens bredde"
+
+msgid "Top Bar Inner Width"
+msgstr "Topbjælkens indre bredde"
+
+msgid "Top Bar Alignment"
+msgstr "Topbjælkens justering"
+
+msgid "Header Presets"
+msgstr "Forudindstillinger for sidehoved"
+
+msgid "Current"
+msgstr "Nuværende"
+
+msgid "Classic"
+msgstr "Klassisk"
+
+msgid "Navigation Before"
+msgstr "Navigation før"
+
+msgid "Navigation After"
+msgstr "Navigation efter"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigation før - centreret"
+
+msgid "Navigation After - Centered"
+msgstr "Navigation efter - centreret"
+
+msgid "Navigation Left"
+msgstr "Navigation til venstre"
+
+msgid "Header Width"
+msgstr "Sidehovedets bredde"
+
+msgid "Inner Header Width"
+msgstr "Sidehovedets indre bredde"
+
+msgid "Header Alignment"
+msgstr "Sidehovedets justering"
+
+msgid "Navigation Width"
+msgstr "Navigationens bredde"
+
+msgid "Inner Navigation Width"
+msgstr "Navigationens indre bredde"
+
+msgid "Navigation Alignment"
+msgstr "Navigationens justering"
+
+msgid "Navigation Location"
+msgstr "Navigationens placering"
+
+msgid "Below Header"
+msgstr "Under sidehovedet"
+
+msgid "Above Header"
+msgstr "Over sidehovedet"
+
+msgid "Float Right"
+msgstr "Flydende til højre"
+
+msgid "Float Left"
+msgstr "Flydende til venstre"
+
+msgid "No Navigation"
+msgstr "Ingen navigation"
+
+msgid "Navigation Drop Point"
+msgstr "Navigationens skiftepunkt"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"Bredden hvor navigationen holder op med at flyde og falder ned under dit "
+"logo."
+
+msgid "Navigation Dropdown"
+msgstr "Navigationens rullemenu"
+
+msgid "Hover"
+msgstr "Hover"
+
+msgid "Click - Menu Item"
+msgstr "Klik - Menupunkt"
+
+msgid "Click - Arrow"
+msgstr "Klik - Pil"
+
+msgid "Dropdown Direction"
+msgstr "Rullemenuens retning"
+
+msgid "Enable"
+msgstr "Aktivér"
+
+msgid "Disable"
+msgstr "Deaktivér"
+
+msgid "Enable navigation search modal"
+msgstr "Aktivér modalt søgevindue i navigationen"
+
+msgid "Sidebar Layout"
+msgstr "Sidebjælkens layout"
+
+msgid "Blog Sidebar Layout"
+msgstr "Blogsidebjælkens layout"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Enkeltindlægs sidebjælkelayout"
+
+msgid "Footer Width"
+msgstr "Sidefodens bredde"
+
+msgid "Inner Footer Width"
+msgstr "Sidefodens indre bredde"
+
+msgid "Footer Bar Alignment"
+msgstr "Sidefodsbjælkens justering"
+
+msgid "Back to Top Button"
+msgstr "Knap til toppen"
+
+msgid "Content Type"
+msgstr "Indholdstype"
+
+msgid "Full Content"
+msgstr "Fuldt indhold"
+
+msgid "Excerpt"
+msgstr "Uddrag"
 
 msgctxt "post author"
 msgid "By"
@@ -455,8 +773,11 @@ msgstr "Læs mere"
 msgid "Search results for: %s"
 msgstr "Søgeresultater for: %s"
 
-msgid "Sidebar"
-msgstr "Sidebjælke"
+msgid "Left Sidebar"
+msgstr "Venstre sidebjælke"
+
+msgid "Right Sidebar"
+msgstr "Højre sidebjælke"
 
 msgid "Nothing found"
 msgstr "Intet fundet"
@@ -479,11 +800,11 @@ msgstr ""
 msgid "Footer menu"
 msgstr "Sidefodsmenu"
 
-msgid "Search"
-msgstr "Søg"
-
 msgid "Primary menu"
 msgstr "Hovedmenu"
 
 msgid "Menu"
 msgstr "Menu"
+
+msgid "Search"
+msgstr "Søg"

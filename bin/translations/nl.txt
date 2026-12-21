@@ -8,75 +8,23 @@ b58273|Ga naar de inhoud
 6d1ca8|Omkaderd
 787905|Zachte hoeken
 b82bd6|Onderstreepte links
-280022|Breedte van het logo (px, 0 = automatisch)
-53b919|Toon de sitetitel naast het logo
-c22227|Toon de slogan onder de sitetitel
+4b836b|Sitetitel verbergen
+425f98|Site-ondertitel verbergen
+d3973e|Retina-logo
+c52975|Logobreedte
+43d7d6|Logo naast de titel plaatsen
 603850|Typografie
-ab2c0c|Lettergroottes in pixels. Laat 0 staan om de grootte van het thema te behouden.
-9dffbf|Tekst
-ac67fc|Kop %d
-89082e|Kop %d op mobiel
-40e8d8|Dikte van het menu
-618ace|Standaard van het thema
-960b44|Normaal
-87f8a6|Gemiddeld
-ae4cf6|Halfvet
-114c30|Vet
-ebd9be|Opmaak
-266d22|Opmaak van de site
-899930|Breed (kop en voet over de volle breedte)
-a016fc|Omkaderd (de hele site in een gecentreerd kader)
-bf3201|Volledige breedte (zonder zijmarges)
-984cc2|Breedte van de container (px)
-bf8ab4|Breedte van de zijbalk (px)
-c2e6cf|Inhoud en zijbalk rechts
-2ae9d7|Zijbalk links en inhoud
-5b89bf|Alleen inhoud
-37af42|Blog, archieven en zoeken
-c29dd5|Losse berichten
-453ace|Pagina’s
-bf50d5|Koptekst
-95d057|Opmaak van de koptekst
-b05ecf|Logo links, menu rechts
-f5fd86|Logo gecentreerd, menu eronder
-81c33d|Verticale koptekst links (brede schermen)
-ef6936|Breedte van de verticale koptekst (px)
-0e0cf6|Koptekst zichtbaar houden tijdens het scrollen (vaste koptekst)
-1b98ea|Ruimte boven de inhoud van de koptekst (px)
-85bccf|Ruimte onder de inhoud van de koptekst (px)
-cc580f|Ruimte links van de inhoud van de koptekst (px, 0 = automatisch)
-ee3bd7|Ruimte rechts van de inhoud van de koptekst (px, 0 = automatisch)
-6a4b49|Ruimte links en rechts van elke menulink (px, 0 = automatisch)
-30459d|Toon een zoekicoon in de koptekst
-cd8398|Toon de sociale links in de koptekst
-e78674|Tekst van de knop in de koptekst (leeg = geen knop)
-b52965|Link van de knop in de koptekst
-6a6868|Open de knop in de koptekst in een nieuw tabblad
+b72a79|Lettertypebeheer
+d4067f|Lettertype kiezen
+f6a802|Typografiebeheer
+f1206f|Configureren
 25365d|Opmaak van de Customizer (snelst)
 345238|Blokjabloononderdeel (bewerk met blokken)
 724d29|Bouw de koptekst met
 cf6dbc|Bouw de voettekst met
-be8df1|Blog
-98bfb2|Kolommen in berichtlijsten
-9d2923|1 kolom
-fc3e36|2 kolommen
-7f6ed1|3 kolommen
-f7be75|Lengte van het fragment (woorden)
-92d824|Toon de datum
-a352d8|Toon de auteur
-8e5679|Toon de categorieën
-18e47b|Toon een auteursvak onder losse berichten
-475d58|Toon links naar het vorige en volgende bericht
-ded40f|Voettekst
-08bd36|Widgetkolommen in de voettekst
-2a8997|Geen widgetkolommen
 08c1b3|Toon de sociale links in de voettekst
-7f9a2f|Toon een knop om naar boven te gaan
-936ca8|Positie van de knop om naar boven te gaan
-5968e3|Rechtsonder
-b67554|Linksonder
 705215|Copyrighttekst
-c2b5d5|Gebruik {year} en {site_title} als plaatsaanduidingen.
+e9e94f|Gebruik %1$s, %2$s en %3$s als plaatsaanduidingen.
 07c279|Sociale links
 f3c0f1|Vul de profielen in die je gebruikt. Zet ze aan in de onderdelen Koptekst en Voettekst.
 a3b8bc|Titelbalk van de pagina
@@ -90,33 +38,192 @@ bf6bee|Tekstuitlijning
 368d9a|Achtergrondkleur
 5f111a|Tekstkleur
 69ee1a|Achtergrondafbeelding
-a9ded1|Achtergrond
-9aa482|Alternatieve achtergrond
-19dc8d|Gedempte tekst
-02acbf|Links en knoppen
-2b32ef|Links en knoppen bij aanwijzen
-e31350|Randen
-846cfb|Onderstreep links in tekst
-607010|Achtergrond van de koptekst
-c47d98|Tekst van de koptekst en sitetitel
-f16e55|Menulinks
-88ff8e|Menulinks bij aanwijzen
-62f8b3|Menulink van de huidige pagina
-c33d77|Achtergrond van het submenu
-626ded|Achtergrond van de knop
-111082|Tekst van de knop
-5a14be|Achtergrond van de knop bij aanwijzen
-00cf17|Leeg gebruikt de kleuren hierboven.
+0db377|Algemeen
+84a5b6|Links onderstrepen
+68eec4|Altijd
+31bfb5|Bij hover
+f28785|Niet bij hover
+6e7b34|Nooit
+015266|Onderstreept links in de hoofdinhoudsgebieden.
+a10237|Dynamische CSS cachen
+2f2383|Cachet de CSS die door je opties wordt gegenereerd om de prestaties te verbeteren.
 ce8ae9|E-mail
 7c491b|Terug naar boven
+dd1f77|Vorige
+10ac3d|Volgende
 686db5|SmokyFrame-instellingen
 7a1920|Standaard
+ebd9be|Opmaak
 c6574f|Verberg de titel (schermlezers lezen hem nog steeds voor)
 525a68|Transparante koptekst boven de inhoud
-135754|Widgets die naast je inhoud worden getoond.
-3efa3f|Voettekstkolom %d
-6eb4fb|Wordt getoond in de voettekst. Het aantal kolommen stel je in via de Customizer.
+42759b|Widgets rechts van je inhoud.
+afddfd|Widgets links van je inhoud.
+81d28a|Topbalk
+4cddb8|Widgets in een balk boven de header.
+bf50d5|Koptekst
+855c62|Widgets in de header.
+c0f1ab|Footerbalk
+3eb2a9|Widgets in de balk helemaal onderaan de footer.
+bfb1ca|Footerwidget %d
+5a5499|Getoond in de footer. Het aantal widgetgebieden stel je in via de Customizer.
 7eddfc|SmokyFrame
+095a1b|Basis
+062e23|Hoofdnavigatie
+f15c1c|Inhoud
+fa0765|Widgets
+ded40f|Voettekst
+6311ae|Overig
+ac101b|Body
+1c30ff|Sitetitel
+22d6a3|Sitebeschrijving
+29fcbf|Items hoofdmenu
+62df69|Subitems hoofdmenu
+5f5f8e|Mobiele menuknop hoofdmenu
+5b3ec1|Knoppen
+45f2be|Alle koppen
+57ba2a|Kop 1 (H1)
+cd91e3|Titel enkele inhoud (H1)
+c3b08e|Kop 2 (H2)
+925c43|Titel inhoud in archieven (H2)
+32363b|Kop 3 (H3)
+9c09b2|Kop 4 (H4)
+f96e30|Kop 5 (H5)
+303d98|Kop 6 (H6)
+af955a|Widgettitels
+90589c|Aangepast
+526d68|Herstellen
+49ee30|Naam
+0c9085|Slug
+9dae6f|Kleur toevoegen
+1063e3|Verwijderen
+231040|Desktop
+36384a|Tablet
+87d17f|Mobiel
+ef9cc4|Lettertype toevoegen
+dd4618|Typografie toevoegen
+f7c1da|Lettertypen zoeken…
+3504ca|Elementen zoeken…
+d79181|Systeemlettertypen
+ae28df|Lettertypebibliotheek
+a5c441|Naam lettertypefamilie
+3714a2|Lettertypefamilie verwijderen
+e428d8|Typografie-element verwijderen
+d0e767|Voer een eigen CSS-selector in.
+db40a5|Lettertypefamilie
+618414|Lettergewicht
+ea91ab|Teksttransformatie
+766a3c|Tekstdecoratie
+3f428d|Letterstijl
+c49430|Lettergrootte
+1ef005|Regelhoogte
+81cb1a|Letterafstand
+3d9eb5|Ondermarge
+3ed254|Alineaondermarge
+960b44|Normaal
+114c30|Vet
+6adf97|Geen
+621e7b|Hoofdletters
+dc1ff9|Kleine letters
+97a62b|Beginletters met hoofdletter
+852721|Onderstreept
+1d8747|Cursief
+12a8e4|Schuin
+c49484|Overnemen
+d24938|Eenheden selecteren
+80f7e2|Typografie-instellingen openen
+c7bff5|Instellingen lettertypefamilie openen
+3f2453|Geen resultaten gevonden.
+a9ded1|Achtergrond
+9dffbf|Tekst
+97e7c9|Link
+4197f0|Link bij hover
+5a6066|Bezochte link
+122a05|Slogan
+37a06f|Achtergrond bij hover
+fa8f24|Tekst bij hover
+1a2a72|Achtergrond huidige
+fbeb35|Tekst huidige
+74c0ed|Submenu hoofdnavigatie
+9ac51b|Zoeken in de navigatie
+1e85f5|Zoekvenster
+76bd9b|Achtergrond overlay
+262eb3|Inhoudstitel
+9b5b0a|Berichttitel
+03d32d|Berichttitel bij hover
+8f75f0|Meta-tekst bericht
+bbb35d|Meta-links bericht
+4254a2|Meta-links bericht bij hover
+645024|Formulieren
+ab3990|Achtergrond bij focus
+469c4f|Tekst bij focus
+070554|Rand
+10d365|Rand bij focus
+701b54|Zijbalkwidgets
+a76301|Widgettitel
+144ce7|Footerwidgets
+e58c27|Terug naar boven
+5d5088|Kleuren
+fa4b16|Globale kleuren
+1d92fc|Zijbalk / Inhoud
+bd2118|Inhoud / Zijbalk
+512b8b|Inhoud (geen zijbalken)
+1f56df|Zijbalk / Inhoud / Zijbalk
+38c465|Zijbalk / Zijbalk / Inhoud
+ac3f43|Inhoud / Zijbalk / Zijbalk
+0e7278|Container
+62f5f4|Zijbalken
+be8df1|Blog
+bbd471|Volledig
+09b0f4|Begrensd
+ff46a9|Containerbreedte
+4cdb4e|Inhoudsindeling
+50692a|Aparte containers
+5105d6|Eén container
+4084a1|Containeruitlijning
+185ec3|Vakken
+b5c816|Breedte van de topbalk
+c3ff73|Binnenbreedte van de topbalk
+406502|Uitlijning van de topbalk
+65fd6c|Header-voorinstellingen
+222a26|Huidig
+d35b51|Klassiek
+bfbfcc|Navigatie ervoor
+448839|Navigatie erna
+f971b0|Navigatie ervoor - gecentreerd
+af4d3a|Navigatie erna - gecentreerd
+024a44|Navigatie links
+c9cf96|Headerbreedte
+9278b8|Binnenbreedte van de header
+c5f5ac|Headeruitlijning
+7d1108|Navigatiebreedte
+b8e3d4|Binnenbreedte van de navigatie
+a612b5|Navigatie-uitlijning
+f05305|Navigatiepositie
+38f181|Onder de header
+d7156a|Boven de header
+8047de|Rechts zwevend
+a3703e|Links zwevend
+25d6ff|Geen navigatie
+fc75e3|Omslagpunt van de navigatie
+ac61e9|De breedte waarop de navigatie niet meer zweeft en onder je logo valt.
+5ebe8f|Navigatie-dropdown
+eee016|Hover
+64a39a|Klik - Menu-item
+fbd09a|Klik - Pijltje
+8be8d7|Richting van de dropdown
+2faec1|Inschakelen
+bcfacc|Uitschakelen
+3df799|Zoekvenster van de navigatie inschakelen
+3e45aa|Zijbalkindeling
+3ce199|Zijbalkindeling van de blog
+9b0f2a|Zijbalkindeling van een enkel bericht
+660693|Footerbreedte
+ece87c|Binnenbreedte van de footer
+0efe7d|Uitlijning van de footerbalk
+a14f20|Knop Terug naar boven
+2effa5|Inhoudstype
+6ba848|Volledige inhoud
+6ca8bf|Samenvatting
 5522b7|Door
 8cf04a|Home
 1cdb52|Broodkruimelpad
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Een grote kop, een korte tekst en twee knoppen.
 d59048|Meer informatie
 cfac2b|Zoekresultaten voor: %s
-219ff7|Zijbalk
-dd1f77|Vorige
-10ac3d|Volgende
+698471|Linkerzijbalk
+e2888b|Rechterzijbalk
 9076cb|Niets gevonden
 8f409f|Er is niets gevonden voor je zoekopdracht. Probeer andere zoekwoorden.
 52edbb|Hier is nog niets.
 193cfc|Pagina
 9997e1|Verder lezen<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Voettekstmenu
-133484|Zoeken
 b59d0d|Hoofdmenu
 b61541|Menu
-d64bc0|Tekst van de knop bij aanwijzen
+133484|Zoeken
+250720|Containerbreedte (px)

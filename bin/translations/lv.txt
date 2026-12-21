@@ -8,75 +8,23 @@ b58273|Pāriet uz saturu
 6d1ca8|Ar rāmi
 787905|Noapaļoti stūri
 b82bd6|Pasvītrotas saites
-280022|Logotipa platums (px, 0 = automātiski)
-53b919|Rādīt vietnes nosaukumu blakus logotipam
-c22227|Rādīt apakšvirsrakstu zem vietnes nosaukuma
+4b836b|Paslēpt vietnes nosaukumu
+425f98|Paslēpt vietnes sauklīti
+d3973e|Retina logotips
+c52975|Logotipa platums
+43d7d6|Novietot logotipu blakus nosaukumam
 603850|Tipogrāfija
-ab2c0c|Fontu izmēri pikseļos. Atstājiet 0, lai saglabātu motīva izmēru.
-9dffbf|Teksts
-ac67fc|%d. virsraksts
-89082e|%d. virsraksts mobilajās ierīcēs
-40e8d8|Izvēlnes fonta biezums
-618ace|Motīva noklusējums
-960b44|Parasts
-87f8a6|Vidējs
-ae4cf6|Pustrekns
-114c30|Trekns
-ebd9be|Izkārtojums
-266d22|Vietnes izkārtojums
-899930|Plats (galvene un kājene pilnā platumā)
-a016fc|Ar rāmi (visa vietne centrētā rāmī)
-bf3201|Pilns platums (bez sānu malām)
-984cc2|Konteinera platums (px)
-bf8ab4|Sānjoslas platums (px)
-c2e6cf|Saturs un sānjosla labajā pusē
-2ae9d7|Sānjosla kreisajā pusē un saturs
-5b89bf|Tikai saturs
-37af42|Emuārs, arhīvi un meklēšana
-c29dd5|Atsevišķi ieraksti
-453ace|Lapas
-bf50d5|Galvene
-95d057|Galvenes izkārtojums
-b05ecf|Logotips pa kreisi, izvēlne pa labi
-f5fd86|Logotips centrā, izvēlne zem tā
-81c33d|Vertikāla galvene pa kreisi (platiem ekrāniem)
-ef6936|Vertikālās galvenes platums (px)
-0e0cf6|Saglabāt galveni redzamu ritināšanas laikā (piesprausta galvene)
-1b98ea|Atstarpe virs galvenes satura (px)
-85bccf|Atstarpe zem galvenes satura (px)
-cc580f|Atstarpe pa kreisi no galvenes satura (px, 0 = automātiski)
-ee3bd7|Atstarpe pa labi no galvenes satura (px, 0 = automātiski)
-6a4b49|Atstarpe pa kreisi un pa labi no katras izvēlnes saites (px, 0 = automātiski)
-30459d|Rādīt meklēšanas ikonu galvenē
-cd8398|Rādīt sociālo tīklu saites galvenē
-e78674|Galvenes pogas teksts (tukšs = bez pogas)
-b52965|Galvenes pogas saite
-6a6868|Atvērt galvenes pogu jaunā cilnē
+b72a79|Fontu pārvaldnieks
+d4067f|Izvēlēties fontu
+f6a802|Tipogrāfijas pārvaldnieks
+f1206f|Konfigurēt
 25365d|Pielāgotāja izkārtojums (ātrākais)
 345238|Bloku veidnes daļa (rediģē ar blokiem)
 724d29|Veidot galveni, izmantojot
 cf6dbc|Veidot kājeni, izmantojot
-be8df1|Emuārs
-98bfb2|Kolonnas ierakstu sarakstos
-9d2923|1 kolonna
-fc3e36|2 kolonnas
-7f6ed1|3 kolonnas
-f7be75|Izvilkuma garums (vārdi)
-92d824|Rādīt datumu
-a352d8|Rādīt autoru
-8e5679|Rādīt kategorijas
-18e47b|Rādīt autora lodziņu zem atsevišķiem ierakstiem
-475d58|Rādīt saites uz iepriekšējo un nākamo ierakstu
-ded40f|Kājene
-08bd36|Logrīku kolonnas kājenē
-2a8997|Bez logrīku kolonnām
 08c1b3|Rādīt sociālo tīklu saites kājenē
-7f9a2f|Rādīt pogu “Uz augšu”
-936ca8|Pogas “Uz augšu” novietojums
-5968e3|Apakšā pa labi
-b67554|Apakšā pa kreisi
 705215|Autortiesību teksts
-c2b5d5|Kā vietturus izmantojiet {year} un {site_title}.
+e9e94f|Kā vietturus izmantojiet %1$s, %2$s un %3$s.
 07c279|Sociālo tīklu saites
 f3c0f1|Aizpildiet profilus, kurus izmantojat. Ieslēdziet tos sadaļās Galvene un Kājene.
 a3b8bc|Lapas nosaukuma josla
@@ -90,33 +38,192 @@ bf6bee|Teksta līdzinājums
 368d9a|Fona krāsa
 5f111a|Teksta krāsa
 69ee1a|Fona attēls
-a9ded1|Fons
-9aa482|Alternatīvs fons
-19dc8d|Pelēcināts teksts
-02acbf|Saites un pogas
-2b32ef|Saites un pogas, virzot peli virsū
-e31350|Apmales
-846cfb|Pasvītrot saites tekstā
-607010|Galvenes fons
-c47d98|Galvenes teksts un vietnes nosaukums
-f16e55|Izvēlnes saites
-88ff8e|Izvēlnes saites, virzot peli virsū
-62f8b3|Pašreizējās lapas izvēlnes saite
-c33d77|Apakšizvēlnes fons
-626ded|Pogas fons
-111082|Pogas teksts
-5a14be|Pogas fons, virzot peli virsū
-00cf17|Ja tukšs, tiek izmantotas iepriekš norādītās krāsas.
+0db377|Vispārīgi
+84a5b6|Pasvītrot saites
+68eec4|Vienmēr
+31bfb5|Kad kursors virs
+f28785|Ne, kad kursors virs
+6e7b34|Nekad
+015266|Pasvītro saites galvenajās satura zonās.
+a10237|Kešatmiņā saglabāt dinamisko CSS
+2f2383|Saglabā kešatmiņā jūsu iestatījumu radīto CSS, lai uzlabotu veiktspēju.
 ce8ae9|E-pasts
 7c491b|Uz augšu
+dd1f77|Iepriekšējais
+10ac3d|Nākamais
 686db5|SmokyFrame iestatījumi
 7a1920|Noklusējums
+ebd9be|Izkārtojums
 c6574f|Paslēpt virsrakstu (ekrāna lasītāji to joprojām nolasa)
 525a68|Caurspīdīga galvene virs satura
-135754|Logrīki, kas tiek rādīti blakus jūsu saturam.
-3efa3f|Kājenes kolonna %d
-6eb4fb|Tiek rādīts kājenē. Kolonnu skaitu iestata Pielāgotājā.
+42759b|Logrīki, kas tiek rādīti pa labi no satura.
+afddfd|Logrīki, kas tiek rādīti pa kreisi no satura.
+81d28a|Augšējā josla
+4cddb8|Logrīki, kas tiek rādīti joslā virs galvenes.
+bf50d5|Galvene
+855c62|Logrīki, kas tiek rādīti galvenē.
+c0f1ab|Kājenes josla
+3eb2a9|Logrīki, kas tiek rādīti joslā kājenes apakšā.
+bfb1ca|Kājenes logrīks %d
+5a5499|Tiek rādīts kājenē. Logrīku zonu skaitu iestata pielāgotājā.
 7eddfc|SmokyFrame
+095a1b|Pamats
+062e23|Galvenā navigācija
+f15c1c|Saturs
+fa0765|Logrīki
+ded40f|Kājene
+6311ae|Cits
+ac101b|Pamatteksts
+1c30ff|Vietnes nosaukums
+22d6a3|Vietnes apraksts
+29fcbf|Galvenās izvēlnes vienumi
+62df69|Galvenās izvēlnes apakšvienumi
+5f5f8e|Galvenās mobilās izvēlnes poga
+5b3ec1|Pogas
+45f2be|Visi virsraksti
+57ba2a|Virsraksts 1 (H1)
+cd91e3|Atsevišķa satura virsraksts (H1)
+c3b08e|Virsraksts 2 (H2)
+925c43|Satura virsraksts arhīvos (H2)
+32363b|Virsraksts 3 (H3)
+9c09b2|Virsraksts 4 (H4)
+f96e30|Virsraksts 5 (H5)
+303d98|Virsraksts 6 (H6)
+af955a|Logrīku virsraksti
+90589c|Pielāgots
+526d68|Atiestatīt
+49ee30|Nosaukums
+0c9085|Identifikators
+9dae6f|Pievienot krāsu
+1063e3|Noņemt
+231040|Dators
+36384a|Planšete
+87d17f|Mobilais
+ef9cc4|Pievienot fontu
+dd4618|Pievienot tipogrāfiju
+f7c1da|Meklēt fontus…
+3504ca|Meklēt elementus…
+d79181|Sistēmas fonti
+ae28df|Fontu bibliotēka
+a5c441|Fontu saimes nosaukums
+3714a2|Dzēst fontu saimi
+e428d8|Dzēst tipogrāfijas elementu
+d0e767|Ievadiet pielāgotu CSS atlasītāju.
+db40a5|Fontu saime
+618414|Fonta biezums
+ea91ab|Teksta pārveidošana
+766a3c|Teksta rotājums
+3f428d|Fonta stils
+c49430|Fonta lielums
+1ef005|Rindas augstums
+81cb1a|Burtu atstarpe
+3d9eb5|Apakšējā mala
+3ed254|Rindkopas apakšējā mala
+960b44|Parasts
+114c30|Trekns
+6adf97|Nav
+621e7b|Lielie burti
+dc1ff9|Mazie burti
+97a62b|Lielie sākumburti
+852721|Pasvītrots
+1d8747|Slīpraksts
+12a8e4|Sasvērts
+c49484|Mantot
+d24938|Izvēlēties vienības
+80f7e2|Atvērt tipogrāfijas iestatījumus
+c7bff5|Atvērt fontu saimes iestatījumus
+3f2453|Rezultāti nav atrasti.
+a9ded1|Fons
+9dffbf|Teksts
+97e7c9|Saite
+4197f0|Saite, kad kursors virs tās
+5a6066|Apmeklēta saite
+122a05|Sauklis
+37a06f|Fons, kad kursors virs
+fa8f24|Teksts, kad kursors virs
+1a2a72|Pašreizējā fons
+fbeb35|Pašreizējā teksts
+74c0ed|Galvenās navigācijas apakšizvēlne
+9ac51b|Meklēšana navigācijā
+1e85f5|Meklēšanas logs
+76bd9b|Pārklājuma fons
+262eb3|Satura virsraksts
+9b5b0a|Ieraksta virsraksts
+03d32d|Ieraksta virsraksts, kad kursors virs
+8f75f0|Ieraksta metateksts
+bbb35d|Ieraksta metasaites
+4254a2|Ieraksta metasaites, kad kursors virs
+645024|Veidlapas
+ab3990|Fons fokusā
+469c4f|Teksts fokusā
+070554|Apmale
+10d365|Apmale fokusā
+701b54|Sānjoslas logrīki
+a76301|Logrīka virsraksts
+144ce7|Kājenes logrīki
+e58c27|Uz augšu
+5d5088|Krāsas
+fa4b16|Globālās krāsas
+1d92fc|Sānjosla / Saturs
+bd2118|Saturs / Sānjosla
+512b8b|Saturs (bez sānjoslām)
+1f56df|Sānjosla / Saturs / Sānjosla
+38c465|Sānjosla / Sānjosla / Saturs
+ac3f43|Saturs / Sānjosla / Sānjosla
+0e7278|Konteiners
+62f5f4|Sānjoslas
+be8df1|Emuārs
+bbd471|Pilns
+09b0f4|Ierobežots
+ff46a9|Konteinera platums
+4cdb4e|Satura izkārtojums
+50692a|Atsevišķi konteineri
+5105d6|Viens konteiners
+4084a1|Konteinera līdzinājums
+185ec3|Lodziņi
+b5c816|Augšējās joslas platums
+c3ff73|Augšējās joslas iekšējais platums
+406502|Augšējās joslas līdzinājums
+65fd6c|Galvenes sagataves
+222a26|Pašreizējā
+d35b51|Klasiskā
+bfbfcc|Navigācija pirms
+448839|Navigācija pēc
+f971b0|Navigācija pirms - centrēta
+af4d3a|Navigācija pēc - centrēta
+024a44|Navigācija pa kreisi
+c9cf96|Galvenes platums
+9278b8|Galvenes iekšējais platums
+c5f5ac|Galvenes līdzinājums
+7d1108|Navigācijas platums
+b8e3d4|Navigācijas iekšējais platums
+a612b5|Navigācijas līdzinājums
+f05305|Navigācijas atrašanās vieta
+38f181|Zem galvenes
+d7156a|Virs galvenes
+8047de|Peldoša pa labi
+a3703e|Peldoša pa kreisi
+25d6ff|Bez navigācijas
+fc75e3|Navigācijas pārkrišanas punkts
+ac61e9|Platums, pie kura navigācija pārstāj peldēt un nokrīt zem logotipa.
+5ebe8f|Navigācijas nolaižamā izvēlne
+eee016|Pārvietošana virs
+64a39a|Klikšķis - izvēlnes vienums
+fbd09a|Klikšķis - bultiņa
+8be8d7|Nolaižamās izvēlnes virziens
+2faec1|Iespējot
+bcfacc|Atspējot
+3df799|Iespējot navigācijas meklēšanas logu
+3e45aa|Sānjoslas izkārtojums
+3ce199|Bloga sānjoslas izkārtojums
+9b0f2a|Atsevišķa ieraksta sānjoslas izkārtojums
+660693|Kājenes platums
+ece87c|Kājenes iekšējais platums
+0efe7d|Kājenes joslas līdzinājums
+a14f20|Poga „Uz augšu“
+2effa5|Satura veids
+6ba848|Pilns saturs
+6ca8bf|Izvilkums
 5522b7|Autors:
 8cf04a|Sākums
 1cdb52|Navigācijas ceļš
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Liels virsraksts, īss teksts un divas pogas.
 d59048|Uzzināt vairāk
 cfac2b|Meklēšanas rezultāti: %s
-219ff7|Sānjosla
-dd1f77|Iepriekšējais
-10ac3d|Nākamais
+698471|Kreisā sānjosla
+e2888b|Labā sānjosla
 9076cb|Nekas nav atrasts
 8f409f|Nekas neatbilda jūsu meklējumam. Izmēģiniet citus atslēgvārdus.
 52edbb|Šeit vēl nekā nav.
 193cfc|Lapa
 9997e1|Turpināt lasīt<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Kājenes izvēlne
-133484|Meklēt
 b59d0d|Galvenā izvēlne
 b61541|Izvēlne
-d64bc0|Pogas teksts, virzot peli virsū
+133484|Meklēt
+250720|Konteinera platums (px)

@@ -1,141 +1,30 @@
-17aed6|%s yorum ¦ %s yorum
-9d2923|1 sütun
-fc3e36|2 sütun
-7f6ed1|3 sütun
-ab5317|Ne yaptığınızı anlatan net bir başlık
-33fbf1|Büyük bir başlık, kısa bir metin ve iki düğme.
-0146b8|Renkli bir zeminde kısa bir mesaj ve bir düğme.
-9aa482|Alternatif arka plan
-a9ded1|Arka plan
-345238|Blok şablon parçası (bloklarla düzenle)
-be8df1|Blog
-37af42|Blog, arşivler ve arama
-e31350|Kenarlıklar
-6d1ca8|Çerçeveli
-cf6dbc|Altbilgiyi şununla oluştur
-724d29|Üstbilgiyi şununla oluştur
-5522b7|Yazar
-d68057|Harekete geçirici mesaj
-1d565b|Kart
-98bfb2|Yazı listelerindeki sütunlar
-496c55|Yorumlar kapalı.
-02d448|Bize ulaşın
-984cc2|İçerik genişliği (px)
-c2e6cf|İçerik ve sağ kenar çubuğu
-5b89bf|Yalnızca içerik
-9997e1|Devamını oku<span class="screen-reader-text"> &#8220;%s&#8221;</span>
-705215|Telif hakkı metni
-25365d|Özelleştirici düzeni (en hızlı)
-7a1920|Varsayılan
-48b26a|Faydayı bir iki kısa cümleyle anlatın.
-f7be75|Özet uzunluğu (kelime)
-93c556|Birinci özellik
-ded40f|Altbilgi
-3efa3f|Altbilgi sütunu %d
-ecf283|Altbilgi menüsü
-08bd36|Altbilgi bileşen sütunları
-be11c7|Başlayın
-bf50d5|Üstbilgi
-95d057|Üstbilgi düzeni
-e0a67c|Kahraman alan
-c6574f|Başlığı gizle (ekran okuyucular yine okur)
-ebd9be|Düzen
-d59048|Daha fazla bilgi
-2ae9d7|Sol kenar çubuğu ve içerik
-02acbf|Bağlantılar ve düğmeler
-2b32ef|Üzerine gelince bağlantılar ve düğmeler
-f5fd86|Logo ortada, menü altta
-b05ecf|Logo solda, menü sağda
-b61541|Menü
-19dc8d|Soluk metin
-10ac3d|Sonraki
-2a8997|Bileşen sütunu yok
-9076cb|Hiçbir şey bulunamadı
-8f409f|Aramanızla eşleşen bir şey yok. Farklı anahtar kelimeler deneyin.
-57304a|Bu adreste bir şey bulunamadı. Bunun yerine aramayı deneyin.
-389bb0|Kimin için olduğunu ve neden önemli olduğunu anlatan bir iki cümle.
-193cfc|Sayfa
 d0fbda|Sayfa bulunamadı
-453ace|Sayfalar
-dd1f77|Önceki
-b59d0d|Ana menü
-1c9f5b|Konuşmaya hazır mısınız?
-cfac2b|Arama sonuçları: %s
-632bcf|İkinci özellik
-a352d8|Yazarı göster
-8e5679|Kategorileri göster
-92d824|Tarihi göster
-6eb4fb|Altbilgide gösterilir. Sütun sayısı Özelleştirici'den ayarlanır.
-219ff7|Kenar çubuğu
-c29dd5|Tekil yazılar
+57304a|Bu adreste bir şey bulunamadı. Bunun yerine aramayı deneyin.
+17aed6|%s yorum ¦ %s yorum
+496c55|Yorumlar kapalı.
 b58273|İçeriğe geç
-7eddfc|SmokyFrame
-686db5|SmokyFrame ayarları
 682160|Yumuşak
+1d565b|Kart
+6d1ca8|Çerçeveli
 787905|Yumuşak köşeler
-9dffbf|Metin
-52edbb|Burada henüz bir şey yok.
-6a403d|Üçüncü özellik
-5d4f30|Her birinde başlık ve kısa metin olan üç sütun.
-39b8b9|Üç özellik
-525a68|İçeriğin üzerinde saydam üstbilgi
-c2b5d5|Yer tutucu olarak {year} ve {site_title} kullanın.
-135754|İçeriğinizin yanında gösterilen bileşenler.
-0e0cf6|Kaydırırken üstbilgiyi görünür tut (sabit header)
-1339f7|Arka plan görselli kahraman alan
-7d689d|Sayfanın en üstü için tam genişlikte kapak. Bir arka plan görseli seçin ve bu sayfada "İçeriğin üzerinde saydam üstbilgi" ayarını açın.
-846cfb|Metindeki linklerin altını çiz
-280022|Logo genişliği (px, 0 = otomatik)
-c22227|Site başlığının altında sloganı göster
-603850|Yazı tipi
-ab2c0c|Yazı boyutları piksel olarak. Temanın boyutunu korumak için 0 bırakın.
-ac67fc|Başlık %d
-89082e|Mobilde başlık %d
-40e8d8|Menü kalınlığı
-618ace|Tema varsayılanı
-960b44|Normal
-87f8a6|Orta
-ae4cf6|Yarı kalın
-114c30|Kalın
-607010|Header arka planı
-c47d98|Header metni ve site başlığı
-f16e55|Menü linkleri
-c33d77|Alt menü arka planı
-626ded|Buton arka planı
-111082|Buton metni
-5a14be|Üzerine gelince buton arka planı
-00cf17|Boş bırakılırsa yukarıdaki renkler kullanılır.
 b82bd6|Altı çizili linkler
-1b98ea|Header içeriğinin üstündeki boşluk (px)
-85bccf|Header içeriğinin altındaki boşluk (px)
-cc580f|Header içeriğinin solundaki boşluk (px, 0 = otomatik)
-ee3bd7|Header içeriğinin sağındaki boşluk (px, 0 = otomatik)
-53b919|Site adını logonun yanında göster
-6a4b49|Her menü linkinin solundaki ve sağındaki boşluk (px, 0 = otomatik)
-88ff8e|Üzerine gelince menü linkleri
-62f8b3|Geçerli sayfanın menü linki
-7c491b|Yukarı çık
-ce8ae9|E-posta
-133484|Ara
-8cf04a|Ana sayfa
-1cdb52|Ekmek kırıntısı
-266d22|Site düzeni
-899930|Geniş (tam genişlikte üst ve alt bölüm)
-a016fc|Kutulu (tüm site ortalanmış bir kutuda)
-bf3201|Tam genişlik (yan boşluk yok)
-bf8ab4|Kenar çubuğu genişliği (px)
-30459d|Üst bölümde arama simgesi göster
-cd8398|Sosyal bağlantıları üst bölümde göster
-e78674|Üst bölüm düğme metni (boş = düğme yok)
-b52965|Üst bölüm düğme bağlantısı
-6a6868|Üst bölüm düğmesini yeni sekmede aç
-18e47b|Yazıların altında yazar kutusu göster
-475d58|Önceki ve sonraki yazı bağlantılarını göster
+4b836b|Site başlığını gizle
+425f98|Site sloganını gizle
+d3973e|Retina logo
+c52975|Logo genişliği
+43d7d6|Logoyu başlığın yanına koy
+603850|Yazı tipi
+b72a79|Yazı Tipi Yöneticisi
+d4067f|Yazı Tipi Seç
+f6a802|Tipografi Yöneticisi
+f1206f|Yapılandır
+25365d|Özelleştirici düzeni (en hızlı)
+345238|Blok şablon parçası (bloklarla düzenle)
+724d29|Üstbilgiyi şununla oluştur
+cf6dbc|Altbilgiyi şununla oluştur
 08c1b3|Sosyal bağlantıları alt bölümde göster
-7f9a2f|Yukarı çık düğmesi göster
-936ca8|Yukarı çık düğmesinin yeri
-5968e3|Sağ alt
-b67554|Sol alt
+705215|Telif hakkı metni
+e9e94f|Yer tutucu olarak %1$s, %2$s ve %3$s kullanın.
 07c279|Sosyal bağlantılar
 f3c0f1|Kullandığınız profilleri doldurun. Üst ve Alt bölüm ayarlarından açın.
 a3b8bc|Sayfa başlık çubuğu
@@ -149,6 +38,223 @@ bf6bee|Metin hizası
 368d9a|Arka plan rengi
 5f111a|Metin rengi
 69ee1a|Arka plan görseli
-81c33d|Soldaki dikey header (geniş ekranlarda)
-ef6936|Dikey header genişliği (px)
-d64bc0|Üzerine gelince buton metni
+0db377|Genel
+84a5b6|Bağlantıların Altını Çiz
+68eec4|Her zaman
+31bfb5|Üzerine gelince
+f28785|Üzerine gelince değil
+6e7b34|Hiçbir zaman
+015266|Ana içerik alanlarındaki bağlantıların altını çizer.
+a10237|Dinamik CSS'i önbelleğe al
+2f2383|Seçeneklerinizden üretilen CSS'i performansı artırmak için önbelleğe alır.
+ce8ae9|E-posta
+7c491b|Yukarı çık
+dd1f77|Önceki
+10ac3d|Sonraki
+686db5|SmokyFrame ayarları
+7a1920|Varsayılan
+ebd9be|Düzen
+c6574f|Başlığı gizle (ekran okuyucular yine okur)
+525a68|İçeriğin üzerinde saydam üstbilgi
+42759b|İçeriğinizin sağında gösterilen widget'lar.
+afddfd|İçeriğinizin solunda gösterilen widget'lar.
+81d28a|Üst Çubuk
+4cddb8|Üst bilginin üstündeki bir çubukta gösterilen widget'lar.
+bf50d5|Üstbilgi
+855c62|Üst bilgide gösterilen widget'lar.
+c0f1ab|Alt Çubuk
+3eb2a9|Alt bilginin en altındaki çubukta gösterilen widget'lar.
+bfb1ca|Alt Bilgi Widget'ı %d
+5a5499|Alt bilgide gösterilir. Widget alanı sayısı Özelleştirici'den ayarlanır.
+7eddfc|SmokyFrame
+095a1b|Temel
+062e23|Ana Gezinme
+f15c1c|İçerik
+fa0765|Widget'lar
+ded40f|Altbilgi
+6311ae|Diğer
+ac101b|Gövde
+1c30ff|Site Başlığı
+22d6a3|Site Açıklaması
+29fcbf|Ana Menü Öğeleri
+62df69|Ana Menü Alt Öğeleri
+5f5f8e|Ana Mobil Menü Düğmesi
+5b3ec1|Düğmeler
+45f2be|Tüm Başlıklar
+57ba2a|Başlık 1 (H1)
+cd91e3|Tekil İçerik Başlığı (H1)
+c3b08e|Başlık 2 (H2)
+925c43|Arşiv İçerik Başlığı (H2)
+32363b|Başlık 3 (H3)
+9c09b2|Başlık 4 (H4)
+f96e30|Başlık 5 (H5)
+303d98|Başlık 6 (H6)
+af955a|Widget Başlıkları
+90589c|Özel
+526d68|Sıfırla
+49ee30|Ad
+0c9085|Kısa ad
+9dae6f|Renk Ekle
+1063e3|Kaldır
+231040|Masaüstü
+36384a|Tablet
+87d17f|Mobil
+ef9cc4|Yazı Tipi Ekle
+dd4618|Tipografi Ekle
+f7c1da|Yazı tiplerinde ara…
+3504ca|Öğelerde ara…
+d79181|Sistem yazı tipleri
+ae28df|Yazı Tipi Kitaplığı
+a5c441|Yazı tipi ailesi adı
+3714a2|Yazı Tipi Ailesini Sil
+e428d8|Tipografi Öğesini Sil
+d0e767|Özel CSS seçicisi girin.
+db40a5|Yazı Tipi Ailesi
+618414|Yazı Tipi Kalınlığı
+ea91ab|Metin Dönüşümü
+766a3c|Metin Süslemesi
+3f428d|Yazı Tipi Stili
+c49430|Yazı boyutu
+1ef005|Satır Yüksekliği
+81cb1a|Harf Aralığı
+3d9eb5|Alt Boşluk
+3ed254|Paragraf Alt Boşluğu
+960b44|Normal
+114c30|Kalın
+6adf97|Yok
+621e7b|Büyük harf
+dc1ff9|Küçük harf
+97a62b|Her Sözcüğün İlk Harfi Büyük
+852721|Altı çizili
+1d8747|İtalik
+12a8e4|Eğik
+c49484|Devral
+d24938|Birim Seç
+80f7e2|Tipografi Ayarlarını Aç
+c7bff5|Yazı Tipi Ailesi Ayarlarını Aç
+3f2453|Sonuç bulunamadı.
+a9ded1|Arka plan
+9dffbf|Metin
+97e7c9|Bağlantı
+4197f0|Bağlantı Üzerine Gelince
+5a6066|Ziyaret Edilen Bağlantı
+122a05|Slogan
+37a06f|Arka Plan Üzerine Gelince
+fa8f24|Metin Üzerine Gelince
+1a2a72|Geçerli Sayfa Arka Planı
+fbeb35|Geçerli Sayfa Metni
+74c0ed|Ana Menü Alt Menüsü
+9ac51b|Gezinme Araması
+1e85f5|Arama Penceresi
+76bd9b|Kaplama Arka Planı
+262eb3|İçerik Başlığı
+9b5b0a|Yazı Başlığı
+03d32d|Yazı Başlığı Üzerine Gelince
+8f75f0|Yazı Bilgisi Metni
+bbb35d|Yazı Bilgisi Bağlantıları
+4254a2|Yazı Bilgisi Bağlantıları Üzerine Gelince
+645024|Formlar
+ab3990|Odaktaki Arka Plan
+469c4f|Odaktaki Metin
+070554|Kenarlık
+10d365|Odaktaki Kenarlık
+701b54|Kenar Çubuğu Widget'ları
+a76301|Widget Başlığı
+144ce7|Alt Bilgi Widget'ları
+e58c27|Yukarı Çık
+5d5088|Renkler
+fa4b16|Genel Renkler
+1d92fc|Kenar Çubuğu / İçerik
+bd2118|İçerik / Kenar Çubuğu
+512b8b|İçerik (kenar çubuğu yok)
+1f56df|Kenar Çubuğu / İçerik / Kenar Çubuğu
+38c465|Kenar Çubuğu / Kenar Çubuğu / İçerik
+ac3f43|İçerik / Kenar Çubuğu / Kenar Çubuğu
+0e7278|Kapsayıcı
+62f5f4|Kenar Çubukları
+be8df1|Blog
+bbd471|Tam
+09b0f4|Sınırlı
+ff46a9|Kapsayıcı Genişliği
+4cdb4e|İçerik Düzeni
+50692a|Ayrı Kapsayıcılar
+5105d6|Tek Kapsayıcı
+4084a1|Kapsayıcı Hizalaması
+185ec3|Kutular
+b5c816|Üst Çubuk Genişliği
+c3ff73|Üst Çubuk İç Genişliği
+406502|Üst Çubuk Hizalaması
+65fd6c|Üst Bilgi Ön Ayarları
+222a26|Mevcut
+d35b51|Klasik
+bfbfcc|Gezinme Önce
+448839|Gezinme Sonra
+f971b0|Gezinme Önce - Ortalı
+af4d3a|Gezinme Sonra - Ortalı
+024a44|Gezinme Solda
+c9cf96|Üst Bilgi Genişliği
+9278b8|Üst Bilgi İç Genişliği
+c5f5ac|Üst Bilgi Hizalaması
+7d1108|Gezinme Genişliği
+b8e3d4|Gezinme İç Genişliği
+a612b5|Gezinme Hizalaması
+f05305|Gezinme Konumu
+38f181|Üst Bilginin Altında
+d7156a|Üst Bilginin Üstünde
+8047de|Sağda Yüzen
+a3703e|Solda Yüzen
+25d6ff|Gezinme Yok
+fc75e3|Gezinme Düşme Noktası
+ac61e9|Gezinmenin yüzmeyi bırakıp logonuzun altına indiği genişlik.
+5ebe8f|Gezinme Açılır Menüsü
+eee016|Üzerine Gelince
+64a39a|Tıklama - Menü Öğesi
+fbd09a|Tıklama - Ok
+8be8d7|Açılır Menü Yönü
+2faec1|Etkin
+bcfacc|Devre dışı
+3df799|Gezinme arama penceresini etkinleştir
+3e45aa|Kenar Çubuğu Düzeni
+3ce199|Blog Kenar Çubuğu Düzeni
+9b0f2a|Tekil Yazı Kenar Çubuğu Düzeni
+660693|Alt Bilgi Genişliği
+ece87c|Alt Bilgi İç Genişliği
+0efe7d|Alt Çubuk Hizalaması
+a14f20|Yukarı Çık Düğmesi
+2effa5|İçerik Türü
+6ba848|Tam İçerik
+6ca8bf|Özet
+5522b7|Yazar
+8cf04a|Ana sayfa
+1cdb52|Ekmek kırıntısı
+d68057|Harekete geçirici mesaj
+0146b8|Renkli bir zeminde kısa bir mesaj ve bir düğme.
+1c9f5b|Konuşmaya hazır mısınız?
+02d448|Bize ulaşın
+39b8b9|Üç özellik
+5d4f30|Her birinde başlık ve kısa metin olan üç sütun.
+93c556|Birinci özellik
+48b26a|Faydayı bir iki kısa cümleyle anlatın.
+632bcf|İkinci özellik
+6a403d|Üçüncü özellik
+1339f7|Arka plan görselli kahraman alan
+7d689d|Sayfanın en üstü için tam genişlikte kapak. Bir arka plan görseli seçin ve bu sayfada "İçeriğin üzerinde saydam üstbilgi" ayarını açın.
+ab5317|Ne yaptığınızı anlatan net bir başlık
+389bb0|Kimin için olduğunu ve neden önemli olduğunu anlatan bir iki cümle.
+be11c7|Başlayın
+e0a67c|Kahraman alan
+33fbf1|Büyük bir başlık, kısa bir metin ve iki düğme.
+d59048|Daha fazla bilgi
+cfac2b|Arama sonuçları: %s
+698471|Sol Kenar Çubuğu
+e2888b|Sağ Kenar Çubuğu
+9076cb|Hiçbir şey bulunamadı
+8f409f|Aramanızla eşleşen bir şey yok. Farklı anahtar kelimeler deneyin.
+52edbb|Burada henüz bir şey yok.
+193cfc|Sayfa
+9997e1|Devamını oku<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Altbilgi menüsü
+b59d0d|Ana menü
+b61541|Menü
+133484|Ara
+250720|Kapsayıcı Genişliği (px)

@@ -8,75 +8,23 @@ b58273|Přejít k obsahu
 6d1ca8|V rámečku
 787905|Zaoblené rohy
 b82bd6|Podtržené odkazy
-280022|Šířka loga (px, 0 = automaticky)
-53b919|Zobrazit název webu vedle loga
-c22227|Zobrazit popis webu pod názvem webu
+4b836b|Skrýt název webu
+425f98|Skrýt slogan webu
+d3973e|Logo pro Retina
+c52975|Šířka loga
+43d7d6|Logo vedle názvu
 603850|Typografie
-ab2c0c|Velikosti písma v pixelech. Ponechte 0 pro velikost z motivu.
-9dffbf|Text
-ac67fc|Nadpis %d
-89082e|Nadpis %d na mobilu
-40e8d8|Tloušťka písma menu
-618ace|Výchozí z motivu
-960b44|Normální
-87f8a6|Střední
-ae4cf6|Polotučné
-114c30|Tučné
-ebd9be|Rozvržení
-266d22|Rozvržení webu
-899930|Široké (záhlaví a zápatí na celou šířku)
-a016fc|V rámečku (celý web ve vystředěném rámečku)
-bf3201|Celá šířka (bez bočních okrajů)
-984cc2|Šířka kontejneru (px)
-bf8ab4|Šířka postranního panelu (px)
-c2e6cf|Obsah a pravý postranní panel
-2ae9d7|Levý postranní panel a obsah
-5b89bf|Pouze obsah
-37af42|Blog, archivy a vyhledávání
-c29dd5|Jednotlivé příspěvky
-453ace|Stránky
-bf50d5|Záhlaví
-95d057|Rozvržení záhlaví
-b05ecf|Logo vlevo, menu vpravo
-f5fd86|Logo uprostřed, menu pod ním
-81c33d|Svislé záhlaví vlevo (široké obrazovky)
-ef6936|Šířka svislého záhlaví (px)
-0e0cf6|Ponechat záhlaví viditelné při posouvání (přilepené záhlaví)
-1b98ea|Mezera nad obsahem záhlaví (px)
-85bccf|Mezera pod obsahem záhlaví (px)
-cc580f|Mezera vlevo od obsahu záhlaví (px, 0 = automaticky)
-ee3bd7|Mezera vpravo od obsahu záhlaví (px, 0 = automaticky)
-6a4b49|Mezera vlevo a vpravo od každého odkazu menu (px, 0 = automaticky)
-30459d|Zobrazit ikonu vyhledávání v záhlaví
-cd8398|Zobrazit odkazy na sociální sítě v záhlaví
-e78674|Text tlačítka v záhlaví (prázdné = bez tlačítka)
-b52965|Odkaz tlačítka v záhlaví
-6a6868|Otevřít tlačítko v záhlaví v nové záložce
+b72a79|Správce písem
+d4067f|Vybrat písmo
+f6a802|Správce typografie
+f1206f|Nastavit
 25365d|Rozvržení v Přizpůsobení (nejrychlejší)
 345238|Část blokové šablony (úpravy pomocí bloků)
 724d29|Vytvořit záhlaví pomocí
 cf6dbc|Vytvořit zápatí pomocí
-be8df1|Blog
-98bfb2|Sloupce v seznamech příspěvků
-9d2923|1 sloupec
-fc3e36|2 sloupce
-7f6ed1|3 sloupce
-f7be75|Délka úryvku (slova)
-92d824|Zobrazit datum
-a352d8|Zobrazit autora
-8e5679|Zobrazit kategorie
-18e47b|Zobrazit box autora pod jednotlivými příspěvky
-475d58|Zobrazit odkazy na předchozí a další příspěvek
-ded40f|Zápatí
-08bd36|Sloupce widgetů v zápatí
-2a8997|Žádné sloupce widgetů
 08c1b3|Zobrazit odkazy na sociální sítě v zápatí
-7f9a2f|Zobrazit tlačítko zpět nahoru
-936ca8|Pozice tlačítka zpět nahoru
-5968e3|Vpravo dole
-b67554|Vlevo dole
 705215|Text autorských práv
-c2b5d5|Jako zástupné symboly použijte {year} a {site_title}.
+e9e94f|Jako zástupné symboly použijte %1$s, %2$s a %3$s.
 07c279|Odkazy na sociální sítě
 f3c0f1|Vyplňte profily, které používáte. Zapněte je v sekcích Záhlaví a Zápatí.
 a3b8bc|Lišta s názvem stránky
@@ -90,33 +38,192 @@ bf6bee|Zarovnání textu
 368d9a|Barva pozadí
 5f111a|Barva textu
 69ee1a|Obrázek na pozadí
-a9ded1|Pozadí
-9aa482|Alternativní pozadí
-19dc8d|Tlumený text
-02acbf|Odkazy a tlačítka
-2b32ef|Odkazy a tlačítka při najetí myší
-e31350|Ohraničení
-846cfb|Podtrhávat odkazy v textu
-607010|Pozadí záhlaví
-c47d98|Text záhlaví a název webu
-f16e55|Odkazy menu
-88ff8e|Odkazy menu při najetí myší
-62f8b3|Odkaz menu aktuální stránky
-c33d77|Pozadí podmenu
-626ded|Pozadí tlačítka
-111082|Text tlačítka
-5a14be|Pozadí tlačítka při najetí myší
-00cf17|Prázdné pole použije výše uvedené barvy.
+0db377|Obecné
+84a5b6|Podtrhávat odkazy
+68eec4|Vždy
+31bfb5|Při najetí
+f28785|Ne při najetí
+6e7b34|Nikdy
+015266|Podtrhne odkazy v hlavních oblastech obsahu.
+a10237|Ukládat dynamické CSS do mezipaměti
+2f2383|Ukládá CSS vytvořené z vašich voleb do mezipaměti pro vyšší výkon.
 ce8ae9|E-mail
 7c491b|Nahoru
+dd1f77|Předchozí
+10ac3d|Další
 686db5|Nastavení SmokyFrame
 7a1920|Výchozí
+ebd9be|Rozvržení
 c6574f|Skrýt nadpis (čtečky obrazovky jej stále přečtou)
 525a68|Průhledné záhlaví nad obsahem
-135754|Widgety zobrazené vedle vašeho obsahu.
-3efa3f|Sloupec zápatí %d
-6eb4fb|Zobrazuje se v zápatí. Počet sloupců se nastavuje v Přizpůsobení.
+42759b|Widgety zobrazené vpravo od obsahu.
+afddfd|Widgety zobrazené vlevo od obsahu.
+81d28a|Horní lišta
+4cddb8|Widgety zobrazené v liště nad hlavičkou.
+bf50d5|Záhlaví
+855c62|Widgety zobrazené v hlavičce.
+c0f1ab|Lišta patičky
+3eb2a9|Widgety zobrazené v liště úplně dole v patičce.
+bfb1ca|Widget patičky %d
+5a5499|Zobrazuje se v patičce. Počet oblastí widgetů se nastavuje v Přizpůsobení.
 7eddfc|SmokyFrame
+095a1b|Základ
+062e23|Hlavní navigace
+f15c1c|Obsah
+fa0765|Widgety
+ded40f|Zápatí
+6311ae|Ostatní
+ac101b|Tělo stránky
+1c30ff|Název webu
+22d6a3|Popis webu
+29fcbf|Položky hlavní nabídky
+62df69|Podpoložky hlavní nabídky
+5f5f8e|Tlačítko mobilní hlavní nabídky
+5b3ec1|Tlačítka
+45f2be|Všechny nadpisy
+57ba2a|Nadpis 1 (H1)
+cd91e3|Nadpis jednotlivého obsahu (H1)
+c3b08e|Nadpis 2 (H2)
+925c43|Nadpis obsahu v archivu (H2)
+32363b|Nadpis 3 (H3)
+9c09b2|Nadpis 4 (H4)
+f96e30|Nadpis 5 (H5)
+303d98|Nadpis 6 (H6)
+af955a|Nadpisy widgetů
+90589c|Vlastní
+526d68|Obnovit
+49ee30|Název
+0c9085|Zkrácený název
+9dae6f|Přidat barvu
+1063e3|Odstranit
+231040|Počítač
+36384a|Tablet
+87d17f|Mobil
+ef9cc4|Přidat písmo
+dd4618|Přidat typografii
+f7c1da|Hledat písma…
+3504ca|Hledat prvky…
+d79181|Systémová písma
+ae28df|Knihovna písem
+a5c441|Název rodiny písma
+3714a2|Smazat rodinu písma
+e428d8|Smazat prvek typografie
+d0e767|Zadejte vlastní CSS selektor.
+db40a5|Rodina písma
+618414|Tloušťka písma
+ea91ab|Transformace textu
+766a3c|Dekorace textu
+3f428d|Styl písma
+c49430|Velikost písma
+1ef005|Výška řádku
+81cb1a|Mezery mezi písmeny
+3d9eb5|Spodní okraj
+3ed254|Spodní okraj odstavce
+960b44|Normální
+114c30|Tučné
+6adf97|Žádná
+621e7b|Velká písmena
+dc1ff9|Malá písmena
+97a62b|Velká počáteční písmena
+852721|Podtržení
+1d8747|Kurzíva
+12a8e4|Šikmé
+c49484|Zdědit
+d24938|Vybrat jednotky
+80f7e2|Otevřít nastavení typografie
+c7bff5|Otevřít nastavení rodiny písma
+3f2453|Nebyly nalezeny žádné výsledky.
+a9ded1|Pozadí
+9dffbf|Text
+97e7c9|Odkaz
+4197f0|Odkaz při najetí
+5a6066|Navštívený odkaz
+122a05|Slogan
+37a06f|Pozadí při najetí
+fa8f24|Text při najetí
+1a2a72|Pozadí aktuální položky
+fbeb35|Text aktuální položky
+74c0ed|Podmenu hlavní navigace
+9ac51b|Vyhledávání v navigaci
+1e85f5|Okno vyhledávání
+76bd9b|Pozadí překryvu
+262eb3|Nadpis obsahu
+9b5b0a|Nadpis příspěvku
+03d32d|Nadpis příspěvku při najetí
+8f75f0|Text metadat příspěvku
+bbb35d|Odkazy metadat příspěvku
+4254a2|Odkazy metadat příspěvku při najetí
+645024|Formuláře
+ab3990|Pozadí při zaměření
+469c4f|Text při zaměření
+070554|Ohraničení
+10d365|Ohraničení při zaměření
+701b54|Widgety postranního panelu
+a76301|Nadpis widgetu
+144ce7|Widgety patičky
+e58c27|Zpět nahoru
+5d5088|Barvy
+fa4b16|Globální barvy
+1d92fc|Postranní panel / Obsah
+bd2118|Obsah / Postranní panel
+512b8b|Obsah (bez postranních panelů)
+1f56df|Postranní panel / Obsah / Postranní panel
+38c465|Postranní panel / Postranní panel / Obsah
+ac3f43|Obsah / Postranní panel / Postranní panel
+0e7278|Kontejner
+62f5f4|Postranní panely
+be8df1|Blog
+bbd471|Plná šířka
+09b0f4|Omezená
+ff46a9|Šířka kontejneru
+4cdb4e|Rozvržení obsahu
+50692a|Oddělené kontejnery
+5105d6|Jeden kontejner
+4084a1|Zarovnání kontejneru
+185ec3|Boxy
+b5c816|Šířka horní lišty
+c3ff73|Vnitřní šířka horní lišty
+406502|Zarovnání horní lišty
+65fd6c|Předvolby hlavičky
+222a26|Aktuální
+d35b51|Klasická
+bfbfcc|Navigace před
+448839|Navigace za
+f971b0|Navigace před - na střed
+af4d3a|Navigace za - na střed
+024a44|Navigace vlevo
+c9cf96|Šířka hlavičky
+9278b8|Vnitřní šířka hlavičky
+c5f5ac|Zarovnání hlavičky
+7d1108|Šířka navigace
+b8e3d4|Vnitřní šířka navigace
+a612b5|Zarovnání navigace
+f05305|Umístění navigace
+38f181|Pod hlavičkou
+d7156a|Nad hlavičkou
+8047de|Plovoucí vpravo
+a3703e|Plovoucí vlevo
+25d6ff|Bez navigace
+fc75e3|Bod zalomení navigace
+ac61e9|Šířka, při které navigace přestane plovat a přesune se pod logo.
+5ebe8f|Rozbalovací nabídka navigace
+eee016|Najetí myší
+64a39a|Kliknutí - položka nabídky
+fbd09a|Kliknutí - šipka
+8be8d7|Směr rozbalovací nabídky
+2faec1|Povolit
+bcfacc|Zakázat
+3df799|Povolit modální okno vyhledávání v navigaci
+3e45aa|Rozvržení postranního panelu
+3ce199|Rozvržení postranního panelu blogu
+9b0f2a|Rozvržení postranního panelu jednotlivého příspěvku
+660693|Šířka patičky
+ece87c|Vnitřní šířka patičky
+0efe7d|Zarovnání lišty patičky
+a14f20|Tlačítko Zpět nahoru
+2effa5|Typ obsahu
+6ba848|Celý obsah
+6ca8bf|Výpis
 5522b7|Autor:
 8cf04a|Domů
 1cdb52|Drobečková navigace
@@ -139,16 +246,15 @@ e0a67c|Úvodní sekce
 33fbf1|Velký nadpis, krátký text a dvě tlačítka.
 d59048|Zjistit více
 cfac2b|Výsledky hledání pro: %s
-219ff7|Postranní panel
-dd1f77|Předchozí
-10ac3d|Další
+698471|Levý postranní panel
+e2888b|Pravý postranní panel
 9076cb|Nic nenalezeno
 8f409f|Vašemu hledání nic neodpovídá. Zkuste jiná klíčová slova.
 52edbb|Zatím tu nic není.
 193cfc|Stránka
 9997e1|Pokračovat ve čtení<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menu v zápatí
-133484|Hledat
 b59d0d|Hlavní menu
 b61541|Menu
-d64bc0|Text tlačítka při najetí myší
+133484|Hledat
+250720|Šířka kontejneru (px)

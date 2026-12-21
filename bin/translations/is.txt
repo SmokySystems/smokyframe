@@ -8,75 +8,23 @@ b58273|Fara í efni
 6d1ca8|Með ramma
 787905|Mjúk horn
 b82bd6|Undirstrikaðir tenglar
-280022|Breidd lógós (px, 0 = sjálfvirkt)
-53b919|Sýna titil vefsins við hlið lógósins
-c22227|Sýna undirtitil undir titli vefsins
+4b836b|Fela titil vefsins
+425f98|Fela undirtitil vefsins
+d3973e|Retina-merki
+c52975|Breidd merkis
+43d7d6|Setja merkið við hliðina á titlinum
 603850|Leturgerð
-ab2c0c|Leturstærðir í dílum. Skildu eftir 0 til að halda stærð þemans.
-9dffbf|Texti
-ac67fc|Fyrirsögn %d
-89082e|Fyrirsögn %d í farsíma
-40e8d8|Leturþykkt valmyndar
-618ace|Sjálfgildi þemans
-960b44|Venjulegt
-87f8a6|Miðlungs
-ae4cf6|Hálffeitletrað
-114c30|Feitletrað
-ebd9be|Útlit
-266d22|Útlit vefsins
-899930|Breitt (haus og fótur í fullri breidd)
-a016fc|Með ramma (allur vefurinn í miðjuðum kassa)
-bf3201|Full breidd (engar hliðarspássíur)
-984cc2|Breidd íláts (px)
-bf8ab4|Breidd hliðarstikunnar (px)
-c2e6cf|Efni og hliðarstika til hægri
-2ae9d7|Hliðarstika til vinstri og efni
-5b89bf|Aðeins efni
-37af42|Blogg, skjalasöfn og leit
-c29dd5|Stakar færslur
-453ace|Síður
-bf50d5|Haus
-95d057|Útlit hauss
-b05ecf|Lógó til vinstri, valmynd til hægri
-f5fd86|Lógó í miðju, valmynd fyrir neðan
-81c33d|Lóðréttur haus til vinstri (breiðir skjáir)
-ef6936|Breidd lóðrétts hauss (px)
-0e0cf6|Hafa hausinn sýnilegan við skrun (fastur haus)
-1b98ea|Bil fyrir ofan efni hauss (px)
-85bccf|Bil fyrir neðan efni hauss (px)
-cc580f|Bil vinstra megin við efni hauss (px, 0 = sjálfvirkt)
-ee3bd7|Bil hægra megin við efni hauss (px, 0 = sjálfvirkt)
-6a4b49|Bil vinstra og hægra megin við hvern valmyndartengil (px, 0 = sjálfvirkt)
-30459d|Sýna leitartákn í hausnum
-cd8398|Sýna samfélagsmiðlatengla í hausnum
-e78674|Texti hnapps í haus (autt = enginn hnappur)
-b52965|Tengill hnapps í haus
-6a6868|Opna hnapp í haus í nýjum flipa
+b72a79|Leturstjóri
+d4067f|Veldu letur
+f6a802|Leturgerðarstjóri
+f1206f|Stilla
 25365d|Útlit sérsniðsins (hraðast)
 345238|Hluti blokkarsniðmáts (breytt með blokkum)
 724d29|Smíða hausinn með
 cf6dbc|Smíða fótinn með
-be8df1|Blogg
-98bfb2|Dálkar í færslulistum
-9d2923|1 dálkur
-fc3e36|2 dálkar
-7f6ed1|3 dálkar
-f7be75|Lengd útdráttar (orð)
-92d824|Sýna dagsetningu
-a352d8|Sýna höfund
-8e5679|Sýna flokka
-18e47b|Sýna höfundarkassa undir stökum færslum
-475d58|Sýna tengla á fyrri og næstu færslu
-ded40f|Fótur
-08bd36|Græjudálkar í fæti
-2a8997|Engir græjudálkar
 08c1b3|Sýna samfélagsmiðlatengla í fætinum
-7f9a2f|Sýna hnapp til að fara efst
-936ca8|Staðsetning hnapps til að fara efst
-5968e3|Neðst til hægri
-b67554|Neðst til vinstri
 705215|Höfundarréttartexti
-c2b5d5|Notaðu {year} og {site_title} sem staðgengla.
+e9e94f|Notaðu %1$s, %2$s og %3$s sem staðgengla.
 07c279|Samfélagsmiðlatenglar
 f3c0f1|Fylltu út þá prófíla sem þú notar. Kveiktu á þeim í hlutunum Haus og Fótur.
 a3b8bc|Titilstika síðu
@@ -90,33 +38,192 @@ bf6bee|Textajöfnun
 368d9a|Bakgrunnslitur
 5f111a|Textalitur
 69ee1a|Bakgrunnsmynd
-a9ded1|Bakgrunnur
-9aa482|Annar bakgrunnur
-19dc8d|Daufur texti
-02acbf|Tenglar og hnappar
-2b32ef|Tenglar og hnappar við yfirsvif
-e31350|Rammar
-846cfb|Undirstrika tengla í texta
-607010|Bakgrunnur hauss
-c47d98|Texti hauss og titill vefsins
-f16e55|Valmyndartenglar
-88ff8e|Valmyndartenglar við yfirsvif
-62f8b3|Valmyndartengill núverandi síðu
-c33d77|Bakgrunnur undirvalmyndar
-626ded|Bakgrunnur hnapps
-111082|Texti hnapps
-5a14be|Bakgrunnur hnapps við yfirsvif
-00cf17|Autt notar litina hér að ofan.
+0db377|Almennt
+84a5b6|Undirstrika hlekki
+68eec4|Alltaf
+31bfb5|Við yfirsveim
+f28785|Ekki við yfirsveim
+6e7b34|Aldrei
+015266|Undirstrikar hlekki á helstu efnissvæðum.
+a10237|Skyndivista kvikt CSS
+2f2383|Skyndivistar CSS sem stillingar þínar búa til til að bæta afköst.
 ce8ae9|Netfang
 7c491b|Efst
+dd1f77|Fyrri
+10ac3d|Næsta
 686db5|Stillingar SmokyFrame
 7a1920|Sjálfgefið
+ebd9be|Útlit
 c6574f|Fela titilinn (skjálesarar lesa hann samt)
 525a68|Gegnsær haus yfir efninu
-135754|Græjur sem birtast við hlið efnisins þíns.
-3efa3f|Fótardálkur %d
-6eb4fb|Birtist í fætinum. Fjöldi dálka er stilltur í Sérsniðinu.
+42759b|Viðmótshlutar sem birtast hægra megin við efnið.
+afddfd|Viðmótshlutar sem birtast vinstra megin við efnið.
+81d28a|Efri stika
+4cddb8|Viðmótshlutar sem birtast í stiku fyrir ofan hausinn.
+bf50d5|Haus
+855c62|Viðmótshlutar sem birtast í haus.
+c0f1ab|Fótarstika
+3eb2a9|Viðmótshlutar sem birtast í stikunni neðst í fætinum.
+bfb1ca|Fótarviðmótshluti %d
+5a5499|Birtist í fætinum. Fjöldi svæða er stilltur í sérsniðnum.
 7eddfc|SmokyFrame
+095a1b|Grunnur
+062e23|Aðalleiðsögn
+f15c1c|Efni
+fa0765|Smáforrit
+ded40f|Fótur
+6311ae|Annað
+ac101b|Meginmál
+1c30ff|Titill vefsvæðis
+22d6a3|Lýsing vefsvæðis
+29fcbf|Atriði aðalvalmyndar
+62df69|Undiratriði aðalvalmyndar
+5f5f8e|Farsímahnappur aðalvalmyndar
+5b3ec1|Hnappar
+45f2be|Allar fyrirsagnir
+57ba2a|Fyrirsögn 1 (H1)
+cd91e3|Titill stakrar færslu (H1)
+c3b08e|Fyrirsögn 2 (H2)
+925c43|Efnistitill í safni (H2)
+32363b|Fyrirsögn 3 (H3)
+9c09b2|Fyrirsögn 4 (H4)
+f96e30|Fyrirsögn 5 (H5)
+303d98|Fyrirsögn 6 (H6)
+af955a|Titlar smáforrita
+90589c|Sérsniðið
+526d68|Endurstilla
+49ee30|Heiti
+0c9085|Slögg
+9dae6f|Bæta við lit
+1063e3|Fjarlægja
+231040|Tölva
+36384a|Spjaldtölva
+87d17f|Sími
+ef9cc4|Bæta við letri
+dd4618|Bæta við leturgerð
+f7c1da|Leita að letri…
+3504ca|Leita að þáttum…
+d79181|Kerfisletur
+ae28df|Letursafn
+a5c441|Heiti leturfjölskyldu
+3714a2|Eyða leturfjölskyldu
+e428d8|Eyða leturgerðarþætti
+d0e767|Sláðu inn sérsniðinn CSS-veljara.
+db40a5|Leturfjölskylda
+618414|Letursþykkt
+ea91ab|Textabreyting
+766a3c|Textaskreyting
+3f428d|Letursstíll
+c49430|Letursstærð
+1ef005|Línuhæð
+81cb1a|Stafabil
+3d9eb5|Neðri spássía
+3ed254|Neðri spássía málsgreinar
+960b44|Venjulegt
+114c30|Feitletrað
+6adf97|Ekkert
+621e7b|Hástafir
+dc1ff9|Lágstafir
+97a62b|Stór upphafsstafur
+852721|Undirstrikað
+1d8747|Skáletrað
+12a8e4|Hallandi
+c49484|Erfa
+d24938|Veldu einingar
+80f7e2|Opna stillingar leturgerðar
+c7bff5|Opna stillingar leturfjölskyldu
+3f2453|Engar niðurstöður fundust.
+a9ded1|Bakgrunnur
+9dffbf|Texti
+97e7c9|Hlekkur
+4197f0|Hlekkur við yfirsveim
+5a6066|Heimsóttur hlekkur
+122a05|Slagorð
+37a06f|Bakgrunnur við yfirsveim
+fa8f24|Texti við yfirsveim
+1a2a72|Bakgrunnur núverandi
+fbeb35|Texti núverandi
+74c0ed|Undirvalmynd aðalvalmyndar
+9ac51b|Leit í leiðsögn
+1e85f5|Leitargluggi
+76bd9b|Bakgrunnur yfirlags
+262eb3|Efnisheiti
+9b5b0a|Færsluheiti
+03d32d|Færsluheiti við yfirsveim
+8f75f0|Metatexti færslu
+bbb35d|Metahlekkir færslu
+4254a2|Metahlekkir færslu við yfirsveim
+645024|Eyðublöð
+ab3990|Bakgrunnur í fókus
+469c4f|Texti í fókus
+070554|Rammi
+10d365|Rammi í fókus
+701b54|Smáforrit hliðarstikunnar
+a76301|Heiti smáforrits
+144ce7|Fótarviðmótshlutar
+e58c27|Efst á síðu
+5d5088|Litir
+fa4b16|Altækir litir
+1d92fc|Hliðarstika / Efni
+bd2118|Efni / Hliðarstika
+512b8b|Efni (engar hliðarstikur)
+1f56df|Hliðarstika / Efni / Hliðarstika
+38c465|Hliðarstika / Hliðarstika / Efni
+ac3f43|Efni / Hliðarstika / Hliðarstika
+0e7278|Ílát
+62f5f4|Hliðarstikur
+be8df1|Blogg
+bbd471|Full breidd
+09b0f4|Afmarkað
+ff46a9|Breidd íláts
+4cdb4e|Útlit efnis
+50692a|Aðskilin ílát
+5105d6|Eitt ílát
+4084a1|Röðun íláts
+185ec3|Kassar
+b5c816|Breidd efri stiku
+c3ff73|Innri breidd efri stiku
+406502|Röðun efri stiku
+65fd6c|Forstillingar hauss
+222a26|Núverandi
+d35b51|Klassískt
+bfbfcc|Leiðsögn á undan
+448839|Leiðsögn á eftir
+f971b0|Leiðsögn á undan - miðjuð
+af4d3a|Leiðsögn á eftir - miðjuð
+024a44|Leiðsögn til vinstri
+c9cf96|Breidd hauss
+9278b8|Innri breidd hauss
+c5f5ac|Röðun hauss
+7d1108|Breidd leiðsagnar
+b8e3d4|Innri breidd leiðsagnar
+a612b5|Röðun leiðsagnar
+f05305|Staðsetning leiðsagnar
+38f181|Fyrir neðan haus
+d7156a|Fyrir ofan haus
+8047de|Fljótandi til hægri
+a3703e|Fljótandi til vinstri
+25d6ff|Engin leiðsögn
+fc75e3|Fallpunktur leiðsagnar
+ac61e9|Breiddin þar sem leiðsögnin hættir að fljóta og fellur undir merkið.
+5ebe8f|Fellivalmynd leiðsagnar
+eee016|Sveima
+64a39a|Smella - valmyndaratriði
+fbd09a|Smella - ör
+8be8d7|Stefna fellivalmyndar
+2faec1|Virkja
+bcfacc|Slökkva
+3df799|Virkja leitarglugga leiðsagnar
+3e45aa|Útlit hliðarstiku
+3ce199|Útlit hliðarstiku bloggs
+9b0f2a|Útlit hliðarstiku stakrar færslu
+660693|Breidd fótar
+ece87c|Innri breidd fótar
+0efe7d|Röðun fótarstiku
+a14f20|Hnappur upp á topp
+2effa5|Efnistegund
+6ba848|Allt efnið
+6ca8bf|Útdráttur
 5522b7|Eftir
 8cf04a|Forsíða
 1cdb52|Brauðmylsnur
@@ -139,16 +246,15 @@ e0a67c|Hetjusvæði
 33fbf1|Stór fyrirsögn, stuttur texti og tveir hnappar.
 d59048|Lesa meira
 cfac2b|Leitarniðurstöður fyrir: %s
-219ff7|Hliðarstika
-dd1f77|Fyrri
-10ac3d|Næsta
+698471|Vinstri hliðarstika
+e2888b|Hægri hliðarstika
 9076cb|Ekkert fannst
 8f409f|Ekkert passaði við leitina. Prófaðu önnur leitarorð.
 52edbb|Hér er ekkert ennþá.
 193cfc|Síða
 9997e1|Halda áfram að lesa<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Fótarvalmynd
-133484|Leita
 b59d0d|Aðalvalmynd
 b61541|Valmynd
-d64bc0|Texti hnapps við yfirsvif
+133484|Leita
+250720|Breidd íláts (px)

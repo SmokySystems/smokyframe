@@ -8,75 +8,23 @@ b58273|Saltar al contenido
 6d1ca8|Con marco
 787905|Esquinas suaves
 b82bd6|Enlaces subrayados
-280022|Ancho del logotipo (px, 0 = automático)
-53b919|Mostrar el título del sitio junto al logotipo
-c22227|Mostrar el eslogan debajo del título del sitio
+4b836b|Ocultar el título del sitio
+425f98|Ocultar el lema del sitio
+d3973e|Logotipo Retina
+c52975|Ancho del logotipo
+43d7d6|Colocar el logotipo junto al título
 603850|Tipografía
-ab2c0c|Tamaños de fuente en píxeles. Deja 0 para mantener el tamaño del tema.
-9dffbf|Texto
-ac67fc|Encabezado %d
-89082e|Encabezado %d en móvil
-40e8d8|Grosor del menú
-618ace|Predeterminado del tema
-960b44|Normal
-87f8a6|Medio
-ae4cf6|Seminegrita
-114c30|Negrita
-ebd9be|Diseño
-266d22|Diseño del sitio
-899930|Ancho (cabecera y pie a todo el ancho)
-a016fc|Con marco (todo el sitio en una caja centrada)
-bf3201|Ancho completo (sin márgenes laterales)
-984cc2|Ancho del contenedor (px)
-bf8ab4|Ancho de la barra lateral (px)
-c2e6cf|Contenido y barra lateral derecha
-2ae9d7|Barra lateral izquierda y contenido
-5b89bf|Solo contenido
-37af42|Blog, archivos y búsqueda
-c29dd5|Entradas individuales
-453ace|Páginas
-bf50d5|Cabecera
-95d057|Diseño de la cabecera
-b05ecf|Logotipo a la izquierda, menú a la derecha
-f5fd86|Logotipo centrado, menú debajo
-81c33d|Cabecera vertical a la izquierda (pantallas anchas)
-ef6936|Ancho de la cabecera vertical (px)
-0e0cf6|Mantener la cabecera visible al desplazarse (cabecera fija)
-1b98ea|Espacio sobre el contenido de la cabecera (px)
-85bccf|Espacio bajo el contenido de la cabecera (px)
-cc580f|Espacio a la izquierda del contenido de la cabecera (px, 0 = automático)
-ee3bd7|Espacio a la derecha del contenido de la cabecera (px, 0 = automático)
-6a4b49|Espacio a izquierda y derecha de cada enlace del menú (px, 0 = automático)
-30459d|Mostrar un icono de búsqueda en la cabecera
-cd8398|Mostrar los enlaces sociales en la cabecera
-e78674|Texto del botón de la cabecera (vacío = sin botón)
-b52965|Enlace del botón de la cabecera
-6a6868|Abrir el botón de la cabecera en una pestaña nueva
+b72a79|Gestor de fuentes
+d4067f|Elegir fuente
+f6a802|Gestor de tipografía
+f1206f|Configurar
 25365d|Diseño del Personalizador (el más rápido)
 345238|Parte de plantilla de bloques (se edita con bloques)
 724d29|Crear la cabecera con
 cf6dbc|Crear el pie de página con
-be8df1|Blog
-98bfb2|Columnas en las listas de entradas
-9d2923|1 columna
-fc3e36|2 columnas
-7f6ed1|3 columnas
-f7be75|Longitud del extracto (palabras)
-92d824|Mostrar la fecha
-a352d8|Mostrar el autor
-8e5679|Mostrar las categorías
-18e47b|Mostrar un cuadro de autor bajo las entradas individuales
-475d58|Mostrar enlaces a la entrada anterior y siguiente
-ded40f|Pie de página
-08bd36|Columnas de widgets del pie de página
-2a8997|Sin columnas de widgets
 08c1b3|Mostrar los enlaces sociales en el pie de página
-7f9a2f|Mostrar un botón para volver arriba
-936ca8|Posición del botón para volver arriba
-5968e3|Abajo a la derecha
-b67554|Abajo a la izquierda
 705215|Texto de copyright
-c2b5d5|Usa {year} y {site_title} como marcadores.
+e9e94f|Usa %1$s, %2$s y %3$s como marcadores.
 07c279|Enlaces sociales
 f3c0f1|Rellena los perfiles que uses. Actívalos en las secciones Cabecera y Pie de página.
 a3b8bc|Barra de título de la página
@@ -90,33 +38,192 @@ bf6bee|Alineación del texto
 368d9a|Color de fondo
 5f111a|Color del texto
 69ee1a|Imagen de fondo
-a9ded1|Fondo
-9aa482|Fondo alternativo
-19dc8d|Texto atenuado
-02acbf|Enlaces y botones
-2b32ef|Enlaces y botones al pasar el cursor
-e31350|Bordes
-846cfb|Subrayar los enlaces del texto
-607010|Fondo de la cabecera
-c47d98|Texto de la cabecera y título del sitio
-f16e55|Enlaces del menú
-88ff8e|Enlaces del menú al pasar el cursor
-62f8b3|Enlace del menú de la página actual
-c33d77|Fondo del submenú
-626ded|Fondo del botón
-111082|Texto del botón
-5a14be|Fondo del botón al pasar el cursor
-00cf17|Si está vacío, se usan los colores anteriores.
+0db377|General
+84a5b6|Subrayar enlaces
+68eec4|Siempre
+31bfb5|Al pasar el cursor
+f28785|No al pasar el cursor
+6e7b34|Nunca
+015266|Subraya los enlaces en las áreas de contenido principales.
+a10237|Almacenar en caché el CSS dinámico
+2f2383|Guarda en caché el CSS generado por tus opciones para mejorar el rendimiento.
 ce8ae9|Correo electrónico
 7c491b|Volver arriba
+dd1f77|Anterior
+10ac3d|Siguiente
 686db5|Ajustes de SmokyFrame
 7a1920|Predeterminado
+ebd9be|Diseño
 c6574f|Ocultar el título (los lectores de pantalla lo siguen leyendo)
 525a68|Cabecera transparente sobre el contenido
-135754|Widgets que se muestran junto a tu contenido.
-3efa3f|Columna del pie de página %d
-6eb4fb|Se muestra en el pie de página. El número de columnas se ajusta en el Personalizador.
+42759b|Widgets que se muestran a la derecha del contenido.
+afddfd|Widgets que se muestran a la izquierda del contenido.
+81d28a|Barra superior
+4cddb8|Widgets que se muestran en una barra sobre la cabecera.
+bf50d5|Cabecera
+855c62|Widgets que se muestran en la cabecera.
+c0f1ab|Barra del pie de página
+3eb2a9|Widgets que se muestran en la barra del final del pie de página.
+bfb1ca|Widget del pie de página %d
+5a5499|Se muestra en el pie de página. El número de áreas de widgets se ajusta en el Personalizador.
 7eddfc|SmokyFrame
+095a1b|Base
+062e23|Navegación principal
+f15c1c|Contenido
+fa0765|Widgets
+ded40f|Pie de página
+6311ae|Otros
+ac101b|Cuerpo
+1c30ff|Título del sitio
+22d6a3|Descripción del sitio
+29fcbf|Elementos del menú principal
+62df69|Subelementos del menú principal
+5f5f8e|Botón del menú móvil principal
+5b3ec1|Botones
+45f2be|Todos los encabezados
+57ba2a|Encabezado 1 (H1)
+cd91e3|Título de contenido individual (H1)
+c3b08e|Encabezado 2 (H2)
+925c43|Título de contenido en archivos (H2)
+32363b|Encabezado 3 (H3)
+9c09b2|Encabezado 4 (H4)
+f96e30|Encabezado 5 (H5)
+303d98|Encabezado 6 (H6)
+af955a|Títulos de widgets
+90589c|Personalizado
+526d68|Restablecer
+49ee30|Nombre
+0c9085|Identificador
+9dae6f|Añadir color
+1063e3|Quitar
+231040|Escritorio
+36384a|Tableta
+87d17f|Móvil
+ef9cc4|Añadir fuente
+dd4618|Añadir tipografía
+f7c1da|Buscar fuentes…
+3504ca|Buscar elementos…
+d79181|Fuentes del sistema
+ae28df|Biblioteca de fuentes
+a5c441|Nombre de la familia tipográfica
+3714a2|Eliminar familia tipográfica
+e428d8|Eliminar elemento tipográfico
+d0e767|Introduce un selector CSS personalizado.
+db40a5|Familia tipográfica
+618414|Grosor de fuente
+ea91ab|Transformación de texto
+766a3c|Decoración de texto
+3f428d|Estilo de fuente
+c49430|Tamaño de fuente
+1ef005|Altura de línea
+81cb1a|Espaciado entre letras
+3d9eb5|Margen inferior
+3ed254|Margen inferior de párrafos
+960b44|Normal
+114c30|Negrita
+6adf97|Ninguna
+621e7b|Mayúsculas
+dc1ff9|Minúsculas
+97a62b|Capitalizar
+852721|Subrayado
+1d8747|Cursiva
+12a8e4|Oblicua
+c49484|Heredar
+d24938|Seleccionar unidades
+80f7e2|Abrir ajustes de tipografía
+c7bff5|Abrir ajustes de la familia tipográfica
+3f2453|No se encontraron resultados.
+a9ded1|Fondo
+9dffbf|Texto
+97e7c9|Enlace
+4197f0|Enlace al pasar el cursor
+5a6066|Enlace visitado
+122a05|Eslogan
+37a06f|Fondo al pasar el cursor
+fa8f24|Texto al pasar el cursor
+1a2a72|Fondo actual
+fbeb35|Texto actual
+74c0ed|Submenú de navegación principal
+9ac51b|Búsqueda en la navegación
+1e85f5|Ventana de búsqueda
+76bd9b|Fondo de la superposición
+262eb3|Título del contenido
+9b5b0a|Título de la entrada
+03d32d|Título de la entrada al pasar el cursor
+8f75f0|Texto de metadatos
+bbb35d|Enlaces de metadatos
+4254a2|Enlaces de metadatos al pasar el cursor
+645024|Formularios
+ab3990|Fondo con foco
+469c4f|Texto con foco
+070554|Borde
+10d365|Borde con foco
+701b54|Widgets de la barra lateral
+a76301|Título del widget
+144ce7|Widgets del pie de página
+e58c27|Volver arriba
+5d5088|Colores
+fa4b16|Colores globales
+1d92fc|Barra lateral / Contenido
+bd2118|Contenido / Barra lateral
+512b8b|Contenido (sin barras laterales)
+1f56df|Barra lateral / Contenido / Barra lateral
+38c465|Barra lateral / Barra lateral / Contenido
+ac3f43|Contenido / Barra lateral / Barra lateral
+0e7278|Contenedor
+62f5f4|Barras laterales
+be8df1|Blog
+bbd471|Completo
+09b0f4|Contenido
+ff46a9|Ancho del contenedor
+4cdb4e|Diseño del contenido
+50692a|Contenedores separados
+5105d6|Un contenedor
+4084a1|Alineación del contenedor
+185ec3|Cajas
+b5c816|Ancho de la barra superior
+c3ff73|Ancho interno de la barra superior
+406502|Alineación de la barra superior
+65fd6c|Ajustes preestablecidos de la cabecera
+222a26|Actual
+d35b51|Clásico
+bfbfcc|Navegación antes
+448839|Navegación después
+f971b0|Navegación antes - centrada
+af4d3a|Navegación después - centrada
+024a44|Navegación a la izquierda
+c9cf96|Ancho de la cabecera
+9278b8|Ancho interno de la cabecera
+c5f5ac|Alineación de la cabecera
+7d1108|Ancho de la navegación
+b8e3d4|Ancho interno de la navegación
+a612b5|Alineación de la navegación
+f05305|Ubicación de la navegación
+38f181|Debajo de la cabecera
+d7156a|Encima de la cabecera
+8047de|Flotante a la derecha
+a3703e|Flotante a la izquierda
+25d6ff|Sin navegación
+fc75e3|Punto de ruptura de la navegación
+ac61e9|El ancho a partir del cual la navegación deja de flotar y pasa debajo del logotipo.
+5ebe8f|Desplegable de la navegación
+eee016|Al pasar el cursor
+64a39a|Clic - Elemento del menú
+fbd09a|Clic - Flecha
+8be8d7|Dirección del desplegable
+2faec1|Activar
+bcfacc|Desactivar
+3df799|Activar la ventana modal de búsqueda de la navegación
+3e45aa|Diseño de la barra lateral
+3ce199|Diseño de la barra lateral del blog
+9b0f2a|Diseño de la barra lateral de las entradas
+660693|Ancho del pie de página
+ece87c|Ancho interno del pie de página
+0efe7d|Alineación de la barra del pie de página
+a14f20|Botón de volver arriba
+2effa5|Tipo de contenido
+6ba848|Contenido completo
+6ca8bf|Extracto
 5522b7|Por
 8cf04a|Inicio
 1cdb52|Migas de pan
@@ -139,16 +246,15 @@ e0a67c|Portada
 33fbf1|Un titular grande, un texto breve y dos botones.
 d59048|Saber más
 cfac2b|Resultados de búsqueda para: %s
-219ff7|Barra lateral
-dd1f77|Anterior
-10ac3d|Siguiente
+698471|Barra lateral izquierda
+e2888b|Barra lateral derecha
 9076cb|No se ha encontrado nada
 8f409f|Nada coincide con tu búsqueda. Prueba con otras palabras clave.
 52edbb|Aquí todavía no hay nada.
 193cfc|Página
 9997e1|Seguir leyendo<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Menú del pie de página
-133484|Buscar
 b59d0d|Menú principal
 b61541|Menú
-d64bc0|Texto del botón al pasar el cursor
+133484|Buscar
+250720|Ancho del contenedor (px)

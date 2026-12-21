@@ -8,75 +8,23 @@ b58273|Gå til innhold
 6d1ca8|Innrammet
 787905|Myke hjørner
 b82bd6|Understrekede lenker
-280022|Logobredde (px, 0 = automatisk)
-53b919|Vis nettstedets tittel ved siden av logoen
-c22227|Vis undertittelen under nettstedets tittel
+4b836b|Skjul nettstedets tittel
+425f98|Skjul nettstedets undertittel
+d3973e|Retina-logo
+c52975|Logobredde
+43d7d6|Plasser logoen ved siden av tittelen
 603850|Typografi
-ab2c0c|Skriftstørrelser i piksler. La 0 stå for å beholde temaets størrelse.
-9dffbf|Tekst
-ac67fc|Overskrift %d
-89082e|Overskrift %d på mobil
-40e8d8|Menyens skrifttykkelse
-618ace|Temaets standard
-960b44|Normal
-87f8a6|Medium
-ae4cf6|Halvfet
-114c30|Fet
-ebd9be|Oppsett
-266d22|Nettstedets oppsett
-899930|Bred (topptekst og bunntekst i full bredde)
-a016fc|Innrammet (hele nettstedet i en sentrert boks)
-bf3201|Full bredde (ingen sidemarger)
-984cc2|Beholderbredde (px)
-bf8ab4|Sidefeltets bredde (px)
-c2e6cf|Innhold og sidefelt til høyre
-2ae9d7|Sidefelt til venstre og innhold
-5b89bf|Bare innhold
-37af42|Blogg, arkiver og søk
-c29dd5|Enkeltinnlegg
-453ace|Sider
-bf50d5|Topptekst
-95d057|Topptekstoppsett
-b05ecf|Logo til venstre, meny til høyre
-f5fd86|Logo sentrert, meny under
-81c33d|Vertikal topptekst til venstre (brede skjermer)
-ef6936|Bredde på vertikal topptekst (px)
-0e0cf6|Behold topptekstens synlighet ved rulling (fast topptekst)
-1b98ea|Avstand over topptekstens innhold (px)
-85bccf|Avstand under topptekstens innhold (px)
-cc580f|Avstand til venstre for topptekstens innhold (px, 0 = automatisk)
-ee3bd7|Avstand til høyre for topptekstens innhold (px, 0 = automatisk)
-6a4b49|Avstand til venstre og høyre for hver menylenke (px, 0 = automatisk)
-30459d|Vis et søkeikon i topptekst
-cd8398|Vis sosiale lenker i topptekst
-e78674|Tekst på knappen i topptekst (tom = ingen knapp)
-b52965|Lenke for knappen i topptekst
-6a6868|Åpne knappen i topptekst i en ny fane
+b72a79|Skrifthåndtering
+d4067f|Velg skrift
+f6a802|Typografihåndtering
+f1206f|Konfigurer
 25365d|Tilpasserens oppsett (raskest)
 345238|Blokkmaldel (redigeres med blokker)
 724d29|Bygg topptekst med
 cf6dbc|Bygg bunntekst med
-be8df1|Blogg
-98bfb2|Kolonner i innleggslister
-9d2923|1 kolonne
-fc3e36|2 kolonner
-7f6ed1|3 kolonner
-f7be75|Utdragets lengde (ord)
-92d824|Vis datoen
-a352d8|Vis forfatteren
-8e5679|Vis kategoriene
-18e47b|Vis en forfatterboks under enkeltinnlegg
-475d58|Vis lenker til forrige og neste innlegg
-ded40f|Bunntekst
-08bd36|Widgetkolonner i bunnteksten
-2a8997|Ingen widgetkolonner
 08c1b3|Vis sosiale lenker i bunnteksten
-7f9a2f|Vis en knapp for å gå til toppen
-936ca8|Plassering av knappen for å gå til toppen
-5968e3|Nederst til høyre
-b67554|Nederst til venstre
 705215|Opphavsrettstekst
-c2b5d5|Bruk {year} og {site_title} som plassholdere.
+e9e94f|Bruk %1$s, %2$s og %3$s som plassholdere.
 07c279|Sosiale lenker
 f3c0f1|Fyll inn profilene du bruker. Slå dem på i delene Topptekst og Bunntekst.
 a3b8bc|Sidens tittellinje
@@ -90,33 +38,192 @@ bf6bee|Tekstjustering
 368d9a|Bakgrunnsfarge
 5f111a|Tekstfarge
 69ee1a|Bakgrunnsbilde
-a9ded1|Bakgrunn
-9aa482|Alternativ bakgrunn
-19dc8d|Dempet tekst
-02acbf|Lenker og knapper
-2b32ef|Lenker og knapper ved hovring
-e31350|Kantlinjer
-846cfb|Understrek lenker i tekst
-607010|Topptekstens bakgrunn
-c47d98|Topptekstens tekst og nettstedets tittel
-f16e55|Menylenker
-88ff8e|Menylenker ved hovring
-62f8b3|Menylenke for gjeldende side
-c33d77|Undermenyens bakgrunn
-626ded|Knappens bakgrunn
-111082|Knappens tekst
-5a14be|Knappens bakgrunn ved hovring
-00cf17|Tomt felt bruker fargene ovenfor.
+0db377|Generelt
+84a5b6|Understrek lenker
+68eec4|Alltid
+31bfb5|Ved hover
+f28785|Ikke ved hover
+6e7b34|Aldri
+015266|Understreker lenker i hovedinnholdsområdene.
+a10237|Bufre dynamisk CSS
+2f2383|Bufrer CSS generert av innstillingene dine for bedre ytelse.
 ce8ae9|E-post
 7c491b|Til toppen
+dd1f77|Forrige
+10ac3d|Neste
 686db5|SmokyFrame-innstillinger
 7a1920|Standard
+ebd9be|Oppsett
 c6574f|Skjul tittelen (skjermlesere leser den fortsatt)
 525a68|Gjennomsiktig topptekst over innholdet
-135754|Widgeter som vises ved siden av innholdet ditt.
-3efa3f|Bunntekstkolonne %d
-6eb4fb|Vises i bunnteksten. Antall kolonner angis i Tilpasseren.
+42759b|Widgets som vises til høyre for innholdet.
+afddfd|Widgets som vises til venstre for innholdet.
+81d28a|Toppfelt
+4cddb8|Widgets som vises i et felt over toppteksten.
+bf50d5|Topptekst
+855c62|Widgets som vises i toppteksten.
+c0f1ab|Bunnfelt
+3eb2a9|Widgets som vises i feltet nederst i bunnteksten.
+bfb1ca|Bunntekst-widget %d
+5a5499|Vises i bunnteksten. Antall widget-områder angis i Tilpass.
 7eddfc|SmokyFrame
+095a1b|Basis
+062e23|Hovednavigasjon
+f15c1c|Innhold
+fa0765|Widgeter
+ded40f|Bunntekst
+6311ae|Annet
+ac101b|Body
+1c30ff|Nettstedtittel
+22d6a3|Nettstedsbeskrivelse
+29fcbf|Hovedmenyens elementer
+62df69|Hovedmenyens underelementer
+5f5f8e|Hovedmenyens mobilknapp
+5b3ec1|Knapper
+45f2be|Alle overskrifter
+57ba2a|Overskrift 1 (H1)
+cd91e3|Tittel på enkeltinnhold (H1)
+c3b08e|Overskrift 2 (H2)
+925c43|Innholdstittel i arkiv (H2)
+32363b|Overskrift 3 (H3)
+9c09b2|Overskrift 4 (H4)
+f96e30|Overskrift 5 (H5)
+303d98|Overskrift 6 (H6)
+af955a|Widgettitler
+90589c|Egendefinert
+526d68|Tilbakestill
+49ee30|Navn
+0c9085|Slug
+9dae6f|Legg til farge
+1063e3|Fjern
+231040|Datamaskin
+36384a|Nettbrett
+87d17f|Mobil
+ef9cc4|Legg til skrift
+dd4618|Legg til typografi
+f7c1da|Søk etter skrifter…
+3504ca|Søk etter elementer…
+d79181|Systemskrifter
+ae28df|Skriftbibliotek
+a5c441|Navn på skriftfamilie
+3714a2|Slett skriftfamilie
+e428d8|Slett typografielement
+d0e767|Skriv inn en egendefinert CSS-velger.
+db40a5|Skriftfamilie
+618414|Skrifttykkelse
+ea91ab|Teksttransformasjon
+766a3c|Tekstdekorasjon
+3f428d|Skriftstil
+c49430|Skriftstørrelse
+1ef005|Linjehøyde
+81cb1a|Bokstavavstand
+3d9eb5|Nedre marg
+3ed254|Nedre avsnittsmarg
+960b44|Normal
+114c30|Fet
+6adf97|Ingen
+621e7b|Store bokstaver
+dc1ff9|Små bokstaver
+97a62b|Stor forbokstav
+852721|Understreket
+1d8747|Kursiv
+12a8e4|Skrå
+c49484|Arv
+d24938|Velg enheter
+80f7e2|Åpne typografiinnstillinger
+c7bff5|Åpne innstillinger for skriftfamilie
+3f2453|Ingen resultater funnet.
+a9ded1|Bakgrunn
+9dffbf|Tekst
+97e7c9|Lenke
+4197f0|Lenke ved hover
+5a6066|Besøkt lenke
+122a05|Slagord
+37a06f|Bakgrunn ved hover
+fa8f24|Tekst ved hover
+1a2a72|Gjeldende bakgrunn
+fbeb35|Gjeldende tekst
+74c0ed|Undermeny i hovednavigasjon
+9ac51b|Søk i navigasjonen
+1e85f5|Søkevindu
+76bd9b|Overleggsbakgrunn
+262eb3|Innholdstittel
+9b5b0a|Innleggstittel
+03d32d|Innleggstittel ved hover
+8f75f0|Metatekst for innlegg
+bbb35d|Metalenker for innlegg
+4254a2|Metalenker for innlegg ved hover
+645024|Skjemaer
+ab3990|Bakgrunn ved fokus
+469c4f|Tekst ved fokus
+070554|Kantlinje
+10d365|Kantlinje ved fokus
+701b54|Sidepanelwidgeter
+a76301|Widgettittel
+144ce7|Bunntekst-widgets
+e58c27|Til toppen
+5d5088|Farger
+fa4b16|Globale farger
+1d92fc|Sidefelt / Innhold
+bd2118|Innhold / Sidefelt
+512b8b|Innhold (ingen sidefelt)
+1f56df|Sidefelt / Innhold / Sidefelt
+38c465|Sidefelt / Sidefelt / Innhold
+ac3f43|Innhold / Sidefelt / Sidefelt
+0e7278|Container
+62f5f4|Sidefelt
+be8df1|Blogg
+bbd471|Full
+09b0f4|Avgrenset
+ff46a9|Containerbredde
+4cdb4e|Innholdsoppsett
+50692a|Separate containere
+5105d6|Én container
+4084a1|Containerjustering
+185ec3|Bokser
+b5c816|Toppfeltets bredde
+c3ff73|Toppfeltets indre bredde
+406502|Toppfeltets justering
+65fd6c|Forhåndsvalg for topptekst
+222a26|Gjeldende
+d35b51|Klassisk
+bfbfcc|Navigasjon før
+448839|Navigasjon etter
+f971b0|Navigasjon før - sentrert
+af4d3a|Navigasjon etter - sentrert
+024a44|Navigasjon til venstre
+c9cf96|Topptekstens bredde
+9278b8|Topptekstens indre bredde
+c5f5ac|Topptekstens justering
+7d1108|Navigasjonens bredde
+b8e3d4|Navigasjonens indre bredde
+a612b5|Navigasjonens justering
+f05305|Navigasjonens plassering
+38f181|Under toppteksten
+d7156a|Over toppteksten
+8047de|Flytende til høyre
+a3703e|Flytende til venstre
+25d6ff|Ingen navigasjon
+fc75e3|Navigasjonens bruddpunkt
+ac61e9|Bredden der navigasjonen slutter å flyte og faller ned under logoen.
+5ebe8f|Navigasjonens nedtrekksmeny
+eee016|Hold over
+64a39a|Klikk - Menyelement
+fbd09a|Klikk - Pil
+8be8d7|Nedtrekksmenyens retning
+2faec1|Aktiver
+bcfacc|Deaktiver
+3df799|Aktiver modalt søkevindu i navigasjonen
+3e45aa|Sidefeltoppsett
+3ce199|Sidefeltoppsett for bloggen
+9b0f2a|Sidefeltoppsett for enkeltinnlegg
+660693|Bunntekstens bredde
+ece87c|Bunntekstens indre bredde
+0efe7d|Bunnfeltets justering
+a14f20|Knapp for å gå til toppen
+2effa5|Innholdstype
+6ba848|Fullt innhold
+6ca8bf|Utdrag
 5522b7|Av
 8cf04a|Forside
 1cdb52|Brødsmulesti
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|En stor overskrift, en kort tekst og to knapper.
 d59048|Les mer
 cfac2b|Søkeresultater for: %s
-219ff7|Sidefelt
-dd1f77|Forrige
-10ac3d|Neste
+698471|Venstre sidefelt
+e2888b|Høyre sidefelt
 9076cb|Ingenting funnet
 8f409f|Ingenting passet med søket ditt. Prøv andre søkeord.
 52edbb|Det er ingenting her ennå.
 193cfc|Side
 9997e1|Fortsett å lese<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Bunntekstmeny
-133484|Søk
 b59d0d|Hovedmeny
 b61541|Meny
-d64bc0|Knappens tekst ved hovring
+133484|Søk
+250720|Containerbredde (px)

@@ -8,12 +8,16 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
+
+if ( smokyframe_template( 'content', 'single' ) ) {
+	return;
+}
 ?>
 <article id="post-<?php the_ID(); ?>" <?php post_class( 'entry entry--single' ); ?>>
 	<?php do_action( 'smokyframe_before_entry' ); ?>
 
 	<header class="entry-header">
-		<?php if ( ! smokyframe_title_in_bar() ) : ?>
+		<?php if ( ! smokyframe_title_in_bar() && apply_filters( 'smokyframe_show_title', true ) ) : ?>
 			<?php
 			$smokyframe_tag = smokyframe_title_tag();
 			the_title( '<' . $smokyframe_tag . ' class="' . esc_attr( smokyframe_title_class() ) . '">', '</' . $smokyframe_tag . '>' );
@@ -22,11 +26,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 		<?php smokyframe_entry_meta(); ?>
 	</header>
 
-	<?php if ( has_post_thumbnail() ) : ?>
-		<div class="post-thumbnail">
-			<?php the_post_thumbnail( 'large' ); ?>
-		</div>
-	<?php endif; ?>
+	<?php do_action( 'smokyframe_after_entry_header' ); ?>
+
+	<?php smokyframe_thumbnail( 'single' ); ?>
 
 	<div class="entry-content">
 		<?php
@@ -41,11 +43,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 		?>
 	</div>
 
-	<?php if ( 'post' === get_post_type() && has_tag() ) : ?>
-		<footer class="entry-footer">
-			<?php the_tags( '<div class="tags-links">', ', ', '</div>' ); ?>
-		</footer>
-	<?php endif; ?>
+	<?php smokyframe_entry_tags(); ?>
 
 	<?php do_action( 'smokyframe_after_entry' ); ?>
 </article>

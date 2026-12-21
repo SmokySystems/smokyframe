@@ -38,9 +38,7 @@ class SmokyFrame_Assets {
 			'footer'     => $dir . 'footer.css',
 		);
 
-		if ( 'none' !== SmokyFrame_Layout::get_layout() ) {
-			$list['sidebar'] = $dir . 'sidebar.css';
-		}
+		$list['sidebar'] = $dir . 'sidebar.css';
 
 		if ( is_singular() && ( comments_open() || get_comments_number() ) ) {
 			$list['comments'] = $dir . 'comments.css';
@@ -61,7 +59,18 @@ class SmokyFrame_Assets {
 		// A handle without a source prints only its inline CSS, so there is no extra request.
 		wp_register_style( 'smokyframe', false, array(), SMOKYFRAME_VERSION );
 		wp_enqueue_style( 'smokyframe' );
-		wp_add_inline_style( 'smokyframe', $this->build_css() );
+		$css = $this->css();
+
+		/**
+		 * Lets an add-on print the theme CSS itself, for example from a file.
+		 * Return true after enqueuing it to skip the inline CSS.
+		 *
+		 * @param bool   $handled Whether the CSS was printed already.
+		 * @param string $css     The CSS.
+		 */
+		if ( ! apply_filters( 'smokyframe_print_css', false, $css ) ) {
+			wp_add_inline_style( 'smokyframe', $css );
+		}
 
 		// Marks the page as script-enabled before first paint, so the mobile menu never flashes.
 		wp_register_script( 'smokyframe-js-flag', false, array(), SMOKYFRAME_VERSION, array( 'in_footer' => false ) );
@@ -148,64 +157,8 @@ class SmokyFrame_Assets {
 			$css .= '.site-header__inner{' . $header . '}';
 		}
 
-		if ( $px( 'font_size_body' ) ) {
-			$css .= ':root body{font-size:' . $px( 'font_size_body' ) . 'px}';
-		}
-
-		$mobile = '';
-
-		foreach ( array( 1, 2, 3, 4, 5, 6 ) as $level ) {
-			if ( $px( 'font_size_h' . $level ) ) {
-				$css .= ':root h' . $level . '{font-size:' . $px( 'font_size_h' . $level ) . 'px}';
-			}
-
-			if ( $px( 'font_size_h' . $level . '_m' ) ) {
-				$mobile .= ':root h' . $level . '{font-size:' . $px( 'font_size_h' . $level . '_m' ) . 'px}';
-			}
-		}
-
-		if ( '' !== $mobile ) {
-			$css .= '@media (max-width:767px){' . $mobile . '}';
-		}
-
-		$menu = '';
-
-		if ( $px( 'font_size_menu' ) ) {
-			$menu .= 'font-size:' . $px( 'font_size_menu' ) . 'px;';
-		}
-
-		if ( in_array( (string) SmokyFrame_Options::get( 'font_weight_menu' ), array( '400', '500', '600', '700' ), true ) ) {
-			$menu .= 'font-weight:' . SmokyFrame_Options::get( 'font_weight_menu' ) . ';';
-		}
-
-		if ( $hex( 'color_menu' ) ) {
-			$menu .= 'color:' . $hex( 'color_menu' ) . ';';
-		}
-
-		if ( '' !== $menu ) {
-			$css .= '.main-navigation a{' . $menu . '}';
-		}
-
-		if ( $hex( 'color_menu_hover' ) ) {
-			$css .= '.main-navigation a:hover{color:' . $hex( 'color_menu_hover' ) . '}';
-		}
-
-		$current = $hex( 'color_menu_current' ) ? $hex( 'color_menu_current' ) : $hex( 'color_menu_hover' );
-
-		if ( $current ) {
-			$css .= '.main-navigation .current-menu-item>a,.main-navigation .current-menu-ancestor>a{color:' . $current . '}';
-		}
-
 		if ( $px( 'menu_padding' ) ) {
 			$css .= '.main-navigation a{padding-inline:' . $px( 'menu_padding' ) . 'px}';
-		}
-
-		if ( $hex( 'color_submenu_bg' ) ) {
-			$css .= '.main-navigation .sub-menu{background:' . $hex( 'color_submenu_bg' ) . '}';
-		}
-
-		if ( $hex( 'color_header_bg' ) ) {
-			$css .= '.site-header{background:' . $hex( 'color_header_bg' ) . '}';
 		}
 
 		$header_image = get_header_image();
@@ -214,43 +167,7 @@ class SmokyFrame_Assets {
 			$css .= '.site-header{background-image:url(' . esc_url( $header_image ) . ');background-size:cover;background-position:center;background-repeat:no-repeat}';
 		}
 
-		if ( $hex( 'color_header_text' ) ) {
-			$css .= '.site-header,.site-title a,.site-description{color:' . $hex( 'color_header_text' ) . '}';
-		}
-
-		$button = '';
-
-		if ( $hex( 'color_button_bg' ) ) {
-			$button .= 'background-color:' . $hex( 'color_button_bg' ) . ';';
-		}
-
-		if ( $hex( 'color_button_text' ) ) {
-			$button .= 'color:' . $hex( 'color_button_text' ) . ';';
-		}
-
-		// Kept light (one class) so a button's own block styles still win.
-		$buttons = ':root :is(.wp-element-button,.wp-block-button__link),:root input[type=submit],:root button[type=submit]:not(.menu-toggle)';
-		$hovers  = ':root :is(.wp-element-button,.wp-block-button__link):hover,:root input[type=submit]:hover,:root button[type=submit]:not(.menu-toggle):hover';
-
-		if ( '' !== $button ) {
-			$css .= $buttons . '{' . $button . '}';
-		}
-
-		$hover = '';
-
-		if ( $hex( 'color_button_hover' ) ) {
-			$hover .= 'background-color:' . $hex( 'color_button_hover' ) . ';';
-		}
-
-		if ( $hex( 'color_button_text_hover' ) ) {
-			$hover .= 'color:' . $hex( 'color_button_text_hover' ) . ';';
-		}
-
-		if ( '' !== $hover ) {
-			$css .= $hovers . '{' . $hover . '}';
-		}
-
-		return $css;
+		return $css . SmokyFrame_Color_Fields::css() . SmokyFrame_Typography::css();
 	}
 
 	/**
@@ -264,7 +181,28 @@ class SmokyFrame_Assets {
 		 *
 		 * @param int $width Width in pixels. Default 768.
 		 */
-		return max( 320, min( 1600, (int) apply_filters( 'smokyframe_mobile_breakpoint', 768 ) ) );
+		return max( 320, min( 2000, (int) apply_filters( 'smokyframe_mobile_breakpoint', (int) SmokyFrame_Options::get( 'nav_drop_point' ) ) ) );
+	}
+
+	/**
+	 * The theme CSS, from the cache when the option is on.
+	 *
+	 * @return string
+	 */
+	private function css() {
+		if ( ! SmokyFrame_Options::get( 'dynamic_css_cache' ) || is_customize_preview() ) {
+			return $this->build_css();
+		}
+
+		$key = 'smokyframe_css_' . md5( SMOKYFRAME_VERSION . wp_json_encode( get_theme_mods() ) . get_stylesheet() . get_header_image() . get_locale() );
+		$css = get_transient( $key );
+
+		if ( ! is_string( $css ) ) {
+			$css = $this->build_css();
+			set_transient( $key, $css, WEEK_IN_SECONDS );
+		}
+
+		return $css;
 	}
 
 	/**
@@ -273,8 +211,16 @@ class SmokyFrame_Assets {
 	 * @return string
 	 */
 	private function build_css() {
-		$width = max( 600, (int) SmokyFrame_Options::get( 'container_width' ) );
-		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-side-w:' . min( 420, max( 180, (int) SmokyFrame_Options::get( 'side_header_width' ) ) ) . 'px;--st-sidebar:' . min( 500, max( 200, (int) SmokyFrame_Options::get( 'sidebar_width' ) ) ) . 'px}';
+		$width = max( 700, (int) SmokyFrame_Options::get( 'container_width' ) );
+		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-side-w:' . min( 420, max( 180, (int) SmokyFrame_Options::get( 'side_header_width' ) ) ) . 'px}';
+
+		// A sidebar width in pixels replaces the proportions of the layout.
+		$sidebar = (int) SmokyFrame_Options::get( 'sidebar_width' );
+
+		if ( $sidebar >= 200 ) {
+			$sidebar = min( 500, $sidebar ) . 'px';
+			$css    .= '@media(min-width:900px){.st-layout-right-sidebar{--st-cols:minmax(0,1fr) ' . $sidebar . '}.st-layout-left-sidebar{--st-cols:' . $sidebar . ' minmax(0,1fr)}.st-layout-both-sidebars{--st-cols:' . $sidebar . ' minmax(0,1fr) ' . $sidebar . '}.st-layout-both-left{--st-cols:' . $sidebar . ' ' . $sidebar . ' minmax(0,1fr)}.st-layout-both-right{--st-cols:minmax(0,1fr) ' . $sidebar . ' ' . $sidebar . '}}';
+		}
 
 		$breakpoint = self::menu_breakpoint();
 
@@ -289,9 +235,18 @@ class SmokyFrame_Assets {
 			$css .= $part;
 		}
 
-		if ( ! SmokyFrame_Options::get( 'link_underline' ) ) {
-			// Beats the link style WordPress prints from theme.json, which comes later.
-			$css .= 'body a:not(.wp-element-button){text-decoration:none}';
+		// Beats the link style WordPress prints from theme.json, which comes later.
+		$plain = 'body a:not(.wp-element-button)';
+		$under = (string) SmokyFrame_Options::get( 'underline_links' );
+
+		if ( 'never' === $under || 'hover' === $under ) {
+			$css .= $plain . '{text-decoration:none}';
+		}
+
+		if ( 'hover' === $under ) {
+			$css .= $plain . ':is(:hover,:focus){text-decoration:underline}';
+		} elseif ( 'not-hover' === $under ) {
+			$css .= $plain . ':is(:hover,:focus){text-decoration:none}';
 		}
 
 		$css .= $this->option_css();

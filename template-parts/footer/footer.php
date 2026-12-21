@@ -1,6 +1,6 @@
 <?php
 /**
- * The classic site footer.
+ * The footer: widget areas, footer bar, copyright and footer menu.
  *
  * @package SmokyFrame
  */
@@ -9,11 +9,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-$smokyframe_columns = smokyframe_footer_columns();
+$smokyframe_columns                      = smokyframe_footer_columns();
+list( $smokyframe_bar, $smokyframe_box ) = smokyframe_width_classes( 'footer_layout_setting', 'footer_inner_width' );
 ?>
-<footer id="colophon" class="site-footer">
+<footer id="colophon" class="site-footer<?php echo esc_attr( $smokyframe_bar ); ?>">
 	<?php if ( ! empty( $smokyframe_columns ) ) : ?>
-		<div class="site-footer__widgets st-container" style="--st-footer-cols:<?php echo (int) count( $smokyframe_columns ); ?>">
+		<div class="site-footer__widgets<?php echo esc_attr( $smokyframe_box ); ?>" style="--st-footer-cols:<?php echo (int) count( $smokyframe_columns ); ?>">
 			<?php foreach ( $smokyframe_columns as $smokyframe_column ) : ?>
 				<div class="footer-column widget-area">
 					<?php dynamic_sidebar( $smokyframe_column ); ?>
@@ -21,14 +22,18 @@ $smokyframe_columns = smokyframe_footer_columns();
 			<?php endforeach; ?>
 		</div>
 	<?php endif; ?>
-
-	<div class="site-footer__bottom st-container">
+	<?php if ( is_active_sidebar( 'footer-bar' ) ) : ?>
+		<div class="footer-bar footer-bar-align-<?php echo esc_attr( SmokyFrame_Options::get( 'footer_bar_alignment' ) ); ?>">
+			<div class="footer-bar__inner<?php echo esc_attr( $smokyframe_box ); ?>">
+				<?php dynamic_sidebar( 'footer-bar' ); ?>
+			</div>
+		</div>
+	<?php endif; ?>
+	<div class="site-footer__bottom<?php echo esc_attr( $smokyframe_box ); ?>">
 		<div class="site-info"><?php echo smokyframe_footer_copyright(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Escaped inside the function. ?></div>
-
 		<?php if ( SmokyFrame_Options::get( 'footer_social' ) ) : ?>
 			<?php SmokyFrame_Features::social_links( 'st-social--footer' ); ?>
 		<?php endif; ?>
-
 		<?php if ( has_nav_menu( 'footer' ) ) : ?>
 			<nav class="footer-navigation" aria-label="<?php esc_attr_e( 'Footer menu', 'smokyframe' ); ?>">
 				<?php

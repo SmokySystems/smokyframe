@@ -42,137 +42,35 @@ msgstr "Mjuka hörn"
 msgid "Underlined links"
 msgstr "Understrukna länkar"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logotypens bredd (px, 0 = automatisk)"
+msgid "Hide site title"
+msgstr "Dölj webbplatsens titel"
 
-msgid "Show the site title next to the logo"
-msgstr "Visa webbplatsens titel bredvid logotypen"
+msgid "Hide site tagline"
+msgstr "Dölj webbplatsens undertitel"
 
-msgid "Show the tagline under the site title"
-msgstr "Visa undertiteln under webbplatsens titel"
+msgid "Retina Logo"
+msgstr "Retina-logotyp"
+
+msgid "Logo Width"
+msgstr "Logotypbredd"
+
+msgid "Place logo next to title"
+msgstr "Placera logotypen bredvid titeln"
 
 msgid "Typography"
 msgstr "Typografi"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr "Teckenstorlekar i pixlar. Lämna 0 för att behålla temats storlek."
+msgid "Font Manager"
+msgstr "Typsnittshanterare"
 
-msgid "Text"
-msgstr "Text"
+msgid "Choose Font"
+msgstr "Välj typsnitt"
 
-msgid "Heading %d"
-msgstr "Rubrik %d"
+msgid "Typography Manager"
+msgstr "Typografihanterare"
 
-msgid "Heading %d on mobile"
-msgstr "Rubrik %d på mobil"
-
-msgid "Menu weight"
-msgstr "Menyns teckentjocklek"
-
-msgid "Theme default"
-msgstr "Temats standard"
-
-msgid "Normal"
-msgstr "Normal"
-
-msgid "Medium"
-msgstr "Medium"
-
-msgid "Semi-bold"
-msgstr "Halvfet"
-
-msgid "Bold"
-msgstr "Fet"
-
-msgid "Layout"
-msgstr "Layout"
-
-msgid "Site layout"
-msgstr "Webbplatsens layout"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Bred (sidhuvud och sidfot i full bredd)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Inramad (hela webbplatsen i en centrerad ruta)"
-
-msgid "Full width (no side margins)"
-msgstr "Full bredd (inga sidmarginaler)"
-
-msgid "Container width (px)"
-msgstr "Behållarens bredd (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Sidofältets bredd (px)"
-
-msgid "Content and right sidebar"
-msgstr "Innehåll och sidofält till höger"
-
-msgid "Left sidebar and content"
-msgstr "Sidofält till vänster och innehåll"
-
-msgid "Content only"
-msgstr "Endast innehåll"
-
-msgid "Blog, archives and search"
-msgstr "Blogg, arkiv och sök"
-
-msgid "Single posts"
-msgstr "Enskilda inlägg"
-
-msgid "Pages"
-msgstr "Sidor"
-
-msgid "Header"
-msgstr "Sidhuvud"
-
-msgid "Header layout"
-msgstr "Sidhuvudets layout"
-
-msgid "Logo left, menu right"
-msgstr "Logotyp till vänster, meny till höger"
-
-msgid "Logo centered, menu below"
-msgstr "Logotyp centrerad, meny under"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Vertikalt sidhuvud till vänster (breda skärmar)"
-
-msgid "Vertical header width (px)"
-msgstr "Det vertikala sidhuvudets bredd (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Behåll sidhuvudet synligt vid scrollning (fast sidhuvud)"
-
-msgid "Space above the header content (px)"
-msgstr "Utrymme ovanför sidhuvudets innehåll (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Utrymme under sidhuvudets innehåll (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Utrymme till vänster om sidhuvudets innehåll (px, 0 = automatisk)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Utrymme till höger om sidhuvudets innehåll (px, 0 = automatisk)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Utrymme till vänster och höger om varje menylänk (px, 0 = automatisk)"
-
-msgid "Show a search icon in the header"
-msgstr "Visa en sökikon i sidhuvudet"
-
-msgid "Show the social links in the header"
-msgstr "Visa sociala länkar i sidhuvudet"
-
-msgid "Header button text (empty = no button)"
-msgstr "Text på knappen i sidhuvudet (tom = ingen knapp)"
-
-msgid "Header button link"
-msgstr "Länk för knappen i sidhuvudet"
-
-msgid "Open the header button in a new tab"
-msgstr "Öppna knappen i sidhuvudet i en ny flik"
+msgid "Configure"
+msgstr "Konfigurera"
 
 msgid "Customizer layout (fastest)"
 msgstr "Anpassarens layout (snabbast)"
@@ -186,68 +84,14 @@ msgstr "Bygg sidhuvudet med"
 msgid "Build the footer with"
 msgstr "Bygg sidfoten med"
 
-msgid "Blog"
-msgstr "Blogg"
-
-msgid "Columns in post lists"
-msgstr "Kolumner i inläggslistor"
-
-msgid "1 column"
-msgstr "1 kolumn"
-
-msgid "2 columns"
-msgstr "2 kolumner"
-
-msgid "3 columns"
-msgstr "3 kolumner"
-
-msgid "Excerpt length (words)"
-msgstr "Utdragets längd (ord)"
-
-msgid "Show the date"
-msgstr "Visa datum"
-
-msgid "Show the author"
-msgstr "Visa författare"
-
-msgid "Show the categories"
-msgstr "Visa kategorier"
-
-msgid "Show an author box under single posts"
-msgstr "Visa en författarruta under enskilda inlägg"
-
-msgid "Show previous and next post links"
-msgstr "Visa länkar till föregående och nästa inlägg"
-
-msgid "Footer"
-msgstr "Sidfot"
-
-msgid "Footer widget columns"
-msgstr "Widgetkolumner i sidfoten"
-
-msgid "No widget columns"
-msgstr "Inga widgetkolumner"
-
 msgid "Show the social links in the footer"
 msgstr "Visa sociala länkar i sidfoten"
-
-msgid "Show a back-to-top button"
-msgstr "Visa en knapp för att gå till toppen"
-
-msgid "Back-to-top button position"
-msgstr "Placering av knappen för att gå till toppen"
-
-msgid "Bottom right"
-msgstr "Nere till höger"
-
-msgid "Bottom left"
-msgstr "Nere till vänster"
 
 msgid "Copyright text"
 msgstr "Upphovsrättstext"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Använd {year} och {site_title} som platshållare."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Använd %1$s, %2$s och %3$s som platshållare."
 
 msgid "Social links"
 msgstr "Sociala länkar"
@@ -291,59 +135,35 @@ msgstr "Textfärg"
 msgid "Background image"
 msgstr "Bakgrundsbild"
 
-msgid "Background"
-msgstr "Bakgrund"
+msgid "General"
+msgstr "Allmänt"
 
-msgid "Alternative background"
-msgstr "Alternativ bakgrund"
+msgid "Container Width (px)"
+msgstr "Behållarens bredd (px)"
 
-msgid "Muted text"
-msgstr "Dämpad text"
+msgid "Underline Links"
+msgstr "Understryk länkar"
 
-msgid "Links and buttons"
-msgstr "Länkar och knappar"
+msgid "Always"
+msgstr "Alltid"
 
-msgid "Links and buttons on hover"
-msgstr "Länkar och knappar vid hovring"
+msgid "On hover"
+msgstr "Vid hover"
 
-msgid "Borders"
-msgstr "Kantlinjer"
+msgid "Not on hover"
+msgstr "Inte vid hover"
 
-msgid "Underline links in text"
-msgstr "Understryk länkar i text"
+msgid "Never"
+msgstr "Aldrig"
 
-msgid "Header background"
-msgstr "Sidhuvudets bakgrund"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Understryker länkar i huvudinnehållsytorna."
 
-msgid "Header text and site title"
-msgstr "Sidhuvudets text och webbplatsens titel"
+msgid "Cache dynamic CSS"
+msgstr "Cacha dynamisk CSS"
 
-msgid "Menu links"
-msgstr "Menylänkar"
-
-msgid "Menu links on hover"
-msgstr "Menylänkar vid hovring"
-
-msgid "Menu link of the current page"
-msgstr "Menylänk för den aktuella sidan"
-
-msgid "Submenu background"
-msgstr "Undermenyns bakgrund"
-
-msgid "Button background"
-msgstr "Knappens bakgrund"
-
-msgid "Button text"
-msgstr "Knappens text"
-
-msgid "Button background on hover"
-msgstr "Knappens bakgrund vid hovring"
-
-msgid "Button text on hover"
-msgstr "Knappens text vid hovring"
-
-msgid "Empty uses the colors above."
-msgstr "Tomt fält använder färgerna ovan."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr "Cachar CSS som genereras av dina alternativ för bättre prestanda."
 
 msgid "Email"
 msgstr "E-post"
@@ -363,23 +183,521 @@ msgstr "SmokyFrame-inställningar"
 msgid "Default"
 msgstr "Standard"
 
+msgid "Layout"
+msgstr "Layout"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Dölj rubriken (skärmläsare läser den fortfarande)"
 
 msgid "Transparent header over the content"
 msgstr "Genomskinligt sidhuvud över innehållet"
 
-msgid "Widgets shown next to your content."
-msgstr "Widgetar som visas bredvid ditt innehåll."
+msgid "Widgets shown on the right of your content."
+msgstr "Widgetar som visas till höger om innehållet."
 
-msgid "Footer column %d"
-msgstr "Sidfotskolumn %d"
+msgid "Widgets shown on the left of your content."
+msgstr "Widgetar som visas till vänster om innehållet."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Visas i sidfoten. Antalet kolumner ställs in i Anpassaren."
+msgid "Top Bar"
+msgstr "Toppfält"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Widgetar som visas i ett fält ovanför sidhuvudet."
+
+msgid "Header"
+msgstr "Sidhuvud"
+
+msgid "Widgets shown in the header."
+msgstr "Widgetar som visas i sidhuvudet."
+
+msgid "Footer Bar"
+msgstr "Sidfotsfält"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Widgetar som visas i fältet längst ned i sidfoten."
+
+msgid "Footer Widget %d"
+msgstr "Sidfots-widget %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr "Visas i sidfoten. Antalet widgetytor ställs in i Anpassaren."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Bas"
+
+msgid "Primary Navigation"
+msgstr "Primär navigering"
+
+msgid "Content"
+msgstr "Innehåll"
+
+msgid "Widgets"
+msgstr "Widgetar"
+
+msgid "Footer"
+msgstr "Sidfot"
+
+msgid "Other"
+msgstr "Övrigt"
+
+msgid "Body"
+msgstr "Brödtext"
+
+msgid "Site Title"
+msgstr "Webbplatsens titel"
+
+msgid "Site Description"
+msgstr "Webbplatsbeskrivning"
+
+msgid "Primary Menu Items"
+msgstr "Huvudmenyns poster"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Huvudmenyns underposter"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Huvudmenyns mobilknapp"
+
+msgid "Buttons"
+msgstr "Knappar"
+
+msgid "All Headings"
+msgstr "Alla rubriker"
+
+msgid "Heading 1 (H1)"
+msgstr "Rubrik 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Titel på enskilt innehåll (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Rubrik 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Innehållstitel i arkiv (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Rubrik 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Rubrik 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Rubrik 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Rubrik 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Widgetrubriker"
+
+msgid "Custom"
+msgstr "Anpassad"
+
+msgid "Reset"
+msgstr "Återställ"
+
+msgid "Name"
+msgstr "Namn"
+
+msgid "Slug"
+msgstr "Permalänk"
+
+msgid "Add Color"
+msgstr "Lägg till färg"
+
+msgid "Remove"
+msgstr "Ta bort"
+
+msgid "Desktop"
+msgstr "Dator"
+
+msgid "Tablet"
+msgstr "Surfplatta"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Add Font"
+msgstr "Lägg till typsnitt"
+
+msgid "Add Typography"
+msgstr "Lägg till typografi"
+
+msgid "Search fonts…"
+msgstr "Sök typsnitt…"
+
+msgid "Search elements…"
+msgstr "Sök element…"
+
+msgid "System fonts"
+msgstr "Systemtypsnitt"
+
+msgid "Font Library"
+msgstr "Typsnittsbibliotek"
+
+msgid "Font family name"
+msgstr "Typsnittsfamiljens namn"
+
+msgid "Delete Font Family"
+msgstr "Ta bort typsnittsfamilj"
+
+msgid "Delete Typography Element"
+msgstr "Ta bort typografielement"
+
+msgid "Enter custom CSS selector."
+msgstr "Ange en egen CSS-väljare."
+
+msgid "Font Family"
+msgstr "Typsnittsfamilj"
+
+msgid "Font Weight"
+msgstr "Teckentjocklek"
+
+msgid "Text Transform"
+msgstr "Textomvandling"
+
+msgid "Text Decoration"
+msgstr "Textdekoration"
+
+msgid "Font Style"
+msgstr "Teckenstil"
+
+msgid "Font size"
+msgstr "Teckenstorlek"
+
+msgid "Line Height"
+msgstr "Radhöjd"
+
+msgid "Letter Spacing"
+msgstr "Teckenavstånd"
+
+msgid "Bottom Margin"
+msgstr "Nedre marginal"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Nedre marginal för stycken"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Bold"
+msgstr "Fet"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Uppercase"
+msgstr "Versaler"
+
+msgid "Lowercase"
+msgstr "Gemener"
+
+msgid "Capitalize"
+msgstr "Inledande versaler"
+
+msgid "Underline"
+msgstr "Understruken"
+
+msgid "Italic"
+msgstr "Kursiv"
+
+msgid "Oblique"
+msgstr "Sned"
+
+msgid "Inherit"
+msgstr "Ärv"
+
+msgid "Select Units"
+msgstr "Välj enheter"
+
+msgid "Open Typography Settings"
+msgstr "Öppna typografiinställningar"
+
+msgid "Open Font Family Settings"
+msgstr "Öppna typsnittsfamiljens inställningar"
+
+msgid "No results found."
+msgstr "Inga resultat hittades."
+
+msgid "Background"
+msgstr "Bakgrund"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Link"
+msgstr "Länk"
+
+msgid "Link Hover"
+msgstr "Länk vid hover"
+
+msgid "Link Visited"
+msgstr "Besökt länk"
+
+msgid "Tagline"
+msgstr "Tagline"
+
+msgid "Background Hover"
+msgstr "Bakgrund vid hover"
+
+msgid "Text Hover"
+msgstr "Text vid hover"
+
+msgid "Background Current"
+msgstr "Aktuell bakgrund"
+
+msgid "Text Current"
+msgstr "Aktuell text"
+
+msgid "Primary Sub-Navigation"
+msgstr "Undermeny i huvudnavigering"
+
+msgid "Navigation Search"
+msgstr "Sök i navigeringen"
+
+msgid "Search Modal"
+msgstr "Sökfönster"
+
+msgid "Overlay Background"
+msgstr "Överläggsbakgrund"
+
+msgid "Content Title"
+msgstr "Innehållsrubrik"
+
+msgid "Blog Post Title"
+msgstr "Inläggsrubrik"
+
+msgid "Blog Post Title Hover"
+msgstr "Inläggsrubrik vid hover"
+
+msgid "Entry Meta Text"
+msgstr "Metatext för inlägg"
+
+msgid "Entry Meta Links"
+msgstr "Metalänkar för inlägg"
+
+msgid "Entry Meta Links Hover"
+msgstr "Metalänkar för inlägg vid hover"
+
+msgid "Forms"
+msgstr "Formulär"
+
+msgid "Background Focus"
+msgstr "Bakgrund vid fokus"
+
+msgid "Text Focus"
+msgstr "Text vid fokus"
+
+msgid "Border"
+msgstr "Ram"
+
+msgid "Border Focus"
+msgstr "Ram vid fokus"
+
+msgid "Sidebar Widgets"
+msgstr "Sidofältswidgetar"
+
+msgid "Widget Title"
+msgstr "Widgetrubrik"
+
+msgid "Footer Widgets"
+msgstr "Sidfots-widgetar"
+
+msgid "Back to Top"
+msgstr "Tillbaka till toppen"
+
+msgid "Colors"
+msgstr "Färger"
+
+msgid "Global Colors"
+msgstr "Globala färger"
+
+msgid "Sidebar / Content"
+msgstr "Sidofält / Innehåll"
+
+msgid "Content / Sidebar"
+msgstr "Innehåll / Sidofält"
+
+msgid "Content (no sidebars)"
+msgstr "Innehåll (inga sidofält)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Sidofält / Innehåll / Sidofält"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Sidofält / Sidofält / Innehåll"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "Innehåll / Sidofält / Sidofält"
+
+msgid "Container"
+msgstr "Behållare"
+
+msgid "Sidebars"
+msgstr "Sidofält"
+
+msgid "Blog"
+msgstr "Blogg"
+
+msgid "Full"
+msgstr "Full"
+
+msgid "Contained"
+msgstr "Avgränsad"
+
+msgid "Container Width"
+msgstr "Behållarens bredd"
+
+msgid "Content Layout"
+msgstr "Innehållslayout"
+
+msgid "Separate Containers"
+msgstr "Separata behållare"
+
+msgid "One Container"
+msgstr "En behållare"
+
+msgid "Container Alignment"
+msgstr "Behållarens justering"
+
+msgid "Boxes"
+msgstr "Rutor"
+
+msgid "Top Bar Width"
+msgstr "Toppfältets bredd"
+
+msgid "Top Bar Inner Width"
+msgstr "Toppfältets innerbredd"
+
+msgid "Top Bar Alignment"
+msgstr "Toppfältets justering"
+
+msgid "Header Presets"
+msgstr "Förinställningar för sidhuvud"
+
+msgid "Current"
+msgstr "Nuvarande"
+
+msgid "Classic"
+msgstr "Klassisk"
+
+msgid "Navigation Before"
+msgstr "Navigering före"
+
+msgid "Navigation After"
+msgstr "Navigering efter"
+
+msgid "Navigation Before - Centered"
+msgstr "Navigering före - centrerad"
+
+msgid "Navigation After - Centered"
+msgstr "Navigering efter - centrerad"
+
+msgid "Navigation Left"
+msgstr "Navigering till vänster"
+
+msgid "Header Width"
+msgstr "Sidhuvudets bredd"
+
+msgid "Inner Header Width"
+msgstr "Sidhuvudets innerbredd"
+
+msgid "Header Alignment"
+msgstr "Sidhuvudets justering"
+
+msgid "Navigation Width"
+msgstr "Navigeringens bredd"
+
+msgid "Inner Navigation Width"
+msgstr "Navigeringens innerbredd"
+
+msgid "Navigation Alignment"
+msgstr "Navigeringens justering"
+
+msgid "Navigation Location"
+msgstr "Navigeringens placering"
+
+msgid "Below Header"
+msgstr "Under sidhuvudet"
+
+msgid "Above Header"
+msgstr "Ovanför sidhuvudet"
+
+msgid "Float Right"
+msgstr "Flytande till höger"
+
+msgid "Float Left"
+msgstr "Flytande till vänster"
+
+msgid "No Navigation"
+msgstr "Ingen navigering"
+
+msgid "Navigation Drop Point"
+msgstr "Navigeringens brytpunkt"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+"Bredden där navigeringen slutar flyta och faller ned under din logotyp."
+
+msgid "Navigation Dropdown"
+msgstr "Navigeringens rullgardin"
+
+msgid "Hover"
+msgstr "Hovra"
+
+msgid "Click - Menu Item"
+msgstr "Klick - Menyobjekt"
+
+msgid "Click - Arrow"
+msgstr "Klick - Pil"
+
+msgid "Dropdown Direction"
+msgstr "Rullgardinens riktning"
+
+msgid "Enable"
+msgstr "Aktivera"
+
+msgid "Disable"
+msgstr "Inaktivera"
+
+msgid "Enable navigation search modal"
+msgstr "Aktivera modalt sökfönster i navigeringen"
+
+msgid "Sidebar Layout"
+msgstr "Sidofältslayout"
+
+msgid "Blog Sidebar Layout"
+msgstr "Sidofältslayout för bloggen"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Sidofältslayout för enskilda inlägg"
+
+msgid "Footer Width"
+msgstr "Sidfotens bredd"
+
+msgid "Inner Footer Width"
+msgstr "Sidfotens innerbredd"
+
+msgid "Footer Bar Alignment"
+msgstr "Sidfotsfältets justering"
+
+msgid "Back to Top Button"
+msgstr "Knapp för att gå till toppen"
+
+msgid "Content Type"
+msgstr "Innehållstyp"
+
+msgid "Full Content"
+msgstr "Fullt innehåll"
+
+msgid "Excerpt"
+msgstr "Utdrag"
 
 msgctxt "post author"
 msgid "By"
@@ -454,8 +772,11 @@ msgstr "Läs mer"
 msgid "Search results for: %s"
 msgstr "Sökresultat för: %s"
 
-msgid "Sidebar"
-msgstr "Sidofält"
+msgid "Left Sidebar"
+msgstr "Vänster sidofält"
+
+msgid "Right Sidebar"
+msgstr "Höger sidofält"
 
 msgid "Nothing found"
 msgstr "Inget hittades"
@@ -476,11 +797,11 @@ msgstr "Fortsätt läsa<span class=\"screen-reader-text\"> &#8220;%s&#8221;</spa
 msgid "Footer menu"
 msgstr "Sidfotsmeny"
 
-msgid "Search"
-msgstr "Sök"
-
 msgid "Primary menu"
 msgstr "Huvudmeny"
 
 msgid "Menu"
 msgstr "Meny"
+
+msgid "Search"
+msgstr "Sök"

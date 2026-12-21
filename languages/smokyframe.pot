@@ -49,410 +49,174 @@ msgstr ""
 msgid "Underlined links"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:74
-msgid "Logo width (px, 0 = automatic)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:75
-msgid "Show the site title next to the logo"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:76
-msgid "Show the tagline under the site title"
+#: inc/class-smokyframe-customizer.php:88
+msgid "Hide site title"
 msgstr ""
 
 #: inc/class-smokyframe-customizer.php:89
-msgid "Typography"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:90
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:94
-#: inc/class-smokyframe-customizer.php:410
-msgid "Text"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:98
-msgid "Heading %d"
+msgid "Hide site tagline"
 msgstr ""
 
 #: inc/class-smokyframe-customizer.php:103
-msgid "Heading %d on mobile"
+msgid "Retina Logo"
 msgstr ""
 
 #: inc/class-smokyframe-customizer.php:111
-msgid "Menu weight"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:113
-msgid "Theme default"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:114
-msgid "Normal"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:115
-msgid "Medium"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:116
-msgid "Semi-bold"
+msgid "Logo Width"
 msgstr ""
 
 #: inc/class-smokyframe-customizer.php:117
-msgid "Bold"
+msgid "Place logo next to title"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:132 inc/class-smokyframe-layout.php:186
-msgid "Layout"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:140
-msgid "Site layout"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:142
-msgid "Wide (full-width header and footer)"
+#: inc/class-smokyframe-customizer.php:138
+msgid "Typography"
 msgstr ""
 
 #: inc/class-smokyframe-customizer.php:143
-msgid "Boxed (the whole site in a centered box)"
+msgid "Font Manager"
+msgstr ""
+
+#: inc/class-smokyframe-customizer.php:143
+msgid "Choose Font"
 msgstr ""
 
 #: inc/class-smokyframe-customizer.php:144
-msgid "Full width (no side margins)"
+msgid "Typography Manager"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:147
-msgid "Container width (px)"
+#: inc/class-smokyframe-customizer.php:144
+msgid "Configure"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:148
-msgid "Sidebar width (px)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:151 inc/class-smokyframe-layout.php:178
-msgid "Content and right sidebar"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:152 inc/class-smokyframe-layout.php:179
-msgid "Left sidebar and content"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:153 inc/class-smokyframe-layout.php:180
-msgid "Content only"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:156
-msgid "Blog, archives and search"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:157
-msgid "Single posts"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:158
-msgid "Pages"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:171
-msgid "Header"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:179
-msgid "Header layout"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:181
-msgid "Logo left, menu right"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:182
-msgid "Logo centered, menu below"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:183
-msgid "Vertical header on the left (wide screens)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:186
-msgid "Vertical header width (px)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:188
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:189
-msgid "Space above the header content (px)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:190
-msgid "Space below the header content (px)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:191
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:192
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:193
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:195
-msgid "Show a search icon in the header"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:196
-msgid "Show the social links in the header"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:197
-msgid "Header button text (empty = no button)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:198
-msgid "Header button link"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:199
-msgid "Open the header button in a new tab"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:202
+#: inc/class-smokyframe-customizer.php:204
 msgid "Customizer layout (fastest)"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:203
+#: inc/class-smokyframe-customizer.php:205
 msgid "Block template part (edit with blocks)"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:206
+#: inc/class-smokyframe-customizer.php:208
 msgid "Build the header with"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:207
+#: inc/class-smokyframe-customizer.php:209
 msgid "Build the footer with"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:220
-msgid "Blog"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:228
-msgid "Columns in post lists"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:230
-msgid "1 column"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:231
-msgid "2 columns"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:232
-msgid "3 columns"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:236
-msgid "Excerpt length (words)"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:237
-msgid "Show the date"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:238
-msgid "Show the author"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:239
-msgid "Show the categories"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:240
-msgid "Show an author box under single posts"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:241
-msgid "Show previous and next post links"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:254
-msgid "Footer"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:262
-msgid "Footer widget columns"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:264
-msgid "No widget columns"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:273
+#: inc/class-smokyframe-customizer.php:210
 msgid "Show the social links in the footer"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:274
-msgid "Show a back-to-top button"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:279
-msgid "Back-to-top button position"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:281
-msgid "Bottom right"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:282
-msgid "Bottom left"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:298
+#: inc/class-smokyframe-customizer.php:229
 msgid "Copyright text"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:299
-msgid "Use {year} and {site_title} as placeholders."
+#: inc/class-smokyframe-customizer.php:231
+msgid "Use %1$s, %2$s and %3$s as placeholders."
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:316
+#: inc/class-smokyframe-customizer.php:260
 msgid "Social links"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:317
+#: inc/class-smokyframe-customizer.php:261
 msgid ""
 "Fill in the profiles you use. Switch them on in the Header and Footer "
 "sections."
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:340
+#: inc/class-smokyframe-customizer.php:284
 msgid "Page title bar"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:344
+#: inc/class-smokyframe-customizer.php:288
 msgid "Show a title bar under the header"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:345
+#: inc/class-smokyframe-customizer.php:289
 msgid "Show breadcrumbs in the title bar"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:350
+#: inc/class-smokyframe-customizer.php:294
 msgid "Text alignment"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:352
+#: inc/class-smokyframe-customizer.php:296
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:106
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:234
 msgid "Left"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:353
+#: inc/class-smokyframe-customizer.php:297
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:107
 msgid "Center"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:354
+#: inc/class-smokyframe-customizer.php:298
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:108
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:233
 msgid "Right"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:357
+#: inc/class-smokyframe-customizer.php:301
 msgid "Space above and below (px)"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:360
+#: inc/class-smokyframe-customizer.php:304
 msgid "Background color"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:361
+#: inc/class-smokyframe-customizer.php:305
 msgid "Text color"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:394
+#: inc/class-smokyframe-customizer.php:338
 msgid "Background image"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:408
-msgid "Background"
+#: inc/class-smokyframe-customizer.php:373
+msgid "General"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:409
-msgid "Alternative background"
+#: inc/class-smokyframe-customizer.php:382
+msgid "Container Width (px)"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:411
-msgid "Muted text"
+#: inc/class-smokyframe-customizer.php:392
+msgid "Underline Links"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:412
-msgid "Links and buttons"
+#: inc/class-smokyframe-customizer.php:394
+msgid "Always"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:413
-msgid "Links and buttons on hover"
+#: inc/class-smokyframe-customizer.php:395
+msgid "On hover"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:414
-msgid "Borders"
+#: inc/class-smokyframe-customizer.php:396
+msgid "Not on hover"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:439
-msgid "Underline links in text"
+#: inc/class-smokyframe-customizer.php:397
+msgid "Never"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:442
-msgid "Header background"
+#: inc/class-smokyframe-customizer.php:399
+msgid "Add underlines to your links in your main content areas."
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:443
-msgid "Header text and site title"
+#: inc/class-smokyframe-customizer.php:402
+msgid "Cache dynamic CSS"
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:444
-msgid "Menu links"
+#: inc/class-smokyframe-customizer.php:402
+msgid "Cache CSS generated by your options to boost performance."
 msgstr ""
 
-#: inc/class-smokyframe-customizer.php:445
-msgid "Menu links on hover"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:446
-msgid "Menu link of the current page"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:447
-msgid "Submenu background"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:448
-msgid "Button background"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:449
-msgid "Button text"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:450
-msgid "Button background on hover"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:451
-msgid "Button text on hover"
-msgstr ""
-
-#: inc/class-smokyframe-customizer.php:468
-msgid "Empty uses the colors above."
-msgstr ""
-
-#: inc/class-smokyframe-features.php:46
+#: inc/class-smokyframe-features.php:47
 msgid "Email"
 msgstr ""
 
@@ -460,56 +224,799 @@ msgstr ""
 msgid "Back to top"
 msgstr ""
 
-#: inc/class-smokyframe-features.php:310
+#: inc/class-smokyframe-features.php:294
 msgid "Previous"
 msgstr ""
 
-#: inc/class-smokyframe-features.php:311
+#: inc/class-smokyframe-features.php:295
 msgid "Next"
 msgstr ""
 
-#: inc/class-smokyframe-layout.php:159
+#: inc/class-smokyframe-layout.php:264
 msgid "SmokyFrame settings"
 msgstr ""
 
-#: inc/class-smokyframe-layout.php:177
+#: inc/class-smokyframe-layout.php:282
+#: inc/customizer/controls/class-smokyframe-typography-control.php:87
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:150
 msgid "Default"
 msgstr ""
 
-#: inc/class-smokyframe-layout.php:196
+#: inc/class-smokyframe-layout.php:288
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:72
+msgid "Layout"
+msgstr ""
+
+#: inc/class-smokyframe-layout.php:298
 msgid "Hide the title (screen readers still read it)"
 msgstr ""
 
-#: inc/class-smokyframe-layout.php:202
+#: inc/class-smokyframe-layout.php:304
 msgid "Transparent header over the content"
 msgstr ""
 
-#: inc/class-smokyframe-setup.php:103
-msgid "Widgets shown next to your content."
+#: inc/class-smokyframe-setup.php:98
+msgid "Widgets shown on the right of your content."
 msgstr ""
 
-#: inc/class-smokyframe-setup.php:114
-msgid "Footer column %d"
+#: inc/class-smokyframe-setup.php:99
+msgid "Widgets shown on the left of your content."
 msgstr ""
 
-#: inc/class-smokyframe-setup.php:116
-msgid "Shown in the footer. The number of columns is set in the Customizer."
+#: inc/class-smokyframe-setup.php:100 inc/class-smokyframe-typography.php:127
+#: inc/customizer/fields/class-smokyframe-color-fields.php:59
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:78
+msgid "Top Bar"
 msgstr ""
 
-#: inc/class-smokyframe-setup.php:147
+#: inc/class-smokyframe-setup.php:100
+msgid "Widgets shown in a bar above the header."
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:101 inc/class-smokyframe-typography.php:33
+#: inc/customizer/fields/class-smokyframe-color-fields.php:68
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:79
+msgid "Header"
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:101
+msgid "Widgets shown in the header."
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:102 inc/class-smokyframe-typography.php:137
+#: inc/customizer/fields/class-smokyframe-color-fields.php:173
+msgid "Footer Bar"
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:102
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:107
+msgid "Footer Widget %d"
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:107
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+
+#: inc/class-smokyframe-setup.php:148
 msgid "SmokyFrame"
 msgstr ""
 
-#: inc/template-tags.php:34
+#: inc/class-smokyframe-typography.php:32
+msgid "Base"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:34
+#: inc/customizer/fields/class-smokyframe-color-fields.php:79
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:80
+msgid "Primary Navigation"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:35
+#: inc/customizer/fields/class-smokyframe-color-fields.php:125
+msgid "Content"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:36
+msgid "Widgets"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:37
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:82
+msgid "Footer"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:38
+msgid "Other"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:61
+#: inc/customizer/fields/class-smokyframe-color-fields.php:49
+msgid "Body"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:69
+#: inc/customizer/fields/class-smokyframe-color-fields.php:74
+msgid "Site Title"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:70
+msgid "Site Description"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:71
+msgid "Primary Menu Items"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:72
+msgid "Primary Sub-Menu Items"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:73
+msgid "Primary Mobile Menu Toggle"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:74
+#: inc/customizer/fields/class-smokyframe-color-fields.php:116
+msgid "Buttons"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:75
+msgid "All Headings"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:78
+msgid "Heading 1 (H1)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:86
+msgid "Single Content Title (H1)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:89
+msgid "Heading 2 (H2)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:97
+msgid "Archive Content Title (H2)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:100
+msgid "Heading 3 (H3)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:110
+msgid "Heading 4 (H4)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:119
+msgid "Heading 5 (H5)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:126
+msgid "Heading 6 (H6)"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:130
+msgid "Widget Titles"
+msgstr ""
+
+#: inc/class-smokyframe-typography.php:138
+#: inc/customizer/controls/class-smokyframe-typography-control.php:69
+msgid "Custom"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-color-control.php:42
+#: inc/customizer/controls/class-smokyframe-range-control.php:65
+msgid "Reset"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-global-colors-control.php:42
+msgid "Name"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-global-colors-control.php:43
+msgid "Slug"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-global-colors-control.php:44
+msgid "Add Color"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-global-colors-control.php:45
+msgid "Remove"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-range-control.php:62
+#: inc/customizer/controls/class-smokyframe-typography-control.php:84
+msgid "Desktop"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-range-control.php:63
+#: inc/customizer/controls/class-smokyframe-typography-control.php:85
+msgid "Tablet"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-range-control.php:64
+#: inc/customizer/controls/class-smokyframe-typography-control.php:86
+msgid "Mobile"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:63
+msgid "Add Font"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:64
+msgid "Add Typography"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:65
+msgid "Search fonts…"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:66
+msgid "Search elements…"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:67
+msgid "System fonts"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:68
+msgid "Font Library"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:70
+msgid "Font family name"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:71
+msgid "Delete Font Family"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:72
+msgid "Delete Typography Element"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:73
+msgid "Enter custom CSS selector."
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:74
+msgid "Font Family"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:75
+msgid "Font Weight"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:76
+msgid "Text Transform"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:77
+msgid "Text Decoration"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:78
+msgid "Font Style"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:79
+msgid "Font size"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:80
+msgid "Line Height"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:81
+msgid "Letter Spacing"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:82
+msgid "Bottom Margin"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:83
+msgid "Paragraph Bottom Margin"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:88
+msgid "Normal"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:89
+msgid "Bold"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:90
+msgid "None"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:91
+msgid "Uppercase"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:92
+msgid "Lowercase"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:93
+msgid "Capitalize"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:94
+msgid "Underline"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:95
+msgid "Italic"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:96
+msgid "Oblique"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:97
+msgid "Inherit"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:98
+msgid "Select Units"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:99
+msgid "Open Typography Settings"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:100
+msgid "Open Font Family Settings"
+msgstr ""
+
+#: inc/customizer/controls/class-smokyframe-typography-control.php:101
+msgid "No results found."
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:51
+#: inc/customizer/fields/class-smokyframe-color-fields.php:61
+#: inc/customizer/fields/class-smokyframe-color-fields.php:70
+#: inc/customizer/fields/class-smokyframe-color-fields.php:81
+#: inc/customizer/fields/class-smokyframe-color-fields.php:92
+#: inc/customizer/fields/class-smokyframe-color-fields.php:103
+#: inc/customizer/fields/class-smokyframe-color-fields.php:110
+#: inc/customizer/fields/class-smokyframe-color-fields.php:118
+#: inc/customizer/fields/class-smokyframe-color-fields.php:127
+#: inc/customizer/fields/class-smokyframe-color-fields.php:142
+#: inc/customizer/fields/class-smokyframe-color-fields.php:153
+#: inc/customizer/fields/class-smokyframe-color-fields.php:165
+#: inc/customizer/fields/class-smokyframe-color-fields.php:175
+#: inc/customizer/fields/class-smokyframe-color-fields.php:184
+msgid "Background"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:52
+#: inc/customizer/fields/class-smokyframe-color-fields.php:62
+#: inc/customizer/fields/class-smokyframe-color-fields.php:71
+#: inc/customizer/fields/class-smokyframe-color-fields.php:82
+#: inc/customizer/fields/class-smokyframe-color-fields.php:93
+#: inc/customizer/fields/class-smokyframe-color-fields.php:104
+#: inc/customizer/fields/class-smokyframe-color-fields.php:111
+#: inc/customizer/fields/class-smokyframe-color-fields.php:120
+#: inc/customizer/fields/class-smokyframe-color-fields.php:128
+#: inc/customizer/fields/class-smokyframe-color-fields.php:143
+#: inc/customizer/fields/class-smokyframe-color-fields.php:154
+#: inc/customizer/fields/class-smokyframe-color-fields.php:166
+#: inc/customizer/fields/class-smokyframe-color-fields.php:176
+#: inc/customizer/fields/class-smokyframe-color-fields.php:186
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:131
+msgid "Text"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:53
+#: inc/customizer/fields/class-smokyframe-color-fields.php:63
+#: inc/customizer/fields/class-smokyframe-color-fields.php:72
+#: inc/customizer/fields/class-smokyframe-color-fields.php:129
+#: inc/customizer/fields/class-smokyframe-color-fields.php:155
+#: inc/customizer/fields/class-smokyframe-color-fields.php:167
+#: inc/customizer/fields/class-smokyframe-color-fields.php:177
+msgid "Link"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:54
+#: inc/customizer/fields/class-smokyframe-color-fields.php:64
+#: inc/customizer/fields/class-smokyframe-color-fields.php:73
+#: inc/customizer/fields/class-smokyframe-color-fields.php:130
+#: inc/customizer/fields/class-smokyframe-color-fields.php:156
+#: inc/customizer/fields/class-smokyframe-color-fields.php:168
+#: inc/customizer/fields/class-smokyframe-color-fields.php:178
+msgid "Link Hover"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:55
+msgid "Link Visited"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:75
+msgid "Tagline"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:83
+#: inc/customizer/fields/class-smokyframe-color-fields.php:94
+#: inc/customizer/fields/class-smokyframe-color-fields.php:119
+#: inc/customizer/fields/class-smokyframe-color-fields.php:185
+msgid "Background Hover"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:84
+#: inc/customizer/fields/class-smokyframe-color-fields.php:95
+#: inc/customizer/fields/class-smokyframe-color-fields.php:121
+#: inc/customizer/fields/class-smokyframe-color-fields.php:187
+msgid "Text Hover"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:85
+#: inc/customizer/fields/class-smokyframe-color-fields.php:96
+msgid "Background Current"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:86
+#: inc/customizer/fields/class-smokyframe-color-fields.php:97
+msgid "Text Current"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:90
+msgid "Primary Sub-Navigation"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:101
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:242
+msgid "Navigation Search"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:108
+msgid "Search Modal"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:112
+msgid "Overlay Background"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:131
+msgid "Content Title"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:132
+msgid "Blog Post Title"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:133
+msgid "Blog Post Title Hover"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:134
+msgid "Entry Meta Text"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:135
+msgid "Entry Meta Links"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:136
+msgid "Entry Meta Links Hover"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:140
+msgid "Forms"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:144
+msgid "Background Focus"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:145
+msgid "Text Focus"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:146
+msgid "Border"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:147
+msgid "Border Focus"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:151
+msgid "Sidebar Widgets"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:157
+#: inc/customizer/fields/class-smokyframe-color-fields.php:169
+msgid "Widget Title"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:161
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:273
+msgid "Footer Widgets"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:182
+msgid "Back to Top"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:381
+msgid "Colors"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-color-fields.php:401
+#: inc/customizer/fields/class-smokyframe-color-fields.php:425
+msgid "Global Colors"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:24
+msgid "Sidebar / Content"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:25
+msgid "Content / Sidebar"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:26
+msgid "Content (no sidebars)"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:27
+msgid "Sidebar / Content / Sidebar"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:28
+msgid "Sidebar / Sidebar / Content"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:29
+msgid "Content / Sidebar / Sidebar"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:77
+msgid "Container"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:81
+msgid "Sidebars"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:83
+msgid "Blog"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:98
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:103
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:166
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:181
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:263
+msgid "Full"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:99
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:102
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:167
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:182
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:264
+msgid "Contained"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:112
+msgid "Container Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:117
+msgid "Content Layout"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:119
+msgid "Separate Containers"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:120
+msgid "One Container"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:128
+msgid "Container Alignment"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:130
+msgid "Boxes"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:138
+msgid "Top Bar Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:139
+msgid "Top Bar Inner Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:140
+msgid "Top Bar Alignment"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:147
+msgid "Header Presets"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:149
+msgid "Current"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:151
+msgid "Classic"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:152
+msgid "Navigation Before"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:153
+msgid "Navigation After"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:154
+msgid "Navigation Before - Centered"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:155
+msgid "Navigation After - Centered"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:156
+msgid "Navigation Left"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:164
+msgid "Header Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:171
+msgid "Inner Header Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:172
+msgid "Header Alignment"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:179
+msgid "Navigation Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:186
+msgid "Inner Navigation Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:187
+msgid "Navigation Alignment"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:192
+msgid "Navigation Location"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:194
+msgid "Below Header"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:195
+msgid "Above Header"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:196
+msgid "Float Right"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:197
+msgid "Float Left"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:200
+msgid "No Navigation"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:208
+msgid "Navigation Drop Point"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:213
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:219
+msgid "Navigation Dropdown"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:221
+msgid "Hover"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:222
+msgid "Click - Menu Item"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:223
+msgid "Click - Arrow"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:231
+msgid "Dropdown Direction"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:244
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:291
+msgid "Enable"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:245
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:292
+msgid "Disable"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:249
+msgid "Enable navigation search modal"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:252
+msgid "Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:253
+msgid "Blog Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:254
+msgid "Single Post Sidebar Layout"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:261
+msgid "Footer Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:268
+msgid "Inner Footer Width"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:284
+msgid "Footer Bar Alignment"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:289
+msgid "Back to Top Button"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:302
+msgid "Content Type"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:304
+msgid "Full Content"
+msgstr ""
+
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:305
+msgid "Excerpt"
+msgstr ""
+
+#: inc/template-tags.php:67
 msgctxt "post author"
 msgid "By"
 msgstr ""
 
-#: inc/template-tags.php:169
+#: inc/template-tags.php:261
 msgid "Home"
 msgstr ""
 
-#: inc/template-tags.php:219
+#: inc/template-tags.php:311
 msgid "Breadcrumb"
 msgstr ""
 
@@ -588,49 +1095,54 @@ msgid "Learn more"
 msgstr ""
 
 #: search.php:25 inc/class-smokyframe-features.php:251
-#: inc/template-tags.php:197
+#: inc/template-tags.php:289
 msgid "Search results for: %s"
 msgstr ""
 
-#: sidebar.php:16 inc/class-smokyframe-setup.php:101
-msgid "Sidebar"
+#: sidebar.php:13 inc/class-smokyframe-setup.php:99
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:198
+msgid "Left Sidebar"
 msgstr ""
 
-#: template-parts/content/content-none.php:15
-msgid "Nothing found"
+#: sidebar.php:13 inc/class-smokyframe-setup.php:98
+#: inc/customizer/fields/class-smokyframe-layout-fields.php:199
+msgid "Right Sidebar"
 msgstr ""
 
 #: template-parts/content/content-none.php:19
+msgid "Nothing found"
+msgstr ""
+
+#: template-parts/content/content-none.php:23
 msgid "Nothing matched your search. Try different keywords."
 msgstr ""
 
-#: template-parts/content/content-none.php:21
+#: template-parts/content/content-none.php:25
 msgid "There is nothing here yet."
 msgstr ""
 
-#: template-parts/content/content-page.php:30
-#: template-parts/content/content-single.php:37
+#: template-parts/content/content-page.php:38
+#: template-parts/content/content-single.php:39
 msgid "Page"
 msgstr ""
 
-#: template-parts/content/content.php:32
+#: template-parts/content/content.php:46
 msgid ""
 "Continue reading<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span>"
 msgstr ""
 
-#: template-parts/footer/footer.php:33 inc/class-smokyframe-setup.php:79
+#: template-parts/footer/footer.php:38 inc/class-smokyframe-setup.php:79
 msgid "Footer menu"
 msgstr ""
 
-#: template-parts/header/extras.php:35
-msgid "Search"
-msgstr ""
-
-#: template-parts/header/navigation.php:16 inc/class-smokyframe-setup.php:78
+#: template-parts/header/navigation.php:40 inc/class-smokyframe-setup.php:78
 msgid "Primary menu"
 msgstr ""
 
-#: template-parts/header/navigation.php:19
-#: inc/class-smokyframe-customizer.php:106
+#: template-parts/header/navigation.php:48
 msgid "Menu"
+msgstr ""
+
+#: template-parts/header/navigation.php:64
+msgid "Search"
 msgstr ""

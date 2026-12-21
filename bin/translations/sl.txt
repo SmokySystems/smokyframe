@@ -8,75 +8,23 @@ b58273|Preskoči na vsebino
 6d1ca8|Z okvirjem
 787905|Zaobljeni koti
 b82bd6|Podčrtane povezave
-280022|Širina logotipa (px, 0 = samodejno)
-53b919|Prikaži naslov spletnega mesta ob logotipu
-c22227|Prikaži podnaslov pod naslovom spletnega mesta
+4b836b|Skrij naslov spletnega mesta
+425f98|Skrij podnapis spletnega mesta
+d3973e|Logotip Retina
+c52975|Širina logotipa
+43d7d6|Postavi logotip ob naslov
 603850|Tipografija
-ab2c0c|Velikosti pisave v pikslih. Pustite 0 za velikost iz teme.
-9dffbf|Besedilo
-ac67fc|Naslov %d
-89082e|Naslov %d na mobilnih napravah
-40e8d8|Debelina pisave menija
-618ace|Privzeto iz teme
-960b44|Običajno
-87f8a6|Srednje
-ae4cf6|Polkrepko
-114c30|Krepko
-ebd9be|Postavitev
-266d22|Postavitev spletnega mesta
-899930|Široka (glava in noga čez celotno širino)
-a016fc|Z okvirjem (celotno spletno mesto v osrediščenem okvirju)
-bf3201|Polna širina (brez stranskih robov)
-984cc2|Širina vsebnika (px)
-bf8ab4|Širina stranske vrstice (px)
-c2e6cf|Vsebina in desna stranska vrstica
-2ae9d7|Leva stranska vrstica in vsebina
-5b89bf|Samo vsebina
-37af42|Blog, arhivi in iskanje
-c29dd5|Posamezne objave
-453ace|Strani
-bf50d5|Glava
-95d057|Postavitev glave
-b05ecf|Logotip levo, meni desno
-f5fd86|Logotip na sredini, meni pod njim
-81c33d|Navpična glava levo (široki zasloni)
-ef6936|Širina navpične glave (px)
-0e0cf6|Ohrani glavo vidno med pomikanjem (prilepljena glava)
-1b98ea|Razmik nad vsebino glave (px)
-85bccf|Razmik pod vsebino glave (px)
-cc580f|Razmik levo od vsebine glave (px, 0 = samodejno)
-ee3bd7|Razmik desno od vsebine glave (px, 0 = samodejno)
-6a4b49|Razmik levo in desno od vsake povezave menija (px, 0 = samodejno)
-30459d|Prikaži ikono iskanja v glavi
-cd8398|Prikaži povezave do družabnih omrežij v glavi
-e78674|Besedilo gumba v glavi (prazno = brez gumba)
-b52965|Povezava gumba v glavi
-6a6868|Odpri gumb v glavi v novem zavihku
+b72a79|Upravitelj pisav
+d4067f|Izberi pisavo
+f6a802|Upravitelj tipografije
+f1206f|Nastavi
 25365d|Postavitev v Prilagajalniku (najhitrejša)
 345238|Del predloge blokov (urejanje z bloki)
 724d29|Ustvari glavo z
 cf6dbc|Ustvari nogo z
-be8df1|Blog
-98bfb2|Stolpci na seznamih objav
-9d2923|1 stolpec
-fc3e36|2 stolpca
-7f6ed1|3 stolpci
-f7be75|Dolžina izvlečka (besede)
-92d824|Prikaži datum
-a352d8|Prikaži avtorja
-8e5679|Prikaži kategorije
-18e47b|Prikaži polje o avtorju pod posameznimi objavami
-475d58|Prikaži povezave do prejšnje in naslednje objave
-ded40f|Noga
-08bd36|Stolpci gradnikov v nogi
-2a8997|Brez stolpcev gradnikov
 08c1b3|Prikaži povezave do družabnih omrežij v nogi
-7f9a2f|Prikaži gumb za vrnitev na vrh
-936ca8|Položaj gumba za vrnitev na vrh
-5968e3|Spodaj desno
-b67554|Spodaj levo
 705215|Besedilo o avtorskih pravicah
-c2b5d5|Kot nadomestna mesta uporabite {year} in {site_title}.
+e9e94f|Kot nadomestna mesta uporabite %1$s, %2$s in %3$s.
 07c279|Povezave do družabnih omrežij
 f3c0f1|Vnesite profile, ki jih uporabljate. Vklopite jih v razdelkih Glava in Noga.
 a3b8bc|Naslovna vrstica strani
@@ -90,33 +38,192 @@ bf6bee|Poravnava besedila
 368d9a|Barva ozadja
 5f111a|Barva besedila
 69ee1a|Slika ozadja
-a9ded1|Ozadje
-9aa482|Nadomestno ozadje
-19dc8d|Zatemnjeno besedilo
-02acbf|Povezave in gumbi
-2b32ef|Povezave in gumbi ob premiku miške
-e31350|Obrobe
-846cfb|Podčrtaj povezave v besedilu
-607010|Ozadje glave
-c47d98|Besedilo glave in naslov spletnega mesta
-f16e55|Povezave menija
-88ff8e|Povezave menija ob premiku miške
-62f8b3|Povezava menija trenutne strani
-c33d77|Ozadje podmenija
-626ded|Ozadje gumba
-111082|Besedilo gumba
-5a14be|Ozadje gumba ob premiku miške
-00cf17|Če je prazno, se uporabijo zgornje barve.
+0db377|Splošno
+84a5b6|Podčrtaj povezave
+68eec4|Vedno
+31bfb5|Ob prehodu miške
+f28785|Ne ob prehodu miške
+6e7b34|Nikoli
+015266|Podčrta povezave v glavnih območjih vsebine.
+a10237|Predpomni dinamični CSS
+2f2383|Predpomni CSS, ustvarjen z vašimi nastavitvami, za boljšo zmogljivost.
 ce8ae9|E-pošta
 7c491b|Na vrh
+dd1f77|Prejšnje
+10ac3d|Naslednje
 686db5|Nastavitve teme SmokyFrame
 7a1920|Privzeto
+ebd9be|Postavitev
 c6574f|Skrij naslov (bralniki zaslona ga še vedno preberejo)
 525a68|Prosojna glava čez vsebino
-135754|Gradniki, prikazani ob vaši vsebini.
-3efa3f|Stolpec noge %d
-6eb4fb|Prikazano v nogi. Število stolpcev se nastavi v Prilagajalniku.
+42759b|Pripomočki, prikazani desno od vsebine.
+afddfd|Pripomočki, prikazani levo od vsebine.
+81d28a|Zgornja vrstica
+4cddb8|Pripomočki, prikazani v vrstici nad glavo.
+bf50d5|Glava
+855c62|Pripomočki, prikazani v glavi.
+c0f1ab|Vrstica noge
+3eb2a9|Pripomočki, prikazani v vrstici na dnu noge.
+bfb1ca|Pripomoček noge %d
+5a5499|Prikazan v nogi. Število področij pripomočkov se nastavi v Prilagoditvi.
 7eddfc|SmokyFrame
+095a1b|Osnova
+062e23|Glavna navigacija
+f15c1c|Vsebina
+fa0765|Pripomočki
+ded40f|Noga
+6311ae|Drugo
+ac101b|Telo strani
+1c30ff|Naslov spletnega mesta
+22d6a3|Opis spletnega mesta
+29fcbf|Elementi glavnega menija
+62df69|Podelementi glavnega menija
+5f5f8e|Gumb mobilnega glavnega menija
+5b3ec1|Gumbi
+45f2be|Vsi naslovi
+57ba2a|Naslov 1 (H1)
+cd91e3|Naslov posamezne vsebine (H1)
+c3b08e|Naslov 2 (H2)
+925c43|Naslov vsebine v arhivu (H2)
+32363b|Naslov 3 (H3)
+9c09b2|Naslov 4 (H4)
+f96e30|Naslov 5 (H5)
+303d98|Naslov 6 (H6)
+af955a|Naslovi pripomočkov
+90589c|Po meri
+526d68|Ponastavi
+49ee30|Ime
+0c9085|Slug
+9dae6f|Dodaj barvo
+1063e3|Odstrani
+231040|Računalnik
+36384a|Tablični računalnik
+87d17f|Mobilnik
+ef9cc4|Dodaj pisavo
+dd4618|Dodaj tipografijo
+f7c1da|Išči pisave…
+3504ca|Išči elemente…
+d79181|Sistemske pisave
+ae28df|Knjižnica pisav
+a5c441|Ime družine pisav
+3714a2|Izbriši družino pisav
+e428d8|Izbriši element tipografije
+d0e767|Vnesite izbirnik CSS po meri.
+db40a5|Družina pisav
+618414|Debelina pisave
+ea91ab|Preoblikovanje besedila
+766a3c|Okras besedila
+3f428d|Slog pisave
+c49430|Velikost pisave
+1ef005|Višina vrstice
+81cb1a|Razmik med črkami
+3d9eb5|Spodnji rob
+3ed254|Spodnji rob odstavka
+960b44|Običajno
+114c30|Krepko
+6adf97|Brez
+621e7b|Velike črke
+dc1ff9|Male črke
+97a62b|Velike začetnice
+852721|Podčrtano
+1d8747|Ležeče
+12a8e4|Poševno
+c49484|Podeduj
+d24938|Izberi enote
+80f7e2|Odpri nastavitve tipografije
+c7bff5|Odpri nastavitve družine pisav
+3f2453|Ni zadetkov.
+a9ded1|Ozadje
+9dffbf|Besedilo
+97e7c9|Povezava
+4197f0|Povezava ob prehodu miške
+5a6066|Obiskana povezava
+122a05|Slogan
+37a06f|Ozadje ob prehodu miške
+fa8f24|Besedilo ob prehodu miške
+1a2a72|Ozadje trenutnega elementa
+fbeb35|Besedilo trenutnega elementa
+74c0ed|Podmeni glavne navigacije
+9ac51b|Iskanje v navigaciji
+1e85f5|Okno za iskanje
+76bd9b|Ozadje prekrivanja
+262eb3|Naslov vsebine
+9b5b0a|Naslov prispevka
+03d32d|Naslov prispevka ob prehodu miške
+8f75f0|Metabesedilo prispevka
+bbb35d|Metapovezave prispevka
+4254a2|Metapovezave prispevka ob prehodu miške
+645024|Obrazci
+ab3990|Ozadje ob fokusu
+469c4f|Besedilo ob fokusu
+070554|Obroba
+10d365|Obroba ob fokusu
+701b54|Pripomočki stranske vrstice
+a76301|Naslov pripomočka
+144ce7|Pripomočki noge
+e58c27|Na vrh
+5d5088|Barve
+fa4b16|Globalne barve
+1d92fc|Stranska vrstica / Vsebina
+bd2118|Vsebina / Stranska vrstica
+512b8b|Vsebina (brez stranskih vrstic)
+1f56df|Stranska vrstica / Vsebina / Stranska vrstica
+38c465|Stranska vrstica / Stranska vrstica / Vsebina
+ac3f43|Vsebina / Stranska vrstica / Stranska vrstica
+0e7278|Vsebnik
+62f5f4|Stranske vrstice
+be8df1|Blog
+bbd471|Polna
+09b0f4|Omejena
+ff46a9|Širina vsebnika
+4cdb4e|Postavitev vsebine
+50692a|Ločeni vsebniki
+5105d6|En vsebnik
+4084a1|Poravnava vsebnika
+185ec3|Okvirji
+b5c816|Širina zgornje vrstice
+c3ff73|Notranja širina zgornje vrstice
+406502|Poravnava zgornje vrstice
+65fd6c|Prednastavitve glave
+222a26|Trenutna
+d35b51|Klasična
+bfbfcc|Navigacija pred
+448839|Navigacija za
+f971b0|Navigacija pred - na sredini
+af4d3a|Navigacija za - na sredini
+024a44|Navigacija levo
+c9cf96|Širina glave
+9278b8|Notranja širina glave
+c5f5ac|Poravnava glave
+7d1108|Širina navigacije
+b8e3d4|Notranja širina navigacije
+a612b5|Poravnava navigacije
+f05305|Mesto navigacije
+38f181|Pod glavo
+d7156a|Nad glavo
+8047de|Plavajoča desno
+a3703e|Plavajoča levo
+25d6ff|Brez navigacije
+fc75e3|Prelomna točka navigacije
+ac61e9|Širina, pri kateri navigacija preneha plavati in pade pod logotip.
+5ebe8f|Spustni meni navigacije
+eee016|Premik miške
+64a39a|Klik - element menija
+fbd09a|Klik - puščica
+8be8d7|Smer spustnega menija
+2faec1|Omogoči
+bcfacc|Onemogoči
+3df799|Omogoči modalno okno iskanja v navigaciji
+3e45aa|Postavitev stranske vrstice
+3ce199|Postavitev stranske vrstice bloga
+9b0f2a|Postavitev stranske vrstice posameznega prispevka
+660693|Širina noge
+ece87c|Notranja širina noge
+0efe7d|Poravnava vrstice noge
+a14f20|Gumb za vrnitev na vrh
+2effa5|Vrsta vsebine
+6ba848|Cela vsebina
+6ca8bf|Izvleček
 5522b7|Avtor:
 8cf04a|Domov
 1cdb52|Drobtinice
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Velik naslov, kratko besedilo in dva gumba.
 d59048|Več o tem
 cfac2b|Rezultati iskanja za: %s
-219ff7|Stranska vrstica
-dd1f77|Prejšnje
-10ac3d|Naslednje
+698471|Leva stranska vrstica
+e2888b|Desna stranska vrstica
 9076cb|Nič ni bilo najdeno
 8f409f|Nič ne ustreza vašemu iskanju. Poskusite z drugimi ključnimi besedami.
 52edbb|Tu še ni ničesar.
 193cfc|Stran
 9997e1|Nadaljuj z branjem<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Meni noge
-133484|Iskanje
 b59d0d|Glavni meni
 b61541|Meni
-d64bc0|Besedilo gumba ob premiku miške
+133484|Iskanje
+250720|Širina vsebnika (px)

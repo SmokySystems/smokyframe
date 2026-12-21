@@ -13,8 +13,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 ?>
-<!-- wp:group {"align":"full","backgroundColor":"accent","textColor":"base","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull has-base-color has-accent-background-color has-text-color has-background" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading {"textAlign":"center","textColor":"base"} -->
+<!-- wp:group {"align":"full","backgroundColor":"accent","textColor":"base","style":{"spacing":{"padding":{"top":"clamp(2rem,4vw,3rem)","bottom":"clamp(2rem,4vw,3rem)"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull has-base-color has-accent-background-color has-text-color has-background" style="padding-top:clamp(2rem,4vw,3rem);padding-bottom:clamp(2rem,4vw,3rem)"><!-- wp:heading {"textAlign":"center","textColor":"base"} -->
 <h2 class="wp-block-heading has-text-align-center has-base-color has-text-color"><?php esc_html_e( 'Ready to talk?', 'smokyframe' ); ?></h2>
 <!-- /wp:heading -->
 

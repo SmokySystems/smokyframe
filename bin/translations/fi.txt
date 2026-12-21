@@ -8,75 +8,23 @@ b58273|Siirry sisältöön
 6d1ca8|Kehystetty
 787905|Pehmeät kulmat
 b82bd6|Alleviivatut linkit
-280022|Logon leveys (px, 0 = automaattinen)
-53b919|Näytä sivuston nimi logon vieressä
-c22227|Näytä sivuston kuvaus nimen alla
+4b836b|Piilota sivuston nimi
+425f98|Piilota sivuston kuvaus
+d3973e|Retina-logo
+c52975|Logon leveys
+43d7d6|Aseta logo otsikon viereen
 603850|Typografia
-ab2c0c|Fonttikoot pikseleinä. Jätä 0, jos haluat käyttää teeman kokoa.
-9dffbf|Teksti
-ac67fc|Otsikko %d
-89082e|Otsikko %d mobiilissa
-40e8d8|Valikon fontin paksuus
-618ace|Teeman oletus
-960b44|Normaali
-87f8a6|Keskipaksu
-ae4cf6|Puolilihava
-114c30|Lihavoitu
-ebd9be|Asettelu
-266d22|Sivuston asettelu
-899930|Leveä (ylä- ja alatunniste koko leveydeltä)
-a016fc|Kehystetty (koko sivusto keskitetyssä laatikossa)
-bf3201|Koko leveys (ei sivumarginaaleja)
-984cc2|Säiliön leveys (px)
-bf8ab4|Sivupalkin leveys (px)
-c2e6cf|Sisältö ja oikea sivupalkki
-2ae9d7|Vasen sivupalkki ja sisältö
-5b89bf|Vain sisältö
-37af42|Blogi, arkistot ja haku
-c29dd5|Yksittäiset artikkelit
-453ace|Sivut
-bf50d5|Ylätunniste
-95d057|Ylätunnisteen asettelu
-b05ecf|Logo vasemmalla, valikko oikealla
-f5fd86|Logo keskellä, valikko alla
-81c33d|Pystysuuntainen ylätunniste vasemmalla (leveät näytöt)
-ef6936|Pystysuuntaisen ylätunnisteen leveys (px)
-0e0cf6|Pidä ylätunniste näkyvissä vieritettäessä (kiinteä ylätunniste)
-1b98ea|Tila ylätunnisteen sisällön yläpuolella (px)
-85bccf|Tila ylätunnisteen sisällön alapuolella (px)
-cc580f|Tila ylätunnisteen sisällön vasemmalla puolella (px, 0 = automaattinen)
-ee3bd7|Tila ylätunnisteen sisällön oikealla puolella (px, 0 = automaattinen)
-6a4b49|Tila kunkin valikkolinkin vasemmalla ja oikealla puolella (px, 0 = automaattinen)
-30459d|Näytä hakukuvake ylätunnisteessa
-cd8398|Näytä sosiaalisen median linkit ylätunnisteessa
-e78674|Ylätunnisteen painikkeen teksti (tyhjä = ei painiketta)
-b52965|Ylätunnisteen painikkeen linkki
-6a6868|Avaa ylätunnisteen painike uudessa välilehdessä
+b72a79|Fonttien hallinta
+d4067f|Valitse fontti
+f6a802|Typografian hallinta
+f1206f|Määritä
 25365d|Mukautuksen asettelu (nopein)
 345238|Lohkomallin osa (muokkaus lohkoilla)
 724d29|Rakenna ylätunniste käyttäen
 cf6dbc|Rakenna alatunniste käyttäen
-be8df1|Blogi
-98bfb2|Sarakkeet artikkelilistoissa
-9d2923|1 sarake
-fc3e36|2 saraketta
-7f6ed1|3 saraketta
-f7be75|Katkelman pituus (sanaa)
-92d824|Näytä päivämäärä
-a352d8|Näytä kirjoittaja
-8e5679|Näytä kategoriat
-18e47b|Näytä kirjoittajalaatikko yksittäisten artikkelien alla
-475d58|Näytä linkit edelliseen ja seuraavaan artikkeliin
-ded40f|Alatunniste
-08bd36|Alatunnisteen vimpainsarakkeet
-2a8997|Ei vimpainsarakkeita
 08c1b3|Näytä sosiaalisen median linkit alatunnisteessa
-7f9a2f|Näytä Takaisin ylös -painike
-936ca8|Takaisin ylös -painikkeen sijainti
-5968e3|Oikea alakulma
-b67554|Vasen alakulma
 705215|Tekijänoikeusteksti
-c2b5d5|Käytä paikkamerkkeinä {year} ja {site_title}.
+e9e94f|Käytä paikkamerkkeinä %1$s, %2$s ja %3$s.
 07c279|Sosiaalisen median linkit
 f3c0f1|Täytä käyttämäsi profiilit. Ota ne käyttöön Ylätunniste- ja Alatunniste-osioissa.
 a3b8bc|Sivun otsikkopalkki
@@ -90,33 +38,192 @@ bf6bee|Tekstin tasaus
 368d9a|Taustaväri
 5f111a|Tekstin väri
 69ee1a|Taustakuva
-a9ded1|Tausta
-9aa482|Vaihtoehtoinen tausta
-19dc8d|Himmeä teksti
-02acbf|Linkit ja painikkeet
-2b32ef|Linkit ja painikkeet osoitettaessa
-e31350|Reunat
-846cfb|Alleviivaa linkit tekstissä
-607010|Ylätunnisteen tausta
-c47d98|Ylätunnisteen teksti ja sivuston nimi
-f16e55|Valikon linkit
-88ff8e|Valikon linkit osoitettaessa
-62f8b3|Nykyisen sivun valikkolinkki
-c33d77|Alavalikon tausta
-626ded|Painikkeen tausta
-111082|Painikkeen teksti
-5a14be|Painikkeen tausta osoitettaessa
-00cf17|Tyhjä käyttää yllä olevia värejä.
+0db377|Yleiset
+84a5b6|Alleviivaa linkit
+68eec4|Aina
+31bfb5|Osoitettaessa
+f28785|Ei osoitettaessa
+6e7b34|Ei koskaan
+015266|Alleviivaa linkit pääsisältöalueilla.
+a10237|Tallenna dynaaminen CSS välimuistiin
+2f2383|Tallentaa asetuksistasi luodun CSS:n välimuistiin suorituskyvyn parantamiseksi.
 ce8ae9|Sähköposti
 7c491b|Takaisin ylös
+dd1f77|Edellinen
+10ac3d|Seuraava
 686db5|SmokyFramen asetukset
 7a1920|Oletus
+ebd9be|Asettelu
 c6574f|Piilota otsikko (ruudunlukijat lukevat sen silti)
 525a68|Läpinäkyvä ylätunniste sisällön päällä
-135754|Sisällön viereen näytettävät vimpaimet.
-3efa3f|Alatunnisteen sarake %d
-6eb4fb|Näytetään alatunnisteessa. Sarakkeiden määrä asetetaan Mukauttimessa.
+42759b|Widgetit, jotka näytetään sisällön oikealla puolella.
+afddfd|Widgetit, jotka näytetään sisällön vasemmalla puolella.
+81d28a|Yläpalkki
+4cddb8|Widgetit, jotka näytetään ylätunnisteen yläpuolella olevassa palkissa.
+bf50d5|Ylätunniste
+855c62|Widgetit, jotka näytetään ylätunnisteessa.
+c0f1ab|Alatunnistepalkki
+3eb2a9|Widgetit, jotka näytetään alatunnisteen alimmassa palkissa.
+bfb1ca|Alatunnisteen widget %d
+5a5499|Näytetään alatunnisteessa. Widget-alueiden määrä asetetaan Mukauttajassa.
 7eddfc|SmokyFrame
+095a1b|Perus
+062e23|Päävalikko
+f15c1c|Sisältö
+fa0765|Vimpaimet
+ded40f|Alatunniste
+6311ae|Muu
+ac101b|Runko
+1c30ff|Sivuston otsikko
+22d6a3|Sivuston kuvaus
+29fcbf|Päävalikon kohdat
+62df69|Päävalikon alakohdat
+5f5f8e|Päävalikon mobiilipainike
+5b3ec1|Painikkeet
+45f2be|Kaikki otsikot
+57ba2a|Otsikko 1 (H1)
+cd91e3|Yksittäisen sisällön otsikko (H1)
+c3b08e|Otsikko 2 (H2)
+925c43|Arkiston sisältöotsikko (H2)
+32363b|Otsikko 3 (H3)
+9c09b2|Otsikko 4 (H4)
+f96e30|Otsikko 5 (H5)
+303d98|Otsikko 6 (H6)
+af955a|Vimpainten otsikot
+90589c|Mukautettu
+526d68|Palauta
+49ee30|Nimi
+0c9085|Tunniste
+9dae6f|Lisää väri
+1063e3|Poista
+231040|Tietokone
+36384a|Tabletti
+87d17f|Puhelin
+ef9cc4|Lisää fontti
+dd4618|Lisää typografia
+f7c1da|Hae fontteja…
+3504ca|Hae elementtejä…
+d79181|Järjestelmäfontit
+ae28df|Fonttikirjasto
+a5c441|Fonttiperheen nimi
+3714a2|Poista fonttiperhe
+e428d8|Poista typografiaelementti
+d0e767|Anna oma CSS-valitsin.
+db40a5|Fonttiperhe
+618414|Fontin paksuus
+ea91ab|Tekstin muunnos
+766a3c|Tekstin koriste
+3f428d|Fontin tyyli
+c49430|Fonttikoko
+1ef005|Riviväli
+81cb1a|Kirjainväli
+3d9eb5|Alamarginaali
+3ed254|Kappaleen alamarginaali
+960b44|Normaali
+114c30|Lihavoitu
+6adf97|Ei mitään
+621e7b|Isot kirjaimet
+dc1ff9|Pienet kirjaimet
+97a62b|Isot alkukirjaimet
+852721|Alleviivattu
+1d8747|Kursivoitu
+12a8e4|Vino
+c49484|Peri
+d24938|Valitse yksiköt
+80f7e2|Avaa typografia-asetukset
+c7bff5|Avaa fonttiperheen asetukset
+3f2453|Tuloksia ei löytynyt.
+a9ded1|Tausta
+9dffbf|Teksti
+97e7c9|Linkki
+4197f0|Linkki osoitettaessa
+5a6066|Vierailtu linkki
+122a05|Tunnuslause
+37a06f|Tausta osoitettaessa
+fa8f24|Teksti osoitettaessa
+1a2a72|Nykyisen sivun tausta
+fbeb35|Nykyisen sivun teksti
+74c0ed|Päävalikon alavalikko
+9ac51b|Valikon haku
+1e85f5|Hakuikkuna
+76bd9b|Peittokuvan tausta
+262eb3|Sisällön otsikko
+9b5b0a|Artikkelin otsikko
+03d32d|Artikkelin otsikko osoitettaessa
+8f75f0|Artikkelin metateksti
+bbb35d|Artikkelin metalinkit
+4254a2|Artikkelin metalinkit osoitettaessa
+645024|Lomakkeet
+ab3990|Tausta kohdistettaessa
+469c4f|Teksti kohdistettaessa
+070554|Reunus
+10d365|Reunus kohdistettaessa
+701b54|Sivupalkin vimpaimet
+a76301|Vimpaimen otsikko
+144ce7|Alatunnisteen widgetit
+e58c27|Takaisin ylös
+5d5088|Värit
+fa4b16|Yleiset värit
+1d92fc|Sivupalkki / Sisältö
+bd2118|Sisältö / Sivupalkki
+512b8b|Sisältö (ei sivupalkkeja)
+1f56df|Sivupalkki / Sisältö / Sivupalkki
+38c465|Sivupalkki / Sivupalkki / Sisältö
+ac3f43|Sisältö / Sivupalkki / Sivupalkki
+0e7278|Säiliö
+62f5f4|Sivupalkit
+be8df1|Blogi
+bbd471|Koko leveys
+09b0f4|Rajattu
+ff46a9|Säiliön leveys
+4cdb4e|Sisällön asettelu
+50692a|Erilliset säiliöt
+5105d6|Yksi säiliö
+4084a1|Säiliön tasaus
+185ec3|Laatikot
+b5c816|Yläpalkin leveys
+c3ff73|Yläpalkin sisäleveys
+406502|Yläpalkin tasaus
+65fd6c|Ylätunnisteen esiasetukset
+222a26|Nykyinen
+d35b51|Klassinen
+bfbfcc|Valikko ennen
+448839|Valikko jälkeen
+f971b0|Valikko ennen - keskitetty
+af4d3a|Valikko jälkeen - keskitetty
+024a44|Valikko vasemmalla
+c9cf96|Ylätunnisteen leveys
+9278b8|Ylätunnisteen sisäleveys
+c5f5ac|Ylätunnisteen tasaus
+7d1108|Valikon leveys
+b8e3d4|Valikon sisäleveys
+a612b5|Valikon tasaus
+f05305|Valikon sijainti
+38f181|Ylätunnisteen alla
+d7156a|Ylätunnisteen yläpuolella
+8047de|Kelluva oikealla
+a3703e|Kelluva vasemmalla
+25d6ff|Ei valikkoa
+fc75e3|Valikon katkaisukohta
+ac61e9|Leveys, jolla valikko lakkaa kelluvasta ja putoaa logon alle.
+5ebe8f|Valikon alasvetovalikko
+eee016|Osoitus
+64a39a|Napsautus - valikkokohta
+fbd09a|Napsautus - nuoli
+8be8d7|Alasvetovalikon suunta
+2faec1|Ota käyttöön
+bcfacc|Poista käytöstä
+3df799|Ota käyttöön valikon hakuikkuna
+3e45aa|Sivupalkin asettelu
+3ce199|Blogin sivupalkin asettelu
+9b0f2a|Yksittäisen artikkelin sivupalkin asettelu
+660693|Alatunnisteen leveys
+ece87c|Alatunnisteen sisäleveys
+0efe7d|Alatunnistepalkin tasaus
+a14f20|Takaisin ylös -painike
+2effa5|Sisältötyyppi
+6ba848|Koko sisältö
+6ca8bf|Katkelma
 5522b7|Kirjoittaja:
 8cf04a|Etusivu
 1cdb52|Leivänmurupolku
@@ -139,16 +246,15 @@ e0a67c|Hero
 33fbf1|Suuri otsikko, lyhyt teksti ja kaksi painiketta.
 d59048|Lue lisää
 cfac2b|Hakutulokset haulle: %s
-219ff7|Sivupalkki
-dd1f77|Edellinen
-10ac3d|Seuraava
+698471|Vasen sivupalkki
+e2888b|Oikea sivupalkki
 9076cb|Ei löytynyt mitään
 8f409f|Mikään ei vastannut hakuasi. Kokeile muita hakusanoja.
 52edbb|Täällä ei ole vielä mitään.
 193cfc|Sivu
 9997e1|Jatka lukemista<span class="screen-reader-text"> &#8220;%s&#8221;</span>
 ecf283|Alatunnisteen valikko
-133484|Haku
 b59d0d|Päävalikko
 b61541|Valikko
-d64bc0|Painikkeen teksti osoitettaessa
+133484|Haku
+250720|Säiliön leveys (px)

@@ -41,138 +41,35 @@ msgstr "Yumuşak köşeler"
 msgid "Underlined links"
 msgstr "Altı çizili linkler"
 
-msgid "Logo width (px, 0 = automatic)"
-msgstr "Logo genişliği (px, 0 = otomatik)"
+msgid "Hide site title"
+msgstr "Site başlığını gizle"
 
-msgid "Show the site title next to the logo"
-msgstr "Site adını logonun yanında göster"
+msgid "Hide site tagline"
+msgstr "Site sloganını gizle"
 
-msgid "Show the tagline under the site title"
-msgstr "Site başlığının altında sloganı göster"
+msgid "Retina Logo"
+msgstr "Retina logo"
+
+msgid "Logo Width"
+msgstr "Logo genişliği"
+
+msgid "Place logo next to title"
+msgstr "Logoyu başlığın yanına koy"
 
 msgid "Typography"
 msgstr "Yazı tipi"
 
-msgid "Font sizes in pixels. Leave 0 to keep the theme size."
-msgstr ""
-"Yazı boyutları piksel olarak. Temanın boyutunu korumak için 0 bırakın."
+msgid "Font Manager"
+msgstr "Yazı Tipi Yöneticisi"
 
-msgid "Text"
-msgstr "Metin"
+msgid "Choose Font"
+msgstr "Yazı Tipi Seç"
 
-msgid "Heading %d"
-msgstr "Başlık %d"
+msgid "Typography Manager"
+msgstr "Tipografi Yöneticisi"
 
-msgid "Heading %d on mobile"
-msgstr "Mobilde başlık %d"
-
-msgid "Menu weight"
-msgstr "Menü kalınlığı"
-
-msgid "Theme default"
-msgstr "Tema varsayılanı"
-
-msgid "Normal"
-msgstr "Normal"
-
-msgid "Medium"
-msgstr "Orta"
-
-msgid "Semi-bold"
-msgstr "Yarı kalın"
-
-msgid "Bold"
-msgstr "Kalın"
-
-msgid "Layout"
-msgstr "Düzen"
-
-msgid "Site layout"
-msgstr "Site düzeni"
-
-msgid "Wide (full-width header and footer)"
-msgstr "Geniş (tam genişlikte üst ve alt bölüm)"
-
-msgid "Boxed (the whole site in a centered box)"
-msgstr "Kutulu (tüm site ortalanmış bir kutuda)"
-
-msgid "Full width (no side margins)"
-msgstr "Tam genişlik (yan boşluk yok)"
-
-msgid "Container width (px)"
-msgstr "İçerik genişliği (px)"
-
-msgid "Sidebar width (px)"
-msgstr "Kenar çubuğu genişliği (px)"
-
-msgid "Content and right sidebar"
-msgstr "İçerik ve sağ kenar çubuğu"
-
-msgid "Left sidebar and content"
-msgstr "Sol kenar çubuğu ve içerik"
-
-msgid "Content only"
-msgstr "Yalnızca içerik"
-
-msgid "Blog, archives and search"
-msgstr "Blog, arşivler ve arama"
-
-msgid "Single posts"
-msgstr "Tekil yazılar"
-
-msgid "Pages"
-msgstr "Sayfalar"
-
-msgid "Header"
-msgstr "Üstbilgi"
-
-msgid "Header layout"
-msgstr "Üstbilgi düzeni"
-
-msgid "Logo left, menu right"
-msgstr "Logo solda, menü sağda"
-
-msgid "Logo centered, menu below"
-msgstr "Logo ortada, menü altta"
-
-msgid "Vertical header on the left (wide screens)"
-msgstr "Soldaki dikey header (geniş ekranlarda)"
-
-msgid "Vertical header width (px)"
-msgstr "Dikey header genişliği (px)"
-
-msgid "Keep the header visible while scrolling (sticky header)"
-msgstr "Kaydırırken üstbilgiyi görünür tut (sabit header)"
-
-msgid "Space above the header content (px)"
-msgstr "Header içeriğinin üstündeki boşluk (px)"
-
-msgid "Space below the header content (px)"
-msgstr "Header içeriğinin altındaki boşluk (px)"
-
-msgid "Space left of the header content (px, 0 = automatic)"
-msgstr "Header içeriğinin solundaki boşluk (px, 0 = otomatik)"
-
-msgid "Space right of the header content (px, 0 = automatic)"
-msgstr "Header içeriğinin sağındaki boşluk (px, 0 = otomatik)"
-
-msgid "Space left and right of each menu link (px, 0 = automatic)"
-msgstr "Her menü linkinin solundaki ve sağındaki boşluk (px, 0 = otomatik)"
-
-msgid "Show a search icon in the header"
-msgstr "Üst bölümde arama simgesi göster"
-
-msgid "Show the social links in the header"
-msgstr "Sosyal bağlantıları üst bölümde göster"
-
-msgid "Header button text (empty = no button)"
-msgstr "Üst bölüm düğme metni (boş = düğme yok)"
-
-msgid "Header button link"
-msgstr "Üst bölüm düğme bağlantısı"
-
-msgid "Open the header button in a new tab"
-msgstr "Üst bölüm düğmesini yeni sekmede aç"
+msgid "Configure"
+msgstr "Yapılandır"
 
 msgid "Customizer layout (fastest)"
 msgstr "Özelleştirici düzeni (en hızlı)"
@@ -186,68 +83,14 @@ msgstr "Üstbilgiyi şununla oluştur"
 msgid "Build the footer with"
 msgstr "Altbilgiyi şununla oluştur"
 
-msgid "Blog"
-msgstr "Blog"
-
-msgid "Columns in post lists"
-msgstr "Yazı listelerindeki sütunlar"
-
-msgid "1 column"
-msgstr "1 sütun"
-
-msgid "2 columns"
-msgstr "2 sütun"
-
-msgid "3 columns"
-msgstr "3 sütun"
-
-msgid "Excerpt length (words)"
-msgstr "Özet uzunluğu (kelime)"
-
-msgid "Show the date"
-msgstr "Tarihi göster"
-
-msgid "Show the author"
-msgstr "Yazarı göster"
-
-msgid "Show the categories"
-msgstr "Kategorileri göster"
-
-msgid "Show an author box under single posts"
-msgstr "Yazıların altında yazar kutusu göster"
-
-msgid "Show previous and next post links"
-msgstr "Önceki ve sonraki yazı bağlantılarını göster"
-
-msgid "Footer"
-msgstr "Altbilgi"
-
-msgid "Footer widget columns"
-msgstr "Altbilgi bileşen sütunları"
-
-msgid "No widget columns"
-msgstr "Bileşen sütunu yok"
-
 msgid "Show the social links in the footer"
 msgstr "Sosyal bağlantıları alt bölümde göster"
-
-msgid "Show a back-to-top button"
-msgstr "Yukarı çık düğmesi göster"
-
-msgid "Back-to-top button position"
-msgstr "Yukarı çık düğmesinin yeri"
-
-msgid "Bottom right"
-msgstr "Sağ alt"
-
-msgid "Bottom left"
-msgstr "Sol alt"
 
 msgid "Copyright text"
 msgstr "Telif hakkı metni"
 
-msgid "Use {year} and {site_title} as placeholders."
-msgstr "Yer tutucu olarak {year} ve {site_title} kullanın."
+msgid "Use %1$s, %2$s and %3$s as placeholders."
+msgstr "Yer tutucu olarak %1$s, %2$s ve %3$s kullanın."
 
 msgid "Social links"
 msgstr "Sosyal bağlantılar"
@@ -291,59 +134,36 @@ msgstr "Metin rengi"
 msgid "Background image"
 msgstr "Arka plan görseli"
 
-msgid "Background"
-msgstr "Arka plan"
+msgid "General"
+msgstr "Genel"
 
-msgid "Alternative background"
-msgstr "Alternatif arka plan"
+msgid "Container Width (px)"
+msgstr "Kapsayıcı Genişliği (px)"
 
-msgid "Muted text"
-msgstr "Soluk metin"
+msgid "Underline Links"
+msgstr "Bağlantıların Altını Çiz"
 
-msgid "Links and buttons"
-msgstr "Bağlantılar ve düğmeler"
+msgid "Always"
+msgstr "Her zaman"
 
-msgid "Links and buttons on hover"
-msgstr "Üzerine gelince bağlantılar ve düğmeler"
+msgid "On hover"
+msgstr "Üzerine gelince"
 
-msgid "Borders"
-msgstr "Kenarlıklar"
+msgid "Not on hover"
+msgstr "Üzerine gelince değil"
 
-msgid "Underline links in text"
-msgstr "Metindeki linklerin altını çiz"
+msgid "Never"
+msgstr "Hiçbir zaman"
 
-msgid "Header background"
-msgstr "Header arka planı"
+msgid "Add underlines to your links in your main content areas."
+msgstr "Ana içerik alanlarındaki bağlantıların altını çizer."
 
-msgid "Header text and site title"
-msgstr "Header metni ve site başlığı"
+msgid "Cache dynamic CSS"
+msgstr "Dinamik CSS'i önbelleğe al"
 
-msgid "Menu links"
-msgstr "Menü linkleri"
-
-msgid "Menu links on hover"
-msgstr "Üzerine gelince menü linkleri"
-
-msgid "Menu link of the current page"
-msgstr "Geçerli sayfanın menü linki"
-
-msgid "Submenu background"
-msgstr "Alt menü arka planı"
-
-msgid "Button background"
-msgstr "Buton arka planı"
-
-msgid "Button text"
-msgstr "Buton metni"
-
-msgid "Button background on hover"
-msgstr "Üzerine gelince buton arka planı"
-
-msgid "Button text on hover"
-msgstr "Üzerine gelince buton metni"
-
-msgid "Empty uses the colors above."
-msgstr "Boş bırakılırsa yukarıdaki renkler kullanılır."
+msgid "Cache CSS generated by your options to boost performance."
+msgstr ""
+"Seçeneklerinizden üretilen CSS'i performansı artırmak için önbelleğe alır."
 
 msgid "Email"
 msgstr "E-posta"
@@ -363,23 +183,521 @@ msgstr "SmokyFrame ayarları"
 msgid "Default"
 msgstr "Varsayılan"
 
+msgid "Layout"
+msgstr "Düzen"
+
 msgid "Hide the title (screen readers still read it)"
 msgstr "Başlığı gizle (ekran okuyucular yine okur)"
 
 msgid "Transparent header over the content"
 msgstr "İçeriğin üzerinde saydam üstbilgi"
 
-msgid "Widgets shown next to your content."
-msgstr "İçeriğinizin yanında gösterilen bileşenler."
+msgid "Widgets shown on the right of your content."
+msgstr "İçeriğinizin sağında gösterilen widget'lar."
 
-msgid "Footer column %d"
-msgstr "Altbilgi sütunu %d"
+msgid "Widgets shown on the left of your content."
+msgstr "İçeriğinizin solunda gösterilen widget'lar."
 
-msgid "Shown in the footer. The number of columns is set in the Customizer."
-msgstr "Altbilgide gösterilir. Sütun sayısı Özelleştirici'den ayarlanır."
+msgid "Top Bar"
+msgstr "Üst Çubuk"
+
+msgid "Widgets shown in a bar above the header."
+msgstr "Üst bilginin üstündeki bir çubukta gösterilen widget'lar."
+
+msgid "Header"
+msgstr "Üstbilgi"
+
+msgid "Widgets shown in the header."
+msgstr "Üst bilgide gösterilen widget'lar."
+
+msgid "Footer Bar"
+msgstr "Alt Çubuk"
+
+msgid "Widgets shown in the bar at the very bottom of the footer."
+msgstr "Alt bilginin en altındaki çubukta gösterilen widget'lar."
+
+msgid "Footer Widget %d"
+msgstr "Alt Bilgi Widget'ı %d"
+
+msgid ""
+"Shown in the footer. The number of widget areas is set in the Customizer."
+msgstr ""
+"Alt bilgide gösterilir. Widget alanı sayısı Özelleştirici'den ayarlanır."
 
 msgid "SmokyFrame"
 msgstr "SmokyFrame"
+
+msgid "Base"
+msgstr "Temel"
+
+msgid "Primary Navigation"
+msgstr "Ana Gezinme"
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Widgets"
+msgstr "Widget'lar"
+
+msgid "Footer"
+msgstr "Altbilgi"
+
+msgid "Other"
+msgstr "Diğer"
+
+msgid "Body"
+msgstr "Gövde"
+
+msgid "Site Title"
+msgstr "Site Başlığı"
+
+msgid "Site Description"
+msgstr "Site Açıklaması"
+
+msgid "Primary Menu Items"
+msgstr "Ana Menü Öğeleri"
+
+msgid "Primary Sub-Menu Items"
+msgstr "Ana Menü Alt Öğeleri"
+
+msgid "Primary Mobile Menu Toggle"
+msgstr "Ana Mobil Menü Düğmesi"
+
+msgid "Buttons"
+msgstr "Düğmeler"
+
+msgid "All Headings"
+msgstr "Tüm Başlıklar"
+
+msgid "Heading 1 (H1)"
+msgstr "Başlık 1 (H1)"
+
+msgid "Single Content Title (H1)"
+msgstr "Tekil İçerik Başlığı (H1)"
+
+msgid "Heading 2 (H2)"
+msgstr "Başlık 2 (H2)"
+
+msgid "Archive Content Title (H2)"
+msgstr "Arşiv İçerik Başlığı (H2)"
+
+msgid "Heading 3 (H3)"
+msgstr "Başlık 3 (H3)"
+
+msgid "Heading 4 (H4)"
+msgstr "Başlık 4 (H4)"
+
+msgid "Heading 5 (H5)"
+msgstr "Başlık 5 (H5)"
+
+msgid "Heading 6 (H6)"
+msgstr "Başlık 6 (H6)"
+
+msgid "Widget Titles"
+msgstr "Widget Başlıkları"
+
+msgid "Custom"
+msgstr "Özel"
+
+msgid "Reset"
+msgstr "Sıfırla"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Slug"
+msgstr "Kısa ad"
+
+msgid "Add Color"
+msgstr "Renk Ekle"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Desktop"
+msgstr "Masaüstü"
+
+msgid "Tablet"
+msgstr "Tablet"
+
+msgid "Mobile"
+msgstr "Mobil"
+
+msgid "Add Font"
+msgstr "Yazı Tipi Ekle"
+
+msgid "Add Typography"
+msgstr "Tipografi Ekle"
+
+msgid "Search fonts…"
+msgstr "Yazı tiplerinde ara…"
+
+msgid "Search elements…"
+msgstr "Öğelerde ara…"
+
+msgid "System fonts"
+msgstr "Sistem yazı tipleri"
+
+msgid "Font Library"
+msgstr "Yazı Tipi Kitaplığı"
+
+msgid "Font family name"
+msgstr "Yazı tipi ailesi adı"
+
+msgid "Delete Font Family"
+msgstr "Yazı Tipi Ailesini Sil"
+
+msgid "Delete Typography Element"
+msgstr "Tipografi Öğesini Sil"
+
+msgid "Enter custom CSS selector."
+msgstr "Özel CSS seçicisi girin."
+
+msgid "Font Family"
+msgstr "Yazı Tipi Ailesi"
+
+msgid "Font Weight"
+msgstr "Yazı Tipi Kalınlığı"
+
+msgid "Text Transform"
+msgstr "Metin Dönüşümü"
+
+msgid "Text Decoration"
+msgstr "Metin Süslemesi"
+
+msgid "Font Style"
+msgstr "Yazı Tipi Stili"
+
+msgid "Font size"
+msgstr "Yazı boyutu"
+
+msgid "Line Height"
+msgstr "Satır Yüksekliği"
+
+msgid "Letter Spacing"
+msgstr "Harf Aralığı"
+
+msgid "Bottom Margin"
+msgstr "Alt Boşluk"
+
+msgid "Paragraph Bottom Margin"
+msgstr "Paragraf Alt Boşluğu"
+
+msgid "Normal"
+msgstr "Normal"
+
+msgid "Bold"
+msgstr "Kalın"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Uppercase"
+msgstr "Büyük harf"
+
+msgid "Lowercase"
+msgstr "Küçük harf"
+
+msgid "Capitalize"
+msgstr "Her Sözcüğün İlk Harfi Büyük"
+
+msgid "Underline"
+msgstr "Altı çizili"
+
+msgid "Italic"
+msgstr "İtalik"
+
+msgid "Oblique"
+msgstr "Eğik"
+
+msgid "Inherit"
+msgstr "Devral"
+
+msgid "Select Units"
+msgstr "Birim Seç"
+
+msgid "Open Typography Settings"
+msgstr "Tipografi Ayarlarını Aç"
+
+msgid "Open Font Family Settings"
+msgstr "Yazı Tipi Ailesi Ayarlarını Aç"
+
+msgid "No results found."
+msgstr "Sonuç bulunamadı."
+
+msgid "Background"
+msgstr "Arka plan"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Link"
+msgstr "Bağlantı"
+
+msgid "Link Hover"
+msgstr "Bağlantı Üzerine Gelince"
+
+msgid "Link Visited"
+msgstr "Ziyaret Edilen Bağlantı"
+
+msgid "Tagline"
+msgstr "Slogan"
+
+msgid "Background Hover"
+msgstr "Arka Plan Üzerine Gelince"
+
+msgid "Text Hover"
+msgstr "Metin Üzerine Gelince"
+
+msgid "Background Current"
+msgstr "Geçerli Sayfa Arka Planı"
+
+msgid "Text Current"
+msgstr "Geçerli Sayfa Metni"
+
+msgid "Primary Sub-Navigation"
+msgstr "Ana Menü Alt Menüsü"
+
+msgid "Navigation Search"
+msgstr "Gezinme Araması"
+
+msgid "Search Modal"
+msgstr "Arama Penceresi"
+
+msgid "Overlay Background"
+msgstr "Kaplama Arka Planı"
+
+msgid "Content Title"
+msgstr "İçerik Başlığı"
+
+msgid "Blog Post Title"
+msgstr "Yazı Başlığı"
+
+msgid "Blog Post Title Hover"
+msgstr "Yazı Başlığı Üzerine Gelince"
+
+msgid "Entry Meta Text"
+msgstr "Yazı Bilgisi Metni"
+
+msgid "Entry Meta Links"
+msgstr "Yazı Bilgisi Bağlantıları"
+
+msgid "Entry Meta Links Hover"
+msgstr "Yazı Bilgisi Bağlantıları Üzerine Gelince"
+
+msgid "Forms"
+msgstr "Formlar"
+
+msgid "Background Focus"
+msgstr "Odaktaki Arka Plan"
+
+msgid "Text Focus"
+msgstr "Odaktaki Metin"
+
+msgid "Border"
+msgstr "Kenarlık"
+
+msgid "Border Focus"
+msgstr "Odaktaki Kenarlık"
+
+msgid "Sidebar Widgets"
+msgstr "Kenar Çubuğu Widget'ları"
+
+msgid "Widget Title"
+msgstr "Widget Başlığı"
+
+msgid "Footer Widgets"
+msgstr "Alt Bilgi Widget'ları"
+
+msgid "Back to Top"
+msgstr "Yukarı Çık"
+
+msgid "Colors"
+msgstr "Renkler"
+
+msgid "Global Colors"
+msgstr "Genel Renkler"
+
+msgid "Sidebar / Content"
+msgstr "Kenar Çubuğu / İçerik"
+
+msgid "Content / Sidebar"
+msgstr "İçerik / Kenar Çubuğu"
+
+msgid "Content (no sidebars)"
+msgstr "İçerik (kenar çubuğu yok)"
+
+msgid "Sidebar / Content / Sidebar"
+msgstr "Kenar Çubuğu / İçerik / Kenar Çubuğu"
+
+msgid "Sidebar / Sidebar / Content"
+msgstr "Kenar Çubuğu / Kenar Çubuğu / İçerik"
+
+msgid "Content / Sidebar / Sidebar"
+msgstr "İçerik / Kenar Çubuğu / Kenar Çubuğu"
+
+msgid "Container"
+msgstr "Kapsayıcı"
+
+msgid "Sidebars"
+msgstr "Kenar Çubukları"
+
+msgid "Blog"
+msgstr "Blog"
+
+msgid "Full"
+msgstr "Tam"
+
+msgid "Contained"
+msgstr "Sınırlı"
+
+msgid "Container Width"
+msgstr "Kapsayıcı Genişliği"
+
+msgid "Content Layout"
+msgstr "İçerik Düzeni"
+
+msgid "Separate Containers"
+msgstr "Ayrı Kapsayıcılar"
+
+msgid "One Container"
+msgstr "Tek Kapsayıcı"
+
+msgid "Container Alignment"
+msgstr "Kapsayıcı Hizalaması"
+
+msgid "Boxes"
+msgstr "Kutular"
+
+msgid "Top Bar Width"
+msgstr "Üst Çubuk Genişliği"
+
+msgid "Top Bar Inner Width"
+msgstr "Üst Çubuk İç Genişliği"
+
+msgid "Top Bar Alignment"
+msgstr "Üst Çubuk Hizalaması"
+
+msgid "Header Presets"
+msgstr "Üst Bilgi Ön Ayarları"
+
+msgid "Current"
+msgstr "Mevcut"
+
+msgid "Classic"
+msgstr "Klasik"
+
+msgid "Navigation Before"
+msgstr "Gezinme Önce"
+
+msgid "Navigation After"
+msgstr "Gezinme Sonra"
+
+msgid "Navigation Before - Centered"
+msgstr "Gezinme Önce - Ortalı"
+
+msgid "Navigation After - Centered"
+msgstr "Gezinme Sonra - Ortalı"
+
+msgid "Navigation Left"
+msgstr "Gezinme Solda"
+
+msgid "Header Width"
+msgstr "Üst Bilgi Genişliği"
+
+msgid "Inner Header Width"
+msgstr "Üst Bilgi İç Genişliği"
+
+msgid "Header Alignment"
+msgstr "Üst Bilgi Hizalaması"
+
+msgid "Navigation Width"
+msgstr "Gezinme Genişliği"
+
+msgid "Inner Navigation Width"
+msgstr "Gezinme İç Genişliği"
+
+msgid "Navigation Alignment"
+msgstr "Gezinme Hizalaması"
+
+msgid "Navigation Location"
+msgstr "Gezinme Konumu"
+
+msgid "Below Header"
+msgstr "Üst Bilginin Altında"
+
+msgid "Above Header"
+msgstr "Üst Bilginin Üstünde"
+
+msgid "Float Right"
+msgstr "Sağda Yüzen"
+
+msgid "Float Left"
+msgstr "Solda Yüzen"
+
+msgid "No Navigation"
+msgstr "Gezinme Yok"
+
+msgid "Navigation Drop Point"
+msgstr "Gezinme Düşme Noktası"
+
+msgid ""
+"The width when the navigation ceases to float and drops below your logo."
+msgstr "Gezinmenin yüzmeyi bırakıp logonuzun altına indiği genişlik."
+
+msgid "Navigation Dropdown"
+msgstr "Gezinme Açılır Menüsü"
+
+msgid "Hover"
+msgstr "Üzerine Gelince"
+
+msgid "Click - Menu Item"
+msgstr "Tıklama - Menü Öğesi"
+
+msgid "Click - Arrow"
+msgstr "Tıklama - Ok"
+
+msgid "Dropdown Direction"
+msgstr "Açılır Menü Yönü"
+
+msgid "Enable"
+msgstr "Etkin"
+
+msgid "Disable"
+msgstr "Devre dışı"
+
+msgid "Enable navigation search modal"
+msgstr "Gezinme arama penceresini etkinleştir"
+
+msgid "Sidebar Layout"
+msgstr "Kenar Çubuğu Düzeni"
+
+msgid "Blog Sidebar Layout"
+msgstr "Blog Kenar Çubuğu Düzeni"
+
+msgid "Single Post Sidebar Layout"
+msgstr "Tekil Yazı Kenar Çubuğu Düzeni"
+
+msgid "Footer Width"
+msgstr "Alt Bilgi Genişliği"
+
+msgid "Inner Footer Width"
+msgstr "Alt Bilgi İç Genişliği"
+
+msgid "Footer Bar Alignment"
+msgstr "Alt Çubuk Hizalaması"
+
+msgid "Back to Top Button"
+msgstr "Yukarı Çık Düğmesi"
+
+msgid "Content Type"
+msgstr "İçerik Türü"
+
+msgid "Full Content"
+msgstr "Tam İçerik"
+
+msgid "Excerpt"
+msgstr "Özet"
 
 msgctxt "post author"
 msgid "By"
@@ -452,8 +770,11 @@ msgstr "Daha fazla bilgi"
 msgid "Search results for: %s"
 msgstr "Arama sonuçları: %s"
 
-msgid "Sidebar"
-msgstr "Kenar çubuğu"
+msgid "Left Sidebar"
+msgstr "Sol Kenar Çubuğu"
+
+msgid "Right Sidebar"
+msgstr "Sağ Kenar Çubuğu"
 
 msgid "Nothing found"
 msgstr "Hiçbir şey bulunamadı"
@@ -474,11 +795,11 @@ msgstr "Devamını oku<span class=\"screen-reader-text\"> &#8220;%s&#8221;</span
 msgid "Footer menu"
 msgstr "Altbilgi menüsü"
 
-msgid "Search"
-msgstr "Ara"
-
 msgid "Primary menu"
 msgstr "Ana menü"
 
 msgid "Menu"
 msgstr "Menü"
+
+msgid "Search"
+msgstr "Ara"

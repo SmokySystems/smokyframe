@@ -1,0 +1,91 @@
+name: WordPress.org
+
+# Sends a version of the theme to the WordPress.org theme directory.
+# The directory keeps one folder per version and never changes an existing one, so a version
+# that is already there is skipped. .gitattributes (export-ignore) keeps development files out.
+# Needs the repository secrets SVN_USERNAME and SVN_PASSWORD.
+on:
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish to WordPress.org (off: only show what would be sent)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wordpress-org
+  cancel-in-progress: false
+
+env:
+  SLUG: smokyframe
+  SVN_URL: https://themes.svn.wordpress.org/smokyframe
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main'
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Subversion
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq subversion
+
+      - name: Check the version numbers
+        id: v
+        run: |
+          VERSION=$(sed -nE 's/^Version:[[:space:]]*([0-9.]+)[[:space:]]*$/\1/p' style.css)
+          STABLE=$(sed -nE 's/^Stable tag:[[:space:]]*([0-9.]+)[[:space:]]*$/\1/p' readme.txt)
+          CONSTANT=$(sed -nE "s/.*'SMOKYFRAME_VERSION', '([0-9.]+)'.*/\1/p" functions.php)
+          echo "style.css: $VERSION, readme.txt: $STABLE, functions.php: $CONSTANT"
+          test -n "$VERSION"
+          test "$VERSION" = "$STABLE"
+          test "$VERSION" = "$CONSTANT"
+          LIVE=$(svn list "$SVN_URL" | sed 's#/$##' | sort -V | tail -1)
+          test -n "$LIVE"
+          echo "Newest version on WordPress.org: $LIVE"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "live=$LIVE" >> "$GITHUB_OUTPUT"
+          if [ "$VERSION" = "$LIVE" ]; then
+            echo "Version $VERSION is already on WordPress.org, nothing to do."
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          elif [ "$(printf '%s\n%s\n' "$VERSION" "$LIVE" | sort -V | tail -1)" != "$VERSION" ]; then
+            echo "::error::$VERSION is lower than $LIVE on WordPress.org."
+            exit 1
+          else
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Prepare the new version
+        if: steps.v.outputs.needed == 'true'
+        env:
+          VERSION: ${{ steps.v.outputs.version }}
+          LIVE: ${{ steps.v.outputs.live }}
+        run: |
+          svn checkout -q --depth immediates "$SVN_URL" svn
+          svn update -q --set-depth infinity "svn/$LIVE"
+          svn copy -q "svn/$LIVE" "svn/$VERSION"
+          # Replace the files of the copy with the files of this version.
+          find "svn/$VERSION" -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+          git archive HEAD | tar -x -C "svn/$VERSION"
+          cd svn
+          svn status "$VERSION" | sed -n 's/^!.\{7\}//p' | while read -r f; do svn rm -q --force "$f@"; done
+          svn add -q --force "$VERSION"
+          svn status | grep -vE '^[ADMR]' && { echo "::error::Unexpected SVN state."; exit 1; } || true
+          svn status | cut -c1 | sort | uniq -c
+          echo "Files in $VERSION: $(find "$VERSION" -type f | wc -l)"
+
+      - name: Publish to WordPress.org
+        if: steps.v.outputs.needed == 'true' && inputs.publish
+        env:
+          VERSION: ${{ steps.v.outputs.version }}
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+        run: |
+          test -n "$SVN_USERNAME" && test -n "$SVN_PASSWORD" || { echo "::error::Add the secrets SVN_USERNAME and SVN_PASSWORD."; exit 1; }
+          cd svn
+          printf '%s' "$SVN_PASSWORD" | svn commit -m "Version $VERSION" --username "$SVN_USERNAME" --password-from-stdin --non-interactive --no-auth-cache

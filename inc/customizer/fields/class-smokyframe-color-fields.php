@@ -124,7 +124,7 @@ class SmokyFrame_Color_Fields {
 			'content'        => array(
 				__( 'Content', 'smokyframe' ),
 				array(
-					'content_background_color'    => array( __( 'Background', 'smokyframe' ), '.separate-containers .site-main>:is(.entry,.comments-area,.page-header,.navigation),.one-container .site-content', 'background-color', self::v( 'base' ) ),
+					'content_background_color'    => array( __( 'Background', 'smokyframe' ), '.separate-containers .site-main>:is(.entry,.comments-area,.page-header,.navigation),.separate-containers .posts>.entry,.one-container .site-content', 'background-color', self::v( 'base' ) ),
 					'content_text_color'          => array( __( 'Text', 'smokyframe' ), '.entry-content,.entry-summary,.comments-area', 'color', '' ),
 					'content_link_color'          => array( __( 'Link', 'smokyframe' ), '.entry-content a:not(' . $links . ')', 'color', '' ),
 					'content_link_hover_color'    => array( __( 'Link Hover', 'smokyframe' ), '.entry-content a:not(' . $links . '):hover', 'color', '' ),

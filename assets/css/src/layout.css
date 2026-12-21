@@ -62,6 +62,7 @@
 
 /* Separate containers: a box for each part. */
 .separate-containers .site-main > .entry,
+.separate-containers .posts > .entry,
 .separate-containers .site-main > .comments-area,
 .separate-containers .site-main > .page-header,
 .separate-containers .site-main > .navigation,
@@ -70,8 +71,14 @@
 	background: var(--st-content-bg, var(--wp--preset--color--base));
 }
 
-.separate-containers .site-main > * {
+.separate-containers .site-main > *,
+.separate-containers .posts > .entry {
 	margin-block: 0 1.25rem;
+}
+
+/* The last post in a list already has the space below it. */
+.separate-containers .site-main > .posts {
+	margin-block-end: 0;
 }
 
 .separate-containers .site-sidebar .widget {

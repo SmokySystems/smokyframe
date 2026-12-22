@@ -1,10 +1,15 @@
 name: WordPress.org
 
-# Sends a version of the theme to the WordPress.org theme directory.
+# Sends a version of the theme to the WordPress.org theme directory: on every push to main
+# that passes CI and has a version number WordPress.org does not have yet.
 # The directory keeps one folder per version and never changes an existing one, so a version
 # that is already there is skipped. .gitattributes (export-ignore) keeps development files out.
 # Needs the repository secrets SVN_USERNAME and SVN_PASSWORD.
 on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
   workflow_dispatch:
     inputs:
       publish:
@@ -26,9 +31,13 @@ env:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    if: github.ref == 'refs/heads/main'
+    if: >-
+      github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'))
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || github.sha }}
 
       - name: Install Subversion
         run: |
@@ -80,7 +89,7 @@ jobs:
           echo "Files in $VERSION: $(find "$VERSION" -type f | wc -l)"
 
       - name: Publish to WordPress.org
-        if: steps.v.outputs.needed == 'true' && inputs.publish
+        if: steps.v.outputs.needed == 'true' && (github.event_name == 'workflow_run' || inputs.publish)
         env:
           VERSION: ${{ steps.v.outputs.version }}
           SVN_USERNAME: ${{ secrets.SVN_USERNAME }}

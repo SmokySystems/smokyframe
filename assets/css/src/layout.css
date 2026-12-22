@@ -2,6 +2,8 @@
 	display: flex;
 	flex-direction: column;
 	min-height: 100vh;
+	/* 100vw counts the scrollbar: full blocks would add a few pixels of sideways scrolling. */
+	overflow-x: clip;
 }
 
 .st-container {
@@ -118,9 +120,9 @@
 /*
  * Wide and full blocks break out of whatever is padding them (the site
  * gutter, or the Separate Containers box around .entry) on every page,
- * not only the Full Width template. The
- * viewport-relative margin escapes any ancestor's padding or max-width,
- * as long as nothing between here and <body> clips overflow.
+ * not only the Full Width template. The viewport-relative margin escapes
+ * any ancestor's padding or max-width. Next to a sidebar a full block
+ * stays in its column, see the 900px query below.
  */
 .entry-content > .alignwide {
 	max-width: var(--st-wide, 1400px);
@@ -142,21 +144,33 @@
  * full block that starts or ends the content was still boxed in top/bottom:
  * a gap above/below it, and above it, the header's own border showing
  * through as a stray line. Pull entry-content over that padding when a
- * full-width block touches its start/end - only there, since other layouts
- * don't pad .entry and would just get pulled into the header. Browsers
- * without :has() keep the small gap; nothing else changes.
+ * full-width block touches its start or end and nothing visible (title, meta,
+ * image, tags) sits between it and the edge of the box - only there, since
+ * other layouts don't pad .entry and would just get pulled into the header.
+ * Browsers without :has() keep the small gap; nothing else changes.
  */
-.separate-containers .entry-content:has(> .alignfull:first-child) {
+.separate-containers .entry:not(:has(> .entry-header > :not(.screen-reader-text), > .post-thumbnail)) > .entry-content:has(> .alignfull:first-child),
+.separate-containers.st-title-hidden .entry:not(:has(> .entry-header > .entry-meta, > .post-thumbnail)) > .entry-content:has(> .alignfull:first-child) {
 	margin-top: calc(-1 * var(--st-box-pad, 2.5rem));
 }
 
-.separate-containers .entry-content:has(> .alignfull:last-child) {
+.separate-containers .entry > .entry-content:last-child:has(> .alignfull:last-child) {
 	margin-bottom: calc(-1 * var(--st-box-pad, 2.5rem));
 }
 
 @media (min-width: 900px) {
 	.site-content {
 		grid-template-columns: var(--st-cols);
+	}
+
+	/* Next to a sidebar: as wide as the content column, up to the edges of its box. */
+	body:not(.st-layout-no-sidebar) .site-content .entry-content > .alignfull {
+		width: auto;
+		margin-inline: 0;
+	}
+
+	.separate-containers:not(.st-layout-no-sidebar) .site-content .entry-content > .alignfull {
+		margin-inline: calc(-1 * var(--st-box-pad));
 	}
 
 	.st-layout-right-sidebar {

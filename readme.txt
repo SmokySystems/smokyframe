@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.7
+Stable tag: 0.5.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -35,6 +35,9 @@ Website: https://www.smokyframe.com
 3. Open Appearance > Customize. Site Identity, Layout, Colors, Typography and General are listed there.
 
 == Changelog ==
+
+= 0.5.8 =
+* Copyright notice in style.css, feature list in the readme brought up to date.
 
 = 0.5.7 =
 * Fixed: next to a sidebar, a full-width block fills the content column and no longer covers the sidebar.

@@ -12,13 +12,19 @@ A fast, lightweight WordPress theme. No jQuery, no render-blocking requests, no 
 
 == Description ==
 
-SmokyFrame is built for speed, especially on mobile. Its styles are printed inline and only for the parts of the page that need them, there is no jQuery, and the mobile menu uses less than 1 KB of JavaScript.
+SmokyFrame is built for speed, especially on mobile. Its styles are printed inline and only for the parts of the page that need them, there is no jQuery, and the mobile menu runs on one small inline script.
+
+Website: https://www.smokyframe.com
 
 * Zero external requests from the theme itself
 * System font stack: no web font files to load
 * Works with the block editor and theme.json
+* Global colors, and a color setting for every part of the theme
+* Font Manager and Typography Manager, with settings for each element and each screen size
+* Container width in pixels, separate boxes or one container
+* Header presets, top bar, navigation search, click or hover sub-menus
 * Header and footer can be built with blocks
-* Sidebar layouts per page, post and archive
+* Six sidebar layouts, per page, post and archive
 * Optional sticky header
 * Right-to-left languages supported
 * Translation ready
@@ -27,11 +33,12 @@ SmokyFrame is built for speed, especially on mobile. Its styles are printed inli
 
 1. Go to Appearance > Themes > Add New and upload the zip, or search for SmokyFrame.
 2. Activate the theme.
-3. Open Appearance > Customize. Layout, Header, Typography, Blog and Footer are listed there.
+3. Open Appearance > Customize. Site Identity, Layout, Colors, Typography and General are listed there.
 
 == Changelog ==
 
 = 0.5.6 =
+* The theme has its own website: https://www.smokyframe.com. Theme URI and description updated.
 * Fixed: with Separate Containers, posts in the blog, archive and search lists get their own box, like single posts and widgets.
 
 = 0.5.5 =

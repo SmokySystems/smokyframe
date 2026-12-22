@@ -160,7 +160,7 @@
 
 @media (min-width: 900px) {
 	.site-content {
-		grid-template-columns: var(--st-cols);
+		grid-template-columns: var(--st-cols, minmax(0, 1fr));
 	}
 
 	/* Next to a sidebar: as wide as the content column, up to the edges of its box. */

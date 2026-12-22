@@ -25,7 +25,6 @@ Website: https://www.smokyframe.com
 * Header presets, top bar, navigation search, click or hover sub-menus
 * Header and footer can be built with blocks
 * Six sidebar layouts, per page, post and archive
-* Optional sticky header
 * Right-to-left languages supported
 * Translation ready
 
@@ -60,7 +59,7 @@ Website: https://www.smokyframe.com
 * Typography: a Font Manager and a Typography Manager with settings for each element and each screen size. Fonts from the block editor's Font Library work too.
 * General: choose when links are underlined, and cache the CSS made from your options.
 * Spacing fields in the block editor take pixel values instead of sliders.
-* Settings made in earlier versions are carried over.
+* Settings made in earlier versions are carried over. Sticky header, header button, header spacing, header social links, blog columns, excerpt length and the date, author and category switches no longer have a control in the theme; values you saved stay in use.
 
 = 0.4.4 =
 * Customize > Colors has one Background color only: the core Background Color control is removed (the background image stays in Customize > Background Image).
@@ -152,4 +151,5 @@ Theme screenshot and all other files: (C) SmokySystems, GNU GPL v2 or later.
 
 == Copyright ==
 
-SmokyFrame, (C) SmokySystems, is distributed under the terms of the GNU GPL v2 or later.
+SmokyFrame WordPress Theme, Copyright (C) 2026 SmokySystems
+SmokyFrame is distributed under the terms of the GNU GPL v2 or later.

@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.10
+Stable tag: 0.5.11
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -35,6 +35,9 @@ Website: https://www.smokyframe.com
 3. Open Appearance > Customize. Site Identity, Layout, Colors, Typography and General are listed there.
 
 == Changelog ==
+
+= 0.5.11 =
+* Fixed: with "Cache dynamic CSS" on, styles meant for one page could appear on other pages, and the styles of the comments could be missing.
 
 = 0.5.10 =
 * Fixed: the text of a block with a border of its own no longer turns pale gray.

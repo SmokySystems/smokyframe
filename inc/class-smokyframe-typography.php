@@ -83,7 +83,7 @@ class SmokyFrame_Typography {
 					'marginBottom' => '20px',
 				),
 			),
-			'single-content-title'   => array( 'content', __( 'Single Content Title (H1)', 'smokyframe' ), '.singular .entry-title', array() ),
+			'single-content-title'   => array( 'content', __( 'Single Content Title (H1)', 'smokyframe' ), ':is(.single,.page) .entry-title', array() ),
 			'h2'                     => array(
 				'content',
 				__( 'Heading 2 (H2)', 'smokyframe' ),

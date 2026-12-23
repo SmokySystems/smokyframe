@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 // Keep this equal to style.css's own "Version:" line. The compiled CSS is cached in a
 // transient keyed partly on this constant (see SmokyFrame_Assets::css()), so a release
 // that changes CSS but forgets to bump this constant stays invisible for up to a week.
-define( 'SMOKYFRAME_VERSION', '0.5.9' );
+define( 'SMOKYFRAME_VERSION', '0.5.10' );
 define( 'SMOKYFRAME_DIR', get_template_directory() );
 
 require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-options.php';

@@ -15,6 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 define( 'SMOKYFRAME_VERSION', '0.5.12' );
 define( 'SMOKYFRAME_DIR', get_template_directory() );
 
+require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-languages.php';
 require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-options.php';
 require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-setup.php';
 require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-assets.php';
@@ -29,6 +30,7 @@ require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-customizer.php';
 require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-features.php';
 require_once SMOKYFRAME_DIR . '/inc/template-tags.php';
 
+SmokyFrame_Languages::init();
 new SmokyFrame_Setup();
 new SmokyFrame_Assets();
 new SmokyFrame_Block_Styles();

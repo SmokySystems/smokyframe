@@ -14,6 +14,7 @@ get_header();
 
 <div class="site-content st-container">
 	<main id="primary" class="site-main">
+		<?php if ( ! smokyframe_template( 'content', '404' ) ) : ?>
 		<section class="error-404 not-found">
 			<header class="page-header">
 				<h1 class="page-title"><?php esc_html_e( 'Page not found', 'smokyframe' ); ?></h1>
@@ -23,6 +24,7 @@ get_header();
 
 			<?php get_search_form(); ?>
 		</section>
+		<?php endif; ?>
 	</main>
 </div>
 

@@ -3,7 +3,7 @@ Theme Name: SmokyFrame
 Theme URI: https://www.smokyframe.com
 Author: SmokySystems
 Author URI: https://www.smokysystems.com
-Description: A fast, lightweight and translation-ready WordPress theme. No jQuery, no render-blocking requests, one small inline stylesheet, and classic templates powered by theme.json so the editor matches the front end. Set it up in the Customizer: six sidebar layouts, separate boxes or one container, container width, header presets, top bar, navigation search, global colors with a color setting for every part of the theme, and a Font Manager and Typography Manager with settings for each element and screen size. More at https://www.smokyframe.com
+Description: A fast, lightweight WordPress theme for company sites, blogs and landing pages. No jQuery, no web fonts to load, no render-blocking requests, and one small inline stylesheet with only the styles a page needs. Made for the block editor: theme.json, ready-made patterns, wide and full-width blocks, and a header and footer you can build with blocks. Set it up in the Customizer: six sidebar layouts, separate boxes or one container, container width, header presets, top bar, navigation search, page title bar with breadcrumbs, global colors with a color setting for every part of the theme, and a Font Manager and Typography Manager with settings for each element and screen size. It comes in 98 languages, follows the language of your site and supports right-to-left languages. The theme is complete and free. The optional plugin SmokyFrame Pro adds modules such as multilingual sites with automatic translation, SEO and extra blocks. More at https://www.smokyframe.com
 Version: 0.5.14
 Requires at least: 6.6
 Tested up to: 7.2
@@ -11,7 +11,7 @@ Requires PHP: 7.4
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: smokyframe
-Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
+Tags: blog, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, rtl-language-support, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
 
 SmokyFrame WordPress Theme, Copyright (C) 2026 SmokySystems
 SmokyFrame is distributed under the terms of the GNU GPL.

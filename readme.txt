@@ -6,7 +6,7 @@ Requires PHP: 7.4
 Stable tag: 0.5.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
+Tags: blog, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, rtl-language-support, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
 
 A fast, lightweight WordPress theme. No jQuery, no render-blocking requests, no bloat.
 
@@ -25,8 +25,22 @@ Website: https://www.smokyframe.com
 * Header presets, top bar, navigation search, click or hover sub-menus
 * Header and footer can be built with blocks
 * Six sidebar layouts, per page, post and archive
+* Page title bar with breadcrumbs, back-to-top button and social links in the footer
+* Ready-made patterns, wide and full-width blocks
+* 98 languages included; the theme follows the language of your WordPress site
 * Right-to-left languages supported
-* Translation ready
+
+= SmokyFrame Pro =
+
+The theme is complete and free, for any number of sites. SmokyFrame Pro is an optional, separate plugin with modules you can switch on one by one:
+
+* Languages: a site in several languages, with a language switcher, hreflang links, translated menus and addresses, and automatic translation with your own key for Claude, ChatGPT, Gemini, DeepL or another AI
+* Elements: your own headers, footers and content anywhere on the site
+* Extra blocks, layout blocks, mega menu, sticky header and dark mode
+* SEO, redirects, sitemaps and performance tools
+* Import of settings and content from your previous theme
+
+More at https://www.smokyframe.com
 
 == Installation ==
 

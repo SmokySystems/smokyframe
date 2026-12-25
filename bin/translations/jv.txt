@@ -1,0 +1,260 @@
+d0fbda|Kaca ora ditemokake
+57304a|Ora ana apa-apa ing alamat iki. Coba gunakake panelusuran.
+17aed6|%s komentar
+496c55|Komentar wis ditutup.
+b58273|Langsung menyang isi
+682160|Alus
+1d565b|Kertu
+6d1ca8|Kothakan
+787905|Pojok alus
+b82bd6|Tautan nganggo garis ngisor
+4b836b|Dhelikna irah-irahan situs
+425f98|Dhelikna slogan situs
+d3973e|Logo Retina
+c52975|Ambane logo
+43d7d6|Selehna logo ing sandhinge irah-irahan
+603850|Tipografi
+b72a79|Pangelola huruf
+d4067f|Pilih huruf
+f6a802|Pangelola tipografi
+f1206f|Atur
+25365d|Tata letak Panyesuai (paling cepet)
+345238|Bagean cithakan blok (sunting nganggo blok)
+724d29|Gawe header nganggo
+cf6dbc|Gawe footer nganggo
+08c1b3|Tuduhna tautan sosial ing footer
+705215|Teks hak cipta
+e9e94f|Gunakna %1$s, %2$s lan %3$s minangka panggonan isi.
+07c279|Tautan sosial
+f3c0f1|Isinen profil sing digunakake. Uripna ing bagean Header lan Footer.
+a3b8bc|Bilah irah-irahan kaca
+3bb659|Tuduhna bilah irah-irahan ing ngisor header
+b8fb2c|Tuduhna jejak kaca ing bilah irah-irahan
+bf6bee|Perataan teks
+945d5e|Kiwa
+4f1f60|Tengah
+92b09c|Tengen
+630ce5|Jarak ing dhuwur lan ngisor (px)
+368d9a|Werna latar mburi
+5f111a|Werna teks
+69ee1a|Gambar latar mburi
+0db377|Umum
+250720|Ambane wadhah (px)
+84a5b6|Garis ngisor ing tautan
+68eec4|Tansah
+31bfb5|Nalika disorot
+f28785|Ora nalika disorot
+6e7b34|Ora tau
+015266|Tambahna garis ngisor ing tautan ing area isi utama.
+a10237|Simpen CSS dinamis ing cache
+2f2383|Simpen CSS sing digawe saka pilihan panjenengan ing cache supaya luwih cepet.
+ce8ae9|Email
+7c491b|Bali menyang dhuwur
+dd1f77|Sadurunge
+10ac3d|Sabanjure
+686db5|Setelan SmokyFrame
+7a1920|Gawan
+ebd9be|Tata letak
+c6574f|Dhelikna irah-irahan (pamaca layar isih maca)
+525a68|Header transparan ing dhuwure isi
+42759b|Widget sing ditampilake ing sisih tengen isi.
+afddfd|Widget sing ditampilake ing sisih kiwa isi.
+81d28a|Bilah dhuwur
+4cddb8|Widget sing ditampilake ing bilah dhuwure header.
+bf50d5|Header
+855c62|Widget sing ditampilake ing header.
+c0f1ab|Bilah footer
+3eb2a9|Widget sing ditampilake ing bilah paling ngisor ing footer.
+bfb1ca|Widget footer %d
+5a5499|Ditampilake ing footer. Cacahing area widget diatur ing Panyesuai.
+7eddfc|SmokyFrame
+095a1b|Dhasar
+062e23|Navigasi utama
+f15c1c|Isi
+fa0765|Widget
+ded40f|Footer
+6311ae|Liyane
+ac101b|Awak
+1c30ff|Irah-irahan situs
+22d6a3|Katrangan situs
+29fcbf|Item menu utama
+62df69|Item submenu utama
+5f5f8e|Tombol menu seluler utama
+5b3ec1|Tombol
+45f2be|Kabeh irah-irahan
+57ba2a|Irah-irahan 1 (H1)
+cd91e3|Irah-irahan isi tunggal (H1)
+c3b08e|Irah-irahan 2 (H2)
+925c43|Irah-irahan isi arsip (H2)
+32363b|Irah-irahan 3 (H3)
+9c09b2|Irah-irahan 4 (H4)
+f96e30|Irah-irahan 5 (H5)
+303d98|Irah-irahan 6 (H6)
+af955a|Irah-irahan widget
+90589c|Khusus
+526d68|Balekna menyang asal
+49ee30|Jeneng
+0c9085|Slug
+9dae6f|Tambah werna
+1063e3|Copot
+231040|Desktop
+36384a|Tablet
+87d17f|Seluler
+ef9cc4|Tambah huruf
+dd4618|Tambah tipografi
+f7c1da|Goleki huruf…
+3504ca|Goleki unsur…
+d79181|Huruf sistem
+ae28df|Pustaka huruf
+a5c441|Jeneng kulawarga huruf
+3714a2|Busak kulawarga huruf
+e428d8|Busak unsur tipografi
+d0e767|Lebokna pamilih CSS khusus.
+db40a5|Kulawarga huruf
+618414|Kandele huruf
+ea91ab|Owah-owahan teks
+766a3c|Hiasan teks
+3f428d|Gaya huruf
+c49430|Ukuran huruf
+1ef005|Dhuwure baris
+81cb1a|Jarak antarane aksara
+3d9eb5|Jarak ngisor
+3ed254|Jarak ngisor paragraf
+960b44|Normal
+114c30|Kandel
+6adf97|Ora ana
+621e7b|Aksara gedhe kabeh
+dc1ff9|Aksara cilik kabeh
+97a62b|Aksara gedhe ing wiwitan tembung
+852721|Garis ngisor
+1d8747|Miring
+12a8e4|Mencong
+c49484|Warisan
+d24938|Pilih satuan
+80f7e2|Bukak setelan tipografi
+c7bff5|Bukak setelan kulawarga huruf
+3f2453|Ora ana asil sing ditemokake.
+a9ded1|Latar mburi
+9dffbf|Teks
+97e7c9|Tautan
+4197f0|Tautan nalika disorot
+5a6066|Tautan sing wis dibukak
+122a05|Slogan
+37a06f|Latar mburi nalika disorot
+fa8f24|Teks nalika disorot
+1a2a72|Latar mburi item saiki
+fbeb35|Teks item saiki
+74c0ed|Subnavigasi utama
+9ac51b|Panelusuran navigasi
+1e85f5|Jendhela panelusuran
+76bd9b|Latar mburi lapisan
+262eb3|Irah-irahan isi
+9b5b0a|Irah-irahan kiriman blog
+03d32d|Irah-irahan kiriman blog nalika disorot
+8f75f0|Teks meta kiriman
+bbb35d|Tautan meta kiriman
+4254a2|Tautan meta kiriman nalika disorot
+645024|Formulir
+ab3990|Latar mburi nalika fokus
+469c4f|Teks nalika fokus
+070554|Garis pinggir
+10d365|Garis pinggir nalika fokus
+701b54|Widget bilah sisih
+a76301|Irah-irahan widget
+144ce7|Widget footer
+e58c27|Bali menyang dhuwur
+5d5088|Werna
+fa4b16|Werna global
+1d92fc|Bilah sisih / Isi
+bd2118|Isi / Bilah sisih
+512b8b|Isi (tanpa bilah sisih)
+1f56df|Bilah sisih / Isi / Bilah sisih
+38c465|Bilah sisih / Bilah sisih / Isi
+ac3f43|Isi / Bilah sisih / Bilah sisih
+0e7278|Wadhah
+62f5f4|Bilah sisih
+be8df1|Blog
+bbd471|Kebak
+09b0f4|Ing njero wadhah
+ff46a9|Ambane wadhah
+4cdb4e|Tata letak isi
+50692a|Wadhah kapisah
+5105d6|Siji wadhah
+4084a1|Perataan wadhah
+185ec3|Kothak
+b5c816|Ambane bilah dhuwur
+c3ff73|Ambane njero bilah dhuwur
+406502|Perataan bilah dhuwur
+65fd6c|Pilihan header siap pakai
+222a26|Saiki
+d35b51|Klasik
+bfbfcc|Navigasi ing dhuwur
+448839|Navigasi ing ngisor
+f971b0|Navigasi ing dhuwur - Tengah
+af4d3a|Navigasi ing ngisor - Tengah
+024a44|Navigasi ing kiwa
+c9cf96|Ambane header
+9278b8|Ambane njero header
+c5f5ac|Perataan header
+7d1108|Ambane navigasi
+b8e3d4|Ambane njero navigasi
+a612b5|Perataan navigasi
+f05305|Panggonan navigasi
+38f181|Ing ngisor header
+d7156a|Ing dhuwur header
+8047de|Ngambang ing tengen
+a3703e|Ngambang ing kiwa
+25d6ff|Tanpa navigasi
+fc75e3|Titik mudhune navigasi
+ac61e9|Amba nalika navigasi mandheg ngambang lan mudhun menyang ngisore logo.
+5ebe8f|Menu gulung navigasi
+eee016|Sorot
+64a39a|Klik - Item menu
+fbd09a|Klik - Panah
+8be8d7|Arah menu gulung
+2faec1|Uripna
+bcfacc|Patenana
+3df799|Uripna jendhela panelusuran navigasi
+3e45aa|Tata letak bilah sisih
+3ce199|Tata letak bilah sisih blog
+9b0f2a|Tata letak bilah sisih kiriman tunggal
+660693|Ambane footer
+ece87c|Ambane njero footer
+0efe7d|Perataan bilah footer
+a14f20|Tombol bali menyang dhuwur
+2effa5|Jinis isi
+6ba848|Isi kabeh
+6ca8bf|Cuplikan
+5522b7|Dening
+8cf04a|Ngarep
+1cdb52|Jejak kaca
+d68057|Ajakan tumindak
+0146b8|Pesen cekak nganggo tombol ing latar mburi werna.
+1c9f5b|Siap rembugan?
+02d448|Hubungi kita
+39b8b9|Telung kaluwihan
+5d4f30|Telung kolom, saben kolom isi irah-irahan lan teks cekak.
+93c556|Kaluwihan kapisan
+48b26a|Terangna paedahe nganggo siji utawa rong ukara cekak.
+632bcf|Kaluwihan kapindho
+6a403d|Kaluwihan katelu
+1339f7|Sampul nganggo gambar latar mburi
+7d689d|Sampul amba kebak kanggo bagean dhuwur kaca. Pilih gambar latar mburi lan uripna "Header transparan ing dhuwure isi" kanggo kaca iki.
+ab5317|Irah-irahan cetha sing ngandhakake pagaweyan panjenengan
+389bb0|Siji utawa rong ukara sing nerangake iki kanggo sapa lan apa sebabe wigati.
+be11c7|Wiwiti
+e0a67c|Sampul
+33fbf1|Irah-irahan gedhe, teks cekak lan rong tombol.
+d59048|Sinau luwih akeh
+cfac2b|Asil panelusuran kanggo: %s
+698471|Bilah sisih kiwa
+e2888b|Bilah sisih tengen
+9076cb|Ora ana sing ditemokake
+8f409f|Ora ana sing cocog karo panelusuran panjenengan. Coba tembung liya.
+52edbb|Durung ana apa-apa ing kene.
+193cfc|Kaca
+9997e1|Terusna maca<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu footer
+b59d0d|Menu utama
+b61541|Menu
+133484|Goleki

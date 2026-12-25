@@ -8,11 +8,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Domain: smokyframe\n"
 
-#: 404.php:19
+#: 404.php:20
 msgid "Page not found"
 msgstr ""
 
-#: 404.php:22
+#: 404.php:23
 msgid "Nothing was found at this address. Try a search instead."
 msgstr ""
 
@@ -1012,11 +1012,11 @@ msgctxt "post author"
 msgid "By"
 msgstr ""
 
-#: inc/template-tags.php:261
+#: inc/template-tags.php:277
 msgid "Home"
 msgstr ""
 
-#: inc/template-tags.php:311
+#: inc/template-tags.php:327
 msgid "Breadcrumb"
 msgstr ""
 
@@ -1095,7 +1095,7 @@ msgid "Learn more"
 msgstr ""
 
 #: search.php:25 inc/class-smokyframe-features.php:251
-#: inc/template-tags.php:289
+#: inc/template-tags.php:305
 msgid "Search results for: %s"
 msgstr ""
 

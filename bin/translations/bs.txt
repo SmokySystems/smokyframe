@@ -1,0 +1,260 @@
+d0fbda|Stranica nije pronađena
+57304a|Na ovoj adresi nema ničega. Pokušajte s pretragom.
+17aed6|%s komentar ¦ %s komentara ¦ %s komentara
+496c55|Komentari su zatvoreni.
+b58273|Preskoči na sadržaj
+682160|Meko
+1d565b|Kartica
+6d1ca8|Uokvireno
+787905|Meki uglovi
+b82bd6|Podvučeni linkovi
+4b836b|Sakrij naslov stranice
+425f98|Sakrij slogan stranice
+d3973e|Retina logo
+c52975|Širina loga
+43d7d6|Postavi logo pored naslova
+603850|Tipografija
+b72a79|Upravitelj fontova
+d4067f|Izaberite font
+f6a802|Upravitelj tipografije
+f1206f|Podesi
+25365d|Raspored iz Prilagođavanja (najbrže)
+345238|Blok predložak (uređivanje blokovima)
+724d29|Napravi zaglavlje pomoću
+cf6dbc|Napravi podnožje pomoću
+08c1b3|Prikaži društvene linkove u podnožju
+705215|Tekst o autorskim pravima
+e9e94f|Koristite %1$s, %2$s i %3$s kao oznake.
+07c279|Društveni linkovi
+f3c0f1|Popunite profile koje koristite. Uključite ih u odjeljcima Zaglavlje i Podnožje.
+a3b8bc|Traka s naslovom stranice
+3bb659|Prikaži traku s naslovom ispod zaglavlja
+b8fb2c|Prikaži putanju u traci s naslovom
+bf6bee|Poravnanje teksta
+945d5e|Lijevo
+4f1f60|Sredina
+92b09c|Desno
+630ce5|Razmak iznad i ispod (px)
+368d9a|Boja pozadine
+5f111a|Boja teksta
+69ee1a|Slika pozadine
+0db377|Općenito
+250720|Širina kontejnera (px)
+84a5b6|Podvuci linkove
+68eec4|Uvijek
+31bfb5|Pri prelasku mišem
+f28785|Ne pri prelasku mišem
+6e7b34|Nikad
+015266|Dodajte podvlačenje linkovima u glavnim područjima sadržaja.
+a10237|Keširaj dinamički CSS
+2f2383|Keširajte CSS koji stvaraju vaše opcije radi bolje brzine.
+ce8ae9|E-pošta
+7c491b|Nazad na vrh
+dd1f77|Prethodno
+10ac3d|Dalje
+686db5|Postavke SmokyFrame
+7a1920|Zadano
+ebd9be|Raspored
+c6574f|Sakrij naslov (čitači ekrana ga i dalje čitaju)
+525a68|Prozirno zaglavlje preko sadržaja
+42759b|Widgeti prikazani desno od sadržaja.
+afddfd|Widgeti prikazani lijevo od sadržaja.
+81d28a|Gornja traka
+4cddb8|Widgeti prikazani u traci iznad zaglavlja.
+bf50d5|Zaglavlje
+855c62|Widgeti prikazani u zaglavlju.
+c0f1ab|Traka podnožja
+3eb2a9|Widgeti prikazani u traci na samom dnu podnožja.
+bfb1ca|Widget podnožja %d
+5a5499|Prikazano u podnožju. Broj područja za widgete podešava se u Prilagođavanju.
+7eddfc|SmokyFrame
+095a1b|Osnova
+062e23|Glavna navigacija
+f15c1c|Sadržaj
+fa0765|Widgeti
+ded40f|Podnožje
+6311ae|Ostalo
+ac101b|Tijelo
+1c30ff|Naslov stranice
+22d6a3|Opis stranice
+29fcbf|Stavke glavnog menija
+62df69|Stavke glavnog podmenija
+5f5f8e|Dugme glavnog mobilnog menija
+5b3ec1|Dugmad
+45f2be|Svi naslovi
+57ba2a|Naslov 1 (H1)
+cd91e3|Naslov pojedinačnog sadržaja (H1)
+c3b08e|Naslov 2 (H2)
+925c43|Naslov sadržaja u arhivi (H2)
+32363b|Naslov 3 (H3)
+9c09b2|Naslov 4 (H4)
+f96e30|Naslov 5 (H5)
+303d98|Naslov 6 (H6)
+af955a|Naslovi widgeta
+90589c|Prilagođeno
+526d68|Vrati na zadano
+49ee30|Ime
+0c9085|Slug
+9dae6f|Dodaj boju
+1063e3|Ukloni
+231040|Desktop
+36384a|Tablet
+87d17f|Mobitel
+ef9cc4|Dodaj font
+dd4618|Dodaj tipografiju
+f7c1da|Pretraži fontove…
+3504ca|Pretraži elemente…
+d79181|Sistemski fontovi
+ae28df|Biblioteka fontova
+a5c441|Naziv porodice fontova
+3714a2|Izbriši porodicu fontova
+e428d8|Izbriši element tipografije
+d0e767|Unesite prilagođeni CSS selektor.
+db40a5|Porodica fontova
+618414|Debljina fonta
+ea91ab|Transformacija teksta
+766a3c|Ukras teksta
+3f428d|Stil fonta
+c49430|Veličina fonta
+1ef005|Visina reda
+81cb1a|Razmak slova
+3d9eb5|Donja margina
+3ed254|Donja margina pasusa
+960b44|Normalan
+114c30|Podebljano
+6adf97|Ništa
+621e7b|Velika slova
+dc1ff9|Mala slova
+97a62b|Veliko početno slovo
+852721|Podvučeno
+1d8747|Kurziv
+12a8e4|Koso
+c49484|Naslijedi
+d24938|Izaberite jedinice
+80f7e2|Otvori postavke tipografije
+c7bff5|Otvori postavke porodice fontova
+3f2453|Nema rezultata.
+a9ded1|Pozadina
+9dffbf|Tekst
+97e7c9|Link
+4197f0|Link pri prelasku
+5a6066|Posjećen link
+122a05|Slogan
+37a06f|Pozadina pri prelasku
+fa8f24|Tekst pri prelasku
+1a2a72|Pozadina trenutnog
+fbeb35|Tekst trenutnog
+74c0ed|Glavna podnavigacija
+9ac51b|Pretraga u navigaciji
+1e85f5|Prozor za pretragu
+76bd9b|Pozadina prekrivača
+262eb3|Naslov sadržaja
+9b5b0a|Naslov objave na blogu
+03d32d|Naslov objave na blogu pri prelasku
+8f75f0|Tekst podataka o objavi
+bbb35d|Linkovi podataka o objavi
+4254a2|Linkovi podataka o objavi pri prelasku
+645024|Obrasci
+ab3990|Pozadina u fokusu
+469c4f|Tekst u fokusu
+070554|Ivica
+10d365|Ivica u fokusu
+701b54|Widgeti bočne trake
+a76301|Naslov widgeta
+144ce7|Widgeti podnožja
+e58c27|Nazad na vrh
+5d5088|Boje
+fa4b16|Globalne boje
+1d92fc|Bočna traka / Sadržaj
+bd2118|Sadržaj / Bočna traka
+512b8b|Sadržaj (bez bočnih traka)
+1f56df|Bočna traka / Sadržaj / Bočna traka
+38c465|Bočna traka / Bočna traka / Sadržaj
+ac3f43|Sadržaj / Bočna traka / Bočna traka
+0e7278|Kontejner
+62f5f4|Bočne trake
+be8df1|Blog
+bbd471|Puno
+09b0f4|Ograničeno
+ff46a9|Širina kontejnera
+4cdb4e|Raspored sadržaja
+50692a|Odvojeni kontejneri
+5105d6|Jedan kontejner
+4084a1|Poravnanje kontejnera
+185ec3|Okviri
+b5c816|Širina gornje trake
+c3ff73|Unutrašnja širina gornje trake
+406502|Poravnanje gornje trake
+65fd6c|Gotova zaglavlja
+222a26|Trenutno
+d35b51|Klasično
+bfbfcc|Navigacija prije
+448839|Navigacija poslije
+f971b0|Navigacija prije - centrirano
+af4d3a|Navigacija poslije - centrirano
+024a44|Navigacija lijevo
+c9cf96|Širina zaglavlja
+9278b8|Unutrašnja širina zaglavlja
+c5f5ac|Poravnanje zaglavlja
+7d1108|Širina navigacije
+b8e3d4|Unutrašnja širina navigacije
+a612b5|Poravnanje navigacije
+f05305|Položaj navigacije
+38f181|Ispod zaglavlja
+d7156a|Iznad zaglavlja
+8047de|Uz desnu stranu
+a3703e|Uz lijevu stranu
+25d6ff|Bez navigacije
+fc75e3|Tačka spuštanja navigacije
+ac61e9|Širina pri kojoj navigacija više ne stoji uz logo, nego se spušta ispod njega.
+5ebe8f|Padajući meni navigacije
+eee016|Prelazak mišem
+64a39a|Klik - stavka menija
+fbd09a|Klik - strelica
+8be8d7|Smjer padajućeg menija
+2faec1|Uključi
+bcfacc|Isključi
+3df799|Uključi prozor za pretragu u navigaciji
+3e45aa|Raspored bočne trake
+3ce199|Raspored bočne trake bloga
+9b0f2a|Raspored bočne trake pojedinačne objave
+660693|Širina podnožja
+ece87c|Unutrašnja širina podnožja
+0efe7d|Poravnanje trake podnožja
+a14f20|Dugme Nazad na vrh
+2effa5|Vrsta sadržaja
+6ba848|Cijeli sadržaj
+6ca8bf|Izvod
+5522b7|Autor:
+8cf04a|Početna
+1cdb52|Putanja
+d68057|Poziv na akciju
+0146b8|Kratka poruka s dugmetom na obojenoj pozadini.
+1c9f5b|Spremni za razgovor?
+02d448|Kontaktirajte nas
+39b8b9|Tri prednosti
+5d4f30|Tri kolone, svaka s naslovom i kratkim tekstom.
+93c556|Prva prednost
+48b26a|Opišite korist u jednoj ili dvije kratke rečenice.
+632bcf|Druga prednost
+6a403d|Treća prednost
+1339f7|Uvodni dio sa slikom u pozadini
+7d689d|Naslovnica pune širine za vrh stranice. Izaberite sliku pozadine i uključite "Prozirno zaglavlje preko sadržaja" za ovu stranicu.
+ab5317|Jasan naslov koji govori čime se bavite
+389bb0|Jedna ili dvije rečenice koje objašnjavaju kome je namijenjeno i zašto je važno.
+be11c7|Započnite
+e0a67c|Uvodni dio
+33fbf1|Veliki naslov, kratak tekst i dva dugmeta.
+d59048|Saznajte više
+cfac2b|Rezultati pretrage za: %s
+698471|Lijeva bočna traka
+e2888b|Desna bočna traka
+9076cb|Ništa nije pronađeno
+8f409f|Ništa ne odgovara vašoj pretrazi. Pokušajte s drugim ključnim riječima.
+52edbb|Ovdje još nema ničega.
+193cfc|Stranica
+9997e1|Nastavite čitati<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Meni podnožja
+b59d0d|Glavni meni
+b61541|Meni
+133484|Pretraga

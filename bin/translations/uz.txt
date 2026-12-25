@@ -1,0 +1,260 @@
+d0fbda|Sahifa topilmadi
+57304a|Bu manzilda hech narsa topilmadi. Qidiruvdan foydalanib koʻring.
+17aed6|%s ta izoh ¦ %s ta izoh
+496c55|Izohlar yopilgan.
+b58273|Kontentga oʻtish
+682160|Yumshoq
+1d565b|Karta
+6d1ca8|Qutili
+787905|Yumshoq burchaklar
+b82bd6|Tagiga chizilgan havolalar
+4b836b|Sayt sarlavhasini yashirish
+425f98|Sayt shiorini yashirish
+d3973e|Retina logotipi
+c52975|Logotip kengligi
+43d7d6|Logotipni sarlavha yoniga joylashtirish
+603850|Tipografika
+b72a79|Shrift boshqaruvchisi
+d4067f|Shrift tanlang
+f6a802|Tipografika boshqaruvchisi
+f1206f|Sozlash
+25365d|Moslashtirgich tartibi (eng tez)
+345238|Blok shablon qismi (bloklar bilan tahrirlang)
+724d29|Yuqori qismni qurish usuli
+cf6dbc|Pastki qismni qurish usuli
+08c1b3|Ijtimoiy havolalarni pastki qismda koʻrsatish
+705215|Mualliflik huquqi matni
+e9e94f|%1$s, %2$s va %3$s oʻrinbosarlaridan foydalaning.
+07c279|Ijtimoiy havolalar
+f3c0f1|Foydalanadigan profillaringizni toʻldiring. Ularni Yuqori qism va Pastki qism boʻlimlarida yoqing.
+a3b8bc|Sahifa sarlavhasi paneli
+3bb659|Yuqori qism ostida sarlavha panelini koʻrsatish
+b8fb2c|Sarlavha panelida navigatsiya zanjirini koʻrsatish
+bf6bee|Matnni tekislash
+945d5e|Chap
+4f1f60|Markaz
+92b09c|Oʻng
+630ce5|Yuqori va pastki boʻshliq (px)
+368d9a|Fon rangi
+5f111a|Matn rangi
+69ee1a|Fon rasmi
+0db377|Umumiy
+250720|Konteyner kengligi (px)
+84a5b6|Havolalar tagiga chizish
+68eec4|Har doim
+31bfb5|Kursor ustida boʻlganda
+f28785|Kursor ustida boʻlganda emas
+6e7b34|Hech qachon
+015266|Asosiy kontent maydonlaridagi havolalar tagiga chiziq qoʻshing.
+a10237|Dinamik CSS ni keshlash
+2f2383|Tezlikni oshirish uchun parametrlaringiz yaratgan CSS ni keshlang.
+ce8ae9|Email
+7c491b|Yuqoriga qaytish
+dd1f77|Oldingi
+10ac3d|Keyingi
+686db5|SmokyFrame sozlamalari
+7a1920|Standart
+ebd9be|Tartib
+c6574f|Sarlavhani yashirish (ekran oʻquvchilari uni baribir oʻqiydi)
+525a68|Kontent ustida shaffof yuqori qism
+42759b|Vidjetlar kontentingizning oʻng tomonida koʻrsatiladi.
+afddfd|Vidjetlar kontentingizning chap tomonida koʻrsatiladi.
+81d28a|Yuqori panel
+4cddb8|Vidjetlar yuqori qism ustidagi panelda koʻrsatiladi.
+bf50d5|Yuqori qism
+855c62|Vidjetlar yuqori qismda koʻrsatiladi.
+c0f1ab|Pastki panel
+3eb2a9|Vidjetlar pastki qismning eng ostidagi panelda koʻrsatiladi.
+bfb1ca|Pastki qism vidjeti %d
+5a5499|Pastki qismda koʻrsatiladi. Vidjet maydonlari soni Moslashtirgichda belgilanadi.
+7eddfc|SmokyFrame
+095a1b|Asos
+062e23|Asosiy navigatsiya
+f15c1c|Kontent
+fa0765|Vidjetlar
+ded40f|Pastki qism
+6311ae|Boshqa
+ac101b|Asosiy matn
+1c30ff|Sayt sarlavhasi
+22d6a3|Sayt tavsifi
+29fcbf|Asosiy menyu bandlari
+62df69|Asosiy quyi menyu bandlari
+5f5f8e|Asosiy mobil menyu tugmasi
+5b3ec1|Tugmalar
+45f2be|Barcha sarlavhalar
+57ba2a|Sarlavha 1 (H1)
+cd91e3|Yakka kontent sarlavhasi (H1)
+c3b08e|Sarlavha 2 (H2)
+925c43|Arxiv kontenti sarlavhasi (H2)
+32363b|Sarlavha 3 (H3)
+9c09b2|Sarlavha 4 (H4)
+f96e30|Sarlavha 5 (H5)
+303d98|Sarlavha 6 (H6)
+af955a|Vidjet sarlavhalari
+90589c|Maxsus
+526d68|Asl holiga qaytarish
+49ee30|Ism
+0c9085|Qisqa nom
+9dae6f|Rang qoʻshish
+1063e3|Olib tashlash
+231040|Kompyuter
+36384a|Planshet
+87d17f|Mobil
+ef9cc4|Shrift qoʻshish
+dd4618|Tipografika qoʻshish
+f7c1da|Shriftlarni qidirish…
+3504ca|Elementlarni qidirish…
+d79181|Tizim shriftlari
+ae28df|Shriftlar kutubxonasi
+a5c441|Shriftlar oilasi nomi
+3714a2|Shriftlar oilasini oʻchirish
+e428d8|Tipografika elementini oʻchirish
+d0e767|Maxsus CSS selektorini kiriting.
+db40a5|Shriftlar oilasi
+618414|Shrift qalinligi
+ea91ab|Matnni oʻzgartirish
+766a3c|Matn bezagi
+3f428d|Shrift uslubi
+c49430|Shrift oʻlchami
+1ef005|Qator balandligi
+81cb1a|Harflar oraligʻi
+3d9eb5|Pastki boʻshliq
+3ed254|Paragraf pastki boʻshligʻi
+960b44|Oʻrtacha
+114c30|Qalin
+6adf97|Hech biri
+621e7b|Bosh harflar
+dc1ff9|Kichik harflar
+97a62b|Bosh harf bilan
+852721|Tagiga chizilgan
+1d8747|Kursiv
+12a8e4|Qiya
+c49484|Meros olish
+d24938|Birliklarni tanlash
+80f7e2|Tipografika sozlamalarini ochish
+c7bff5|Shriftlar oilasi sozlamalarini ochish
+3f2453|Natija topilmadi.
+a9ded1|Fon
+9dffbf|Matn
+97e7c9|Havola
+4197f0|Kursor ostidagi havola
+5a6066|Koʻrilgan havola
+122a05|Shior
+37a06f|Kursor ostidagi fon
+fa8f24|Kursor ostidagi matn
+1a2a72|Joriy element foni
+fbeb35|Joriy element matni
+74c0ed|Asosiy quyi navigatsiya
+9ac51b|Navigatsiya qidiruvi
+1e85f5|Qidiruv oynasi
+76bd9b|Qoplama foni
+262eb3|Kontent sarlavhasi
+9b5b0a|Blog yozuvi sarlavhasi
+03d32d|Kursor ostidagi blog yozuvi sarlavhasi
+8f75f0|Yozuv ma’lumotlari matni
+bbb35d|Yozuv ma’lumotlari havolalari
+4254a2|Kursor ostidagi yozuv ma’lumotlari havolalari
+645024|Shakllar
+ab3990|Fokusdagi fon
+469c4f|Fokusdagi matn
+070554|Chegara
+10d365|Fokusdagi chegara
+701b54|Yon panel vidjetlari
+a76301|Vidjet sarlavhasi
+144ce7|Pastki qism vidjetlari
+e58c27|Yuqoriga qaytish
+5d5088|Ranglar
+fa4b16|Umumiy ranglar
+1d92fc|Yon panel / Kontent
+bd2118|Kontent / Yon panel
+512b8b|Kontent (yon panelsiz)
+1f56df|Yon panel / Kontent / Yon panel
+38c465|Yon panel / Yon panel / Kontent
+ac3f43|Kontent / Yon panel / Yon panel
+0e7278|Konteyner
+62f5f4|Yon panellar
+be8df1|Blog
+bbd471|Toʻliq
+09b0f4|Cheklangan
+ff46a9|Konteyner kengligi
+4cdb4e|Kontent tartibi
+50692a|Alohida konteynerlar
+5105d6|Bitta konteyner
+4084a1|Konteynerni tekislash
+185ec3|Qutilar
+b5c816|Yuqori panel kengligi
+c3ff73|Yuqori panelning ichki kengligi
+406502|Yuqori panelni tekislash
+65fd6c|Tayyor yuqori qismlar
+222a26|Joriy
+d35b51|Klassik
+bfbfcc|Navigatsiya oldin
+448839|Navigatsiya keyin
+f971b0|Navigatsiya oldin - markazda
+af4d3a|Navigatsiya keyin - markazda
+024a44|Navigatsiya chapda
+c9cf96|Yuqori qism kengligi
+9278b8|Yuqori qismning ichki kengligi
+c5f5ac|Yuqori qismni tekislash
+7d1108|Navigatsiya kengligi
+b8e3d4|Navigatsiyaning ichki kengligi
+a612b5|Navigatsiyani tekislash
+f05305|Navigatsiya joylashuvi
+38f181|Yuqori qism ostida
+d7156a|Yuqori qism ustida
+8047de|Oʻngga surish
+a3703e|Chapga surish
+25d6ff|Navigatsiyasiz
+fc75e3|Navigatsiya pastga tushish nuqtasi
+ac61e9|Navigatsiya logotip yonidan uning ostiga tushadigan kenglik.
+5ebe8f|Navigatsiya ochiluvchi menyusi
+eee016|Kursor ustida
+64a39a|Bosish - menyu bandi
+fbd09a|Bosish - strelka
+8be8d7|Ochilish yoʻnalishi
+2faec1|Yoqish
+bcfacc|Oʻchirish
+3df799|Navigatsiya qidiruv oynasini yoqish
+3e45aa|Yon panel tartibi
+3ce199|Blog yon paneli tartibi
+9b0f2a|Yakka yozuv yon paneli tartibi
+660693|Pastki qism kengligi
+ece87c|Pastki qismning ichki kengligi
+0efe7d|Pastki panelni tekislash
+a14f20|Yuqoriga qaytish tugmasi
+2effa5|Kontent turi
+6ba848|Toʻliq kontent
+6ca8bf|Qisqacha matn
+5522b7|Muallif:
+8cf04a|Bosh sahifa
+1cdb52|Navigatsiya zanjiri
+d68057|Harakatga chaqiruv
+0146b8|Rangli fonda tugmali qisqa xabar.
+1c9f5b|Gaplashishga tayyormisiz?
+02d448|Biz bilan bogʻlanish
+39b8b9|Uchta afzallik
+5d4f30|Har birida sarlavha va qisqa matn boʻlgan uchta ustun.
+93c556|Birinchi afzallik
+48b26a|Foydasini bir-ikki qisqa gapda tasvirlang.
+632bcf|Ikkinchi afzallik
+6a403d|Uchinchi afzallik
+1339f7|Fon rasmli bosh blok
+7d689d|Sahifa yuqorisi uchun toʻliq kenglikdagi muqova. Fon rasmini tanlang va bu sahifa uchun "Kontent ustida shaffof yuqori qism" parametrini yoqing.
+ab5317|Nima qilishingizni aytadigan aniq sarlavha
+389bb0|Bu kim uchun ekanini va nega muhimligini tushuntiradigan bir-ikki gap.
+be11c7|Boshlash
+e0a67c|Bosh blok
+33fbf1|Katta sarlavha, qisqa matn va ikkita tugma.
+d59048|Batafsil
+cfac2b|Qidiruv natijalari: %s
+698471|Chap yon panel
+e2888b|Oʻng yon panel
+9076cb|Hech narsa topilmadi
+8f409f|Qidiruvingizga mos hech narsa topilmadi. Boshqa kalit soʻzlarni sinab koʻring.
+52edbb|Bu yerda hali hech narsa yoʻq.
+193cfc|Sahifa
+9997e1|Oʻqishda davom etish<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Pastki qism menyusi
+b59d0d|Asosiy menyu
+b61541|Menyu
+133484|Qidirish

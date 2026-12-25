@@ -1,0 +1,260 @@
+d0fbda|Səhifə tapılmadı
+57304a|Bu ünvanda heç nə tapılmadı. Bunun əvəzinə axtarış edin.
+17aed6|%s şərh ¦ %s şərh
+496c55|Şərhlər bağlıdır.
+b58273|Məzmuna keç
+682160|Yumşaq
+1d565b|Kart
+6d1ca8|Qutulu
+787905|Yumşaq künclər
+b82bd6|Altı xətli keçidlər
+4b836b|Sayt başlığını gizlət
+425f98|Sayt şüarını gizlət
+d3973e|Retina loqosu
+c52975|Loqonun eni
+43d7d6|Loqonu başlığın yanında yerləşdir
+603850|Tipoqrafiya
+b72a79|Şrift meneceri
+d4067f|Şrift seçin
+f6a802|Tipoqrafiya meneceri
+f1206f|Tənzimlə
+25365d|Fərdiləşdirici düzülüşü (ən sürətli)
+345238|Blok şablon hissəsi (bloklarla redaktə edin)
+724d29|Başlıq hissəsini qurma üsulu
+cf6dbc|Alt hissəni qurma üsulu
+08c1b3|Sosial keçidləri alt hissədə göstər
+705215|Müəllif hüququ mətni
+e9e94f|%1$s, %2$s və %3$s əvəzedicilərindən istifadə edin.
+07c279|Sosial keçidlər
+f3c0f1|İstifadə etdiyiniz profilləri doldurun. Onları Başlıq hissəsi və Alt hissə bölmələrində yandırın.
+a3b8bc|Səhifə başlığı zolağı
+3bb659|Başlıq hissəsinin altında başlıq zolağı göstər
+b8fb2c|Başlıq zolağında naviqasiya yolunu göstər
+bf6bee|Mətnin düzləndirilməsi
+945d5e|Sol
+4f1f60|Mərkəz
+92b09c|Sağ
+630ce5|Yuxarı və aşağı boşluq (px)
+368d9a|Fon rəngi
+5f111a|Mətn rəngi
+69ee1a|Fon şəkli
+0db377|Ümumi
+250720|Konteynerin eni (px)
+84a5b6|Keçidlərin altını xətlə
+68eec4|Həmişə
+31bfb5|Üzərinə gələndə
+f28785|Üzərinə gələndə yox
+6e7b34|Heç vaxt
+015266|Əsas məzmun sahələrindəki keçidlərin altına xətt əlavə edin.
+a10237|Dinamik CSS-i keşdə saxla
+2f2383|Performansı artırmaq üçün seçimlərinizin yaratdığı CSS-i keşdə saxlayın.
+ce8ae9|E-poçt
+7c491b|Yuxarı qayıt
+dd1f77|Əvvəlki
+10ac3d|Növbəti
+686db5|SmokyFrame ayarları
+7a1920|Standart
+ebd9be|Tərtibat
+c6574f|Başlığı gizlət (ekran oxuyucuları onu yenə oxuyur)
+525a68|Məzmunun üzərində şəffaf başlıq hissəsi
+42759b|Vidjetlər məzmununuzun sağında göstərilir.
+afddfd|Vidjetlər məzmununuzun solunda göstərilir.
+81d28a|Üst zolaq
+4cddb8|Vidjetlər başlıq hissəsinin üstündəki zolaqda göstərilir.
+bf50d5|Başlıq hissəsi
+855c62|Vidjetlər başlıq hissəsində göstərilir.
+c0f1ab|Alt zolaq
+3eb2a9|Vidjetlər alt hissənin ən aşağısındakı zolaqda göstərilir.
+bfb1ca|Alt hissə vidjeti %d
+5a5499|Alt hissədə göstərilir. Vidjet sahələrinin sayı Fərdiləşdiricidə təyin olunur.
+7eddfc|SmokyFrame
+095a1b|Baza
+062e23|Əsas naviqasiya
+f15c1c|Məzmun
+fa0765|Vidjetlər
+ded40f|Alt hissə
+6311ae|Digər
+ac101b|Gövdə
+1c30ff|Sayt başlığı
+22d6a3|Sayt təsviri
+29fcbf|Əsas menyu elementləri
+62df69|Əsas alt menyu elementləri
+5f5f8e|Əsas mobil menyu düyməsi
+5b3ec1|Düymələr
+45f2be|Bütün başlıqlar
+57ba2a|Başlıq 1 (H1)
+cd91e3|Tək məzmun başlığı (H1)
+c3b08e|Başlıq 2 (H2)
+925c43|Arxiv məzmun başlığı (H2)
+32363b|Başlıq 3 (H3)
+9c09b2|Başlıq 4 (H4)
+f96e30|Başlıq 5 (H5)
+303d98|Başlıq 6 (H6)
+af955a|Vidjet başlıqları
+90589c|Fərdi
+526d68|Sıfırla
+49ee30|Ad
+0c9085|Qısa ad
+9dae6f|Rəng əlavə et
+1063e3|Sil
+231040|Masaüstü
+36384a|Planşet
+87d17f|Mobil
+ef9cc4|Şrift əlavə et
+dd4618|Tipoqrafiya əlavə et
+f7c1da|Şrift axtar…
+3504ca|Element axtar…
+d79181|Sistem şriftləri
+ae28df|Şrift kitabxanası
+a5c441|Şrift ailəsinin adı
+3714a2|Şrift ailəsini sil
+e428d8|Tipoqrafiya elementini sil
+d0e767|Fərdi CSS seçicisi daxil edin.
+db40a5|Şrift ailəsi
+618414|Şrift qalınlığı
+ea91ab|Mətnin çevrilməsi
+766a3c|Mətnin bəzədilməsi
+3f428d|Şrift stili
+c49430|Şrift ölçüsü
+1ef005|Sətir hündürlüyü
+81cb1a|Hərf aralığı
+3d9eb5|Alt boşluq
+3ed254|Abzasın alt boşluğu
+960b44|Normal
+114c30|Qalın
+6adf97|Heç biri
+621e7b|Böyük hərflər
+dc1ff9|Kiçik hərflər
+97a62b|İlk hərflər böyük
+852721|Altı xətli
+1d8747|Kursiv
+12a8e4|Maili
+c49484|Miras al
+d24938|Vahid seçin
+80f7e2|Tipoqrafiya ayarlarını aç
+c7bff5|Şrift ailəsi ayarlarını aç
+3f2453|Nəticə tapılmadı.
+a9ded1|Fon
+9dffbf|Mətn
+97e7c9|Keçid
+4197f0|Üzərinə gələndə keçid
+5a6066|Baxılmış keçid
+122a05|Şüar
+37a06f|Üzərinə gələndə fon
+fa8f24|Üzərinə gələndə mətn
+1a2a72|Cari elementin fonu
+fbeb35|Cari elementin mətni
+74c0ed|Əsas alt naviqasiya
+9ac51b|Naviqasiya axtarışı
+1e85f5|Axtarış pəncərəsi
+76bd9b|Örtük fonu
+262eb3|Məzmun başlığı
+9b5b0a|Bloq yazısının başlığı
+03d32d|Üzərinə gələndə bloq yazısının başlığı
+8f75f0|Yazı məlumatı mətni
+bbb35d|Yazı məlumatı keçidləri
+4254a2|Üzərinə gələndə yazı məlumatı keçidləri
+645024|Formalar
+ab3990|Fokusda fon
+469c4f|Fokusda mətn
+070554|Haşiyə
+10d365|Fokusda haşiyə
+701b54|Yan panel vidjetləri
+a76301|Vidjet başlığı
+144ce7|Alt hissə vidjetləri
+e58c27|Yuxarı qayıt
+5d5088|Rənglər
+fa4b16|Qlobal rənglər
+1d92fc|Yan panel / Məzmun
+bd2118|Məzmun / Yan panel
+512b8b|Məzmun (yan panelsiz)
+1f56df|Yan panel / Məzmun / Yan panel
+38c465|Yan panel / Yan panel / Məzmun
+ac3f43|Məzmun / Yan panel / Yan panel
+0e7278|Konteyner
+62f5f4|Yan panellər
+be8df1|Bloq
+bbd471|Tam
+09b0f4|Məhdud
+ff46a9|Konteynerin eni
+4cdb4e|Məzmun düzülüşü
+50692a|Ayrı konteynerlər
+5105d6|Bir konteyner
+4084a1|Konteynerin düzləndirilməsi
+185ec3|Qutular
+b5c816|Üst zolağın eni
+c3ff73|Üst zolağın daxili eni
+406502|Üst zolağın düzləndirilməsi
+65fd6c|Hazır başlıq hissələri
+222a26|Cari
+d35b51|Klassik
+bfbfcc|Naviqasiya əvvəl
+448839|Naviqasiya sonra
+f971b0|Naviqasiya əvvəl - mərkəzdə
+af4d3a|Naviqasiya sonra - mərkəzdə
+024a44|Naviqasiya solda
+c9cf96|Başlıq hissəsinin eni
+9278b8|Başlıq hissəsinin daxili eni
+c5f5ac|Başlıq hissəsinin düzləndirilməsi
+7d1108|Naviqasiyanın eni
+b8e3d4|Naviqasiyanın daxili eni
+a612b5|Naviqasiyanın düzləndirilməsi
+f05305|Naviqasiyanın yeri
+38f181|Başlıq hissəsinin altında
+d7156a|Başlıq hissəsinin üstündə
+8047de|Sağa söykə
+a3703e|Sola söykə
+25d6ff|Naviqasiya yoxdur
+fc75e3|Naviqasiyanın aşağı düşmə nöqtəsi
+ac61e9|Naviqasiyanın loqonun yanından onun altına düşdüyü en.
+5ebe8f|Naviqasiya açılan menyusu
+eee016|Üzərinə gəlmə
+64a39a|Klik - menyu elementi
+fbd09a|Klik - ox
+8be8d7|Açılma istiqaməti
+2faec1|Aktivləşdir
+bcfacc|Söndür
+3df799|Naviqasiya axtarış pəncərəsini aktivləşdir
+3e45aa|Yan panel düzülüşü
+3ce199|Bloqun yan panel düzülüşü
+9b0f2a|Tək yazının yan panel düzülüşü
+660693|Alt hissənin eni
+ece87c|Alt hissənin daxili eni
+0efe7d|Alt zolağın düzləndirilməsi
+a14f20|Yuxarı qayıt düyməsi
+2effa5|Məzmun növü
+6ba848|Tam məzmun
+6ca8bf|Qısa mətn
+5522b7|Müəllif:
+8cf04a|Ana səhifə
+1cdb52|Naviqasiya yolu
+d68057|Hərəkətə çağırış
+0146b8|Rəngli fonda düyməli qısa mesaj.
+1c9f5b|Danışmağa hazırsınız?
+02d448|Bizimlə əlaqə
+39b8b9|Üç xüsusiyyət
+5d4f30|Hər birində başlıq və qısa mətn olan üç sütun.
+93c556|Birinci xüsusiyyət
+48b26a|Faydanı bir-iki qısa cümlə ilə təsvir edin.
+632bcf|İkinci xüsusiyyət
+6a403d|Üçüncü xüsusiyyət
+1339f7|Fon şəkilli giriş bölməsi
+7d689d|Səhifənin yuxarısı üçün tam enli örtük. Fon şəkli seçin və bu səhifə üçün "Məzmunun üzərində şəffaf başlıq hissəsi" seçimini yandırın.
+ab5317|Nə etdiyinizi deyən aydın başlıq
+389bb0|Bunun kimin üçün olduğunu və niyə vacib olduğunu izah edən bir-iki cümlə.
+be11c7|Başlayın
+e0a67c|Giriş bölməsi
+33fbf1|Böyük başlıq, qısa mətn və iki düymə.
+d59048|Ətraflı
+cfac2b|Axtarış nəticələri: %s
+698471|Sol yan panel
+e2888b|Sağ yan panel
+9076cb|Heç nə tapılmadı
+8f409f|Axtarışınıza uyğun heç nə yoxdur. Başqa açar sözlər sınayın.
+52edbb|Burada hələ heç nə yoxdur.
+193cfc|Səhifə
+9997e1|Oxumağa davam et<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Alt hissə menyusu
+b59d0d|Əsas menyu
+b61541|Menyu
+133484|Axtar

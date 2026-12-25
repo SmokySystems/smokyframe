@@ -1,0 +1,260 @@
+d0fbda|Páxina non atopada
+57304a|Non se atopou nada neste enderezo. Proba a buscar.
+17aed6|%s comentario ¦ %s comentarios
+496c55|Os comentarios están pechados.
+b58273|Saltar ao contido
+682160|Suave
+1d565b|Tarxeta
+6d1ca8|En caixa
+787905|Esquinas suaves
+b82bd6|Ligazóns subliñadas
+4b836b|Agochar o título do sitio
+425f98|Agochar o lema do sitio
+d3973e|Logotipo Retina
+c52975|Largura do logotipo
+43d7d6|Colocar o logotipo a carón do título
+603850|Tipografía
+b72a79|Xestor de fontes
+d4067f|Escoller fonte
+f6a802|Xestor de tipografía
+f1206f|Configurar
+25365d|Deseño do Personalizador (o máis rápido)
+345238|Parte de modelo de bloques (editar con bloques)
+724d29|Crear a cabeceira con
+cf6dbc|Crear o pé con
+08c1b3|Mostrar as ligazóns sociais no pé
+705215|Texto de dereitos de autor
+e9e94f|Usa %1$s, %2$s e %3$s como marcadores.
+07c279|Ligazóns sociais
+f3c0f1|Enche os perfís que uses. Actívaos nas seccións Cabeceira e Pé.
+a3b8bc|Barra do título da páxina
+3bb659|Mostrar unha barra de título baixo a cabeceira
+b8fb2c|Mostrar as migas de pan na barra de título
+bf6bee|Aliñamento do texto
+945d5e|Esquerda
+4f1f60|Centro
+92b09c|Dereita
+630ce5|Espazo arriba e abaixo (px)
+368d9a|Cor de fondo
+5f111a|Cor do texto
+69ee1a|Imaxe de fondo
+0db377|Xeral
+250720|Largura do contedor (px)
+84a5b6|Subliñar ligazóns
+68eec4|Sempre
+31bfb5|Ao pasar o rato
+f28785|Non ao pasar o rato
+6e7b34|Nunca
+015266|Engade subliñados ás ligazóns das áreas de contido principais.
+a10237|Gardar na caché o CSS dinámico
+2f2383|Garda na caché o CSS xerado polas túas opcións para mellorar o rendemento.
+ce8ae9|Correo electrónico
+7c491b|Volver arriba
+dd1f77|Anterior
+10ac3d|Seguinte
+686db5|Axustes de SmokyFrame
+7a1920|Predeterminado
+ebd9be|Deseño
+c6574f|Agochar o título (os lectores de pantalla seguen léndoo)
+525a68|Cabeceira transparente sobre o contido
+42759b|Widgets mostrados á dereita do contido.
+afddfd|Widgets mostrados á esquerda do contido.
+81d28a|Barra superior
+4cddb8|Widgets mostrados nunha barra sobre a cabeceira.
+bf50d5|Cabeceira
+855c62|Widgets mostrados na cabeceira.
+c0f1ab|Barra do pé
+3eb2a9|Widgets mostrados na barra do fondo de todo do pé.
+bfb1ca|Widget do pé %d
+5a5499|Móstrase no pé. O número de áreas de widgets defínese no Personalizador.
+7eddfc|SmokyFrame
+095a1b|Base
+062e23|Navegación principal
+f15c1c|Contido
+fa0765|Widgets
+ded40f|Pé
+6311ae|Outros
+ac101b|Corpo
+1c30ff|Título do sitio
+22d6a3|Descrición do sitio
+29fcbf|Elementos do menú principal
+62df69|Elementos do submenú principal
+5f5f8e|Botón do menú móbil principal
+5b3ec1|Botóns
+45f2be|Todos os encabezados
+57ba2a|Encabezado 1 (H1)
+cd91e3|Título do contido individual (H1)
+c3b08e|Encabezado 2 (H2)
+925c43|Título do contido do arquivo (H2)
+32363b|Encabezado 3 (H3)
+9c09b2|Encabezado 4 (H4)
+f96e30|Encabezado 5 (H5)
+303d98|Encabezado 6 (H6)
+af955a|Títulos dos widgets
+90589c|Personalizado
+526d68|Restablecer
+49ee30|Nome
+0c9085|Slug
+9dae6f|Engadir cor
+1063e3|Quitar
+231040|Escritorio
+36384a|Tableta
+87d17f|Móbil
+ef9cc4|Engadir fonte
+dd4618|Engadir tipografía
+f7c1da|Buscar fontes…
+3504ca|Buscar elementos…
+d79181|Fontes do sistema
+ae28df|Biblioteca de fontes
+a5c441|Nome da familia de fontes
+3714a2|Eliminar familia de fontes
+e428d8|Eliminar elemento tipográfico
+d0e767|Introduce un selector CSS personalizado.
+db40a5|Familia de fontes
+618414|Grosor da fonte
+ea91ab|Transformación do texto
+766a3c|Decoración do texto
+3f428d|Estilo da fonte
+c49430|Tamaño da fonte
+1ef005|Altura da liña
+81cb1a|Espazo entre letras
+3d9eb5|Marxe inferior
+3ed254|Marxe inferior do parágrafo
+960b44|Normal
+114c30|Grosa
+6adf97|Ningún
+621e7b|Maiúsculas
+dc1ff9|Minúsculas
+97a62b|Iniciais en maiúscula
+852721|Subliñado
+1d8747|Cursiva
+12a8e4|Oblicua
+c49484|Herdar
+d24938|Seleccionar unidades
+80f7e2|Abrir os axustes de tipografía
+c7bff5|Abrir os axustes da familia de fontes
+3f2453|Non se atoparon resultados.
+a9ded1|Fondo
+9dffbf|Texto
+97e7c9|Ligazón
+4197f0|Ligazón ao pasar o rato
+5a6066|Ligazón visitada
+122a05|Lema
+37a06f|Fondo ao pasar o rato
+fa8f24|Texto ao pasar o rato
+1a2a72|Fondo do actual
+fbeb35|Texto do actual
+74c0ed|Subnavegación principal
+9ac51b|Busca na navegación
+1e85f5|Xanela de busca
+76bd9b|Fondo da capa superposta
+262eb3|Título do contido
+9b5b0a|Título da entrada do blog
+03d32d|Título da entrada do blog ao pasar o rato
+8f75f0|Texto dos datos da entrada
+bbb35d|Ligazóns dos datos da entrada
+4254a2|Ligazóns dos datos da entrada ao pasar o rato
+645024|Formularios
+ab3990|Fondo co foco
+469c4f|Texto co foco
+070554|Bordo
+10d365|Bordo co foco
+701b54|Widgets da barra lateral
+a76301|Título do widget
+144ce7|Widgets do pé
+e58c27|Volver arriba
+5d5088|Cores
+fa4b16|Cores globais
+1d92fc|Barra lateral / Contido
+bd2118|Contido / Barra lateral
+512b8b|Contido (sen barras laterais)
+1f56df|Barra lateral / Contido / Barra lateral
+38c465|Barra lateral / Barra lateral / Contido
+ac3f43|Contido / Barra lateral / Barra lateral
+0e7278|Contedor
+62f5f4|Barras laterais
+be8df1|Blog
+bbd471|Completa
+09b0f4|Limitada
+ff46a9|Largura do contedor
+4cdb4e|Deseño do contido
+50692a|Contedores separados
+5105d6|Un só contedor
+4084a1|Aliñamento do contedor
+185ec3|Caixas
+b5c816|Largura da barra superior
+c3ff73|Largura interior da barra superior
+406502|Aliñamento da barra superior
+65fd6c|Cabeceiras predefinidas
+222a26|Actual
+d35b51|Clásica
+bfbfcc|Navegación antes
+448839|Navegación despois
+f971b0|Navegación antes - centrada
+af4d3a|Navegación despois - centrada
+024a44|Navegación á esquerda
+c9cf96|Largura da cabeceira
+9278b8|Largura interior da cabeceira
+c5f5ac|Aliñamento da cabeceira
+7d1108|Largura da navegación
+b8e3d4|Largura interior da navegación
+a612b5|Aliñamento da navegación
+f05305|Situación da navegación
+38f181|Baixo a cabeceira
+d7156a|Sobre a cabeceira
+8047de|Flotar á dereita
+a3703e|Flotar á esquerda
+25d6ff|Sen navegación
+fc75e3|Punto de baixada da navegación
+ac61e9|A largura na que a navegación deixa de flotar e baixa por debaixo do logotipo.
+5ebe8f|Menú despregable da navegación
+eee016|Pasar o rato
+64a39a|Clic - elemento do menú
+fbd09a|Clic - frecha
+8be8d7|Dirección do despregable
+2faec1|Activar
+bcfacc|Desactivar
+3df799|Activar a xanela de busca na navegación
+3e45aa|Deseño da barra lateral
+3ce199|Deseño da barra lateral do blog
+9b0f2a|Deseño da barra lateral da entrada individual
+660693|Largura do pé
+ece87c|Largura interior do pé
+0efe7d|Aliñamento da barra do pé
+a14f20|Botón Volver arriba
+2effa5|Tipo de contido
+6ba848|Contido completo
+6ca8bf|Extracto
+5522b7|Por
+8cf04a|Inicio
+1cdb52|Migas de pan
+d68057|Chamada á acción
+0146b8|Unha mensaxe curta cun botón sobre un fondo de cor.
+1c9f5b|Falamos?
+02d448|Contacta connosco
+39b8b9|Tres características
+5d4f30|Tres columnas cun encabezado e un texto curto cada unha.
+93c556|Primeira característica
+48b26a|Describe a vantaxe nunha ou dúas frases curtas.
+632bcf|Segunda característica
+6a403d|Terceira característica
+1339f7|Portada con imaxe de fondo
+7d689d|Unha portada a toda a largura para a parte superior dunha páxina. Escolle unha imaxe de fondo e activa "Cabeceira transparente sobre o contido" para esta páxina.
+ab5317|Un titular claro que diga o que fas
+389bb0|Unha ou dúas frases que expliquen para quen é e por que importa.
+be11c7|Comezar
+e0a67c|Portada
+33fbf1|Un encabezado grande, un texto curto e dous botóns.
+d59048|Saber máis
+cfac2b|Resultados da busca de: %s
+698471|Barra lateral esquerda
+e2888b|Barra lateral dereita
+9076cb|Non se atopou nada
+8f409f|Nada coincide coa túa busca. Proba con outras palabras clave.
+52edbb|Aínda non hai nada aquí.
+193cfc|Páxina
+9997e1|Seguir lendo<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menú do pé
+b59d0d|Menú principal
+b61541|Menú
+133484|Buscar

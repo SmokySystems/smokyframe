@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.13
+Stable tag: 0.5.14
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -35,6 +35,10 @@ Website: https://www.smokyframe.com
 3. Open Appearance > Customize. Site Identity, Layout, Colors, Typography and General are listed there.
 
 == Changelog ==
+
+= 0.5.14 =
+* 11 new languages, 98 in total: Javanese, Occitan, Kurdish (Kurmanji), Kyrgyz, Tatar, Cebuano, Gujarati, Marathi, Telugu, Kannada and Malayalam.
+* Turkish: wording follows the WordPress.org glossary.
 
 = 0.5.13 =
 * 24 new languages, among them Azerbaijani, Uzbek, Malay, Albanian, Bosnian, Persian, Urdu, Thai, Bengali, Tamil, Georgian and Armenian. The theme now speaks 87 languages.

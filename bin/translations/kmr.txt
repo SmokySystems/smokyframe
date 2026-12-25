@@ -1,0 +1,260 @@
+d0fbda|Rûpel nehat dîtin
+57304a|Li vê navnîşanê tiştek nehat dîtin. Li şûna wê lêgerînê biceribînin.
+17aed6|%s şîrove ¦ %s şîrove
+496c55|Şîrove girtî ne.
+b58273|Biçe naverokê
+682160|Nerm
+1d565b|Kart
+6d1ca8|Çarçovekirî
+787905|Goşeyên nerm
+b82bd6|Girêdanên binxêzkirî
+4b836b|Sernavê malperê veşêre
+425f98|Dirûşma malperê veşêre
+d3973e|Logoya Retina
+c52975|Firehiya logoyê
+43d7d6|Logoyê li kêleka sernavê deyne
+603850|Tîpografî
+b72a79|Rêvebera fontan
+d4067f|Font hilbijêre
+f6a802|Rêvebera tîpografiyê
+f1206f|Mîheng bike
+25365d|Rêzkirina kesanekerê (ya herî bilez)
+345238|Beşa şablona blokan (bi blokan biguherîne)
+724d29|Serê rûpelê çêke bi
+cf6dbc|Binê rûpelê çêke bi
+08c1b3|Girêdanên civakî di binê rûpelê de nîşan bide
+705215|Nivîsa mafê kopîkirinê
+e9e94f|%1$s, %2$s û %3$s wek cihgir bi kar bînin.
+07c279|Girêdanên civakî
+f3c0f1|Profîlên ku hûn bi kar tînin tijî bikin. Wan di beşên Serê rûpelê û Binê rûpelê de vekin.
+a3b8bc|Darikê sernavê rûpelê
+3bb659|Di bin serê rûpelê de darikê sernavê nîşan bide
+b8fb2c|Rêça rûpelê di darikê sernavê de nîşan bide
+bf6bee|Hizakirina nivîsê
+945d5e|Çep
+4f1f60|Navîn
+92b09c|Rast
+630ce5|Valahiya jor û jêr (px)
+368d9a|Rengê paşxaneyê
+5f111a|Rengê nivîsê
+69ee1a|Wêneyê paşxaneyê
+0db377|Giştî
+250720|Firehiya hilgirê (px)
+84a5b6|Binê girêdanan xêz bike
+68eec4|Her tim
+31bfb5|Dema mişk li ser be
+f28785|Ne dema mişk li ser be
+6e7b34|Qet
+015266|Di qadên naveroka sereke de binê girêdanan xêz bike.
+a10237|CSSya dînamîk di cacheyê de bigire
+2f2383|CSSya ku ji vebijarkên we tê çêkirin di cacheyê de bigire da ku malper bileztir be.
+ce8ae9|E-name
+7c491b|Vegere jor
+dd1f77|Paş
+10ac3d|Pêş
+686db5|Mîhengên SmokyFrame
+7a1920|Jixweber
+ebd9be|Rêzkirin
+c6574f|Sernavê veşêre (xwînerên dîmenderê hê jî wî dixwînin)
+525a68|Serê rûpelê yê zelal li ser naverokê
+42759b|Widgetên ku li rastê naveroka we tên nîşandan.
+afddfd|Widgetên ku li çepê naveroka we tên nîşandan.
+81d28a|Darikê jorîn
+4cddb8|Widgetên ku di darikekî li jorê serê rûpelê de tên nîşandan.
+bf50d5|Serê rûpelê
+855c62|Widgetên ku di serê rûpelê de tên nîşandan.
+c0f1ab|Darikê binê rûpelê
+3eb2a9|Widgetên ku di darikê herî jêr ê binê rûpelê de tên nîşandan.
+bfb1ca|Widgeta binê rûpelê %d
+5a5499|Di binê rûpelê de tê nîşandan. Hejmara qadên widgetan di kesanekerê de tê diyarkirin.
+7eddfc|SmokyFrame
+095a1b|Bingeh
+062e23|Navîgasyona sereke
+f15c1c|Naverok
+fa0765|Widget
+ded40f|Binê rûpelê
+6311ae|Yên din
+ac101b|Laş
+1c30ff|Sernavê malperê
+22d6a3|Danasîna malperê
+29fcbf|Hêmanên menuya sereke
+62df69|Hêmanên binmenuya sereke
+5f5f8e|Bişkoka menuya sereke ya mobîl
+5b3ec1|Bişkok
+45f2be|Hemû sernav
+57ba2a|Sernav 1 (H1)
+cd91e3|Sernavê naveroka yekane (H1)
+c3b08e|Sernav 2 (H2)
+925c43|Sernavê naveroka arşîvê (H2)
+32363b|Sernav 3 (H3)
+9c09b2|Sernav 4 (H4)
+f96e30|Sernav 5 (H5)
+303d98|Sernav 6 (H6)
+af955a|Sernavên widgetan
+90589c|Taybet
+526d68|Vegerîne destpêkê
+49ee30|Nav
+0c9085|Slug
+9dae6f|Rengekî zêde bike
+1063e3|Rake
+231040|Sermase
+36384a|Tablet
+87d17f|Mobîl
+ef9cc4|Font zêde bike
+dd4618|Tîpografiyê zêde bike
+f7c1da|Li fontan bigere…
+3504ca|Li hêmanan bigere…
+d79181|Fontên pergalê
+ae28df|Pirtûkxaneya fontan
+a5c441|Navê malbata fontê
+3714a2|Malbata fontê jê bibe
+e428d8|Hêmana tîpografiyê jê bibe
+d0e767|Hilbijêreke CSS ya taybet binivîsin.
+db40a5|Malbata fontê
+618414|Stûriya fontê
+ea91ab|Veguhertina nivîsê
+766a3c|Xemilandina nivîsê
+3f428d|Şêwaza fontê
+c49430|Mezinahiya fontê
+1ef005|Bilindahiya rêzê
+81cb1a|Valahiya navbera tîpan
+3d9eb5|Valahiya jêrîn
+3ed254|Valahiya jêrîn a paragrafê
+960b44|Asayî
+114c30|Stûr
+6adf97|Tune
+621e7b|Tîpên girdek
+dc1ff9|Tîpên hûrdek
+97a62b|Tîpa yekem girdek
+852721|Binxêzkirî
+1d8747|Îtalîk
+12a8e4|Xwar
+c49484|Mîras bigire
+d24938|Yekeyan hilbijêre
+80f7e2|Mîhengên tîpografiyê veke
+c7bff5|Mîhengên malbata fontê veke
+3f2453|Tu encam nehat dîtin.
+a9ded1|Paşxane
+9dffbf|Nivîs
+97e7c9|Girêdan
+4197f0|Girêdan dema mişk li ser be
+5a6066|Girêdana vekirî
+122a05|Dirûşm
+37a06f|Paşxane dema mişk li ser be
+fa8f24|Nivîs dema mişk li ser be
+1a2a72|Paşxaneya hêmana niha
+fbeb35|Nivîsa hêmana niha
+74c0ed|Bin-navîgasyona sereke
+9ac51b|Lêgerîna navîgasyonê
+1e85f5|Paceya lêgerînê
+76bd9b|Paşxaneya serpêçê
+262eb3|Sernavê naverokê
+9b5b0a|Sernavê nivîsara blogê
+03d32d|Sernavê nivîsara blogê dema mişk li ser be
+8f75f0|Nivîsa agahiyên nivîsarê
+bbb35d|Girêdanên agahiyên nivîsarê
+4254a2|Girêdanên agahiyên nivîsarê dema mişk li ser be
+645024|Form
+ab3990|Paşxane di fokusê de
+469c4f|Nivîs di fokusê de
+070554|Kevî
+10d365|Kevî di fokusê de
+701b54|Widgetên darikê kêlekê
+a76301|Sernavê widgetê
+144ce7|Widgetên binê rûpelê
+e58c27|Vegere jor
+5d5088|Reng
+fa4b16|Rengên gerdûnî
+1d92fc|Darikê kêlekê / Naverok
+bd2118|Naverok / Darikê kêlekê
+512b8b|Naverok (bê darikên kêlekê)
+1f56df|Darikê kêlekê / Naverok / Darikê kêlekê
+38c465|Darikê kêlekê / Darikê kêlekê / Naverok
+ac3f43|Naverok / Darikê kêlekê / Darikê kêlekê
+0e7278|Hilgir
+62f5f4|Darikên kêlekê
+be8df1|Blog
+bbd471|Tevahî
+09b0f4|Di hilgirê de
+ff46a9|Firehiya hilgirê
+4cdb4e|Rêzkirina naverokê
+50692a|Hilgirên cuda
+5105d6|Yek hilgir
+4084a1|Hizakirina hilgirê
+185ec3|Qutî
+b5c816|Firehiya darikê jorîn
+c3ff73|Firehiya hundirîn a darikê jorîn
+406502|Hizakirina darikê jorîn
+65fd6c|Şablonên serê rûpelê
+222a26|Niha
+d35b51|Klasîk
+bfbfcc|Navîgasyon li pêş
+448839|Navîgasyon li paş
+f971b0|Navîgasyon li pêş - Navendkirî
+af4d3a|Navîgasyon li paş - Navendkirî
+024a44|Navîgasyon li çepê
+c9cf96|Firehiya serê rûpelê
+9278b8|Firehiya hundirîn a serê rûpelê
+c5f5ac|Hizakirina serê rûpelê
+7d1108|Firehiya navîgasyonê
+b8e3d4|Firehiya hundirîn a navîgasyonê
+a612b5|Hizakirina navîgasyonê
+f05305|Cihê navîgasyonê
+38f181|Di bin serê rûpelê de
+d7156a|Li jorê serê rûpelê
+8047de|Herikîn li rastê
+a3703e|Herikîn li çepê
+25d6ff|Bê navîgasyon
+fc75e3|Xala ketina navîgasyonê
+ac61e9|Firehiya ku navîgasyon êdî naherike û dikeve bin logoya we.
+5ebe8f|Menuya daketî ya navîgasyonê
+eee016|Dema mişk li ser be
+64a39a|Tik - Hêmana menuyê
+fbd09a|Tik - Tîr
+8be8d7|Aliyê menuya daketî
+2faec1|Çalak bike
+bcfacc|Neçalak bike
+3df799|Paceya lêgerînê ya navîgasyonê çalak bike
+3e45aa|Rêzkirina darikê kêlekê
+3ce199|Rêzkirina darikê kêlekê yê blogê
+9b0f2a|Rêzkirina darikê kêlekê yê nivîsara yekane
+660693|Firehiya binê rûpelê
+ece87c|Firehiya hundirîn a binê rûpelê
+0efe7d|Hizakirina darikê binê rûpelê
+a14f20|Bişkoka vegera jor
+2effa5|Cureyê naverokê
+6ba848|Naveroka tevahî
+6ca8bf|Kurte
+5522b7|Ji aliyê
+8cf04a|Destpêk
+1cdb52|Rêça rûpelê
+d68057|Banga çalakiyê
+0146b8|Peyameke kurt bi bişkokekê li ser paşxaneyeke rengîn.
+1c9f5b|Hûn amade ne ku biaxivin?
+02d448|Bi me re têkilî daynin
+39b8b9|Sê taybetmendî
+5d4f30|Sê stûn, her yek bi sernavekî û nivîseke kurt.
+93c556|Taybetmendiya yekem
+48b26a|Feydeyê bi hevokek an du hevokên kurt vebêjin.
+632bcf|Taybetmendiya duyem
+6a403d|Taybetmendiya sêyem
+1339f7|Pankart bi wêneyê paşxaneyê
+7d689d|Bergeke bi firehiya tevahî ji bo jorê rûpelê. Wêneyekî paşxaneyê hilbijêrin û ji bo vê rûpelê "Serê rûpelê yê zelal li ser naverokê" vekin.
+ab5317|Sernavekî zelal ku dibêje hûn çi dikin
+389bb0|Hevokek an du hevok ku vedibêjin ev ji bo kê ye û çima girîng e.
+be11c7|Dest pê bike
+e0a67c|Pankart
+33fbf1|Sernavekî mezin, nivîseke kurt û du bişkok.
+d59048|Zêdetir hîn bibe
+cfac2b|Encamên lêgerînê ji bo: %s
+698471|Darikê kêlekê yê çepê
+e2888b|Darikê kêlekê yê rastê
+9076cb|Tiştek nehat dîtin
+8f409f|Tiştek li lêgerîna we nehat. Peyvên din biceribînin.
+52edbb|Li vir hê tiştek tune ye.
+193cfc|Rûpel
+9997e1|Xwendinê bidomîne<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menuya binê rûpelê
+b59d0d|Menuya sereke
+b61541|Menu
+133484|Lêgerîn

@@ -1,0 +1,260 @@
+d0fbda|Heb ddod o hyd i'r dudalen
+57304a|Ni chafwyd dim yn y cyfeiriad hwn. Rhowch gynnig ar chwilio yn lle hynny.
+17aed6|%s sylw
+496c55|Mae'r sylwadau wedi'u cau.
+b58273|Neidio i'r cynnwys
+682160|Meddal
+1d565b|Cerdyn
+6d1ca8|Mewn blwch
+787905|Corneli meddal
+b82bd6|Dolenni wedi'u tanlinellu
+4b836b|Cuddio teitl y wefan
+425f98|Cuddio llinell dag y wefan
+d3973e|Logo Retina
+c52975|Lled y logo
+43d7d6|Gosod y logo wrth ymyl y teitl
+603850|Teipograffeg
+b72a79|Rheolwr ffontiau
+d4067f|Dewis ffont
+f6a802|Rheolwr teipograffeg
+f1206f|Ffurfweddu
+25365d|Cynllun y Cyfaddasydd (cyflymaf)
+345238|Rhan templed blociau (golygu gyda blociau)
+724d29|Adeiladu'r pennyn gyda
+cf6dbc|Adeiladu'r troedyn gyda
+08c1b3|Dangos y dolenni cymdeithasol yn y troedyn
+705215|Testun hawlfraint
+e9e94f|Defnyddiwch %1$s, %2$s a %3$s fel dalfannau.
+07c279|Dolenni cymdeithasol
+f3c0f1|Llenwch y proffiliau rydych yn eu defnyddio. Trowch nhw ymlaen yn yr adrannau Pennyn a Troedyn.
+a3b8bc|Bar teitl y dudalen
+3bb659|Dangos bar teitl o dan y pennyn
+b8fb2c|Dangos briwsion bara yn y bar teitl
+bf6bee|Aliniad testun
+945d5e|Chwith
+4f1f60|Canol
+92b09c|De
+630ce5|Gofod uwchben ac oddi tano (px)
+368d9a|Lliw cefndir
+5f111a|Lliw testun
+69ee1a|Delwedd gefndir
+0db377|Cyffredinol
+250720|Lled y cynhwysydd (px)
+84a5b6|Tanlinellu dolenni
+68eec4|Bob amser
+31bfb5|Wrth hofran
+f28785|Nid wrth hofran
+6e7b34|Byth
+015266|Ychwanegwch danlinelliad at eich dolenni ym mhrif ardaloedd y cynnwys.
+a10237|Storio CSS dynamig yn y storfa dros dro
+2f2383|Storiwch y CSS a gynhyrchir gan eich dewisiadau er mwyn gwella perfformiad.
+ce8ae9|E-bost
+7c491b|Yn ôl i'r brig
+dd1f77|Blaenorol
+10ac3d|Nesaf
+686db5|Gosodiadau SmokyFrame
+7a1920|Rhagosodedig
+ebd9be|Cynllun
+c6574f|Cuddio'r teitl (mae darllenwyr sgrin yn dal i'w ddarllen)
+525a68|Pennyn tryloyw dros y cynnwys
+42759b|Teclynnau a ddangosir ar dde eich cynnwys.
+afddfd|Teclynnau a ddangosir ar chwith eich cynnwys.
+81d28a|Bar uchaf
+4cddb8|Teclynnau a ddangosir mewn bar uwchben y pennyn.
+bf50d5|Pennyn
+855c62|Teclynnau a ddangosir yn y pennyn.
+c0f1ab|Bar troedyn
+3eb2a9|Teclynnau a ddangosir yn y bar ar waelod eithaf y troedyn.
+bfb1ca|Teclyn troedyn %d
+5a5499|Dangosir yn y troedyn. Pennir nifer yr ardaloedd teclynnau yn y Cyfaddasydd.
+7eddfc|SmokyFrame
+095a1b|Sylfaen
+062e23|Prif lywio
+f15c1c|Cynnwys
+fa0765|Teclynnau
+ded40f|Troedyn
+6311ae|Arall
+ac101b|Corff
+1c30ff|Teitl y wefan
+22d6a3|Disgrifiad y wefan
+29fcbf|Eitemau'r brif ddewislen
+62df69|Eitemau is-ddewislen y brif ddewislen
+5f5f8e|Botwm symudol y brif ddewislen
+5b3ec1|Botymau
+45f2be|Pob pennawd
+57ba2a|Pennawd 1 (H1)
+cd91e3|Teitl cynnwys sengl (H1)
+c3b08e|Pennawd 2 (H2)
+925c43|Teitl cynnwys archif (H2)
+32363b|Pennawd 3 (H3)
+9c09b2|Pennawd 4 (H4)
+f96e30|Pennawd 5 (H5)
+303d98|Pennawd 6 (H6)
+af955a|Teitlau teclynnau
+90589c|Cyfaddas
+526d68|Ailosod
+49ee30|Enw
+0c9085|Slug
+9dae6f|Ychwanegu lliw
+1063e3|Tynnu
+231040|Bwrdd gwaith
+36384a|Llechen
+87d17f|Symudol
+ef9cc4|Ychwanegu ffont
+dd4618|Ychwanegu teipograffeg
+f7c1da|Chwilio ffontiau…
+3504ca|Chwilio elfennau…
+d79181|Ffontiau system
+ae28df|Llyfrgell ffontiau
+a5c441|Enw'r teulu ffont
+3714a2|Dileu teulu ffont
+e428d8|Dileu elfen deipograffeg
+d0e767|Rhowch ddewisydd CSS cyfaddas.
+db40a5|Teulu ffont
+618414|Pwysau ffont
+ea91ab|Trawsnewid testun
+766a3c|Addurn testun
+3f428d|Arddull ffont
+c49430|Maint ffont
+1ef005|Uchder llinell
+81cb1a|Bylchiad llythrennau
+3d9eb5|Ymyl waelod
+3ed254|Ymyl waelod paragraff
+960b44|Arferol
+114c30|Trwm
+6adf97|Dim
+621e7b|Priflythrennau
+dc1ff9|Llythrennau bach
+97a62b|Priflythyren gyntaf
+852721|Tanlinellu
+1d8747|Italig
+12a8e4|Ar osgo
+c49484|Etifeddu
+d24938|Dewis unedau
+80f7e2|Agor gosodiadau teipograffeg
+c7bff5|Agor gosodiadau teulu ffont
+3f2453|Ni chafwyd canlyniadau.
+a9ded1|Cefndir
+9dffbf|Testun
+97e7c9|Dolen
+4197f0|Dolen wrth hofran
+5a6066|Dolen yr ymwelwyd â hi
+122a05|Llinell dag
+37a06f|Cefndir wrth hofran
+fa8f24|Testun wrth hofran
+1a2a72|Cefndir yr un cyfredol
+fbeb35|Testun yr un cyfredol
+74c0ed|Is-lywio'r prif lywio
+9ac51b|Chwilio yn y llywio
+1e85f5|Ffenestr chwilio
+76bd9b|Cefndir y troshaen
+262eb3|Teitl y cynnwys
+9b5b0a|Teitl cofnod blog
+03d32d|Teitl cofnod blog wrth hofran
+8f75f0|Testun meta'r cofnod
+bbb35d|Dolenni meta'r cofnod
+4254a2|Dolenni meta'r cofnod wrth hofran
+645024|Ffurflenni
+ab3990|Cefndir wrth ffocysu
+469c4f|Testun wrth ffocysu
+070554|Border
+10d365|Border wrth ffocysu
+701b54|Teclynnau'r bar ochr
+a76301|Teitl teclyn
+144ce7|Teclynnau'r troedyn
+e58c27|Yn ôl i'r brig
+5d5088|Lliwiau
+fa4b16|Lliwiau cyffredinol
+1d92fc|Bar ochr / Cynnwys
+bd2118|Cynnwys / Bar ochr
+512b8b|Cynnwys (dim bariau ochr)
+1f56df|Bar ochr / Cynnwys / Bar ochr
+38c465|Bar ochr / Bar ochr / Cynnwys
+ac3f43|Cynnwys / Bar ochr / Bar ochr
+0e7278|Cynhwysydd
+62f5f4|Bariau ochr
+be8df1|Blog
+bbd471|Llawn
+09b0f4|Cyfyngedig
+ff46a9|Lled y cynhwysydd
+4cdb4e|Cynllun y cynnwys
+50692a|Cynwysyddion ar wahân
+5105d6|Un cynhwysydd
+4084a1|Aliniad y cynhwysydd
+185ec3|Blychau
+b5c816|Lled y bar uchaf
+c3ff73|Lled mewnol y bar uchaf
+406502|Aliniad y bar uchaf
+65fd6c|Rhagosodiadau pennyn
+222a26|Cyfredol
+d35b51|Clasurol
+bfbfcc|Llywio cyn
+448839|Llywio ar ôl
+f971b0|Llywio cyn - wedi'i ganoli
+af4d3a|Llywio ar ôl - wedi'i ganoli
+024a44|Llywio ar y chwith
+c9cf96|Lled y pennyn
+9278b8|Lled mewnol y pennyn
+c5f5ac|Aliniad y pennyn
+7d1108|Lled y llywio
+b8e3d4|Lled mewnol y llywio
+a612b5|Aliniad y llywio
+f05305|Lleoliad y llywio
+38f181|O dan y pennyn
+d7156a|Uwchben y pennyn
+8047de|Arnofio i'r dde
+a3703e|Arnofio i'r chwith
+25d6ff|Dim llywio
+fc75e3|Pwynt gollwng y llywio
+ac61e9|Y lled lle mae'r llywio'n peidio ag arnofio ac yn symud o dan eich logo.
+5ebe8f|Cwymplen y llywio
+eee016|Hofran
+64a39a|Clic - eitem ddewislen
+fbd09a|Clic - saeth
+8be8d7|Cyfeiriad y gwymplen
+2faec1|Galluogi
+bcfacc|Analluogi
+3df799|Galluogi'r ffenestr chwilio yn y llywio
+3e45aa|Cynllun y bar ochr
+3ce199|Cynllun bar ochr y blog
+9b0f2a|Cynllun bar ochr cofnod sengl
+660693|Lled y troedyn
+ece87c|Lled mewnol y troedyn
+0efe7d|Aliniad bar y troedyn
+a14f20|Botwm yn ôl i'r brig
+2effa5|Math o gynnwys
+6ba848|Cynnwys llawn
+6ca8bf|Dyfyniad
+5522b7|Gan
+8cf04a|Hafan
+1cdb52|Briwsion bara
+d68057|Galwad i weithredu
+0146b8|Neges fer gyda botwm ar gefndir lliw.
+1c9f5b|Yn barod i siarad?
+02d448|Cysylltu â ni
+39b8b9|Tair nodwedd
+5d4f30|Tair colofn, pob un â phennawd a thestun byr.
+93c556|Nodwedd gyntaf
+48b26a|Disgrifiwch y fantais mewn un neu ddwy frawddeg fer.
+632bcf|Ail nodwedd
+6a403d|Trydedd nodwedd
+1339f7|Prif adran gyda delwedd gefndir
+7d689d|Clawr lled llawn ar gyfer brig tudalen. Dewiswch ddelwedd gefndir a throwch “Pennyn tryloyw dros y cynnwys” ymlaen ar gyfer y dudalen hon.
+ab5317|Pennawd clir sy'n dweud beth rydych yn ei wneud
+389bb0|Un neu ddwy frawddeg sy'n egluro i bwy y mae a pham y mae'n bwysig.
+be11c7|Dechrau arni
+e0a67c|Prif adran
+33fbf1|Pennawd mawr, testun byr a dau fotwm.
+d59048|Dysgu mwy
+cfac2b|Canlyniadau chwilio am: %s
+698471|Bar ochr chwith
+e2888b|Bar ochr de
+9076cb|Ni chafwyd dim
+8f409f|Doedd dim yn cyfateb i'ch chwiliad. Rhowch gynnig ar allweddeiriau eraill.
+52edbb|Does dim byd yma eto.
+193cfc|Tudalen
+9997e1|Parhau i ddarllen<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Dewislen y troedyn
+b59d0d|Prif ddewislen
+b61541|Dewislen
+133484|Chwilio

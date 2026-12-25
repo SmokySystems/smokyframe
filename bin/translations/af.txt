@@ -1,0 +1,260 @@
+d0fbda|Bladsy nie gevind nie
+57304a|Niks is by hierdie adres gevind nie. Probeer eerder ’n soektog.
+17aed6|%s kommentaar ¦ %s kommentare
+496c55|Kommentare is gesluit.
+b58273|Spring na inhoud
+682160|Sag
+1d565b|Kaart
+6d1ca8|In ’n blok
+787905|Sagte hoeke
+b82bd6|Onderstreepte skakels
+4b836b|Versteek werftitel
+425f98|Versteek werfslagspreuk
+d3973e|Retina-logo
+c52975|Logobreedte
+43d7d6|Plaas logo langs titel
+603850|Tipografie
+b72a79|Lettertipebestuurder
+d4067f|Kies lettertipe
+f6a802|Tipografiebestuurder
+f1206f|Stel op
+25365d|Uitleg uit die pasmaker (vinnigste)
+345238|Bloksjabloondeel (redigeer met blokke)
+724d29|Bou die kopstuk met
+cf6dbc|Bou die voetstuk met
+08c1b3|Wys die sosiale skakels in die voetstuk
+705215|Kopieregteks
+e9e94f|Gebruik %1$s, %2$s en %3$s as plekhouers.
+07c279|Sosiale skakels
+f3c0f1|Vul die profiele in wat jy gebruik. Skakel dit in die afdelings Kopstuk en Voetstuk aan.
+a3b8bc|Bladsytitelbalk
+3bb659|Wys ’n titelbalk onder die kopstuk
+b8fb2c|Wys broodkrummels in die titelbalk
+bf6bee|Teksbelyning
+945d5e|Links
+4f1f60|Middel
+92b09c|Regs
+630ce5|Ruimte bo en onder (px)
+368d9a|Agtergrondkleur
+5f111a|Tekskleur
+69ee1a|Agtergrondprent
+0db377|Algemeen
+250720|Houerbreedte (px)
+84a5b6|Onderstreep skakels
+68eec4|Altyd
+31bfb5|By oorhou
+f28785|Nie by oorhou nie
+6e7b34|Nooit
+015266|Onderstreep die skakels in jou hoofinhoudareas.
+a10237|Kas dinamiese CSS
+2f2383|Kas die CSS wat deur jou opsies gegenereer word vir beter werkverrigting.
+ce8ae9|E-pos
+7c491b|Terug na bo
+dd1f77|Vorige
+10ac3d|Volgende
+686db5|SmokyFrame-instellings
+7a1920|Verstek
+ebd9be|Uitleg
+c6574f|Versteek die titel (skermlesers lees dit steeds)
+525a68|Deursigtige kopstuk oor die inhoud
+42759b|Legstukke wat regs van jou inhoud gewys word.
+afddfd|Legstukke wat links van jou inhoud gewys word.
+81d28a|Boonste balk
+4cddb8|Legstukke wat in ’n balk bo die kopstuk gewys word.
+bf50d5|Kopstuk
+855c62|Legstukke wat in die kopstuk gewys word.
+c0f1ab|Voetbalk
+3eb2a9|Legstukke wat in die balk heel onder in die voetstuk gewys word.
+bfb1ca|Voetstuklegstuk %d
+5a5499|Word in die voetstuk gewys. Die aantal legstukareas word in die pasmaker gestel.
+7eddfc|SmokyFrame
+095a1b|Basis
+062e23|Primêre navigasie
+f15c1c|Inhoud
+fa0765|Legstukke
+ded40f|Voetstuk
+6311ae|Ander
+ac101b|Hoofteks
+1c30ff|Werftitel
+22d6a3|Werfbeskrywing
+29fcbf|Items van primêre kieslys
+62df69|Items van primêre subkieslys
+5f5f8e|Mobiele skakelaar van primêre kieslys
+5b3ec1|Knoppies
+45f2be|Alle opskrifte
+57ba2a|Opskrif 1 (H1)
+cd91e3|Titel van enkelinhoud (H1)
+c3b08e|Opskrif 2 (H2)
+925c43|Titel van argiefinhoud (H2)
+32363b|Opskrif 3 (H3)
+9c09b2|Opskrif 4 (H4)
+f96e30|Opskrif 5 (H5)
+303d98|Opskrif 6 (H6)
+af955a|Legstuktitels
+90589c|Pasgemaak
+526d68|Stel terug
+49ee30|Naam
+0c9085|Slak
+9dae6f|Voeg kleur by
+1063e3|Verwyder
+231040|Rekenaar
+36384a|Tablet
+87d17f|Mobiel
+ef9cc4|Voeg lettertipe by
+dd4618|Voeg tipografie by
+f7c1da|Soek lettertipes…
+3504ca|Soek elemente…
+d79181|Stelsellettertipes
+ae28df|Lettertipebiblioteek
+a5c441|Naam van lettertipefamilie
+3714a2|Skrap lettertipefamilie
+e428d8|Skrap tipografie-element
+d0e767|Voer pasgemaakte CSS-kieser in.
+db40a5|Lettertipefamilie
+618414|Lettertipegewig
+ea91ab|Teksomsetting
+766a3c|Teksversiering
+3f428d|Lettertipestyl
+c49430|Lettergrootte
+1ef005|Reëlhoogte
+81cb1a|Letterspasiëring
+3d9eb5|Onderste marge
+3ed254|Onderste marge van paragraaf
+960b44|Normaal
+114c30|Vet
+6adf97|Geen
+621e7b|Hoofletters
+dc1ff9|Kleinletters
+97a62b|Beginhoofletters
+852721|Onderstreep
+1d8747|Kursief
+12a8e4|Skuins
+c49484|Erf
+d24938|Kies eenhede
+80f7e2|Open tipografie-instellings
+c7bff5|Open instellings van lettertipefamilie
+3f2453|Geen resultate gevind nie.
+a9ded1|Agtergrond
+9dffbf|Teks
+97e7c9|Skakel
+4197f0|Skakel by oorhou
+5a6066|Besoekte skakel
+122a05|Slagspreuk
+37a06f|Agtergrond by oorhou
+fa8f24|Teks by oorhou
+1a2a72|Agtergrond van huidige
+fbeb35|Teks van huidige
+74c0ed|Primêre subnavigasie
+9ac51b|Navigasiesoektog
+1e85f5|Soekvenster
+76bd9b|Oorlegagtergrond
+262eb3|Inhoudtitel
+9b5b0a|Blogplasingtitel
+03d32d|Blogplasingtitel by oorhou
+8f75f0|Metateks van inskrywing
+bbb35d|Metaskakels van inskrywing
+4254a2|Metaskakels van inskrywing by oorhou
+645024|Vorms
+ab3990|Agtergrond by fokus
+469c4f|Teks by fokus
+070554|Rand
+10d365|Rand by fokus
+701b54|Kantbalklegstukke
+a76301|Legstuktitel
+144ce7|Voetstuklegstukke
+e58c27|Terug na bo
+5d5088|Kleure
+fa4b16|Globale kleure
+1d92fc|Kantbalk / Inhoud
+bd2118|Inhoud / Kantbalk
+512b8b|Inhoud (geen kantbalke)
+1f56df|Kantbalk / Inhoud / Kantbalk
+38c465|Kantbalk / Kantbalk / Inhoud
+ac3f43|Inhoud / Kantbalk / Kantbalk
+0e7278|Houer
+62f5f4|Kantbalke
+be8df1|Blog
+bbd471|Vol
+09b0f4|Begrens
+ff46a9|Houerbreedte
+4cdb4e|Inhouduitleg
+50692a|Aparte houers
+5105d6|Een houer
+4084a1|Houerbelyning
+185ec3|Blokke
+b5c816|Breedte van boonste balk
+c3ff73|Binnebreedte van boonste balk
+406502|Belyning van boonste balk
+65fd6c|Kopstukvoorinstellings
+222a26|Huidige
+d35b51|Klassiek
+bfbfcc|Navigasie voor
+448839|Navigasie na
+f971b0|Navigasie voor - gesentreer
+af4d3a|Navigasie na - gesentreer
+024a44|Navigasie links
+c9cf96|Kopstukbreedte
+9278b8|Binnebreedte van kopstuk
+c5f5ac|Kopstukbelyning
+7d1108|Navigasiebreedte
+b8e3d4|Binnebreedte van navigasie
+a612b5|Navigasiebelyning
+f05305|Navigasieligging
+38f181|Onder kopstuk
+d7156a|Bo kopstuk
+8047de|Sweef regs
+a3703e|Sweef links
+25d6ff|Geen navigasie
+fc75e3|Valpunt van navigasie
+ac61e9|Die breedte waarby die navigasie ophou sweef en onder jou logo inskuif.
+5ebe8f|Aftreklys van navigasie
+eee016|Oorhou
+64a39a|Klik - kieslysitem
+fbd09a|Klik - pyltjie
+8be8d7|Rigting van aftreklys
+2faec1|Aktiveer
+bcfacc|Deaktiveer
+3df799|Aktiveer soekvenster in navigasie
+3e45aa|Kantbalkuitleg
+3ce199|Kantbalkuitleg van blog
+9b0f2a|Kantbalkuitleg van enkelplasing
+660693|Voetstukbreedte
+ece87c|Binnebreedte van voetstuk
+0efe7d|Belyning van voetbalk
+a14f20|Knoppie terug na bo
+2effa5|Inhoudtipe
+6ba848|Volledige inhoud
+6ca8bf|Uittreksel
+5522b7|Deur
+8cf04a|Tuis
+1cdb52|Broodkrummel
+d68057|Oproep tot aksie
+0146b8|’n Kort boodskap met ’n knoppie op ’n gekleurde agtergrond.
+1c9f5b|Gereed om te gesels?
+02d448|Kontak ons
+39b8b9|Drie kenmerke
+5d4f30|Drie kolomme, elk met ’n opskrif en ’n kort teks.
+93c556|Eerste kenmerk
+48b26a|Beskryf die voordeel in een of twee kort sinne.
+632bcf|Tweede kenmerk
+6a403d|Derde kenmerk
+1339f7|Held met agtergrondprent
+7d689d|’n Voorblad oor die volle breedte vir die bokant van ’n bladsy. Kies ’n agtergrondprent en skakel “Deursigtige kopstuk oor die inhoud” vir hierdie bladsy aan.
+ab5317|’n Duidelike opskrif wat sê wat jy doen
+389bb0|Een of twee sinne wat verduidelik vir wie dit is en hoekom dit saak maak.
+be11c7|Begin nou
+e0a67c|Held
+33fbf1|’n Groot opskrif, ’n kort teks en twee knoppies.
+d59048|Kom meer te wete
+cfac2b|Soekresultate vir: %s
+698471|Linkerkantbalk
+e2888b|Regterkantbalk
+9076cb|Niks gevind nie
+8f409f|Niks pas by jou soektog nie. Probeer ander sleutelwoorde.
+52edbb|Hier is nog niks nie.
+193cfc|Bladsy
+9997e1|Lees verder<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Voetstukkieslys
+b59d0d|Primêre kieslys
+b61541|Kieslys
+133484|Soek

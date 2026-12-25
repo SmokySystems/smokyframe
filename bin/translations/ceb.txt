@@ -1,0 +1,260 @@
+d0fbda|Wala makita ang panid
+57304a|Walay nakit-an niining adres. Sulayi ang pagpangita.
+17aed6|%s ka komento ¦ %s ka komento
+496c55|Sirado na ang mga komento.
+b58273|Laktaw ngadto sa sulod
+682160|Humok
+1d565b|Kard
+6d1ca8|Naka-kahon
+787905|Lingin nga mga eskina
+b82bd6|Mga link nga adunay linya sa ubos
+4b836b|Itago ang titulo sa site
+425f98|Itago ang tagline sa site
+d3973e|Retina nga logo
+c52975|Gilapdon sa logo
+43d7d6|Ibutang ang logo tupad sa titulo
+603850|Tipograpiya
+b72a79|Tigdumala sa font
+d4067f|Pagpili og font
+f6a802|Tigdumala sa tipograpiya
+f1206f|I-configure
+25365d|Layout sa Customizer (pinakapaspas)
+345238|Bahin sa block template (usba gamit ang mga bloke)
+724d29|Himoa ang header gamit ang
+cf6dbc|Himoa ang footer gamit ang
+08c1b3|Ipakita ang mga social link sa footer
+705215|Teksto sa copyright
+e9e94f|Gamita ang %1$s, %2$s ug %3$s isip mga placeholder.
+07c279|Mga social link
+f3c0f1|Isulat ang mga profile nga imong gigamit. I-on kini sa mga seksyon nga Header ug Footer.
+a3b8bc|Bar sa titulo sa panid
+3bb659|Ipakita ang bar sa titulo ubos sa header
+b8fb2c|Ipakita ang mga breadcrumb sa bar sa titulo
+bf6bee|Paglinya sa teksto
+945d5e|Wala
+4f1f60|Tunga
+92b09c|Tuo
+630ce5|Luna sa ibabaw ug ubos (px)
+368d9a|Kolor sa luyo
+5f111a|Kolor sa teksto
+69ee1a|Hulagway sa luyo
+0db377|Kinatibuk-an
+250720|Gilapdon sa container (px)
+84a5b6|Linya sa ubos sa mga link
+68eec4|Kanunay
+31bfb5|Kon naa ang mouse
+f28785|Dili kon naa ang mouse
+6e7b34|Dili gayod
+015266|Magbutang og linya sa ubos sa mga link sa imong pangunang sulod.
+a10237|I-cache ang dinamikong CSS
+2f2383|I-cache ang CSS nga gihimo sa imong mga opsyon aron mopaspas ang site.
+ce8ae9|Email
+7c491b|Balik sa ibabaw
+dd1f77|Miagi
+10ac3d|Sunod
+686db5|Mga setting sa SmokyFrame
+7a1920|Default
+ebd9be|Layout
+c6574f|Itago ang titulo (mabasa gihapon kini sa mga screen reader)
+525a68|Transparent nga header ibabaw sa sulod
+42759b|Mga widget nga makita sa tuo sa imong sulod.
+afddfd|Mga widget nga makita sa wala sa imong sulod.
+81d28a|Bar sa ibabaw
+4cddb8|Mga widget nga makita sa bar ibabaw sa header.
+bf50d5|Header
+855c62|Mga widget nga makita sa header.
+c0f1ab|Bar sa footer
+3eb2a9|Mga widget nga makita sa bar sa kinaubsan sa footer.
+bfb1ca|Widget sa footer %d
+5a5499|Makita sa footer. Ang gidaghanon sa mga dapit sa widget gitakda sa Customizer.
+7eddfc|SmokyFrame
+095a1b|Base
+062e23|Pangunang nabigasyon
+f15c1c|Sulod
+fa0765|Mga widget
+ded40f|Footer
+6311ae|Uban pa
+ac101b|Lawas
+1c30ff|Titulo sa site
+22d6a3|Deskripsyon sa site
+29fcbf|Mga butang sa pangunang menu
+62df69|Mga butang sa pangunang sub-menu
+5f5f8e|Buton sa pangunang mobile menu
+5b3ec1|Mga buton
+45f2be|Tanang titulo
+57ba2a|Titulo 1 (H1)
+cd91e3|Titulo sa usa ka post (H1)
+c3b08e|Titulo 2 (H2)
+925c43|Titulo sa post sa archive (H2)
+32363b|Titulo 3 (H3)
+9c09b2|Titulo 4 (H4)
+f96e30|Titulo 5 (H5)
+303d98|Titulo 6 (H6)
+af955a|Mga titulo sa widget
+90589c|Pinasahi
+526d68|I-reset
+49ee30|Ngalan
+0c9085|Slug
+9dae6f|Pagdugang og kolor
+1063e3|Tangtanga
+231040|Desktop
+36384a|Tablet
+87d17f|Mobile
+ef9cc4|Pagdugang og font
+dd4618|Pagdugang og tipograpiya
+f7c1da|Pangitaa ang mga font…
+3504ca|Pangitaa ang mga elemento…
+d79181|Mga font sa sistema
+ae28df|Librarya sa font
+a5c441|Ngalan sa pamilya sa font
+3714a2|Papasa ang pamilya sa font
+e428d8|Papasa ang elemento sa tipograpiya
+d0e767|Isulod ang pinasahi nga CSS selector.
+db40a5|Pamilya sa font
+618414|Gibag-on sa font
+ea91ab|Pag-usab sa mga letra
+766a3c|Dekorasyon sa teksto
+3f428d|Estilo sa font
+c49430|Gidak-on sa font
+1ef005|Gitas-on sa linya
+81cb1a|Luna sa mga letra
+3d9eb5|Luna sa ubos
+3ed254|Luna ubos sa parapo
+960b44|Normal
+114c30|Bagâ
+6adf97|Wala
+621e7b|Tanan dagkong letra
+dc1ff9|Tanan gagmayng letra
+97a62b|Dako ang unang letra sa matag pulong
+852721|Linya sa ubos
+1d8747|Italic
+12a8e4|Pahilig
+c49484|Panunod
+d24938|Pilia ang mga yunit
+80f7e2|Ablihi ang mga setting sa tipograpiya
+c7bff5|Ablihi ang mga setting sa pamilya sa font
+3f2453|Walay resulta nga nakit-an.
+a9ded1|Luyo
+9dffbf|Teksto
+97e7c9|Link
+4197f0|Link kon naa ang mouse
+5a6066|Link nga nabisitahan
+122a05|Tagline
+37a06f|Luyo kon naa ang mouse
+fa8f24|Teksto kon naa ang mouse
+1a2a72|Luyo sa kasamtangan
+fbeb35|Teksto sa kasamtangan
+74c0ed|Pangunang sub-nabigasyon
+9ac51b|Pangita sa nabigasyon
+1e85f5|Bintana sa pagpangita
+76bd9b|Luyo sa overlay
+262eb3|Titulo sa sulod
+9b5b0a|Titulo sa blog post
+03d32d|Titulo sa blog post kon naa ang mouse
+8f75f0|Teksto sa detalye sa post
+bbb35d|Mga link sa detalye sa post
+4254a2|Mga link sa detalye sa post kon naa ang mouse
+645024|Mga porma
+ab3990|Luyo kon naka-focus
+469c4f|Teksto kon naka-focus
+070554|Utlanan
+10d365|Utlanan kon naka-focus
+701b54|Mga widget sa sidebar
+a76301|Titulo sa widget
+144ce7|Mga widget sa footer
+e58c27|Balik sa ibabaw
+5d5088|Mga kolor
+fa4b16|Mga kolor sa tibuok site
+1d92fc|Sidebar / Sulod
+bd2118|Sulod / Sidebar
+512b8b|Sulod (walay sidebar)
+1f56df|Sidebar / Sulod / Sidebar
+38c465|Sidebar / Sidebar / Sulod
+ac3f43|Sulod / Sidebar / Sidebar
+0e7278|Container
+62f5f4|Mga sidebar
+be8df1|Blog
+bbd471|Tibuok
+09b0f4|Limitado
+ff46a9|Gilapdon sa container
+4cdb4e|Layout sa sulod
+50692a|Bulag nga mga container
+5105d6|Usa ka container
+4084a1|Paglinya sa container
+185ec3|Mga kahon
+b5c816|Gilapdon sa bar sa ibabaw
+c3ff73|Gilapdon sa sulod sa bar sa ibabaw
+406502|Paglinya sa bar sa ibabaw
+65fd6c|Mga andam nga header
+222a26|Kasamtangan
+d35b51|Klasiko
+bfbfcc|Nabigasyon sa una
+448839|Nabigasyon sa ulahi
+f971b0|Nabigasyon sa una - tunga
+af4d3a|Nabigasyon sa ulahi - tunga
+024a44|Nabigasyon sa wala
+c9cf96|Gilapdon sa header
+9278b8|Gilapdon sa sulod sa header
+c5f5ac|Paglinya sa header
+7d1108|Gilapdon sa nabigasyon
+b8e3d4|Gilapdon sa sulod sa nabigasyon
+a612b5|Paglinya sa nabigasyon
+f05305|Dapit sa nabigasyon
+38f181|Ubos sa header
+d7156a|Ibabaw sa header
+8047de|Sa tuo nga kilid
+a3703e|Sa wala nga kilid
+25d6ff|Walay nabigasyon
+fc75e3|Gilapdon diin mokanaog ang nabigasyon
+ac61e9|Ang gilapdon diin mohunong ang nabigasyon sa kilid ug mokanaog ubos sa imong logo.
+5ebe8f|Dropdown sa nabigasyon
+eee016|Pagbutang sa mouse
+64a39a|Klik - butang sa menu
+fbd09a|Klik - pana
+8be8d7|Direksyon sa dropdown
+2faec1|I-enable
+bcfacc|I-disable
+3df799|I-enable ang bintana sa pagpangita sa nabigasyon
+3e45aa|Layout sa sidebar
+3ce199|Layout sa sidebar sa blog
+9b0f2a|Layout sa sidebar sa usa ka post
+660693|Gilapdon sa footer
+ece87c|Gilapdon sa sulod sa footer
+0efe7d|Paglinya sa bar sa footer
+a14f20|Buton nga Balik sa ibabaw
+2effa5|Tipo sa sulod
+6ba848|Tibuok sulod
+6ca8bf|Kinutlo
+5522b7|Ni
+8cf04a|Home
+1cdb52|Breadcrumb
+d68057|Tawag sa aksyon
+0146b8|Mubong mensahe nga adunay buton sa kolor nga luyo.
+1c9f5b|Andam na ba nga makig-istorya?
+02d448|Kontaka kami
+39b8b9|Tulo ka kinaiya
+5d4f30|Tulo ka kolum nga tagsa-tagsa adunay titulo ug mubong teksto.
+93c556|Unang kinaiya
+48b26a|Ihulagway ang kaayohan sa usa o duha ka mubong tudling-pulong.
+632bcf|Ikaduhang kinaiya
+6a403d|Ikatulong kinaiya
+1339f7|Hero nga adunay hulagway sa luyo
+7d689d|Tabon nga tibuok gilapdon para sa ibabaw sa panid. Pagpili og hulagway sa luyo ug i-on ang "Transparent nga header ibabaw sa sulod" para niining panid.
+ab5317|Klaro nga titulo nga nagsulti kon unsay imong gibuhat
+389bb0|Usa o duha ka tudling-pulong nga nagpatin-aw kon para kang kinsa kini ug nganong importante.
+be11c7|Sugdi
+e0a67c|Hero
+33fbf1|Dakong titulo, mubong teksto ug duha ka buton.
+d59048|Dugang kasayuran
+cfac2b|Mga resulta sa pagpangita para sa: %s
+698471|Wala nga sidebar
+e2888b|Tuo nga sidebar
+9076cb|Walay nakit-an
+8f409f|Walay mitugma sa imong gipangita. Sulayi ang laing mga pulong.
+52edbb|Wala pay sulod dinhi.
+193cfc|Panid
+9997e1|Padayon sa pagbasa<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu sa footer
+b59d0d|Pangunang menu
+b61541|Menu
+133484|Pangita

@@ -41,6 +41,11 @@ new SmokyFrame_Global_Styles();
 new SmokyFrame_Typography();
 new SmokyFrame_Customizer();
 
+if ( class_exists( 'WooCommerce' ) ) {
+	require_once SMOKYFRAME_DIR . '/inc/class-smokyframe-woocommerce.php';
+	new SmokyFrame_WooCommerce();
+}
+
 /**
  * Moves a saved copyright text from the old placeholders to the current ones.
  */

@@ -1,0 +1,85 @@
+/* WooCommerce: colors and shapes of the theme on top of the plugin's own styles. */
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce a.button.alt,
+.woocommerce button.button.alt,
+.woocommerce input.button.alt,
+.woocommerce #respond input#submit,
+.wc-block-components-button:not(.is-link),
+.wc-block-grid__product-add-to-cart .wp-block-button__link {
+	background: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+	border-radius: 4px;
+}
+
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover,
+.woocommerce a.button.alt:hover,
+.woocommerce button.button.alt:hover,
+.woocommerce input.button.alt:hover,
+.wc-block-components-button:not(.is-link):hover {
+	background: var(--wp--preset--color--accent-hover);
+	color: var(--wp--preset--color--base);
+}
+
+.woocommerce ul.products li.product .price,
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+	color: var(--wp--preset--color--contrast);
+	font-weight: 600;
+}
+
+.woocommerce ul.products li.product .price del,
+.woocommerce div.product .price del {
+	color: var(--wp--preset--color--contrast-muted);
+	font-weight: 400;
+}
+
+.woocommerce span.onsale {
+	background: var(--wp--preset--color--accent);
+	color: var(--wp--preset--color--base);
+	border-radius: 4px;
+	min-height: 0;
+	min-width: 0;
+	padding: 0.25em 0.6em;
+	line-height: 1.4;
+}
+
+.woocommerce ul.products li.product .woocommerce-loop-product__title {
+	font-size: var(--wp--preset--font-size--medium);
+}
+
+.woocommerce ul.products li.product a img {
+	border-radius: 4px;
+}
+
+.woocommerce .woocommerce-message,
+.woocommerce .woocommerce-info {
+	border-top-color: var(--wp--preset--color--accent);
+}
+
+.woocommerce .woocommerce-message::before,
+.woocommerce .woocommerce-info::before {
+	color: var(--wp--preset--color--accent);
+}
+
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active {
+	border-bottom-color: var(--wp--preset--color--base);
+}
+
+.woocommerce .quantity .qty {
+	width: 4.5em;
+	padding: 0.5em;
+}
+
+.woocommerce-page .entry-content .woocommerce {
+	overflow-wrap: normal;
+}
+
+/* Shop pages have no .entry: the content box of Separate Containers goes around the main column. */
+.separate-containers.woocommerce-page .site-main {
+	padding: var(--st-box-pad);
+	background: var(--st-content-bg, var(--wp--preset--color--base));
+}

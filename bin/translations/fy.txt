@@ -1,0 +1,260 @@
+d0fbda|Side net fûn
+57304a|Op dit adres is neat fûn. Probearje ris te sykjen.
+17aed6|%s reaksje ¦ %s reaksjes
+496c55|Reaksjes binne sluten.
+b58273|Nei de ynhâld
+682160|Sêft
+1d565b|Kaart
+6d1ca8|Yn in fak
+787905|Rûne hoeken
+b82bd6|Underskreaune keppelings
+4b836b|Websidetitel ferbergje
+425f98|Slogan fan de webside ferbergje
+d3973e|Retina-logo
+c52975|Logobreedte
+43d7d6|Logo neist de titel sette
+603850|Typografy
+b72a79|Lettertypebehear
+d4067f|Lettertype kieze
+f6a802|Typografybehear
+f1206f|Ynstelle
+25365d|Yndieling yn de Oanpasser (fluchst)
+345238|Bloktemplatediel (mei blokken bewurkje)
+724d29|De kop opbouwe mei
+cf6dbc|De foet opbouwe mei
+08c1b3|Sosjale keppelings yn de foet toane
+705215|Tekst foar auteursrjocht
+e9e94f|Brûk %1$s, %2$s en %3$s as plakhâlders.
+07c279|Sosjale keppelings
+f3c0f1|Folje de profilen yn dy't jo brûke. Set se oan yn de seksjes Kop en Foet.
+a3b8bc|Titelbalke fan de side
+3bb659|In titelbalke ûnder de kop toane
+b8fb2c|Krûmelpaad yn de titelbalke toane
+bf6bee|Tekstútrjochting
+945d5e|Lofts
+4f1f60|Midden
+92b09c|Rjochts
+630ce5|Romte boppe en ûnder (px)
+368d9a|Eftergrûnkleur
+5f111a|Tekstkleur
+69ee1a|Eftergrûnôfbylding
+0db377|Algemien
+250720|Breedte fan de kontener (px)
+84a5b6|Keppelings ûnderstreekje
+68eec4|Altyd
+31bfb5|By oanwizen
+f28785|Net by oanwizen
+6e7b34|Nea
+015266|Foegje ûnderstreekjes ta oan jo keppelings yn de haadynhâld.
+a10237|Dynamyske CSS yn de cache bewarje
+2f2383|Bewarje de CSS dy't fan jo opsjes makke wurdt yn de cache, foar de bêste prestaasjes.
+ce8ae9|E-mail
+7c491b|Werom nei boppen
+dd1f77|Foarige
+10ac3d|Folgjende
+686db5|Ynstellingen fan SmokyFrame
+7a1920|Standert
+ebd9be|Yndieling
+c6574f|De titel ferbergje (skermlêzers lêze him noch wol)
+525a68|Trochsichtige kop oer de ynhâld
+42759b|Widgets dy't rjochts fan jo ynhâld toand wurde.
+afddfd|Widgets dy't lofts fan jo ynhâld toand wurde.
+81d28a|Boppebalke
+4cddb8|Widgets dy't yn in balke boppe de kop toand wurde.
+bf50d5|Kop
+855c62|Widgets dy't yn de kop toand wurde.
+c0f1ab|Foetbalke
+3eb2a9|Widgets dy't yn de balke hielendal ûnderoan de foet toand wurde.
+bfb1ca|Foetwidget %d
+5a5499|Toand yn de foet. It tal widgetgebieten wurdt ynsteld yn de Oanpasser.
+7eddfc|SmokyFrame
+095a1b|Basis
+062e23|Haadnavigaasje
+f15c1c|Ynhâld
+fa0765|Widgets
+ded40f|Foet
+6311ae|Oars
+ac101b|Body
+1c30ff|Websidetitel
+22d6a3|Beskriuwing fan de webside
+29fcbf|Underdielen fan it haadmenu
+62df69|Underdielen fan it submenu fan it haadmenu
+5f5f8e|Mobile menuknop fan it haadmenu
+5b3ec1|Knoppen
+45f2be|Alle titels
+57ba2a|Titel 1 (H1)
+cd91e3|Titel fan ien berjocht (H1)
+c3b08e|Titel 2 (H2)
+925c43|Titel yn argyf (H2)
+32363b|Titel 3 (H3)
+9c09b2|Titel 4 (H4)
+f96e30|Titel 5 (H5)
+303d98|Titel 6 (H6)
+af955a|Widgettitels
+90589c|Oanpast
+526d68|Weromsette
+49ee30|Namme
+0c9085|Slug
+9dae6f|Kleur tafoegje
+1063e3|Fuortsmite
+231040|Kompjûter
+36384a|Tablet
+87d17f|Telefoan
+ef9cc4|Lettertype tafoegje
+dd4618|Typografy tafoegje
+f7c1da|Lettertypen sykje…
+3504ca|Eleminten sykje…
+d79181|Systeemlettertypen
+ae28df|Lettertypebiblioteek
+a5c441|Namme fan de lettertypefamylje
+3714a2|Lettertypefamylje fuortsmite
+e428d8|Typografy-elemint fuortsmite
+d0e767|Fier jo eigen CSS-selektor yn.
+db40a5|Lettertypefamylje
+618414|Dikte fan it lettertype
+ea91ab|Teksttransformaasje
+766a3c|Tekstfersiering
+3f428d|Letterstyl
+c49430|Lettergrutte
+1ef005|Rigelhichte
+81cb1a|Letterôfstân
+3d9eb5|Marzje ûnder
+3ed254|Marzje ûnder alinea
+960b44|Normaal
+114c30|Fet
+6adf97|Gjin
+621e7b|Haadletters
+dc1ff9|Lytse letters
+97a62b|Elk wurd mei haadletter
+852721|Understreekje
+1d8747|Kursyf
+12a8e4|Skean
+c49484|Oernimme
+d24938|Ienheden selektearje
+80f7e2|Typografy-ynstellingen iepenje
+c7bff5|Ynstellingen fan de lettertypefamylje iepenje
+3f2453|Gjin resultaten fûn.
+a9ded1|Eftergrûn
+9dffbf|Tekst
+97e7c9|Keppeling
+4197f0|Keppeling by oanwizen
+5a6066|Besochte keppeling
+122a05|Slogan
+37a06f|Eftergrûn by oanwizen
+fa8f24|Tekst by oanwizen
+1a2a72|Eftergrûn fan it aktive
+fbeb35|Tekst fan it aktive
+74c0ed|Haadsubnavigaasje
+9ac51b|Sykje yn de navigaasje
+1e85f5|Sykfinster
+76bd9b|Eftergrûn fan de oerlaach
+262eb3|Titel fan de ynhâld
+9b5b0a|Titel fan blogberjocht
+03d32d|Titel fan blogberjocht by oanwizen
+8f75f0|Metatekst fan berjocht
+bbb35d|Metakeppelings fan berjocht
+4254a2|Metakeppelings fan berjocht by oanwizen
+645024|Formulieren
+ab3990|Eftergrûn by fokus
+469c4f|Tekst by fokus
+070554|Râne
+10d365|Râne by fokus
+701b54|Widgets yn de sydbalke
+a76301|Widgettitel
+144ce7|Foetwidgets
+e58c27|Werom nei boppen
+5d5088|Kleuren
+fa4b16|Globale kleuren
+1d92fc|Sydbalke / Ynhâld
+bd2118|Ynhâld / Sydbalke
+512b8b|Ynhâld (gjin sydbalken)
+1f56df|Sydbalke / Ynhâld / Sydbalke
+38c465|Sydbalke / Sydbalke / Ynhâld
+ac3f43|Ynhâld / Sydbalke / Sydbalke
+0e7278|Kontener
+62f5f4|Sydbalken
+be8df1|Blog
+bbd471|Folslein
+09b0f4|Beheind
+ff46a9|Breedte fan de kontener
+4cdb4e|Yndieling fan de ynhâld
+50692a|Aparte konteners
+5105d6|Ien kontener
+4084a1|Utrjochting fan de kontener
+185ec3|Fakken
+b5c816|Breedte fan de boppebalke
+c3ff73|Binnenbreedte fan de boppebalke
+406502|Utrjochting fan de boppebalke
+65fd6c|Foarynstellingen fan de kop
+222a26|Aktueel
+d35b51|Klassyk
+bfbfcc|Navigaasje foar
+448839|Navigaasje nei
+f971b0|Navigaasje foar - sintrearre
+af4d3a|Navigaasje nei - sintrearre
+024a44|Navigaasje lofts
+c9cf96|Breedte fan de kop
+9278b8|Binnenbreedte fan de kop
+c5f5ac|Utrjochting fan de kop
+7d1108|Breedte fan de navigaasje
+b8e3d4|Binnenbreedte fan de navigaasje
+a612b5|Utrjochting fan de navigaasje
+f05305|Plak fan de navigaasje
+38f181|Under de kop
+d7156a|Boppe de kop
+8047de|Driuwend rjochts
+a3703e|Driuwend lofts
+25d6ff|Gjin navigaasje
+fc75e3|Omslachpunt fan de navigaasje
+ac61e9|De breedte dêr't de navigaasje net mear driuwt en ûnder jo logo komt.
+5ebe8f|Utklapmenu fan de navigaasje
+eee016|Oanwize
+64a39a|Klik - menu-ûnderdiel
+fbd09a|Klik - pylk
+8be8d7|Rjochting fan it útklapmenu
+2faec1|Oansette
+bcfacc|Utsette
+3df799|Sykfinster yn de navigaasje oansette
+3e45aa|Yndieling fan de sydbalke
+3ce199|Yndieling fan de sydbalke op it blog
+9b0f2a|Yndieling fan de sydbalke by ien berjocht
+660693|Breedte fan de foet
+ece87c|Binnenbreedte fan de foet
+0efe7d|Utrjochting fan de foetbalke
+a14f20|Knop werom nei boppen
+2effa5|Ynhâldstype
+6ba848|Folsleine ynhâld
+6ca8bf|Gearfetting
+5522b7|Troch
+8cf04a|Thús
+1cdb52|Krûmelpaad
+d68057|Oprop ta aksje
+0146b8|In koart berjocht mei in knop op in kleurde eftergrûn.
+1c9f5b|Klear om te praten?
+02d448|Nim kontakt op
+39b8b9|Trije skaaimerken
+5d4f30|Trije kolommen, elk mei in titel en in koarte tekst.
+93c556|Earste skaaimerk
+48b26a|Beskriuw it foardiel yn ien of twa koarte sinnen.
+632bcf|Twadde skaaimerk
+6a403d|Tredde skaaimerk
+1339f7|Haadseksje mei eftergrûnôfbylding
+7d689d|In omslach oer de folle breedte foar boppeoan in side. Kies in eftergrûnôfbylding en set “Trochsichtige kop oer de ynhâld” foar dizze side oan.
+ab5317|In dúdlike titel dy't seit wat jo dogge
+389bb0|Ien of twa sinnen dy't útlizze foar wa't it is en wêrom't it wichtich is.
+be11c7|Begjinne
+e0a67c|Haadseksje
+33fbf1|In grutte titel, in koarte tekst en twa knoppen.
+d59048|Mear ynformaasje
+cfac2b|Sykresultaten foar: %s
+698471|Lofter sydbalke
+e2888b|Rjochter sydbalke
+9076cb|Neat fûn
+8f409f|Neat kaam oerien mei jo sykopdracht. Probearje oare sykwurden.
+52edbb|Hjir is noch neat.
+193cfc|Side
+9997e1|Lês fierder<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Foetmenu
+b59d0d|Haadmenu
+b61541|Menu
+133484|Sykje

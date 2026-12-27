@@ -1,0 +1,260 @@
+d0fbda|Ukurasa haukupatikana
+57304a|Hakuna kilichopatikana kwenye anwani hii. Jaribu kutafuta badala yake.
+17aed6|Maoni %s ¦ Maoni %s
+496c55|Maoni yamefungwa.
+b58273|Ruka hadi kwenye maudhui
+682160|Laini
+1d565b|Kadi
+6d1ca8|Ndani ya kisanduku
+787905|Pembe laini
+b82bd6|Viungo vilivyopigiwa mstari
+4b836b|Ficha jina la tovuti
+425f98|Ficha kaulimbiu ya tovuti
+d3973e|Nembo ya Retina
+c52975|Upana wa Nembo
+43d7d6|Weka nembo kando ya kichwa
+603850|Tipografia
+b72a79|Kidhibiti cha Fonti
+d4067f|Chagua Fonti
+f6a802|Kidhibiti cha Tipografia
+f1206f|Sanidi
+25365d|Mpangilio wa Kibinafsishaji (wa haraka zaidi)
+345238|Sehemu ya kiolezo cha bloku (hariri kwa bloku)
+724d29|Jenga kijajuu kwa
+cf6dbc|Jenga kijachini kwa
+08c1b3|Onyesha viungo vya kijamii kwenye kijachini
+705215|Maandishi ya hakimiliki
+e9e94f|Tumia %1$s, %2$s na %3$s kama vishika nafasi.
+07c279|Viungo vya kijamii
+f3c0f1|Jaza wasifu unaotumia. Uwashe katika sehemu za Kijajuu na Kijachini.
+a3b8bc|Upau wa kichwa cha ukurasa
+3bb659|Onyesha upau wa kichwa chini ya kijajuu
+b8fb2c|Onyesha njia ya urambazaji kwenye upau wa kichwa
+bf6bee|Mpangilio wa maandishi
+945d5e|Kushoto
+4f1f60|Katikati
+92b09c|Kulia
+630ce5|Nafasi juu na chini (px)
+368d9a|Rangi ya mandharinyuma
+5f111a|Rangi ya maandishi
+69ee1a|Picha ya mandharinyuma
+0db377|Jumla
+250720|Upana wa Kontena (px)
+84a5b6|Pigia Viungo Mstari
+68eec4|Kila wakati
+31bfb5|Kishale kikiwa juu
+f28785|Si kishale kikiwa juu
+6e7b34|Kamwe
+015266|Pigia mstari viungo katika maeneo makuu ya maudhui.
+a10237|Hifadhi CSS badilika kwenye akiba
+2f2383|Hifadhi kwenye akiba CSS inayotokana na chaguo zako ili kuongeza kasi.
+ce8ae9|Barua pepe
+7c491b|Rudi juu
+dd1f77|Iliyotangulia
+10ac3d|Inayofuata
+686db5|Mipangilio ya SmokyFrame
+7a1920|Chaguomsingi
+ebd9be|Mpangilio
+c6574f|Ficha kichwa (visoma skrini bado hukisoma)
+525a68|Kijajuu kinachoonyesha juu ya maudhui
+42759b|Wijeti zinazoonyeshwa kulia kwa maudhui yako.
+afddfd|Wijeti zinazoonyeshwa kushoto kwa maudhui yako.
+81d28a|Upau wa Juu
+4cddb8|Wijeti zinazoonyeshwa kwenye upau juu ya kijajuu.
+bf50d5|Kijajuu
+855c62|Wijeti zinazoonyeshwa kwenye kijajuu.
+c0f1ab|Upau wa Kijachini
+3eb2a9|Wijeti zinazoonyeshwa kwenye upau ulio chini kabisa ya kijachini.
+bfb1ca|Wijeti ya Kijachini %d
+5a5499|Huonyeshwa kwenye kijachini. Idadi ya maeneo ya wijeti huwekwa kwenye Kibinafsishaji.
+7eddfc|SmokyFrame
+095a1b|Msingi
+062e23|Urambazaji Mkuu
+f15c1c|Maudhui
+fa0765|Wijeti
+ded40f|Kijachini
+6311ae|Nyingine
+ac101b|Mwili
+1c30ff|Jina la Tovuti
+22d6a3|Maelezo ya Tovuti
+29fcbf|Vipengee vya Menyu Kuu
+62df69|Vipengee vya Menyu Ndogo Kuu
+5f5f8e|Kitufe cha Menyu Kuu ya Simu
+5b3ec1|Vitufe
+45f2be|Vichwa Vyote
+57ba2a|Kichwa cha 1 (H1)
+cd91e3|Kichwa cha Maudhui Moja (H1)
+c3b08e|Kichwa cha 2 (H2)
+925c43|Kichwa cha Maudhui ya Kumbukumbu (H2)
+32363b|Kichwa cha 3 (H3)
+9c09b2|Kichwa cha 4 (H4)
+f96e30|Kichwa cha 5 (H5)
+303d98|Kichwa cha 6 (H6)
+af955a|Vichwa vya Wijeti
+90589c|Maalum
+526d68|Weka upya
+49ee30|Jina
+0c9085|Slagi
+9dae6f|Ongeza Rangi
+1063e3|Ondoa
+231040|Kompyuta
+36384a|Kompyuta kibao
+87d17f|Simu
+ef9cc4|Ongeza Fonti
+dd4618|Ongeza Tipografia
+f7c1da|Tafuta fonti…
+3504ca|Tafuta vipengele…
+d79181|Fonti za mfumo
+ae28df|Maktaba ya Fonti
+a5c441|Jina la familia ya fonti
+3714a2|Futa Familia ya Fonti
+e428d8|Futa Kipengele cha Tipografia
+d0e767|Weka kiteuzi maalum cha CSS.
+db40a5|Familia ya Fonti
+618414|Uzito wa Fonti
+ea91ab|Ubadilishaji wa Maandishi
+766a3c|Mapambo ya Maandishi
+3f428d|Mtindo wa Fonti
+c49430|Ukubwa wa fonti
+1ef005|Urefu wa Mstari
+81cb1a|Nafasi kati ya Herufi
+3d9eb5|Pambizo ya Chini
+3ed254|Pambizo ya Chini ya Aya
+960b44|Cha kawaida
+114c30|Nzito
+6adf97|Hakuna
+621e7b|Herufi kubwa
+dc1ff9|Herufi ndogo
+97a62b|Herufi Kubwa Mwanzoni
+852721|Mstari chini
+1d8747|Italiki
+12a8e4|Mshazari
+c49484|Rithi
+d24938|Chagua Vipimo
+80f7e2|Fungua Mipangilio ya Tipografia
+c7bff5|Fungua Mipangilio ya Familia ya Fonti
+3f2453|Hakuna matokeo yaliyopatikana.
+a9ded1|Mandharinyuma
+9dffbf|Maandishi
+97e7c9|Kiungo
+4197f0|Kiungo Kishale Kikiwa Juu
+5a6066|Kiungo Kilichotembelewa
+122a05|Kaulimbiu
+37a06f|Mandharinyuma Kishale Kikiwa Juu
+fa8f24|Maandishi Kishale Kikiwa Juu
+1a2a72|Mandharinyuma ya Kipengee cha Sasa
+fbeb35|Maandishi ya Kipengee cha Sasa
+74c0ed|Urambazaji Mdogo Mkuu
+9ac51b|Utafutaji wa Urambazaji
+1e85f5|Dirisha la Utafutaji
+76bd9b|Mandharinyuma ya Funiko
+262eb3|Kichwa cha Maudhui
+9b5b0a|Kichwa cha Chapisho la Blogu
+03d32d|Kichwa cha Chapisho la Blogu Kishale Kikiwa Juu
+8f75f0|Maandishi ya Taarifa za Chapisho
+bbb35d|Viungo vya Taarifa za Chapisho
+4254a2|Viungo vya Taarifa za Chapisho Kishale Kikiwa Juu
+645024|Fomu
+ab3990|Mandharinyuma Inapolengwa
+469c4f|Maandishi Yanapolengwa
+070554|Mpaka
+10d365|Mpaka Unapolengwa
+701b54|Wijeti za Upau wa Pembeni
+a76301|Kichwa cha Wijeti
+144ce7|Wijeti za Kijachini
+e58c27|Rudi Juu
+5d5088|Rangi
+fa4b16|Rangi za Jumla
+1d92fc|Upau wa pembeni / Maudhui
+bd2118|Maudhui / Upau wa pembeni
+512b8b|Maudhui (bila pau za pembeni)
+1f56df|Upau wa pembeni / Maudhui / Upau wa pembeni
+38c465|Upau wa pembeni / Upau wa pembeni / Maudhui
+ac3f43|Maudhui / Upau wa pembeni / Upau wa pembeni
+0e7278|Kontena
+62f5f4|Pau za pembeni
+be8df1|Blogu
+bbd471|Kamili
+09b0f4|Yenye mipaka
+ff46a9|Upana wa Kontena
+4cdb4e|Mpangilio wa Maudhui
+50692a|Kontena Tofauti
+5105d6|Kontena Moja
+4084a1|Mpangilio wa Kontena
+185ec3|Visanduku
+b5c816|Upana wa Upau wa Juu
+c3ff73|Upana wa Ndani wa Upau wa Juu
+406502|Mpangilio wa Upau wa Juu
+65fd6c|Vijajuu Vilivyotayarishwa
+222a26|Ya sasa
+d35b51|Ya kawaida
+bfbfcc|Urambazaji Kabla
+448839|Urambazaji Baada
+f971b0|Urambazaji Kabla - Katikati
+af4d3a|Urambazaji Baada - Katikati
+024a44|Urambazaji Kushoto
+c9cf96|Upana wa Kijajuu
+9278b8|Upana wa Ndani wa Kijajuu
+c5f5ac|Mpangilio wa Kijajuu
+7d1108|Upana wa Urambazaji
+b8e3d4|Upana wa Ndani wa Urambazaji
+a612b5|Mpangilio wa Urambazaji
+f05305|Mahali pa Urambazaji
+38f181|Chini ya Kijajuu
+d7156a|Juu ya Kijajuu
+8047de|Elea Kulia
+a3703e|Elea Kushoto
+25d6ff|Bila Urambazaji
+fc75e3|Mahali pa Kushuka pa Urambazaji
+ac61e9|Upana ambao urambazaji huacha kuelea na kushuka chini ya nembo yako.
+5ebe8f|Menyu Kunjuzi ya Urambazaji
+eee016|Kupitisha kishale
+64a39a|Kubofya - Kipengee cha Menyu
+fbd09a|Kubofya - Mshale
+8be8d7|Mwelekeo wa Menyu Kunjuzi
+2faec1|Washa
+bcfacc|Zima
+3df799|Washa dirisha la utafutaji wa urambazaji
+3e45aa|Mpangilio wa Upau wa Pembeni
+3ce199|Mpangilio wa Upau wa Pembeni wa Blogu
+9b0f2a|Mpangilio wa Upau wa Pembeni wa Chapisho Moja
+660693|Upana wa Kijachini
+ece87c|Upana wa Ndani wa Kijachini
+0efe7d|Mpangilio wa Upau wa Kijachini
+a14f20|Kitufe cha Rudi Juu
+2effa5|Aina ya Maudhui
+6ba848|Maudhui Kamili
+6ca8bf|Dondoo
+5522b7|Na
+8cf04a|Nyumbani
+1cdb52|Njia ya urambazaji
+d68057|Mwito wa kuchukua hatua
+0146b8|Ujumbe mfupi wenye kitufe juu ya mandharinyuma yenye rangi.
+1c9f5b|Uko tayari kuzungumza?
+02d448|Wasiliana nasi
+39b8b9|Vipengele vitatu
+5d4f30|Safu wima tatu, kila moja ikiwa na kichwa na maandishi mafupi.
+93c556|Kipengele cha kwanza
+48b26a|Eleza manufaa kwa sentensi moja au mbili fupi.
+632bcf|Kipengele cha pili
+6a403d|Kipengele cha tatu
+1339f7|Sehemu kuu yenye picha ya mandharinyuma
+7d689d|Jalada la upana wote kwa sehemu ya juu ya ukurasa. Chagua picha ya mandharinyuma na uwashe "Kijajuu kinachoonyesha juu ya maudhui" kwa ukurasa huu.
+ab5317|Kichwa wazi kinachosema unachofanya
+389bb0|Sentensi moja au mbili zinazoeleza ni kwa ajili ya nani na kwa nini ni muhimu.
+be11c7|Anza
+e0a67c|Sehemu kuu
+33fbf1|Kichwa kikubwa, maandishi mafupi na vitufe viwili.
+d59048|Pata maelezo zaidi
+cfac2b|Matokeo ya utafutaji wa: %s
+698471|Upau wa Pembeni wa Kushoto
+e2888b|Upau wa Pembeni wa Kulia
+9076cb|Hakuna kilichopatikana
+8f409f|Hakuna kinacholingana na utafutaji wako. Jaribu maneno mengine muhimu.
+52edbb|Bado hakuna kitu hapa.
+193cfc|Ukurasa
+9997e1|Endelea kusoma<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menyu ya kijachini
+b59d0d|Menyu kuu
+b61541|Menyu
+133484|Tafuta

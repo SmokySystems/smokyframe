@@ -185,32 +185,44 @@ class SmokyFrame_Assets {
 	}
 
 	/**
-	 * The theme CSS, from the cache when the option is on.
+	 * The CSS for the current page. Only the part that is the same for every page with
+	 * these components comes from the cache.
 	 *
 	 * @return string
 	 */
 	private function css() {
+		$components = self::components();
+		$breakpoint = self::menu_breakpoint();
+
 		if ( ! SmokyFrame_Options::get( 'dynamic_css_cache' ) || is_customize_preview() ) {
-			return $this->build_css();
+			$css = $this->build_css( $components, $breakpoint );
+		} else {
+			$key = 'smokyframe_css_' . md5( SMOKYFRAME_VERSION . wp_json_encode( array( get_theme_mods(), $components, $breakpoint ) ) . get_stylesheet() . get_header_image() . get_locale() );
+			$css = get_transient( $key );
+
+			if ( ! is_string( $css ) ) {
+				$css = $this->build_css( $components, $breakpoint );
+				set_transient( $key, $css, WEEK_IN_SECONDS );
+			}
 		}
 
-		$key = 'smokyframe_css_' . md5( SMOKYFRAME_VERSION . wp_json_encode( get_theme_mods() ) . get_stylesheet() . get_header_image() . get_locale() );
-		$css = get_transient( $key );
-
-		if ( ! is_string( $css ) ) {
-			$css = $this->build_css();
-			set_transient( $key, $css, WEEK_IN_SECONDS );
-		}
-
-		return $css;
+		/**
+		 * Filters the combined inline theme CSS. Runs on every request and is never
+		 * cached, so a callback can add rules for the current page only.
+		 *
+		 * @param string $css CSS.
+		 */
+		return apply_filters( 'smokyframe_inline_css', $css );
 	}
 
 	/**
-	 * Builds the combined stylesheet.
+	 * Builds the part of the stylesheet that depends on the settings only.
 	 *
+	 * @param array<string, string> $components CSS files keyed by component slug.
+	 * @param int                   $breakpoint Width where the menu switches to the mobile button.
 	 * @return string
 	 */
-	private function build_css() {
+	private function build_css( $components, $breakpoint ) {
 		$width = max( 700, (int) SmokyFrame_Options::get( 'container_width' ) );
 		$css   = ':root{--st-container:' . $width . 'px;--st-wide:' . ( $width + 200 ) . 'px;--st-side-w:' . min( 420, max( 180, (int) SmokyFrame_Options::get( 'side_header_width' ) ) ) . 'px}';
 
@@ -222,9 +234,7 @@ class SmokyFrame_Assets {
 			$css    .= '@media(min-width:900px){.st-layout-right-sidebar{--st-cols:minmax(0,1fr) ' . $sidebar . '}.st-layout-left-sidebar{--st-cols:' . $sidebar . ' minmax(0,1fr)}.st-layout-both-sidebars{--st-cols:' . $sidebar . ' minmax(0,1fr) ' . $sidebar . '}.st-layout-both-left{--st-cols:' . $sidebar . ' ' . $sidebar . ' minmax(0,1fr)}.st-layout-both-right{--st-cols:minmax(0,1fr) ' . $sidebar . ' ' . $sidebar . '}}';
 		}
 
-		$breakpoint = self::menu_breakpoint();
-
-		foreach ( self::components() as $slug => $path ) {
+		foreach ( $components as $slug => $path ) {
 			$part = $this->read_file( $path );
 
 			// The width where the menu switches between the mobile button and the full menu.
@@ -249,14 +259,7 @@ class SmokyFrame_Assets {
 			$css .= $plain . ':is(:hover,:focus){text-decoration:none}';
 		}
 
-		$css .= $this->option_css();
-
-		/**
-		 * Filters the combined inline theme CSS.
-		 *
-		 * @param string $css CSS.
-		 */
-		return apply_filters( 'smokyframe_inline_css', $css );
+		return $css . $this->option_css();
 	}
 
 	/**

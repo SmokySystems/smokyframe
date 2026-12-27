@@ -16,7 +16,7 @@ get_header();
 	<?php do_action( 'smokyframe_before_content' ); ?>
 
 	<main id="primary" class="site-main">
-		<?php if ( ! smokyframe_title_in_bar() ) : ?>
+		<?php if ( ! smokyframe_title_in_bar() && smokyframe_show_page_header() ) : ?>
 		<header class="page-header">
 			<h1 class="page-title">
 				<?php

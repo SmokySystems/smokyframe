@@ -1,0 +1,260 @@
+d0fbda|Hindi nakita ang page
+57304a|Walang nakita sa address na ito. Subukang maghanap.
+17aed6|%s komento ¦ %s komento
+496c55|Sarado ang mga komento.
+b58273|Lumaktaw sa nilalaman
+682160|Malambot
+1d565b|Card
+6d1ca8|Naka-kahon
+787905|Malambot na sulok
+b82bd6|Mga link na may salungguhit
+4b836b|Itago ang pamagat ng site
+425f98|Itago ang tagline ng site
+d3973e|Retina Logo
+c52975|Lapad ng Logo
+43d7d6|Ilagay ang logo sa tabi ng pamagat
+603850|Tipograpiya
+b72a79|Tagapamahala ng Font
+d4067f|Pumili ng Font
+f6a802|Tagapamahala ng Tipograpiya
+f1206f|I-configure
+25365d|Layout ng Customizer (pinakamabilis)
+345238|Bahagi ng block template (i-edit gamit ang mga block)
+724d29|Buuin ang header gamit ang
+cf6dbc|Buuin ang footer gamit ang
+08c1b3|Ipakita ang mga social link sa footer
+705215|Teksto ng copyright
+e9e94f|Gamitin ang %1$s, %2$s at %3$s bilang mga placeholder.
+07c279|Mga social link
+f3c0f1|Punan ang mga profile na ginagamit mo. I-on ang mga ito sa mga seksyong Header at Footer.
+a3b8bc|Title bar ng page
+3bb659|Magpakita ng title bar sa ilalim ng header
+b8fb2c|Ipakita ang breadcrumbs sa title bar
+bf6bee|Pagkakahanay ng teksto
+945d5e|Kaliwa
+4f1f60|Gitna
+92b09c|Kanan
+630ce5|Espasyo sa itaas at ibaba (px)
+368d9a|Kulay ng background
+5f111a|Kulay ng teksto
+69ee1a|Larawan sa background
+0db377|Pangkalahatan
+250720|Lapad ng Container (px)
+84a5b6|Salungguhitan ang mga Link
+68eec4|Palagi
+31bfb5|Kapag tinapatan ng mouse
+f28785|Hindi kapag tinapatan ng mouse
+6e7b34|Hindi kailanman
+015266|Magdagdag ng salungguhit sa mga link sa mga pangunahing bahagi ng nilalaman.
+a10237|I-cache ang dynamic CSS
+2f2383|I-cache ang CSS na nabuo ng iyong mga opsyon para bumilis ang site.
+ce8ae9|Email
+7c491b|Bumalik sa itaas
+dd1f77|Nakaraan
+10ac3d|Susunod
+686db5|Mga setting ng SmokyFrame
+7a1920|Default
+ebd9be|Layout
+c6574f|Itago ang pamagat (binabasa pa rin ito ng mga screen reader)
+525a68|Transparent na header sa ibabaw ng nilalaman
+42759b|Mga widget na ipinapakita sa kanan ng iyong nilalaman.
+afddfd|Mga widget na ipinapakita sa kaliwa ng iyong nilalaman.
+81d28a|Top Bar
+4cddb8|Mga widget na ipinapakita sa bar sa itaas ng header.
+bf50d5|Header
+855c62|Mga widget na ipinapakita sa header.
+c0f1ab|Footer Bar
+3eb2a9|Mga widget na ipinapakita sa bar sa pinakaibaba ng footer.
+bfb1ca|Footer Widget %d
+5a5499|Ipinapakita sa footer. Itinatakda sa Customizer ang bilang ng mga lugar ng widget.
+7eddfc|SmokyFrame
+095a1b|Base
+062e23|Pangunahing Navigation
+f15c1c|Nilalaman
+fa0765|Mga widget
+ded40f|Footer
+6311ae|Iba pa
+ac101b|Katawan
+1c30ff|Pamagat ng Site
+22d6a3|Paglalarawan ng Site
+29fcbf|Mga Item ng Pangunahing Menu
+62df69|Mga Item ng Pangunahing Sub-Menu
+5f5f8e|Button ng Pangunahing Mobile Menu
+5b3ec1|Mga button
+45f2be|Lahat ng Heading
+57ba2a|Heading 1 (H1)
+cd91e3|Pamagat ng Iisang Nilalaman (H1)
+c3b08e|Heading 2 (H2)
+925c43|Pamagat ng Nilalaman sa Archive (H2)
+32363b|Heading 3 (H3)
+9c09b2|Heading 4 (H4)
+f96e30|Heading 5 (H5)
+303d98|Heading 6 (H6)
+af955a|Mga Pamagat ng Widget
+90589c|Custom
+526d68|I-reset
+49ee30|Pangalan
+0c9085|Slug
+9dae6f|Magdagdag ng Kulay
+1063e3|Alisin
+231040|Desktop
+36384a|Tablet
+87d17f|Mobile
+ef9cc4|Magdagdag ng Font
+dd4618|Magdagdag ng Tipograpiya
+f7c1da|Maghanap ng font…
+3504ca|Maghanap ng elemento…
+d79181|Mga font ng system
+ae28df|Aklatan ng Font
+a5c441|Pangalan ng font family
+3714a2|Burahin ang Font Family
+e428d8|Burahin ang Elemento ng Tipograpiya
+d0e767|Maglagay ng custom na CSS selector.
+db40a5|Font Family
+618414|Kapal ng Font
+ea91ab|Pagbabago ng Teksto
+766a3c|Dekorasyon ng Teksto
+3f428d|Istilo ng Font
+c49430|Laki ng font
+1ef005|Taas ng Linya
+81cb1a|Pagitan ng mga Titik
+3d9eb5|Margin sa Ibaba
+3ed254|Margin sa Ibaba ng Talata
+960b44|Karaniwan
+114c30|Makapal
+6adf97|Wala
+621e7b|Malalaking titik
+dc1ff9|Maliliit na titik
+97a62b|Malaki ang Unang Titik
+852721|Salungguhit
+1d8747|Italic
+12a8e4|Pahilig
+c49484|Manahin
+d24938|Pumili ng Unit
+80f7e2|Buksan ang mga Setting ng Tipograpiya
+c7bff5|Buksan ang mga Setting ng Font Family
+3f2453|Walang nakitang resulta.
+a9ded1|Background
+9dffbf|Teksto
+97e7c9|Link
+4197f0|Link Kapag Tinapatan
+5a6066|Nabisitang Link
+122a05|Tagline
+37a06f|Background Kapag Tinapatan
+fa8f24|Teksto Kapag Tinapatan
+1a2a72|Background ng Kasalukuyan
+fbeb35|Teksto ng Kasalukuyan
+74c0ed|Pangunahing Sub-Navigation
+9ac51b|Paghahanap sa Navigation
+1e85f5|Window ng Paghahanap
+76bd9b|Background ng Overlay
+262eb3|Pamagat ng Nilalaman
+9b5b0a|Pamagat ng Blog Post
+03d32d|Pamagat ng Blog Post Kapag Tinapatan
+8f75f0|Teksto ng Detalye ng Post
+bbb35d|Mga Link ng Detalye ng Post
+4254a2|Mga Link ng Detalye ng Post Kapag Tinapatan
+645024|Mga Form
+ab3990|Background Kapag Naka-focus
+469c4f|Teksto Kapag Naka-focus
+070554|Border
+10d365|Border Kapag Naka-focus
+701b54|Mga Widget sa Sidebar
+a76301|Pamagat ng Widget
+144ce7|Mga Widget sa Footer
+e58c27|Bumalik sa Itaas
+5d5088|Mga kulay
+fa4b16|Mga Pangkalahatang Kulay
+1d92fc|Sidebar / Nilalaman
+bd2118|Nilalaman / Sidebar
+512b8b|Nilalaman (walang sidebar)
+1f56df|Sidebar / Nilalaman / Sidebar
+38c465|Sidebar / Sidebar / Nilalaman
+ac3f43|Nilalaman / Sidebar / Sidebar
+0e7278|Container
+62f5f4|Mga sidebar
+be8df1|Blog
+bbd471|Buo
+09b0f4|May hangganan
+ff46a9|Lapad ng Container
+4cdb4e|Layout ng Nilalaman
+50692a|Magkakahiwalay na Container
+5105d6|Isang Container
+4084a1|Pagkakahanay ng Container
+185ec3|Mga kahon
+b5c816|Lapad ng Top Bar
+c3ff73|Panloob na Lapad ng Top Bar
+406502|Pagkakahanay ng Top Bar
+65fd6c|Mga Handang Header
+222a26|Kasalukuyan
+d35b51|Klasiko
+bfbfcc|Navigation Bago
+448839|Navigation Pagkatapos
+f971b0|Navigation Bago - Nakagitna
+af4d3a|Navigation Pagkatapos - Nakagitna
+024a44|Navigation sa Kaliwa
+c9cf96|Lapad ng Header
+9278b8|Panloob na Lapad ng Header
+c5f5ac|Pagkakahanay ng Header
+7d1108|Lapad ng Navigation
+b8e3d4|Panloob na Lapad ng Navigation
+a612b5|Pagkakahanay ng Navigation
+f05305|Lokasyon ng Navigation
+38f181|Sa Ilalim ng Header
+d7156a|Sa Itaas ng Header
+8047de|Naka-float sa Kanan
+a3703e|Naka-float sa Kaliwa
+25d6ff|Walang Navigation
+fc75e3|Punto ng Pagbaba ng Navigation
+ac61e9|Ang lapad kung saan hihinto sa pag-float ang navigation at bababa ito sa ilalim ng iyong logo.
+5ebe8f|Dropdown ng Navigation
+eee016|Pagtapat ng mouse
+64a39a|Click - Item ng Menu
+fbd09a|Click - Arrow
+8be8d7|Direksyon ng Dropdown
+2faec1|I-enable
+bcfacc|I-disable
+3df799|I-enable ang window ng paghahanap sa navigation
+3e45aa|Layout ng Sidebar
+3ce199|Layout ng Sidebar ng Blog
+9b0f2a|Layout ng Sidebar ng Iisang Post
+660693|Lapad ng Footer
+ece87c|Panloob na Lapad ng Footer
+0efe7d|Pagkakahanay ng Footer Bar
+a14f20|Button na Bumalik sa Itaas
+2effa5|Uri ng Nilalaman
+6ba848|Buong Nilalaman
+6ca8bf|Sipi
+5522b7|Ni
+8cf04a|Home
+1cdb52|Breadcrumb
+d68057|Panawagang kumilos
+0146b8|Maikling mensahe na may button sa may kulay na background.
+1c9f5b|Handa nang makipag-usap?
+02d448|Makipag-ugnayan sa amin
+39b8b9|Tatlong tampok
+5d4f30|Tatlong column na may tig-iisang heading at maikling teksto.
+93c556|Unang tampok
+48b26a|Ilarawan ang benepisyo sa isa o dalawang maikling pangungusap.
+632bcf|Ikalawang tampok
+6a403d|Ikatlong tampok
+1339f7|Hero na may larawan sa background
+7d689d|Cover na buong lapad para sa itaas ng page. Pumili ng larawan sa background at i-on ang "Transparent na header sa ibabaw ng nilalaman" para sa page na ito.
+ab5317|Malinaw na headline na nagsasabi kung ano ang ginagawa mo
+389bb0|Isa o dalawang pangungusap na nagpapaliwanag kung para kanino ito at bakit ito mahalaga.
+be11c7|Magsimula
+e0a67c|Hero
+33fbf1|Malaking heading, maikling teksto at dalawang button.
+d59048|Alamin pa
+cfac2b|Mga resulta ng paghahanap para sa: %s
+698471|Kaliwang Sidebar
+e2888b|Kanang Sidebar
+9076cb|Walang nakita
+8f409f|Walang tumugma sa hinahanap mo. Subukan ang ibang keyword.
+52edbb|Wala pang laman dito.
+193cfc|Pahina
+9997e1|Magpatuloy sa pagbabasa<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu sa footer
+b59d0d|Pangunahing menu
+b61541|Menu
+133484|Maghanap

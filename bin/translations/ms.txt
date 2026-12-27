@@ -1,0 +1,260 @@
+d0fbda|Halaman tidak ditemui
+57304a|Tiada apa-apa ditemui di alamat ini. Cuba buat carian.
+17aed6|%s komen
+496c55|Komen ditutup.
+b58273|Langkau ke kandungan
+682160|Lembut
+1d565b|Kad
+6d1ca8|Berkotak
+787905|Sudut lembut
+b82bd6|Pautan bergaris bawah
+4b836b|Sembunyikan tajuk laman
+425f98|Sembunyikan slogan laman
+d3973e|Logo Retina
+c52975|Lebar Logo
+43d7d6|Letakkan logo di sebelah tajuk
+603850|Tipografi
+b72a79|Pengurus Fon
+d4067f|Pilih Fon
+f6a802|Pengurus Tipografi
+f1206f|Konfigurasi
+25365d|Susun atur Penyesuai (paling pantas)
+345238|Bahagian templat blok (sunting dengan blok)
+724d29|Bina pengepala dengan
+cf6dbc|Bina pengaki dengan
+08c1b3|Tunjukkan pautan sosial di pengaki
+705215|Teks hak cipta
+e9e94f|Gunakan %1$s, %2$s dan %3$s sebagai pemegang tempat.
+07c279|Pautan sosial
+f3c0f1|Isi profil yang anda gunakan. Hidupkannya di bahagian Pengepala dan Pengaki.
+a3b8bc|Bar tajuk halaman
+3bb659|Tunjukkan bar tajuk di bawah pengepala
+b8fb2c|Tunjukkan jejak navigasi dalam bar tajuk
+bf6bee|Penjajaran teks
+945d5e|Kiri
+4f1f60|Tengah
+92b09c|Kanan
+630ce5|Ruang di atas dan di bawah (px)
+368d9a|Warna latar belakang
+5f111a|Warna teks
+69ee1a|Imej latar belakang
+0db377|Umum
+250720|Lebar Bekas (px)
+84a5b6|Garis Bawah Pautan
+68eec4|Sentiasa
+31bfb5|Semasa dituding
+f28785|Bukan semasa dituding
+6e7b34|Tidak pernah
+015266|Tambah garis bawah pada pautan di ruang kandungan utama anda.
+a10237|Cache CSS dinamik
+2f2383|Cache CSS yang dijana oleh pilihan anda untuk meningkatkan prestasi.
+ce8ae9|E-mel
+7c491b|Kembali ke atas
+dd1f77|Sebelumnya
+10ac3d|Seterusnya
+686db5|Tetapan SmokyFrame
+7a1920|Lalai
+ebd9be|Susun atur
+c6574f|Sembunyikan tajuk (pembaca skrin masih membacanya)
+525a68|Pengepala lut sinar di atas kandungan
+42759b|Widget ditunjukkan di sebelah kanan kandungan anda.
+afddfd|Widget ditunjukkan di sebelah kiri kandungan anda.
+81d28a|Bar Atas
+4cddb8|Widget ditunjukkan dalam bar di atas pengepala.
+bf50d5|Pengepala
+855c62|Widget ditunjukkan dalam pengepala.
+c0f1ab|Bar Pengaki
+3eb2a9|Widget ditunjukkan dalam bar di bahagian paling bawah pengaki.
+bfb1ca|Widget Pengaki %d
+5a5499|Ditunjukkan dalam pengaki. Bilangan ruang widget ditetapkan dalam Penyesuai.
+7eddfc|SmokyFrame
+095a1b|Asas
+062e23|Navigasi Utama
+f15c1c|Kandungan
+fa0765|Widget
+ded40f|Pengaki
+6311ae|Lain-lain
+ac101b|Badan
+1c30ff|Tajuk Laman
+22d6a3|Penerangan Laman
+29fcbf|Item Menu Utama
+62df69|Item Submenu Utama
+5f5f8e|Butang Menu Mudah Alih Utama
+5b3ec1|Butang
+45f2be|Semua Tajuk
+57ba2a|Tajuk 1 (H1)
+cd91e3|Tajuk Kandungan Tunggal (H1)
+c3b08e|Tajuk 2 (H2)
+925c43|Tajuk Kandungan Arkib (H2)
+32363b|Tajuk 3 (H3)
+9c09b2|Tajuk 4 (H4)
+f96e30|Tajuk 5 (H5)
+303d98|Tajuk 6 (H6)
+af955a|Tajuk Widget
+90589c|Tersuai
+526d68|Set semula
+49ee30|Nama
+0c9085|Slug
+9dae6f|Tambah Warna
+1063e3|Buang
+231040|Desktop
+36384a|Tablet
+87d17f|Mudah alih
+ef9cc4|Tambah Fon
+dd4618|Tambah Tipografi
+f7c1da|Cari fon…
+3504ca|Cari elemen…
+d79181|Fon sistem
+ae28df|Pustaka Fon
+a5c441|Nama keluarga fon
+3714a2|Padam Keluarga Fon
+e428d8|Padam Elemen Tipografi
+d0e767|Masukkan pemilih CSS tersuai.
+db40a5|Keluarga Fon
+618414|Ketebalan Fon
+ea91ab|Transformasi Teks
+766a3c|Hiasan Teks
+3f428d|Gaya Fon
+c49430|Saiz fon
+1ef005|Tinggi Baris
+81cb1a|Jarak Huruf
+3d9eb5|Jidar Bawah
+3ed254|Jidar Bawah Perenggan
+960b44|Biasa
+114c30|Tebal
+6adf97|Tiada
+621e7b|Huruf besar
+dc1ff9|Huruf kecil
+97a62b|Huruf Besar di Awal
+852721|Garis bawah
+1d8747|Italik
+12a8e4|Condong
+c49484|Warisi
+d24938|Pilih Unit
+80f7e2|Buka Tetapan Tipografi
+c7bff5|Buka Tetapan Keluarga Fon
+3f2453|Tiada hasil ditemui.
+a9ded1|Latar belakang
+9dffbf|Teks
+97e7c9|Pautan
+4197f0|Pautan Semasa Dituding
+5a6066|Pautan Dilawati
+122a05|Slogan
+37a06f|Latar Belakang Semasa Dituding
+fa8f24|Teks Semasa Dituding
+1a2a72|Latar Belakang Semasa
+fbeb35|Teks Semasa
+74c0ed|Subnavigasi Utama
+9ac51b|Carian Navigasi
+1e85f5|Tetingkap Carian
+76bd9b|Latar Belakang Tindihan
+262eb3|Tajuk Kandungan
+9b5b0a|Tajuk Kiriman Blog
+03d32d|Tajuk Kiriman Blog Semasa Dituding
+8f75f0|Teks Maklumat Kiriman
+bbb35d|Pautan Maklumat Kiriman
+4254a2|Pautan Maklumat Kiriman Semasa Dituding
+645024|Borang
+ab3990|Latar Belakang Semasa Fokus
+469c4f|Teks Semasa Fokus
+070554|Sempadan
+10d365|Sempadan Semasa Fokus
+701b54|Widget Bar Sisi
+a76301|Tajuk Widget
+144ce7|Widget Pengaki
+e58c27|Kembali ke Atas
+5d5088|Warna
+fa4b16|Warna Global
+1d92fc|Bar sisi / Kandungan
+bd2118|Kandungan / Bar sisi
+512b8b|Kandungan (tanpa bar sisi)
+1f56df|Bar sisi / Kandungan / Bar sisi
+38c465|Bar sisi / Bar sisi / Kandungan
+ac3f43|Kandungan / Bar sisi / Bar sisi
+0e7278|Bekas
+62f5f4|Bar sisi
+be8df1|Blog
+bbd471|Penuh
+09b0f4|Terhad
+ff46a9|Lebar Bekas
+4cdb4e|Susun Atur Kandungan
+50692a|Bekas Berasingan
+5105d6|Satu Bekas
+4084a1|Penjajaran Bekas
+185ec3|Kotak
+b5c816|Lebar Bar Atas
+c3ff73|Lebar Dalaman Bar Atas
+406502|Penjajaran Bar Atas
+65fd6c|Pratetap Pengepala
+222a26|Semasa
+d35b51|Klasik
+bfbfcc|Navigasi Sebelum
+448839|Navigasi Selepas
+f971b0|Navigasi Sebelum - Di Tengah
+af4d3a|Navigasi Selepas - Di Tengah
+024a44|Navigasi Kiri
+c9cf96|Lebar Pengepala
+9278b8|Lebar Dalaman Pengepala
+c5f5ac|Penjajaran Pengepala
+7d1108|Lebar Navigasi
+b8e3d4|Lebar Dalaman Navigasi
+a612b5|Penjajaran Navigasi
+f05305|Lokasi Navigasi
+38f181|Di Bawah Pengepala
+d7156a|Di Atas Pengepala
+8047de|Terapung ke Kanan
+a3703e|Terapung ke Kiri
+25d6ff|Tiada Navigasi
+fc75e3|Titik Turun Navigasi
+ac61e9|Lebar apabila navigasi berhenti terapung dan turun ke bawah logo anda.
+5ebe8f|Menu Lungsur Navigasi
+eee016|Tuding
+64a39a|Klik - Item Menu
+fbd09a|Klik - Anak Panah
+8be8d7|Arah Menu Lungsur
+2faec1|Aktifkan
+bcfacc|Nyahaktifkan
+3df799|Aktifkan tetingkap carian navigasi
+3e45aa|Susun Atur Bar Sisi
+3ce199|Susun Atur Bar Sisi Blog
+9b0f2a|Susun Atur Bar Sisi Kiriman Tunggal
+660693|Lebar Pengaki
+ece87c|Lebar Dalaman Pengaki
+0efe7d|Penjajaran Bar Pengaki
+a14f20|Butang Kembali ke Atas
+2effa5|Jenis Kandungan
+6ba848|Kandungan Penuh
+6ca8bf|Petikan
+5522b7|Oleh
+8cf04a|Laman utama
+1cdb52|Jejak navigasi
+d68057|Seruan bertindak
+0146b8|Mesej ringkas dengan butang di atas latar belakang berwarna.
+1c9f5b|Sedia untuk berbincang?
+02d448|Hubungi kami
+39b8b9|Tiga ciri
+5d4f30|Tiga lajur, setiap satu dengan tajuk dan teks ringkas.
+93c556|Ciri pertama
+48b26a|Terangkan manfaatnya dalam satu atau dua ayat pendek.
+632bcf|Ciri kedua
+6a403d|Ciri ketiga
+1339f7|Bahagian utama dengan imej latar belakang
+7d689d|Penutup selebar penuh untuk bahagian atas halaman. Pilih imej latar belakang dan hidupkan "Pengepala lut sinar di atas kandungan" untuk halaman ini.
+ab5317|Tajuk jelas yang menyatakan apa yang anda lakukan
+389bb0|Satu atau dua ayat yang menerangkan untuk siapa dan mengapa ia penting.
+be11c7|Mulakan
+e0a67c|Bahagian utama
+33fbf1|Tajuk besar, teks ringkas dan dua butang.
+d59048|Ketahui lagi
+cfac2b|Hasil carian untuk: %s
+698471|Bar Sisi Kiri
+e2888b|Bar Sisi Kanan
+9076cb|Tiada apa-apa ditemui
+8f409f|Tiada yang sepadan dengan carian anda. Cuba kata kunci lain.
+52edbb|Belum ada apa-apa di sini.
+193cfc|Halaman
+9997e1|Teruskan membaca<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menu pengaki
+b59d0d|Menu utama
+b61541|Menu
+133484|Cari

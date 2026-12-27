@@ -1,0 +1,260 @@
+d0fbda|Paĝo ne trovita
+57304a|Nenio trovita ĉe ĉi tiu adreso. Provu serĉi anstataŭe.
+17aed6|%s komento ¦ %s komentoj
+496c55|Komentoj estas fermitaj.
+b58273|Salti al la enhavo
+682160|Mola
+1d565b|Karto
+6d1ca8|En skatolo
+787905|Molaj anguloj
+b82bd6|Substrekitaj ligiloj
+4b836b|Kaŝi la retejan titolon
+425f98|Kaŝi la retejan sloganon
+d3973e|Retina-emblemo
+c52975|Larĝo de la emblemo
+43d7d6|Meti la emblemon apud la titolon
+603850|Tipografio
+b72a79|Mastrumilo de tiparoj
+d4067f|Elekti tiparon
+f6a802|Mastrumilo de tipografio
+f1206f|Agordi
+25365d|Aranĝo de la Tajlorilo (plej rapida)
+345238|Bloka ŝablonparto (redakti per blokoj)
+724d29|Konstrui la kapon per
+cf6dbc|Konstrui la piedon per
+08c1b3|Montri la sociajn ligilojn en la piedo
+705215|Kopirajta teksto
+e9e94f|Uzu %1$s, %2$s kaj %3$s kiel lokokupilojn.
+07c279|Sociaj ligiloj
+f3c0f1|Plenigu la profilojn, kiujn vi uzas. Ŝaltu ilin en la sekcioj Kapo kaj Piedo.
+a3b8bc|Titolbreto de la paĝo
+3bb659|Montri titolbreton sub la kapo
+b8fb2c|Montri paĝvojon en la titolbreto
+bf6bee|Teksta ĝisrandigo
+945d5e|Maldekstre
+4f1f60|Centre
+92b09c|Dekstre
+630ce5|Spaco supre kaj malsupre (px)
+368d9a|Fona koloro
+5f111a|Teksta koloro
+69ee1a|Fona bildo
+0db377|Ĝenerale
+250720|Larĝo de la ujo (px)
+84a5b6|Substreki ligilojn
+68eec4|Ĉiam
+31bfb5|Ĉe ŝvebo
+f28785|Ne ĉe ŝvebo
+6e7b34|Neniam
+015266|Aldoni substrekojn al viaj ligiloj en la ĉefaj enhavaj areoj.
+a10237|Kaŝmemorigi dinamikan CSS
+2f2383|Kaŝmemorigi la CSS generitan de viaj opcioj por plibonigi la rendimenton.
+ce8ae9|Retpoŝto
+7c491b|Reen supren
+dd1f77|Antaŭa
+10ac3d|Sekva
+686db5|Agordoj de SmokyFrame
+7a1920|Defaŭlta
+ebd9be|Aranĝo
+c6574f|Kaŝi la titolon (ekranlegiloj ankoraŭ legas ĝin)
+525a68|Travidebla kapo super la enhavo
+42759b|Fenestraĵoj montrataj dekstre de via enhavo.
+afddfd|Fenestraĵoj montrataj maldekstre de via enhavo.
+81d28a|Supra breto
+4cddb8|Fenestraĵoj montrataj en breto super la kapo.
+bf50d5|Kapo
+855c62|Fenestraĵoj montrataj en la kapo.
+c0f1ab|Pieda breto
+3eb2a9|Fenestraĵoj montrataj en la breto ĉe la plej malsupra parto de la piedo.
+bfb1ca|Pieda fenestraĵo %d
+5a5499|Montrata en la piedo. La nombro de fenestraĵaj areoj estas agordata en la Tajlorilo.
+7eddfc|SmokyFrame
+095a1b|Bazo
+062e23|Ĉefa navigado
+f15c1c|Enhavo
+fa0765|Fenestraĵoj
+ded40f|Piedo
+6311ae|Alia
+ac101b|Korpo
+1c30ff|Reteja titolo
+22d6a3|Reteja priskribo
+29fcbf|Eroj de la ĉefa menuo
+62df69|Eroj de la ĉefa submenuo
+5f5f8e|Poŝtelefona baskulo de la ĉefa menuo
+5b3ec1|Butonoj
+45f2be|Ĉiuj titoloj
+57ba2a|Titolo 1 (H1)
+cd91e3|Titolo de unuopa enhavo (H1)
+c3b08e|Titolo 2 (H2)
+925c43|Titolo de arkiva enhavo (H2)
+32363b|Titolo 3 (H3)
+9c09b2|Titolo 4 (H4)
+f96e30|Titolo 5 (H5)
+303d98|Titolo 6 (H6)
+af955a|Titoloj de fenestraĵoj
+90589c|Propra
+526d68|Restarigi
+49ee30|Nomo
+0c9085|Mallongnomo
+9dae6f|Aldoni koloron
+1063e3|Forigi
+231040|Komputilo
+36384a|Tabulkomputilo
+87d17f|Poŝtelefono
+ef9cc4|Aldoni tiparon
+dd4618|Aldoni tipografion
+f7c1da|Serĉi tiparojn…
+3504ca|Serĉi elementojn…
+d79181|Sistemaj tiparoj
+ae28df|Biblioteko de tiparoj
+a5c441|Nomo de la tipara familio
+3714a2|Forigi tiparan familion
+e428d8|Forigi tipografian elementon
+d0e767|Enigu propran CSS-elektilon.
+db40a5|Tipara familio
+618414|Tipara pezo
+ea91ab|Teksta transformo
+766a3c|Teksta ornamo
+3f428d|Tipara stilo
+c49430|Tipara grando
+1ef005|Linia alto
+81cb1a|Litera interspaco
+3d9eb5|Malsupra marĝeno
+3ed254|Malsupra marĝeno de alineo
+960b44|Normala
+114c30|Grasa
+6adf97|Nenio
+621e7b|Majusklaj
+dc1ff9|Minusklaj
+97a62b|Komencaj majuskloj
+852721|Substreko
+1d8747|Kursiva
+12a8e4|Oblikva
+c49484|Heredi
+d24938|Elekti unuojn
+80f7e2|Malfermi agordojn de tipografio
+c7bff5|Malfermi agordojn de tipara familio
+3f2453|Neniuj rezultoj trovitaj.
+a9ded1|Fono
+9dffbf|Teksto
+97e7c9|Ligilo
+4197f0|Ligilo ĉe ŝvebo
+5a6066|Vizitita ligilo
+122a05|Slogano
+37a06f|Fono ĉe ŝvebo
+fa8f24|Teksto ĉe ŝvebo
+1a2a72|Fono de la aktuala
+fbeb35|Teksto de la aktuala
+74c0ed|Ĉefa subnavigado
+9ac51b|Serĉo en la navigado
+1e85f5|Serĉa fenestro
+76bd9b|Fono de la surtavolo
+262eb3|Titolo de la enhavo
+9b5b0a|Titolo de blogafiŝo
+03d32d|Titolo de blogafiŝo ĉe ŝvebo
+8f75f0|Metateksto de afiŝo
+bbb35d|Metaligiloj de afiŝo
+4254a2|Metaligiloj de afiŝo ĉe ŝvebo
+645024|Formularoj
+ab3990|Fono ĉe fokuso
+469c4f|Teksto ĉe fokuso
+070554|Bordero
+10d365|Bordero ĉe fokuso
+701b54|Fenestraĵoj de la flankbreto
+a76301|Titolo de fenestraĵo
+144ce7|Piedaj fenestraĵoj
+e58c27|Reen supren
+5d5088|Koloroj
+fa4b16|Ĝeneralaj koloroj
+1d92fc|Flankbreto / Enhavo
+bd2118|Enhavo / Flankbreto
+512b8b|Enhavo (sen flankbretoj)
+1f56df|Flankbreto / Enhavo / Flankbreto
+38c465|Flankbreto / Flankbreto / Enhavo
+ac3f43|Enhavo / Flankbreto / Flankbreto
+0e7278|Ujo
+62f5f4|Flankbretoj
+be8df1|Blogo
+bbd471|Plena
+09b0f4|Limigita
+ff46a9|Larĝo de la ujo
+4cdb4e|Aranĝo de la enhavo
+50692a|Apartaj ujoj
+5105d6|Unu ujo
+4084a1|Ĝisrandigo de la ujo
+185ec3|Skatoloj
+b5c816|Larĝo de la supra breto
+c3ff73|Interna larĝo de la supra breto
+406502|Ĝisrandigo de la supra breto
+65fd6c|Antaŭagordoj de la kapo
+222a26|Aktuala
+d35b51|Klasika
+bfbfcc|Navigado antaŭe
+448839|Navigado poste
+f971b0|Navigado antaŭe - centrita
+af4d3a|Navigado poste - centrita
+024a44|Navigado maldekstre
+c9cf96|Larĝo de la kapo
+9278b8|Interna larĝo de la kapo
+c5f5ac|Ĝisrandigo de la kapo
+7d1108|Larĝo de la navigado
+b8e3d4|Interna larĝo de la navigado
+a612b5|Ĝisrandigo de la navigado
+f05305|Loko de la navigado
+38f181|Sub la kapo
+d7156a|Super la kapo
+8047de|Ŝveba dekstre
+a3703e|Ŝveba maldekstre
+25d6ff|Sen navigado
+fc75e3|Falpunkto de la navigado
+ac61e9|La larĝo, ĉe kiu la navigado ĉesas ŝvebi kaj moviĝas sub vian emblemon.
+5ebe8f|Falmenuo de la navigado
+eee016|Ŝvebo
+64a39a|Klako - menuero
+fbd09a|Klako - sago
+8be8d7|Direkto de la falmenuo
+2faec1|Ŝalti
+bcfacc|Malŝalti
+3df799|Ŝalti serĉan fenestron en la navigado
+3e45aa|Aranĝo de la flankbreto
+3ce199|Aranĝo de la flankbreto en la blogo
+9b0f2a|Aranĝo de la flankbreto en unuopa afiŝo
+660693|Larĝo de la piedo
+ece87c|Interna larĝo de la piedo
+0efe7d|Ĝisrandigo de la pieda breto
+a14f20|Butono reen supren
+2effa5|Enhavtipo
+6ba848|Plena enhavo
+6ca8bf|Resumo
+5522b7|De
+8cf04a|Hejmo
+1cdb52|Paĝvojo
+d68057|Alvoko al ago
+0146b8|Mallonga mesaĝo kun butono sur kolora fono.
+1c9f5b|Ĉu vi pretas paroli?
+02d448|Kontaktu nin
+39b8b9|Tri trajtoj
+5d4f30|Tri kolumnoj, ĉiu kun titolo kaj mallonga teksto.
+93c556|Unua trajto
+48b26a|Priskribu la avantaĝon en unu aŭ du mallongaj frazoj.
+632bcf|Dua trajto
+6a403d|Tria trajto
+1339f7|Ĉefsekcio kun fona bildo
+7d689d|Plenlarĝa kovro por la supro de paĝo. Elektu fonan bildon kaj ŝaltu “Travidebla kapo super la enhavo” por ĉi tiu paĝo.
+ab5317|Klara titolo, kiu diras, kion vi faras
+389bb0|Unu aŭ du frazoj, kiuj klarigas, por kiu ĝi estas kaj kial ĝi gravas.
+be11c7|Komenci
+e0a67c|Ĉefsekcio
+33fbf1|Granda titolo, mallonga teksto kaj du butonoj.
+d59048|Lerni pli
+cfac2b|Serĉrezultoj por: %s
+698471|Maldekstra flankbreto
+e2888b|Dekstra flankbreto
+9076cb|Nenio trovita
+8f409f|Nenio kongruis kun via serĉo. Provu aliajn ŝlosilvortojn.
+52edbb|Ankoraŭ nenio estas ĉi tie.
+193cfc|Paĝo
+9997e1|Legi plu<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Pieda menuo
+b59d0d|Ĉefa menuo
+b61541|Menuo
+133484|Serĉi

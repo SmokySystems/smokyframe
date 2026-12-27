@@ -18,6 +18,7 @@ get_header();
 	<main id="primary" class="site-main">
 		<?php if ( have_posts() ) : ?>
 
+			<?php if ( smokyframe_show_page_header() ) : ?>
 			<header class="page-header">
 				<?php
 				if ( ! smokyframe_title_in_bar() ) {
@@ -26,6 +27,7 @@ get_header();
 				the_archive_description( '<div class="archive-description">', '</div>' );
 				?>
 			</header>
+			<?php endif; ?>
 
 			<?php do_action( 'smokyframe_before_posts' ); ?>
 

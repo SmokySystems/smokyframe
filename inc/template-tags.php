@@ -247,6 +247,22 @@ if ( ! function_exists( 'smokyframe_title_in_bar' ) ) {
 	}
 }
 
+if ( ! function_exists( 'smokyframe_show_page_header' ) ) {
+	/**
+	 * Whether lists (blog, archives, search results) print their own title and description.
+	 *
+	 * @return bool
+	 */
+	function smokyframe_show_page_header() {
+		/**
+		 * Filters whether the title above a list is printed. Return false when something else shows it.
+		 *
+		 * @param bool $show Whether to print it.
+		 */
+		return (bool) apply_filters( 'smokyframe_show_page_header', true );
+	}
+}
+
 if ( ! function_exists( 'smokyframe_breadcrumbs' ) ) {
 	/**
 	 * A simple breadcrumb trail for the current request.

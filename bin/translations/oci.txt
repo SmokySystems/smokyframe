@@ -1,0 +1,260 @@
+d0fbda|Pagina pas trobada
+57304a|I a pas res a aquesta adreça. Ensajatz una recèrca.
+17aed6|%s comentari ¦ %s comentaris
+496c55|Los comentaris son tampats.
+b58273|Anar al contengut
+682160|Doç
+1d565b|Carta
+6d1ca8|Enquadrat
+787905|Cantons arredondits
+b82bd6|Ligams soslinhats
+4b836b|Amagar lo títol del site
+425f98|Amagar l'eslogan del site
+d3973e|Lògo Retina
+c52975|Largor del lògo
+43d7d6|Plaçar lo lògo al costat del títol
+603850|Tipografia
+b72a79|Gestionari de poliças
+d4067f|Causir una poliça
+f6a802|Gestionari de tipografia
+f1206f|Configurar
+25365d|Disposicion del personalizador (la mai rapida)
+345238|Part de modèl en blòts (modificar amb de blòts)
+724d29|Construire l'entèsta amb
+cf6dbc|Construire lo pè de pagina amb
+08c1b3|Afichar los ligams socials dins lo pè de pagina
+705215|Tèxte de copyright
+e9e94f|Utilizatz %1$s, %2$s e %3$s coma marcadors.
+07c279|Ligams socials
+f3c0f1|Emplenatz los perfils qu'utilizatz. Activatz-los dins las seccions Entèsta e Pè de pagina.
+a3b8bc|Barra de títol de la pagina
+3bb659|Afichar una barra de títol jos l'entèsta
+b8fb2c|Afichar lo fial d'Ariana dins la barra de títol
+bf6bee|Alinhament del tèxte
+945d5e|Esquèrra
+4f1f60|Centre
+92b09c|Drecha
+630ce5|Espaci dessús e dejós (px)
+368d9a|Color de fons
+5f111a|Color del tèxte
+69ee1a|Imatge de fons
+0db377|General
+250720|Largor del contenedor (px)
+84a5b6|Soslinhar los ligams
+68eec4|Totjorn
+31bfb5|Al passatge de la mirga
+f28785|Pas al passatge de la mirga
+6e7b34|Pas jamai
+015266|Soslinha los ligams dins las zònas de contengut principal.
+a10237|Metre lo CSS dinamic en cache
+2f2383|Met en cache lo CSS generat per vòstras opcions per melhorar las performanças.
+ce8ae9|Corrièl
+7c491b|Tornar ennaut
+dd1f77|Precedent
+10ac3d|Seguent
+686db5|Paramètres de SmokyFrame
+7a1920|Per defaut
+ebd9be|Disposicion
+c6574f|Amagar lo títol (los lectors d'ecran lo legisson totjorn)
+525a68|Entèsta transparenta sul contengut
+42759b|Widgets afichats a drecha de vòstre contengut.
+afddfd|Widgets afichats a esquèrra de vòstre contengut.
+81d28a|Barra superiora
+4cddb8|Widgets afichats dins una barra al dessús de l'entèsta.
+bf50d5|Entèsta
+855c62|Widgets afichats dins l'entèsta.
+c0f1ab|Barra del pè de pagina
+3eb2a9|Widgets afichats dins la barra al fons del pè de pagina.
+bfb1ca|Widget del pè de pagina %d
+5a5499|Afichat dins lo pè de pagina. Lo nombre de zònas de widgets se causís dins lo personalizador.
+7eddfc|SmokyFrame
+095a1b|Basa
+062e23|Navigacion principala
+f15c1c|Contengut
+fa0765|Widgets
+ded40f|Pè de pagina
+6311ae|Autre
+ac101b|Còs
+1c30ff|Títol del site
+22d6a3|Descripcion del site
+29fcbf|Elements del menú principal
+62df69|Elements del jos-menú principal
+5f5f8e|Boton del menú mobil principal
+5b3ec1|Botons
+45f2be|Totes los títols
+57ba2a|Títol 1 (H1)
+cd91e3|Títol del contengut sol (H1)
+c3b08e|Títol 2 (H2)
+925c43|Títol del contengut dins los archius (H2)
+32363b|Títol 3 (H3)
+9c09b2|Títol 4 (H4)
+f96e30|Títol 5 (H5)
+303d98|Títol 6 (H6)
+af955a|Títols dels widgets
+90589c|Personalizat
+526d68|Reïnicializar
+49ee30|Nom
+0c9085|Slug
+9dae6f|Apondre una color
+1063e3|Levar
+231040|Burèu
+36384a|Tauleta
+87d17f|Mobil
+ef9cc4|Apondre una poliça
+dd4618|Apondre una tipografia
+f7c1da|Cercar de poliças…
+3504ca|Cercar d'elements…
+d79181|Poliças del sistèma
+ae28df|Bibliotèca de poliças
+a5c441|Nom de la familha de poliças
+3714a2|Suprimir la familha de poliças
+e428d8|Suprimir l'element de tipografia
+d0e767|Picatz un selector CSS personalizat.
+db40a5|Familha de poliças
+618414|Grais de la poliça
+ea91ab|Transformacion del tèxte
+766a3c|Decoracion del tèxte
+3f428d|Estil de la poliça
+c49430|Talha de la poliça
+1ef005|Nautor de linha
+81cb1a|Espaci entre las letras
+3d9eb5|Marge inferior
+3ed254|Marge inferior dels paragrafs
+960b44|Normala
+114c30|Gras
+6adf97|Cap
+621e7b|Majusculas
+dc1ff9|Minusculas
+97a62b|Majuscula iniciala
+852721|Soslinhat
+1d8747|Italica
+12a8e4|Oblica
+c49484|Eretar
+d24938|Causir las unitats
+80f7e2|Dobrir los paramètres de tipografia
+c7bff5|Dobrir los paramètres de la familha de poliças
+3f2453|Cap de resultat pas trobat.
+a9ded1|Fons
+9dffbf|Tèxte
+97e7c9|Ligam
+4197f0|Ligam al passatge de la mirga
+5a6066|Ligam visitat
+122a05|Eslogan
+37a06f|Fons al passatge de la mirga
+fa8f24|Tèxte al passatge de la mirga
+1a2a72|Fons de l'element actual
+fbeb35|Tèxte de l'element actual
+74c0ed|Jos-navigacion principala
+9ac51b|Recèrca dins la navigacion
+1e85f5|Fenèstra de recèrca
+76bd9b|Fons de la superposicion
+262eb3|Títol del contengut
+9b5b0a|Títol de l'article de blòg
+03d32d|Títol de l'article de blòg al passatge de la mirga
+8f75f0|Tèxte de las informacions de l'article
+bbb35d|Ligams de las informacions de l'article
+4254a2|Ligams de las informacions de l'article al passatge de la mirga
+645024|Formularis
+ab3990|Fons al focus
+469c4f|Tèxte al focus
+070554|Bordadura
+10d365|Bordadura al focus
+701b54|Widgets de la barra laterala
+a76301|Títol del widget
+144ce7|Widgets del pè de pagina
+e58c27|Tornar ennaut
+5d5088|Colors
+fa4b16|Colors globalas
+1d92fc|Barra laterala / Contengut
+bd2118|Contengut / Barra laterala
+512b8b|Contengut (sens barra laterala)
+1f56df|Barra laterala / Contengut / Barra laterala
+38c465|Barra laterala / Barra laterala / Contengut
+ac3f43|Contengut / Barra laterala / Barra laterala
+0e7278|Contenedor
+62f5f4|Barras lateralas
+be8df1|Blòg
+bbd471|Complet
+09b0f4|Contengut dins un quadre
+ff46a9|Largor del contenedor
+4cdb4e|Disposicion del contengut
+50692a|Contenedors separats
+5105d6|Un sol contenedor
+4084a1|Alinhament del contenedor
+185ec3|Bóstias
+b5c816|Largor de la barra superiora
+c3ff73|Largor interiora de la barra superiora
+406502|Alinhament de la barra superiora
+65fd6c|Modèls d'entèsta
+222a26|Actual
+d35b51|Classic
+bfbfcc|Navigacion abans
+448839|Navigacion après
+f971b0|Navigacion abans - Centrada
+af4d3a|Navigacion après - Centrada
+024a44|Navigacion a esquèrra
+c9cf96|Largor de l'entèsta
+9278b8|Largor interiora de l'entèsta
+c5f5ac|Alinhament de l'entèsta
+7d1108|Largor de la navigacion
+b8e3d4|Largor interiora de la navigacion
+a612b5|Alinhament de la navigacion
+f05305|Emplaçament de la navigacion
+38f181|Jos l'entèsta
+d7156a|Al dessús de l'entèsta
+8047de|Flotant a drecha
+a3703e|Flotant a esquèrra
+25d6ff|Cap de navigacion
+fc75e3|Punt de davalada de la navigacion
+ac61e9|La largor a partir de laquala la navigacion quita de flotar e davala jos lo lògo.
+5ebe8f|Menú desplegable de la navigacion
+eee016|Passatge de la mirga
+64a39a|Clic - Element del menú
+fbd09a|Clic - Sageta
+8be8d7|Direccion del menú desplegable
+2faec1|Activar
+bcfacc|Desactivar
+3df799|Activar la fenèstra de recèrca de la navigacion
+3e45aa|Disposicion de la barra laterala
+3ce199|Disposicion de la barra laterala del blòg
+9b0f2a|Disposicion de la barra laterala dels articles
+660693|Largor del pè de pagina
+ece87c|Largor interiora del pè de pagina
+0efe7d|Alinhament de la barra del pè de pagina
+a14f20|Boton per tornar ennaut
+2effa5|Tipe de contengut
+6ba848|Contengut complet
+6ca8bf|Extrach
+5522b7|Per
+8cf04a|Acuèlh
+1cdb52|Fial d'Ariana
+d68057|Apèl a l'accion
+0146b8|Un messatge cort amb un boton sus un fons coloriat.
+1c9f5b|Prèst per ne parlar ?
+02d448|Contactatz-nos
+39b8b9|Tres punts fòrts
+5d4f30|Tres colomnas, caduna amb un títol e un tèxte cort.
+93c556|Primièr punt fòrt
+48b26a|Descrivètz l'avantatge en una o doas frasas cortas.
+632bcf|Segond punt fòrt
+6a403d|Tresen punt fòrt
+1339f7|Bandièra amb imatge de fons
+7d689d|Una cobertura sus tota la largor per lo naut d'una pagina. Causissètz un imatge de fons e activatz « Entèsta transparenta sul contengut » per aquesta pagina.
+ab5317|Un títol clar que ditz çò que fasètz
+389bb0|Una o doas frasas qu'explican per qual es e perqué es important.
+be11c7|Començar
+e0a67c|Bandièra
+33fbf1|Un grand títol, un tèxte cort e dos botons.
+d59048|Ne saber mai
+cfac2b|Resultats de la recèrca per : %s
+698471|Barra laterala d'esquèrra
+e2888b|Barra laterala de drecha
+9076cb|Pas res trobat
+8f409f|Res correspond pas a vòstra recèrca. Ensajatz d'autres mots.
+52edbb|I a pas encara res aicí.
+193cfc|Pagina
+9997e1|Legir la seguida<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Menú del pè de pagina
+b59d0d|Menú principal
+b61541|Menú
+133484|Cercar

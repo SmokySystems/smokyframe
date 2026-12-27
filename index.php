@@ -18,7 +18,7 @@ get_header();
 	<main id="primary" class="site-main">
 		<?php if ( have_posts() ) : ?>
 
-			<?php if ( is_home() && ! is_front_page() && ! smokyframe_title_in_bar() ) : ?>
+			<?php if ( is_home() && ! is_front_page() && ! smokyframe_title_in_bar() && smokyframe_show_page_header() ) : ?>
 				<header class="page-header">
 					<h1 class="page-title"><?php single_post_title(); ?></h1>
 				</header>

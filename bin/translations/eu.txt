@@ -1,0 +1,260 @@
+d0fbda|Ez da orria aurkitu
+57304a|Ez da ezer aurkitu helbide honetan. Saiatu bilaketa batekin.
+17aed6|Iruzkin %s ¦ %s iruzkin
+496c55|Iruzkinak itxita daude.
+b58273|Joan edukira
+682160|Leuna
+1d565b|Txartela
+6d1ca8|Kutxan
+787905|Izkina leunak
+b82bd6|Azpimarratutako estekak
+4b836b|Ezkutatu gunearen izenburua
+425f98|Ezkutatu gunearen leloa
+d3973e|Retina logotipoa
+c52975|Logotipoaren zabalera
+43d7d6|Jarri logotipoa izenburuaren ondoan
+603850|Tipografia
+b72a79|Letra-tipoen kudeatzailea
+d4067f|Aukeratu letra-tipoa
+f6a802|Tipografia-kudeatzailea
+f1206f|Konfiguratu
+25365d|Pertsonalizatzailearen diseinua (azkarrena)
+345238|Bloke-txantiloiaren zatia (editatu blokeekin)
+724d29|Eraiki goiburua honekin
+cf6dbc|Eraiki oina honekin
+08c1b3|Erakutsi sare sozialetako estekak oinean
+705215|Copyright testua
+e9e94f|Erabili %1$s, %2$s eta %3$s leku-marka gisa.
+07c279|Sare sozialetako estekak
+f3c0f1|Bete erabiltzen dituzun profilak. Aktibatu Goiburua eta Oina ataletan.
+a3b8bc|Orriaren izenburu-barra
+3bb659|Erakutsi izenburu-barra goiburuaren azpian
+b8fb2c|Erakutsi ogi-apurrak izenburu-barran
+bf6bee|Testuaren lerrokatzea
+945d5e|Ezkerra
+4f1f60|Erdia
+92b09c|Eskuina
+630ce5|Goiko eta beheko tartea (px)
+368d9a|Atzeko planoaren kolorea
+5f111a|Testuaren kolorea
+69ee1a|Atzeko planoko irudia
+0db377|Orokorra
+250720|Edukiontziaren zabalera (px)
+84a5b6|Azpimarratu estekak
+68eec4|Beti
+31bfb5|Sagua gainetik pasatzean
+f28785|Sagua gainetik pasatzean ez
+6e7b34|Inoiz ez
+015266|Gehitu azpimarra eduki-eremu nagusietako estekei.
+a10237|Gorde CSS dinamikoa cachean
+2f2383|Gorde cachean zure aukerek sortutako CSSa errendimendua hobetzeko.
+ce8ae9|Helbide elektronikoa
+7c491b|Itzuli gora
+dd1f77|Aurrekoa
+10ac3d|Hurrengoa
+686db5|SmokyFrame ezarpenak
+7a1920|Lehenetsia
+ebd9be|Diseinua
+c6574f|Ezkutatu izenburua (pantaila-irakurgailuek irakurtzen jarraitzen dute)
+525a68|Goiburu gardena edukiaren gainean
+42759b|Edukiaren eskuinean erakusten diren widgetak.
+afddfd|Edukiaren ezkerrean erakusten diren widgetak.
+81d28a|Goiko barra
+4cddb8|Goiburuaren gaineko barra batean erakusten diren widgetak.
+bf50d5|Goiburua
+855c62|Goiburuan erakusten diren widgetak.
+c0f1ab|Oineko barra
+3eb2a9|Oinaren beheko-beheko barran erakusten diren widgetak.
+bfb1ca|Oineko %d. widgeta
+5a5499|Oinean erakusten da. Widget-eremuen kopurua Pertsonalizatzailean ezartzen da.
+7eddfc|SmokyFrame
+095a1b|Oinarria
+062e23|Nabigazio nagusia
+f15c1c|Edukia
+fa0765|Widgetak
+ded40f|Oina
+6311ae|Bestelakoak
+ac101b|Gorputza
+1c30ff|Gunearen izenburua
+22d6a3|Gunearen deskribapena
+29fcbf|Menu nagusiko elementuak
+62df69|Azpimenu nagusiko elementuak
+5f5f8e|Mugikorreko menu nagusiaren botoia
+5b3ec1|Botoiak
+45f2be|Izenburu guztiak
+57ba2a|1. izenburua (H1)
+cd91e3|Eduki bakarraren izenburua (H1)
+c3b08e|2. izenburua (H2)
+925c43|Artxiboko edukiaren izenburua (H2)
+32363b|3. izenburua (H3)
+9c09b2|4. izenburua (H4)
+f96e30|5. izenburua (H5)
+303d98|6. izenburua (H6)
+af955a|Widgeten izenburuak
+90589c|Pertsonalizatua
+526d68|Berrezarri
+49ee30|Izena
+0c9085|Sluga
+9dae6f|Gehitu kolorea
+1063e3|Kendu
+231040|Mahaigaina
+36384a|Tableta
+87d17f|Mugikorra
+ef9cc4|Gehitu letra-tipoa
+dd4618|Gehitu tipografia
+f7c1da|Bilatu letra-tipoak…
+3504ca|Bilatu elementuak…
+d79181|Sistemaren letra-tipoak
+ae28df|Letra-tipoen liburutegia
+a5c441|Letra-familiaren izena
+3714a2|Ezabatu letra-familia
+e428d8|Ezabatu tipografia-elementua
+d0e767|Sartu CSS hautatzaile pertsonalizatua.
+db40a5|Letra-familia
+618414|Letraren lodiera
+ea91ab|Testuaren eraldaketa
+766a3c|Testuaren apaindura
+3f428d|Letra-estiloa
+c49430|Letra-tamaina
+1ef005|Lerroaren altuera
+81cb1a|Letren arteko tartea
+3d9eb5|Beheko marjina
+3ed254|Paragrafoaren beheko marjina
+960b44|Arrunta
+114c30|Lodia
+6adf97|Bat ere ez
+621e7b|Maiuskulak
+dc1ff9|Minuskulak
+97a62b|Hasierako maiuskulak
+852721|Azpimarra
+1d8747|Etzana
+12a8e4|Zeiharra
+c49484|Heredatu
+d24938|Hautatu unitateak
+80f7e2|Ireki tipografia-ezarpenak
+c7bff5|Ireki letra-familiaren ezarpenak
+3f2453|Ez da emaitzarik aurkitu.
+a9ded1|Atzeko planoa
+9dffbf|Testua
+97e7c9|Esteka
+4197f0|Esteka sagua gainean
+5a6066|Bisitatutako esteka
+122a05|Leloa
+37a06f|Atzeko planoa sagua gainean
+fa8f24|Testua sagua gainean
+1a2a72|Unekoaren atzeko planoa
+fbeb35|Unekoaren testua
+74c0ed|Azpinabigazio nagusia
+9ac51b|Nabigazioko bilaketa
+1e85f5|Bilaketa-leihoa
+76bd9b|Gainjarritako geruzaren atzeko planoa
+262eb3|Edukiaren izenburua
+9b5b0a|Blogeko bidalketaren izenburua
+03d32d|Blogeko bidalketaren izenburua sagua gainean
+8f75f0|Bidalketaren datuen testua
+bbb35d|Bidalketaren datuen estekak
+4254a2|Bidalketaren datuen estekak sagua gainean
+645024|Inprimakiak
+ab3990|Atzeko planoa fokuan
+469c4f|Testua fokuan
+070554|Ertza
+10d365|Ertza fokuan
+701b54|Alboko barrako widgetak
+a76301|Widgetaren izenburua
+144ce7|Oineko widgetak
+e58c27|Itzuli gora
+5d5088|Koloreak
+fa4b16|Kolore orokorrak
+1d92fc|Alboko barra / Edukia
+bd2118|Edukia / Alboko barra
+512b8b|Edukia (alboko barrarik gabe)
+1f56df|Alboko barra / Edukia / Alboko barra
+38c465|Alboko barra / Alboko barra / Edukia
+ac3f43|Edukia / Alboko barra / Alboko barra
+0e7278|Edukiontzia
+62f5f4|Alboko barrak
+be8df1|Bloga
+bbd471|Osoa
+09b0f4|Mugatua
+ff46a9|Edukiontziaren zabalera
+4cdb4e|Edukiaren diseinua
+50692a|Edukiontzi bereiziak
+5105d6|Edukiontzi bakarra
+4084a1|Edukiontziaren lerrokatzea
+185ec3|Kutxak
+b5c816|Goiko barraren zabalera
+c3ff73|Goiko barraren barne-zabalera
+406502|Goiko barraren lerrokatzea
+65fd6c|Goiburu prestatuak
+222a26|Unekoa
+d35b51|Klasikoa
+bfbfcc|Nabigazioa aurretik
+448839|Nabigazioa ondoren
+f971b0|Nabigazioa aurretik - erdian
+af4d3a|Nabigazioa ondoren - erdian
+024a44|Nabigazioa ezkerrean
+c9cf96|Goiburuaren zabalera
+9278b8|Goiburuaren barne-zabalera
+c5f5ac|Goiburuaren lerrokatzea
+7d1108|Nabigazioaren zabalera
+b8e3d4|Nabigazioaren barne-zabalera
+a612b5|Nabigazioaren lerrokatzea
+f05305|Nabigazioaren kokapena
+38f181|Goiburuaren azpian
+d7156a|Goiburuaren gainean
+8047de|Eskuinean flotatu
+a3703e|Ezkerrean flotatu
+25d6ff|Nabigaziorik ez
+fc75e3|Nabigazioaren jaitsiera-puntua
+ac61e9|Nabigazioak flotatzeari utzi eta logotipoaren azpira jaisten den zabalera.
+5ebe8f|Nabigazioaren goitibeherako menua
+eee016|Sagua gainetik pasatzea
+64a39a|Klik - menuko elementua
+fbd09a|Klik - gezia
+8be8d7|Goitibeherakoaren norabidea
+2faec1|Gaitu
+bcfacc|Desgaitu
+3df799|Gaitu nabigazioko bilaketa-leihoa
+3e45aa|Alboko barraren diseinua
+3ce199|Blogeko alboko barraren diseinua
+9b0f2a|Bidalketa bakarreko alboko barraren diseinua
+660693|Oinaren zabalera
+ece87c|Oinaren barne-zabalera
+0efe7d|Oineko barraren lerrokatzea
+a14f20|Itzuli gora botoia
+2effa5|Eduki mota
+6ba848|Eduki osoa
+6ca8bf|Laburpena
+5522b7|Egilea:
+8cf04a|Hasiera
+1cdb52|Ogi-apurrak
+d68057|Ekintzarako deia
+0146b8|Mezu labur bat botoi batekin kolorezko atzeko plano gainean.
+1c9f5b|Hitz egiteko prest?
+02d448|Jarri gurekin harremanetan
+39b8b9|Hiru ezaugarri
+5d4f30|Hiru zutabe, bakoitza izenburu eta testu labur batekin.
+93c556|Lehen ezaugarria
+48b26a|Deskribatu onura esaldi labur batean edo bitan.
+632bcf|Bigarren ezaugarria
+6a403d|Hirugarren ezaugarria
+1339f7|Azala atzeko planoko irudiarekin
+7d689d|Zabalera osoko azala orri baten goialderako. Aukeratu atzeko planoko irudi bat eta aktibatu "Goiburu gardena edukiaren gainean" orri honetarako.
+ab5317|Zer egiten duzun esaten duen izenburu argia
+389bb0|Norentzat den eta zergatik den garrantzitsua azaltzen duten esaldi bat edo bi.
+be11c7|Hasi
+e0a67c|Azala
+33fbf1|Izenburu handi bat, testu labur bat eta bi botoi.
+d59048|Informazio gehiago
+cfac2b|Bilaketaren emaitzak: %s
+698471|Ezkerreko alboko barra
+e2888b|Eskuineko alboko barra
+9076cb|Ez da ezer aurkitu
+8f409f|Ezer ez dator bat zure bilaketarekin. Saiatu beste gako-hitz batzuekin.
+52edbb|Oraindik ez dago ezer hemen.
+193cfc|Orria
+9997e1|Jarraitu irakurtzen<span class="screen-reader-text"> &#8220;%s&#8221;</span>
+ecf283|Oineko menua
+b59d0d|Menu nagusia
+b61541|Menua
+133484|Bilatu

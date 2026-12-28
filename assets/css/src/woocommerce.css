@@ -83,3 +83,8 @@
 	padding: var(--st-box-pad);
 	background: var(--st-content-bg, var(--wp--preset--color--base));
 }
+
+.woocommerce div.product .woocommerce-product-gallery__image {
+	position: relative;
+	overflow: hidden;
+}

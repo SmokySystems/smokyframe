@@ -3,10 +3,10 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.17
+Stable tag: 0.5.18
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Tags: blog, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, featured-images, full-width-template, left-sidebar, right-sidebar, rtl-language-support, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
+Tags: blog, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, e-commerce, featured-images, full-width-template, left-sidebar, right-sidebar, rtl-language-support, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
 
 A fast, lightweight WordPress theme. No jQuery, no render-blocking requests, no bloat.
 
@@ -27,6 +27,7 @@ Website: https://www.smokyframe.com
 * Six sidebar layouts, per page, post and archive
 * Page title bar with breadcrumbs, back-to-top button and social links in the footer
 * Ready-made patterns, wide and full-width blocks
+* WooCommerce compatible: shop, product, cart, checkout and account pages follow the layout, colors and fonts of the theme; product gallery with zoom, full-screen view and slider
 * 98 languages included; the theme follows the language of your WordPress site
 * Right-to-left languages supported
 
@@ -37,6 +38,8 @@ The theme is complete and free, for any number of sites. SmokyFrame Pro is an op
 * Languages: a site in several languages, with a language switcher, hreflang links, translated menus and addresses, and automatic translation with your own key for Claude, ChatGPT, Gemini, DeepL or another AI
 * Elements: your own headers, footers and content anywhere on the site
 * Extra blocks, layout blocks, mega menu, sticky header and dark mode
+* Shop, for WooCommerce: catalog mode with WhatsApp, call or quote buttons, quick view, badges, color, picture and size buttons, side cart, free shipping bar, "Buy now", product search, filters, category and brand menu, checkout steps
+* Contact buttons: WhatsApp and phone buttons on every page
 * SEO, redirects, sitemaps and performance tools
 * Import of settings and content from your previous theme
 
@@ -49,6 +52,10 @@ More at https://www.smokyframe.com
 3. Open Appearance > Customize. Site Identity, Layout, Colors, Typography and General are listed there.
 
 == Changelog ==
+
+= 0.5.18 =
+* New theme screenshot, and the WooCommerce features are in the description.
+* Fixed: "Transparent header over the content" showed the header with a white background.
 
 = 0.5.17 =
 * Basic styles for WooCommerce shops: layout, product gallery and colors.
@@ -194,6 +201,8 @@ More at https://www.smokyframe.com
 Icons (social, search, back-to-top, email, messaging): Feather, https://github.com/feathericons/feather, MIT License, Copyright (c) 2013-2023 Cole Bemis. Some paths are changed slightly. License text: https://github.com/feathericons/feather/blob/main/LICENSE
 The GitHub, YouTube, Facebook, Instagram and LinkedIn icons are Feather icons as well.
 Fonts and scripts: none are bundled.
+Photo in the theme screenshot: WordPress Photo Directory, https://wordpress.org/photos/photo/336b1ea3d7/, CC0.
+Font in the theme screenshot: Plus Jakarta Sans, https://github.com/tokotype/PlusJakartaSans, SIL Open Font License 1.1. It is not bundled.
 Theme screenshot and all other files: (C) SmokySystems, GNU GPL v2 or later.
 
 == Copyright ==

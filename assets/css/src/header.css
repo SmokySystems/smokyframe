@@ -54,7 +54,7 @@
 	line-height: 0;
 }
 
-.st-transparent-header .site-header {
+body.st-transparent-header .site-header {
 	position: absolute;
 	z-index: 10;
 	border-color: transparent;

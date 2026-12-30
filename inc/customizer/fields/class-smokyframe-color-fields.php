@@ -39,7 +39,9 @@ class SmokyFrame_Color_Fields {
 		}
 
 		$links = ':is(.wp-element-button,.wp-block-button__link,.menu-toggle,.page-numbers,.dropdown-toggle)';
-		$btn   = ':is(.wp-element-button,.wp-block-button__link),input[type=submit],button[type=submit]:not(.menu-toggle)';
+		// Outline buttons have no fill of their own; :where() keeps the weight of the selector as it is.
+		$fill  = ':is(.wp-element-button,.wp-block-button__link):not(:where(.is-style-outline,.is-style-outline>*))';
+		$btn   = $fill . ',input[type=submit],button[type=submit]:not(.menu-toggle)';
 		$nav   = '.main-navigation';
 		$sub   = '.main-navigation .sub-menu';
 		$field = 'input:is([type=text],[type=email],[type=url],[type=password],[type=search],[type=tel],[type=number]),textarea,select';
@@ -529,6 +531,16 @@ class SmokyFrame_Color_Fields {
 				}
 
 				$css .= self::scope( $field[1] ) . '{' . $field[2] . ':' . $value . '}';
+			}
+		}
+
+		// The menu panel on phones has the color of the menu, or of the header when the menu has none.
+		foreach ( array( 'navigation_background_color', 'header_background_color' ) as $key ) {
+			$value = self::sanitize( get_theme_mod( 'smokyframe_' . $key, self::default_of( $key, '' ) ) );
+
+			if ( '' !== $value && 'transparent' !== $value ) {
+				$css .= ':root{--st-menu-panel:' . $value . '}';
+				break;
 			}
 		}
 

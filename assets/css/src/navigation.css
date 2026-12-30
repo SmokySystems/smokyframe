@@ -90,7 +90,7 @@
 		z-index: 30;
 		padding: 0.5rem var(--st-gutter) 1rem;
 		border-block-end: 1px solid var(--wp--preset--color--border);
-		background: var(--wp--preset--color--base);
+		background: var(--st-menu-panel, var(--wp--preset--color--base));
 		inset-block-start: 100%;
 		inset-inline: 0;
 	}

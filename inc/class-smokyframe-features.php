@@ -21,6 +21,7 @@ class SmokyFrame_Features {
 	public function __construct() {
 		add_filter( 'body_class', array( $this, 'body_class' ) );
 		add_filter( 'get_custom_logo_image_attributes', array( $this, 'retina_logo' ), 10, 2 );
+		add_filter( 'get_custom_logo', array( $this, 'svg_logo' ), 30 );
 		add_filter( 'smokyframe_css_components', array( $this, 'css_components' ) );
 		add_action( 'smokyframe_after_header', array( $this, 'title_bar' ) );
 		add_action( 'smokyframe_after_entry', array( $this, 'after_entry' ), 20 );
@@ -318,5 +319,38 @@ class SmokyFrame_Features {
 		}
 
 		return $attr;
+	}
+
+	/**
+	 * Gives SVG logos a height. Many SVG files have no size of their own, and browsers
+	 * then show an image with automatic width and height as 0 pixels wide.
+	 *
+	 * @param string $html Logo markup.
+	 * @return string
+	 */
+	public function svg_logo( $html ) {
+		if ( ! preg_match( '/\.svg\b/i', $html ) ) {
+			return $html;
+		}
+
+		$tags = new WP_HTML_Tag_Processor( $html );
+
+		while ( $tags->next_tag( 'img' ) ) {
+			$width  = absint( $tags->get_attribute( 'width' ) );
+			$height = absint( $tags->get_attribute( 'height' ) );
+			$style  = $tags->get_attribute( 'style' );
+			$style  = is_string( $style ) && '' !== $style ? rtrim( $style, '; ' ) . ';' : '';
+
+			$style .= '--st-logo-height:' . ( $height ? $height . 'px' : '3.5rem' );
+
+			// Height divided by width, so wide logos get lower on phones.
+			if ( $width && $height ) {
+				$style .= ';--st-logo-ratio:' . number_format( $height / $width, 4, '.', '' );
+			}
+
+			$tags->set_attribute( 'style', $style );
+		}
+
+		return $tags->get_updated_html();
 	}
 }

@@ -49,6 +49,12 @@
 	max-height: 3.5rem;
 }
 
+/* SVG logos: a height, because files without a size of their own would be 0 wide. */
+.custom-logo:where([style*="--st-logo-height"]) {
+	height: min(3.5rem, var(--st-logo-height), (100vw - 3rem) * var(--st-logo-ratio, 1));
+	object-fit: contain;
+}
+
 .custom-logo-link {
 	display: inline-block;
 	line-height: 0;

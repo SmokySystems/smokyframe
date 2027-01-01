@@ -65,11 +65,10 @@ class SmokyFrame_Setup {
 		add_theme_support(
 			'custom-logo',
 			array(
-				'height'               => 120,
-				'width'                => 360,
-				'flex-height'          => true,
-				'flex-width'           => true,
-				'unlink-homepage-logo' => true,
+				'height'      => 120,
+				'width'       => 360,
+				'flex-height' => true,
+				'flex-width'  => true,
 			)
 		);
 

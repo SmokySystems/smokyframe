@@ -3,7 +3,7 @@ Contributors: smokysystems
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.20
+Stable tag: 0.5.21
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Tags: blog, block-patterns, block-styles, custom-colors, custom-logo, custom-menu, e-commerce, featured-images, full-width-template, left-sidebar, right-sidebar, rtl-language-support, theme-options, threaded-comments, translation-ready, wide-blocks, editor-style
@@ -52,6 +52,9 @@ More at https://www.smokyframe.com
 3. Open Appearance > Customize. Site Identity, Layout, Colors, Typography and General are listed there.
 
 == Changelog ==
+
+= 0.5.21 =
+* The logo links to the home page on the home page too.
 
 = 0.5.20 =
 * Fixed: an SVG logo without a size of its own was not shown.

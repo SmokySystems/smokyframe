@@ -35,12 +35,16 @@ Website: https://www.smokyframe.com
 
 The theme is complete and free, for any number of sites. SmokyFrame Pro is an optional, separate plugin with modules you can switch on one by one:
 
+* Starter sites: six complete example sites with pages, pictures, menu, colors and fonts (a company, a law firm, an online shop, a travel blog and two cafés). One click adds a site, one click removes it
 * Languages: a site in several languages, with a language switcher, hreflang links, translated menus and addresses, and automatic translation with your own key for Claude, ChatGPT, Gemini, DeepL or another AI
 * Elements: your own headers, footers and content anywhere on the site
 * Extra blocks, layout blocks, mega menu, sticky header and dark mode
 * Shop, for WooCommerce: catalog mode with WhatsApp, call or quote buttons, quick view, badges, color, picture and size buttons, side cart, free shipping bar, "Buy now", product search, filters, category and brand menu, checkout steps
 * Contact buttons: WhatsApp and phone buttons on every page
 * SEO, redirects, sitemaps and performance tools
+* Header settings for tablets and phones: logo width, and the header button hidden on narrow screens
+* Accessible links: an "ARIA label" field for every link you type
+* Word count: a column with the number of words in the post and page lists
 * Import of settings and content from your previous theme
 
 More at https://www.smokyframe.com
